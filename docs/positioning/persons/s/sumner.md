@@ -12,7 +12,7 @@ summary: "William Graham Sumner was an American sociologist and political econom
 
 {% include person-summary.html %}
 
-[Sumner](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/william-graham-sumner) was born in Paterson, New Jersey, in 1840. He studied at Yale and in Europe, and was a clergyman for some years. From 1872 until his death in 1910 he taught political and social science at Yale, where [Thorstein Veblen](/positioning/persons/v/veblen/) was one of his students. In a book by [Herbert Spencer](/positioning/persons/s/spencer/) ([1873](#spencer-1873)) he found the idea of a science of society that he had been looking for.
+[Sumner](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/william-graham-sumner) was born in Paterson, New Jersey, in 1840. He studied at Yale and in Europe, and was a clergyman for some years. From 1872 until 1909, the year before he died, he taught political and social science at Yale, where [Thorstein Veblen](/positioning/persons/v/veblen/) was one of his students. In a book by [Herbert Spencer](/positioning/persons/s/spencer/) ([1873](#spencer-1873)) he found the idea of a science of society that he had been looking for.
 
 ---
 
@@ -24,7 +24,7 @@ summary: "William Graham Sumner was an American sociologist and political econom
 
 **In-group and out-group.** The *in-group* is the group one belongs to, the "we", and the *out-group* is everybody else ([1906](#sumner-1906)). Peace inside and hostility outside belong together for Sumner, since the danger from outside holds the group together. Later [Henri Tajfel](/positioning/persons/t/tajfel/) studied by experiment how little it takes for people to favour their own group.
 
-**Ethnocentrism** is to see one's own group as the centre of everything and to measure all others by it ([1906](#sumner-1906)). Sumner did not coin the word, as is often said. Ludwig Gumplowicz had used it from 1879. But Sumner had an important part in making it known ([Boris Bizumic](#bizumic-2014), 2014).
+**Ethnocentrism** is to see one's own group as the centre of everything and to measure all others by it ([1906](#sumner-1906)). Sumner is often said to have coined the word, but Ludwig Gumplowicz had used it from 1879. Sumner had an important part in making it known ([Boris Bizumic](#bizumic-2014), 2014).
 
 ---
 
@@ -34,7 +34,7 @@ summary: "William Graham Sumner was an American sociologist and political econom
 
 **The Forgotten Man** is the one who pays when others decide to help somebody by law ([1883](#sumner-1883)). A and B see that D is in need, and make a law that says what C has to do for D. Nobody has asked C, somebody who works and asks nobody for anything. Often it is a woman, Sumner adds. A seamstress has to work longer for her thread, because a tariff on it protects the mills at home.
 
-**The survival of the fittest** was for Sumner the law that free competition rewards the industrious and thrifty. The phrase is Spencer's, and he used it in essays from about 1880. People have not made this law and cannot abolish it, he held, and if the state interferes, the unfit survive ([1881](#sumner-1881)). People could have freedom and be unequal, he argued, or be equal and not free ([*The Challenge of Facts*](#sumner-1914)). By the middle of the 1880s, after much criticism, he had given the phrase up ([Bannister](#bannister-1979)).
+**The survival of the fittest** was for Sumner the law that free competition rewards the industrious and thrifty. The phrase is Spencer's, and Sumner used it in essays from about 1880. People have not made this law and cannot abolish it, he held, and if the state interferes, the unfit survive ([1881](#sumner-1881)). People could have freedom and be unequal, he argued, or be equal and not free ([*The Challenge of Facts*](#sumner-1914)). By the middle of the 1880s, after much criticism, he had given the phrase up ([Bannister](#bannister-1979)).
 
 **Anti-imperialism.** Sumner opposed the taking of colonies after the war with Spain in 1898. America had won, he objected, but was adopting Spain's ideas of rule ([1899](#sumner-1899)).
 
@@ -42,7 +42,7 @@ summary: "William Graham Sumner was an American sociologist and political econom
 
 ## Criticism
 
-**Success is not merit.** Sumner writes as if the good things of this world went to those who have earned them, objected the sociologist [Lester Ward](#ward-1884) (1884). But to survive and to be better are two different things, Ward held. And those who want to improve society are a part of nature too, he argued, so that by Sumner's own rule they should be left alone.
+**Merit and success.** Sumner writes as if the good things of this world went to those who have earned them, objected the sociologist [Lester Ward](#ward-1884) (1884). But to survive and to be better are two different things, Ward held. And those who want to improve society are a part of nature too, he argued, so that by Sumner's own rule they should be left alone.
 
 **Social Darwinism** is a later label for the use of ideas such as the survival of the fittest to justify competition in society. [Richard Hofstadter](/positioning/persons/h/hofstadter/) ([1944](#hofstadter-1944)) made it current, with Sumner as a leading case. [Robert Bannister](#bannister-1979) (1979) thinks the label exaggerated for him, since Sumner distrusted biology in questions of society. More on this under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 

@@ -12,7 +12,7 @@ summary: "Amartya Sen is an Indian economist and philosopher who judges how well
 
 {% include person-summary.html %}
 
-[Sen](https://www.nobelprize.org/prizes/economic-sciences/1998/sen/biographical/) was born in 1933 in Santiniketan in Bengal. As a child he saw the Bengal famine of 1943, and saw that it struck only some classes of people ([1998](#sen-1998)). He studied in Calcutta and in Cambridge, and has taught in Calcutta, Delhi, London, Oxford and Harvard. From 1998 he was Master of Trinity College in Cambridge. In the same year he received the Nobel Memorial Prize in Economic Sciences for his work on welfare economics.
+[Sen](https://www.nobelprize.org/prizes/economic-sciences/1998/sen/biographical/) was born in 1933 in Santiniketan in Bengal. As a child he saw the Bengal famine of 1943, and saw that it struck only some classes of people ([1998](#sen-1998)). He studied in Calcutta and in Cambridge, and has taught in Calcutta, Delhi, London, Oxford and Harvard. From 1998 to 2004 he was Master of Trinity College in Cambridge. In 1998 he received the Nobel Memorial Prize in Economic Sciences for his work on welfare economics.
 
 ---
 
@@ -20,9 +20,7 @@ summary: "Amartya Sen is an Indian economist and philosopher who judges how well
 
 **The capability approach** judges how well people live, and how equal they are, by what they are able to do and to be. In [*Equality of what?*](#sen-1979) (1979) Sen sets it against two other measures. One is satisfaction, as in *utilitarianism*. But a disabled person who is content would then have no claim to help. The other is the *primary goods* of [John Rawls](/positioning/persons/r/rawls/), such as rights and income. But people differ, and with the same income a disabled person can do less than others. Sen offered his idea as a natural extension of Rawls's. It is also called the *capabilities approach*, above all in the form that [Martha Nussbaum](/positioning/persons/n/nussbaum/) gave it. Sen counts [Aristotle](/positioning/persons/a/aristotle/), [Adam Smith](/positioning/persons/s/smith-adam/) and [Karl Marx](/positioning/persons/m/marx/) among its forerunners ([Thomas Wells](#wells-iep)).
 
-**Functionings and capabilities.** *Functionings* are what a person does and is, such as being fed or taking part in the life of the community. *Capabilities* are what a person could do and be if they chose ([*Commodities and Capabilities*](#sen-1985), 1985). Somebody who fasts and somebody who starves may eat equally little, but only the first has the capability to eat.
-
-**Relative needs.** The same capability can need more income in a richer society. Smith had said that a labourer in his day would be ashamed to appear in public without a linen shirt, and Sen puts this in his own terms ([2010](#sen-2010)).
+**Functionings and capabilities.** *Functionings* are what a person does and is, such as being fed or taking part in the life of the community. *Capabilities* are what a person could do and be if they chose ([*Commodities and Capabilities*](#sen-1985), 1985). Somebody who fasts and somebody who starves may eat equally little, but only the first has the capability to eat. The same capability can need more income in a richer society ([2010](#sen-2010)). Smith had said that a labourer in his day would be ashamed to appear in public without a linen shirt. For Sen the capability to appear without shame is the same everywhere, and only what it costs differs.
 
 **Adaptive preferences** are wishes that have shrunk to fit a life of hardship. People who have long had little come to terms with it and may call themselves satisfied. For Sen satisfaction is therefore a poor measure of how somebody lives ([Wells](#wells-iep)).
 
@@ -34,7 +32,7 @@ summary: "Amartya Sen is an Indian economist and philosopher who judges how well
 
 **The entitlement approach** explains famine by who is able to get food, and not only by how much there is ([*Poverty and Famines*](#sen-1981), 1981). People get it by growing it, by buying it with what they earn, or by having a right to it. In Bangladesh in 1974 floods raised the price of food, and at the same time took away the work with which farm labourers could have paid for it.
 
-**Democracy and famine.** No substantial famine has ever occurred in an independent and democratic country with a relatively free press, Sen wrote ([1999b](#sen-1999b)). A government that has to face elections, an opposition and newspapers cannot but try to prevent one.
+**Democracy and famine.** No substantial famine has ever occurred in an independent and democratic country with a relatively free press, Sen wrote ([1999b](#sen-1999b)). A government that has to face elections, an opposition and newspapers cannot but try to prevent one, he argued.
 
 **Missing women** are those who would be alive if women had been cared for as men are. Sen compared the numbers of women and men in different parts of the world, and in [1990](#sen-1990) he reckoned that more than 100 million were missing, through inequality and neglect.
 
@@ -44,13 +42,11 @@ summary: "Amartya Sen is an Indian economist and philosopher who judges how well
 
 **Social choice theory** asks how the preferences of many people can be put together into one decision. By Kenneth Arrow's *impossibility theorem* no method does this for three or more options and also meets a few plausible conditions. Sen concluded that a mere ranking by each person tells us too little ([*Collective Choice and Social Welfare*](#sen-1970), 1970). If we may also compare how well people fare, more methods become possible ([Christian List](#list-2022)).
 
-**The liberal paradox** is that a little private freedom can clash with the rule that what everybody prefers should be done ([1970b](#sen-1970b)). It is enough that two people may each decide one private matter for themselves, such as whether to read a certain book.
+**The liberal paradox** is that a little private freedom can clash with the rule that what everybody prefers should be done ([1970b](#sen-1970b)). Suppose that a prude and a libertine may each decide for themselves whether to read a certain book. The libertine would, and the prude would not. Yet both may prefer that the prude reads it and not the libertine: the libertine because it would do the prude good, the prude because it would keep the book from the libertine. What each decides for themselves then goes against what both prefer.
 
 **Comparative justice** asks which of the things that we could do would make the world less unjust. For this, Sen holds, we need no picture of a perfectly just society, such as theories in Rawls's line look for ([*The Idea of Justice*](#sen-2009), 2009). Two Sanskrit words mark the difference for him: *niti*, right rules and institutions, and *nyaya*, the world that comes of them. That there need not be only one right answer he shows by three children who quarrel over a flute. One can play it, one has no other toys, and one has made it, and each has a good reason ([Chris Brown](#brown-2010)).
 
 **Open impartiality** lets a fair observer from anywhere have a say on what is just. Sen finds it in Smith's impartial spectator, who may come from far as well as near ([2010](#sen-2010)). A *social contract* listens only to the members of one society, and this *closed impartiality* can be parochial.
-
-**The justice of markets.** [Friedrich Hayek](/positioning/persons/h/hayek/) held that justice concerns only how people act. Against this Sen argues that what comes out of a market need not be just, even where the market works perfectly ([Schmidtz and Boettke](#schmidtz-2025)).
 
 ---
 
@@ -72,7 +68,6 @@ summary: "Amartya Sen is an Indian economist and philosopher who judges how well
 - <span id="nussbaum-2003"></span>**[Nussbaum, Martha C.](/positioning/persons/n/nussbaum/)** (2003). [Capabilities as fundamental entitlements: Sen and social justice](https://doi.org/10.1080/1354570022000077926). *Feminist Economics* 9(2–3): 33–59.
 - <span id="robeyns-2025"></span>**Robeyns, Ingrid** and Morten Fibieger Byskov (2025). [The Capability Approach](https://plato.stanford.edu/entries/capability-approach/). *Stanford Encyclopedia of Philosophy* (first published 14 April 2011; substantive revision 17 April 2025).
 - <span id="rubin-2009"></span>**Rubin, Olivier** (2009). [The merits of democracy in famine protection: fact or fallacy?](https://doi.org/10.1057/ejdr.2009.37) *The European Journal of Development Research* 21(5): 699–717.
-- <span id="schmidtz-2025"></span>**[Schmidtz, David](https://en.wikipedia.org/wiki/David_Schmidtz)** and [Peter Boettke](https://en.wikipedia.org/wiki/Peter_Boettke) (2025). [Friedrich Hayek](https://plato.stanford.edu/entries/friedrich-hayek/). *Stanford Encyclopedia of Philosophy* (first published 15 September 2012; substantive revision 28 February 2025).
 - <span id="sen-1970"></span>**Sen, Amartya** (1970a). *Collective Choice and Social Welfare*. San Francisco: Holden-Day.
 - <span id="sen-1970b"></span>**Sen, Amartya** (1970b). [The impossibility of a Paretian liberal](https://doi.org/10.1086/259614). *Journal of Political Economy* 78(1): 152–157.
 - <span id="sen-1979"></span>**Sen, Amartya** (1979). [Equality of what?](https://tannerlectures.org/lectures/equality-of-what/) Tanner Lecture on Human Values, Stanford University, 22 May 1979.

@@ -18,13 +18,11 @@ summary: "Elliott Sober is an American philosopher of biology who asks what exac
 
 ## Selection
 
-**Selection of and selection for.** A trait can be selected without being what made the difference. In Sober's toy sieve only the small balls fall to the bottom, and all the small balls are green. Green balls were selected, but there was selection *for* size only. Selection *for* a property is, Sober holds, a matter of what causes what ([*The Nature of Selection*](#sober-1984), 1984).
-
-**Against [Fodor](/positioning/persons/f/fodor/).** Fodor argued that nothing in nature can make one of two traits that always go together the selected one. Sober answered that what tells the two apart is the ordinary difference between a cause and what merely goes with it, and that biologists test for it ([2008](#sober-2008)).
+**Selection of and selection for.** A trait can be selected without being what made the difference. In Sober's toy sieve only the small balls fall to the bottom, and all the small balls are green. Green balls were selected, but there was selection *for* size only. Selection *for* a property is, Sober holds, a matter of what causes what ([*The Nature of Selection*](#sober-1984), 1984). [Jerry Fodor](/positioning/persons/f/fodor/) argued that nothing in nature can make one of two traits that always go together the selected one. Sober answered that what tells the two apart is the ordinary difference between a cause and what merely goes with it, and that biologists test for it ([2008](#sober-2008)).
 
 **Selection and drift.** *Drift* is change in how common a gene is that comes from chance. Selection and drift are both causes, but for one gene variant in one population there is, he argued with Hayley Clatterbuck and Richard Lewontin, no fact about which is the stronger ([2013](#clatterbuck-2013)).
 
-**Darwin's order.** Darwin's book begins with selection. Yet, Sober argues, Darwin's evidence that species share ancestors comes from traits that selection does not explain ([2009](#sober-2009)).
+**Selection and common ancestry.** Darwin's *Origin of Species* begins with selection and comes to common ancestry later. In the evidence the order is the reverse, Sober argues. That species share ancestors is shown best by traits that selection does not explain, such as useless leftovers, and it can then help to show what selection did ([2009](#sober-2009)).
 
 ---
 
@@ -32,15 +30,15 @@ summary: "Elliott Sober is an American philosopher of biology who asks what exac
 
 **Multilevel selection.** Selection acts on several levels at once, Sober argued with [David Sloan Wilson](/positioning/persons/w/wilson-ds/), and in each case one must weigh them ([*Unto Others*](#sober-1998), 1998). Within a group a selfish member may do better than a generous one, while groups with many generous members grow faster than groups with few. Whoever averages over all groups and calls the winner selfish has, they held, ruled out altruism by definition: the *averaging fallacy*. More is told under [Wilson](/positioning/persons/w/wilson-ds/).
 
-**Two kinds of altruism.** *Evolutionary* altruism is a matter of effects: helping others have offspring at a cost to one's own. A creature without a mind can have it. *Psychological* altruism is a matter of motives. Neither implies the other. Evolution, the two argued, probably gave us both selfish and unselfish motives, since a parent who cares about the child itself helps more reliably than one who only wants to be free of worry ([2000](#sober-2000)).
+**Two kinds of altruism.** *Evolutionary* altruism is a matter of effects: helping others have offspring at a cost to one's own. A creature without a mind can have it. *Psychological* altruism is a matter of motives. Neither implies the other. Evolution, Sober and Wilson argued, probably gave us both selfish and unselfish motives, since a parent who cares about the child itself helps more reliably than one who only wants to be free of worry ([2000](#sober-2000)).
 
 ---
 
 ## Explanation
 
-**Simplicity** (*parsimony*). No reason for preferring the simpler explanation holds without assumptions about the matter in hand, Sober argues. Whether to choose the family tree of species with the fewest changes depends on how evolution works ([*Ockham's Razors*](#sober-2015), 2015).
+**Simplicity** (*parsimony*). No reason for preferring the simpler explanation holds without assumptions about the matter in hand, Sober argues. Whether to choose the family tree of species with the fewest changes depends, for instance, on how often traits change in evolution ([*Ockham's Razors*](#sober-2015), 2015).
 
-**Morgan's canon** is [Lloyd Morgan](/positioning/persons/m/morgan-cl/)'s rule not to explain an animal's act by a higher ability where a lower one will do. Morgan's reason was that an animal may be at a stage where the higher abilities have not yet evolved. That they may be missing does not show, Sober argued, that they are ([2005](#sober-2005)). With Clatterbuck he later argued that Morgan had a good argument after all, given two assumptions of Morgan's own ([2025](#clatterbuck-2025)).
+**Morgan's canon** is [Lloyd Morgan](/positioning/persons/m/morgan-cl/)'s rule not to explain an animal's act by a higher ability where a lower one will do. Morgan's reason was that an animal may be at a stage where the higher abilities have not yet evolved. That they may be missing does not show, Sober argued, that they are ([2005](#sober-2005)). With Clatterbuck he later argued that Morgan had a good argument after all, given two assumptions of Morgan's own: whoever has a higher ability also has the lower one, and a new ability evolves only if it brings a new advantage ([2025](#clatterbuck-2025)).
 
 **Models of culture.** Models in which ideas spread from person to person show that culture can outrun biology. They do not show, Sober argued, where people's preferences come from ([1991](#sober-1991)). See [cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/).
 
@@ -48,7 +46,7 @@ summary: "Elliott Sober is an American philosopher of biology who asks what exac
 
 ## Criticism
 
-**Group selection is kin selection in other words.** Counting the levels of selection and counting the spread of genes through relatives (*kin selection*) come to the same in most if not all cases, as a number of authors have stressed ([Samir Okasha](#okasha-2013)). Sober and Wilson agree, but only if relatedness is read broadly, as any tendency of like to meet like, so that it need no longer concern relatives. That, they add, is no argument against group selection ([2011](#sober-2011)).
+**Group selection and kin selection.** Counting the levels of selection and counting the spread of genes through relatives (*kin selection*) come to the same in most if not all cases, as a number of authors have stressed ([Samir Okasha](#okasha-2013)). Sober and Wilson agree, but only if relatedness is read broadly, as any tendency of like to meet like, so that it need no longer concern relatives. That, they add, is no argument against group selection ([2011](#sober-2011)).
 
 ---
 

@@ -299,3 +299,16 @@ Paths under `docs/positioning/`; persons by name.
 | Two senses of emergence | Searle, `subjects/e/emergence/the-types` |
 | The branches, the sign of three parts, coextension | Sebeok, `subjects/b/biosemiotics` |
 | Barbieri on cells that interpret | Sebeok, Hoffmeyer, `subjects/b/biosemiotics` |
+| Sellars joined to Quine | Sellars, Rorty |
+| The two images, with van Fraassen's objection | Sellars, van Fraassen |
+| Shame and the linen shirt | Adam Smith, Sen |
+| A list of capabilities | Sen, Nussbaum |
+| The model of communication and Weaver's three levels | Shannon, `subjects/l/language/information/signals-and-codes` |
+| Chomsky's review | Skinner, `subjects/b/behaviourism` |
+| The test by neutron stars | Smolin, `subjects/e/evolution/cosmic-evolution` |
+| The TAP equation | Smolin, Kauffman |
+| Morgan's canon, with Sober's two arguments | Sober, C. Lloyd Morgan, `subjects/c/cognition/philosophy/biology` |
+| The reply to Fodor | Sober, Fodor |
+| Huxley and Moore on evolutionary ethics | Spencer, `subjects/d/darwinism/social-darwinism` |
+| The selection task | Sperber, Cosmides |
+| The ecology of practices | Stengers, `subjects/c/cosmopolitics` |

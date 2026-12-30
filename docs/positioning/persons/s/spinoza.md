@@ -18,9 +18,11 @@ summary: "Baruch Spinoza was a Dutch philosopher for whom there is only one thin
 
 ## God, nature and mind
 
-**One substance, God or Nature.** A *substance* is for Spinoza what exists by itself and is understood through itself (*Ethics* I, def. 3). There is only one, he argued, and this is God (I, 14). Everything else is in God (I, 15). For him this God has not made the world from outside, but is the same as nature: "God or Nature", *Deus seu Natura* (IV, preface), better known as *Deus sive Natura*.
+**One substance, God or Nature.** A *substance* is for Spinoza what exists by itself and is understood through itself ([*Ethics*](#spinoza-1677) I, def. 3). There is only one, he argued, and this is God (I, 14). Everything else is in God (I, 15). For him this God has not made the world from outside, but is the same as nature: "God or Nature", *Deus seu Natura* (IV, preface), better known as *Deus sive Natura*.
 
 **Attributes and modes.** An *attribute* is what the mind grasps as the essence of the substance (I, def. 4). There are infinitely many, he held, and we know two, thought and extension. Single things, such as a stone or a person, are *modes*, ways in which the one substance is (I, 25).
+
+**Determination is negation** (*determinatio negatio est*). Whoever says that something has a shape says only that it is limited, Spinoza wrote in [1674](#spinoza-1677) (letter 50). The limit does not belong to what a thing is, but to what it is not. [Georg Wilhelm Friedrich Hegel](#hegel-1812) made of it *every determination is a negation*, and found it "infinitely important". For Hegel a thing is what it is only through what it is not, which [Robert Stern](#stern-2016) (2016) finds almost the opposite of what Spinoza meant.
 
 **Mind and body** are for Spinoza one and the same thing, expressed in two ways (II, 7). Neither acts on the other (III, 2), but to whatever happens in the one something corresponds in the other. Later this was called *parallelism*. [René Descartes](/positioning/persons/d/descartes/) had taken them for two substances.
 
@@ -34,15 +36,13 @@ summary: "Baruch Spinoza was a Dutch philosopher for whom there is only one thin
 
 **The three kinds of knowledge** are *imagination*, *reason* and *intuition* (II, 40). Imagination rests on chance experience and on hearsay, and is confused. Reason grasps what things have in common and how they follow from their causes. Intuition sees how a single thing follows from God.
 
-**Determination is negation** (*determinatio negatio est*). Whoever says that something has a shape says only that it is limited, Spinoza wrote in [1674](#spinoza-1677) (letter 50). The limit does not belong to what a thing is, but to what it is not. [Georg Wilhelm Friedrich Hegel](#hegel-1812) made of it *every determination is a negation*, and found it "infinitely important". For Hegel a thing is what it is only through what it is not. This is almost the opposite of what Spinoza meant, argues [Robert Stern](#stern-2016) (2016).
-
 ---
 
 ## How to live
 
 **The search for a true good.** Riches, honour and pleasure do not last, Spinoza wrote. He therefore resolved to look for a good that does. He found the highest one in knowing that the mind is one with the whole of nature ([*Treatise on the Emendation of the Intellect*](#spinoza-1677), 1 and 13).
 
-**Conatus** is the striving of each thing to go on being, and for Spinoza it is the very essence of the thing (*Ethics* III, 6 and 7). In us, when we are aware of it, it is desire. We do not desire a thing because it is good, he held, but call it good because we desire it (III, 9).
+**Conatus** is the striving of each thing to go on being, and for Spinoza it is the very essence of the thing ([*Ethics*](#spinoza-1677) III, 6 and 7). In us, when we are aware of it, it is desire. We do not desire a thing because it is good, he held, but call it good because we desire it (III, 9).
 
 **The affects** are for him changes in our power to act, together with the ideas of them. Joy is the passage to greater power and sadness the passage to less, and with desire they are the three from which all others are made (III, 11). Only a stronger affect can overcome an affect (IV, 7). But an affect that we understand clearly ceases to be a *passion*, something that we merely undergo (V, 3).
 
@@ -60,9 +60,9 @@ summary: "Baruch Spinoza was a Dutch philosopher for whom there is only one thin
 
 ## Criticism
 
-**If everything is God, God is nothing apart from the world.** For this Spinoza has been called a *pantheist* since the eighteenth century. That name does not fit, objects [Steven Nadler](#nadler-2023): a pantheist stands in awe of nature, and Spinoza wanted it to be understood, not worshipped.
+**Pantheism** is the view that God is not beyond the world but the same as it. Spinoza has been called a pantheist since the eighteenth century. The name does not fit him, objects [Steven Nadler](#nadler-2023): a pantheist stands in awe of nature, and Spinoza wanted it to be understood, not worshipped.
 
-**The system starts from things, and not from the thinking self.** Such a philosophy [Johann Gottlieb Fichte](/positioning/persons/f/fichte/) called *dogmatism*, and Spinoza's was for him its most consistent form ([1794](#fichte-1794)). It leaves no room for freedom, he objected ([Dan Breazeale](#breazeale-2022)).
+**Dogmatism.** A philosophy that starts from things, and not from the thinking self, [Johann Gottlieb Fichte](/positioning/persons/f/fichte/) called *dogmatism*, and Spinoza's was for him its most consistent form ([1794](#fichte-1794)). It leaves no room for freedom, he objected ([Dan Breazeale](#breazeale-2022)).
 
 ---
 

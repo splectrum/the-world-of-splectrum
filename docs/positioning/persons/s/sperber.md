@@ -22,11 +22,11 @@ summary: "Dan Sperber is a French anthropologist and cognitive scientist who ask
 
 **Cultural attraction.** Ideas change nearly every time they are passed on, Sperber holds. Traditions last all the same, he argues, because the changes tend the same way, towards a form to which the retellings return (an *attractor*). Whoever heard *Little Red Riding Hood* without its happy ending, he guesses, would either not tell it again or put one back ([2012](#sperber-2012)). For him, what draws the changes lies in our minds and bodies, and also in our surroundings.
 
-**Against memes.** A *meme*, as [Richard Dawkins](/positioning/persons/d/dawkins/) described it, is copied from mind to mind as a gene is copied. In culture true copying is rare, Sperber objected ([2000](#sperber-2000)). If you laugh because others laugh, you copy nothing, since you could laugh already. For the most part we build an idea again, from what we hear and from what we know. More is told under [cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/).
+**Memes and copying.** A *meme*, as [Richard Dawkins](/positioning/persons/d/dawkins/) described it, is copied from mind to mind as a gene is copied. In culture true copying is rare, Sperber objected ([2000](#sperber-2000)). If you laugh because others laugh, you copy nothing, since you could laugh already. For the most part we build an idea again, from what we hear and from what we know. More is told under [cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/).
 
 **Selection as a special case.** Selection, by which some variants leave more descendants than others, is only one kind of attraction, Sperber argued with [Nicolas Claidière and Thom Scott-Phillips](#claidiere-2014) (2014). Culture can still be studied, on their view, as [Charles Darwin](/positioning/persons/d/darwin/) studied species, as a population that changes, even where nothing is copied. More is told under [cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/).
 
-**Symbols do not mean as words do.** Anthropologists often read rituals and myths as if they were a language with a hidden message. Symbols have no such meaning, Sperber objected in [*Rethinking Symbolism*](#sperber-1974) (1974). They set the mind to work on what it remembers.
+**Symbolism.** Anthropologists often read rituals and myths as if they were a language with a hidden message. Symbols have no such meaning, Sperber objected in [*Rethinking Symbolism*](#sperber-1974) (1974). They set the mind to work on what it remembers.
 
 ---
 
@@ -42,7 +42,7 @@ summary: "Dan Sperber is a French anthropologist and cognitive scientist who ask
 
 ## The mind
 
-**The argumentative theory of reasoning** says that reasoning evolved for finding arguments and for judging those of others ([Hugo Mercier and Sperber](#mercier-2011), 2011; [*The Enigma of Reason*](#mercier-2017), 2017). This explains, on their view, why each of us looks above all for what supports our own opinion (*confirmation bias*). It also explains why groups who argue with one another do better. One task was solved by about ten in a hundred people alone, and by eighty in a hundred when they worked in groups.
+**The argumentative theory of reasoning** says that reasoning evolved for finding arguments and for judging those of others ([Hugo Mercier and Sperber](#mercier-2011), 2011; [*The Enigma of Reason*](#mercier-2017), 2017). This explains, on their view, why each of us looks above all for what supports our own opinion (*confirmation bias*). It would also explain why groups who argue with one another do better. The selection task was solved by about ten in a hundred people alone, and by eighty in a hundred when they worked in groups.
 
 **Massive modularity** is Sperber's name for the thesis that the whole mind, thinking included, consists of specialised parts, or *modules* ([1994](#sperber-1994); [2001](#sperber-2001)). Culture can feed a module with things for which it did not evolve. So music may work on parts of the mind that evolved for hearing something else.
 
@@ -50,13 +50,13 @@ summary: "Dan Sperber is a French anthropologist and cognitive scientist who ask
 
 ## Criticism
 
-**Attraction gives too little to test.** There is a general theory and there are good single studies, but no tools for making hypotheses in between, objected [Andrew Buskell](#buskell-2019) (2019).
+**Testing cultural attraction.** There is a general theory and there are good single studies, but no tools for making hypotheses in between, objected [Andrew Buskell](#buskell-2019) (2019).
 
-**Relevance explains only afterwards.** It can say what made a speaker's words relevant only once we know what was meant, just as with Grice's maxims, objected Stephen Levinson in 1989 ([Wayne Davis](#davis-2024)).
+**Relevance and prediction.** The theory of relevance can say what made a speaker's words relevant only once we know what was meant, just as with Grice's maxims, objected Stephen Levinson in 1989 ([Wayne Davis](#davis-2024)).
 
-**Reasoning is not only for arguing.** It also serves to imagine what may come, objected [Jonathan Evans](#evans-2011) (2011). Argument is its main function, but not the only one, Mercier and Sperber answered.
+**The functions of reasoning.** Reasoning also serves to imagine what may come, objected [Jonathan Evans](#evans-2011) (2011). Argument is its main function, but not the only one, Mercier and Sperber answered.
 
-**Thinking has no modules.** Only perception and the understanding of speech are done by specialised parts, objected [Jerry Fodor](/positioning/persons/f/fodor/) ([Philip Robbins and Zoe Drayson](#robbins-2025)).
+**Modules and thought.** Only perception and the understanding of speech are done by specialised parts, objected [Jerry Fodor](/positioning/persons/f/fodor/) ([Philip Robbins and Zoe Drayson](#robbins-2025)).
 
 ---
 

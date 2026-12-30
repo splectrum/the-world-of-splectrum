@@ -12,7 +12,7 @@ summary: "Lee Smolin is an American-born theoretical physicist who helped to bui
 
 {% include person-summary.html %}
 
-[Smolin](https://en.wikipedia.org/wiki/Lee_Smolin) was born in New York in 1955. He studied at Hampshire College and took his doctorate at Harvard. He taught at Yale, Syracuse and Pennsylvania State University, and from 2001 worked at the Perimeter Institute in Waterloo, Canada, of which he was one of the first members.
+[Smolin](https://en.wikipedia.org/wiki/Lee_Smolin) was born in New York in 1955. He studied at Hampshire College and took his doctorate at Harvard. He taught at Yale, Syracuse and Pennsylvania State University, and in 2001 joined the Perimeter Institute in Waterloo, Canada, as one of its first members.
 
 ---
 
@@ -20,45 +20,29 @@ summary: "Lee Smolin is an American-born theoretical physicist who helped to bui
 
 **Loop quantum gravity** applies quantum mechanics to space itself, without assuming a fixed space in which things happen (*background independence*). Smolin and [Carlo Rovelli](/positioning/persons/r/rovelli/) introduced the description by loops in [1988](#rovelli-1988). In [1995](#rovelli-1995) they calculated that areas and volumes come only in definite steps. More is told under [Rovelli](/positioning/persons/r/rovelli/).
 
-**Doubly special relativity** is a theory in which not only the speed of light but also a certain energy is the same for all observers. Smolin proposed it with João Magueijo in [2002](#magueijo-2002).
+**Doubly special relativity** is a theory in which not only the speed of light but also a certain very high energy (the *Planck energy*) is the same for all observers. At that energy the effects of gravity and of quantum mechanics are expected to meet. Smolin and João Magueijo proposed a version of it in [2002](#magueijo-2002), after Giovanni Amelino-Camelia had introduced the idea.
 
 ---
 
 ## The universe
 
-**Cosmological natural selection.** In every black hole, Smolin proposed, a new universe begins, whose constants of nature differ slightly from those of its parent ([1992](#smolin-1992); [*The Life of the Cosmos*](#smolin-1997), 1997). Universes with many black holes have many offspring. So most universes, and probably ours, have constants that favour black holes, he argued. More is told under [cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/).
+**Cosmological natural selection.** In every black hole, Smolin proposed, a new universe begins, whose constants of nature differ slightly from those of its parent ([1992](#smolin-1992); [*The Life of the Cosmos*](#smolin-1997), 1997). Universes with many black holes have many offspring. So most universes, and probably ours, have constants that favour black holes, he argued. [Leonard Susskind](#susskind-2004) (2004) objected that what falls into a black hole leaves the new universe no memory of its parent. More is told under [cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/).
 
-**How to test it.** Almost any small change in a constant should then give fewer black holes. Very heavy neutron stars should not exist: a neutron star of more than 2.5 times the mass of the Sun "would cleanly refute the theory" ([1997b](#smolin-1997b)).
-
-**The anthropic principle** explains the constants by the fact that we are here to see them. Smolin objects that it makes no prediction that could fail ([2004](#smolin-2004)).
-
-**String theory**, he argued in [*The Trouble with Physics*](#smolin-2006) (2006), makes no prediction that can be tested, and has crowded out other approaches.
+**Testing the theory.** The theory can be tested, Smolin argues. Almost any small change in a constant should give fewer black holes. Constants that favour black holes keep neutron stars light, and so a neutron star of more than 2.5 times the mass of the Sun "would cleanly refute the theory" ([1997b](#smolin-1997b)). The *anthropic principle* explains the constants by the fact that we are here to see them, and for Smolin it makes no prediction that could fail ([2004](#smolin-2004)). The same he holds against *string theory*, which, he argues, has also crowded out other approaches ([*The Trouble with Physics*](#smolin-2006), 2006).
 
 ---
 
 ## Time and law
 
-**Time is real.** The present moment and its passing are real, Smolin argues, and there is no timeless world behind them. He calls this view *temporal naturalism* ([*Time Reborn*](#smolin-2013), 2013; [2015](#smolin-2015)). [Carlo Rovelli](/positioning/persons/r/rovelli/) holds the opposite: a basic description of nature, for him, does without time ([2009](#rovelli-2009)).
+**The reality of time.** The present moment and its passing are real, Smolin argues, and there is no timeless world behind them. He calls this view *temporal naturalism* ([*Time Reborn*](#smolin-2013), 2013; [2015](#smolin-2015)). [Carlo Rovelli](/positioning/persons/r/rovelli/) holds the opposite: a basic description of nature, for him, does without time ([2009](#rovelli-2009)). [Huw Price](/positioning/persons/p/price-h/) argues that past, present and future may be equally real, with "now" being like "here" ([2013](#price-2013)).
 
-**The cosmological fallacy.** Physics studies small parts of the world, with fixed laws and a clock outside them. To stretch this to the whole universe, which has no outside, is the mistake that Smolin calls by this name ([2015](#smolin-2015)).
+**The cosmological fallacy.** Physics studies small parts of the world, with fixed laws and a clock outside them. To stretch this to the whole universe, which has no outside, is the mistake that Smolin calls by this name ([2015](#smolin-2015)). [Steven Carlip](#carlip-2013) (2013) doubts that it is one: that physics cannot be extended in this way "seems to be largely a statement of philosophical prejudice".
 
-**One universe.** With [Roberto Mangabeira Unger](#unger-2015) he holds that there is only one universe at a time ([2015](#unger-2015)).
+**The evolution of laws.** Only if the laws of nature change in time can one explain why they are as they are, Smolin argues ([2015](#smolin-2015)). With [Roberto Mangabeira Unger](#unger-2015) he holds that there is only one universe at a time ([2015](#unger-2015)). It has a history, they hold, in which one universe may follow another, and its laws are part of that history.
 
-**Laws evolve.** Only if the laws of nature change in time can one explain why they are as they are, Smolin argues ([2015](#smolin-2015)).
-
-**The adjacent possible** is [Stuart Kauffman](/positioning/persons/k/kauffman/)'s name for what is only one step away from what exists. With him, Marina Cortês and Andrew Liddle, Smolin studied an equation for how new things arise by combining existing ones. For a long time little happens, and then the number explodes ([2023](#cortes-2023)).
+**The adjacent possible** is [Stuart Kauffman](/positioning/persons/k/kauffman/)'s name for what is only one step away from what exists. With him, Marina Cortês and Andrew Liddle, Smolin studied an equation for how new things arise by combining existing ones. For a long time little happens, and then the number explodes ([2023](#cortes-2023)). More is told under [Kauffman](/positioning/persons/k/kauffman/).
 
 **Natural philosophy** has nature itself as its subject, Smolin and Unger hold, while the philosophy of science has science. It cannot be what it was around 1800, and "must turn into something else" ([2015](#unger-2015)). More is told under [natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/).
-
----
-
-## Criticism
-
-**Nothing could be inherited.** What falls into a black hole leaves the new universe no memory of its parent, objected [Leonard Susskind](#susskind-2004) (2004).
-
-**That physics of the parts cannot be extended to the whole is not shown.** That it cannot be extended from the parts to the universe "seems to be largely a statement of philosophical prejudice", wrote [Steven Carlip](#carlip-2013) (2013).
-
-**The block universe can stand.** Past, present and future may be equally real, with "now" being like "here", argued [Huw Price](/positioning/persons/p/price-h/) ([2013](#price-2013)) against Smolin's view of time.
 
 ---
 

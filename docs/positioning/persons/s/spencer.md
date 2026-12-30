@@ -12,19 +12,19 @@ summary: "Herbert Spencer was an English philosopher who looked for one law of e
 
 {% include person-summary.html %}
 
-[Spencer](https://iep.utm.edu/spencer/) was born in Derby in 1820 and taught at home. He declined to go to Cambridge, worked as a railway engineer and then as a sub-editor at *The Economist*, until a legacy left him free to write. His *System of Synthetic Philosophy* (1862–96) takes one law of evolution through biology, psychology, sociology and ethics. He died in 1903.
+[Spencer](https://iep.utm.edu/spencer/) was born in Derby in 1820 and was taught at home. He declined to go to Cambridge, worked as a railway engineer and then as a sub-editor at *The Economist*, until a legacy left him free to write. His *System of Synthetic Philosophy* (1862–96) takes one law of evolution through biology, psychology, sociology and ethics. He died in 1903.
 
 ---
 
 ## Evolution
 
-**The development hypothesis.** Seven years before Darwin's *Origin of Species* Spencer argued that it is easier to believe that species came about by gradual change than by millions of separate creations. A single cell becomes a human being in twenty years, and so a cell may have given rise to the human race in millions of years ([1852](#spencer-1852)).
+**The development hypothesis.** In 1852, seven years before [Darwin](/positioning/persons/d/darwin/)'s *Origin of Species*, Spencer argued that it is easier to believe that species came about by gradual change than by millions of separate creations. A single cell becomes a human being in twenty years, and so a cell may have given rise to the human race in millions of years ([1852](#spencer-1852)).
 
-**From homogeneity to heterogeneity.** The embryologist [Karl Ernst von Baer](/positioning/persons/v/von-baer/) had found that an egg is much the same all through, and that its parts become different as it grows. Spencer made this the law of all progress. The earth was once a molten mass and now has climates and continents. A tribe in which everyone does everything becomes a society of trades. One language becomes many. The reason he gives is that every cause has more than one effect, so that things must grow more varied. By progress he does not mean that people become happier, but what the change is in itself ([1857](#spencer-1857)).
+**From homogeneity to heterogeneity.** The embryologist [Karl Ernst von Baer](/positioning/persons/v/von-baer/) had found that an egg is much the same all through, and that its parts become different as it grows. Spencer made this the law of all progress. The earth was once a molten mass and now has climates and continents. A tribe in which everyone does everything becomes a society of trades. One language becomes many. The reason he gives is that every cause has more than one effect, so that things must grow more varied. By progress he does not mean that people become happier ([1857](#spencer-1857)).
 
 **The formula of evolution.** The parts do not only grow different but also come to depend on one another: evolution is "a change from an indefinite, incoherent homogeneity, to a definite, coherent heterogeneity" ([*First Principles*](#spencer-1862), 1862). It goes on until a balance is reached, and after this comes dissolution. How the word *evolution* came to have this sense is told under [the word](/positioning/subjects/e/evolution/the-word/).
 
-**The unknowable.** What lies behind all this we cannot know. Here Spencer saw a place where science and religion might agree ([*First Principles*](#spencer-1862)).
+**The unknowable.** What lies behind all this we cannot know, Spencer held. Here he saw a place where science and religion might agree ([*First Principles*](#spencer-1862)).
 
 ---
 
@@ -40,38 +40,33 @@ summary: "Herbert Spencer was an English philosopher who looked for one law of e
 
 ## Society
 
-**The social organism.** A society is like a living body. Both grow, in both the parts take on different work and come to depend on one another, and both outlast the units they are made of. Nobody planned the division of labour. But a body feels as a whole, while in a society only the single members feel. Society therefore exists for them, and not they for it ([1860, in the *Essays*](#spencer-1891)).
+**The social organism.** A society is for Spencer like a living body. Both grow, in both the parts take on different work and come to depend on one another, and both outlast the units they are made of. Nobody planned the division of labour. But a body feels as a whole, while in a society only the single members feel. Society therefore exists for them, and not they for it ([1860, in the *Essays*](#spencer-1891)).
 
-**Militant and industrial societies.** In a society of the *militant* type people work together because they are ordered to, as in an army. In one of the *industrial* type they do so by free agreement, in contracts. Real societies are mixtures of the two. As war became rarer, Spencer hoped, societies would pass from the first type to the second ([*Political Institutions*](#spencer-1882), 1882). Such schemes are compared under [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
+**Militant and industrial societies.** In a society of the *militant* type people work together because they are ordered to, as in an army. In one of the *industrial* type they do so by free agreement, in contracts. Real societies are mixtures of the two. As war became rarer, Spencer hoped, societies would pass from the first type to the second ([*Political Institutions*](#spencer-1882), 1882). [Émile Durkheim](/positioning/persons/d/durkheim/) objected that agreements between single persons cannot by themselves hold a society together, because not everything in a contract is itself agreed by contract ([1893](#durkheim-1893)). Schemes of stages like this one are compared under [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
 
-**Sociology as a science.** The properties of a whole depend on those of its units. There can therefore be a science of how the character of a society follows from that of its members ([*The Study of Sociology*](#spencer-1873), 1873).
+**Sociology as a science.** The properties of a whole, Spencer argued, depend on those of its units. There can therefore be a science of how the character of a society follows from that of its members ([*The Study of Sociology*](#spencer-1873), 1873).
 
 **The law of equal freedom.** "Every man has freedom to do all that he wills, provided he infringes not the equal freedom of any other man" ([*Social Statics*](#spencer-1851), 1851). Spencer applied it to women as to men.
 
-**The limited state.** From equal freedom Spencer concluded that the state should not regulate trade or care for the poor, the view usually called *laissez-faire*. In 1851 he called the want of those who cannot or will not work the hard side of a far-seeing kindness. Later he charged the liberals of his day with adding restraints where they had once removed them ([*The Man Versus the State*](#spencer-1884), 1884). His part in the later movement is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
+**The limited state.** From equal freedom Spencer concluded that the state should not regulate trade or care for the poor, the view usually called *laissez-faire*. That those who cannot or will not work fall into want he put down in [1851](#spencer-1851) to "a large, far-seeing benevolence" of nature. Later he charged the liberals of his day with adding restraints where they had once removed them ([*The Man Versus the State*](#spencer-1884), 1884). His part in the later movement is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/).
 
-**Evolutionary ethics.** Morals too have evolved. Good conduct furthers life, one's own and that of others, and the highest life is reached only where people help one another beyond what they owe ([*The Data of Ethics*](#spencer-1879), 1879).
+**Evolutionary ethics.** Morals too have evolved, for Spencer. Good conduct furthers life, one's own and that of others, and the highest life is reached only where people help one another beyond what they owe ([*The Data of Ethics*](#spencer-1879), 1879).
 
 ---
 
 ## Criticism
 
-**The mind's own interests.** If mind were only adjustment to what is outside, [William James](/positioning/persons/j/james/) ([1878](#james-1878)) objected, its interests and ideals would have no place in it. The knower is not a mirror. What we care about helps to decide which part of the world we adjust to.
+**The mind's own interests.** If mind were only adjustment to what is outside, [William James](/positioning/persons/j/james/) ([1878](#james-1878)) objected, its interests and ideals would have no place in it. The knower, for James, is not a mirror. What we care about helps to decide which part of the world we adjust to.
 
-**Ethics against nature.** In nature the fittest survive, while ethics aims at making as many as possible fit to survive, and so works against nature, held [T. H. Huxley](/positioning/persons/h/huxley/) ([1893](#huxley-1893)). Spencer [asked](#spencer-1897) how that can be, if ethics has itself evolved.
+**Ethics and nature.** In nature the fittest survive, while ethics aims at making as many as possible fit to survive, and so works against nature, held [T. H. Huxley](/positioning/persons/h/huxley/) ([1893](#huxley-1893)). Spencer [asked](#spencer-1897) how that can be, if ethics has itself evolved.
 
-**More evolved and better.** *More evolved* does not mean *better*, argued [G. E. Moore](#moore-1903) (1903). To define *good* by some natural property is what he called the *naturalistic fallacy*. He found the fallacy at work in Spencer but did not call it his settled view. For [David Weinstein](#weinstein-2026) the charge is mistaken.
-
-**Contract is not enough.** A society cannot be held together by agreements between single persons alone, objected [Émile Durkheim](/positioning/persons/d/durkheim/) ([1893](#durkheim-1893)), because not everything in a contract is itself agreed by contract.
-
-**Biology in defence of *laissez-faire*.** The historian [Richard Hofstadter](/positioning/persons/h/hofstadter/) ([1944](#hofstadter-1944)) presented Spencer as the source of a biological defence of *laissez-faire* in America. Weinstein warns against reading back into Spencer what others made of him.
+**The naturalistic fallacy.** *More evolved* does not mean *better*, argued [G. E. Moore](#moore-1903) (1903). To define *good* by some natural property is what he called the *naturalistic fallacy*. He found it at work in Spencer. For [David Weinstein](#weinstein-2026) this is a misreading, since Spencer was at bottom a *utilitarian*, who measured conduct by the happiness it brings.
 
 ---
 
 ## References
 
 - <span id="durkheim-1893"></span>**Durkheim, Émile** (1893). [*De la division du travail social: étude sur l'organisation des sociétés supérieures*](https://archive.org/details/deladivisiondutr00durkuoft). Paris: Félix Alcan. English: *The Division of Labour in Society*.
-- <span id="hofstadter-1944"></span>**Hofstadter, Richard** (1944). *Social Darwinism in American Thought, 1860–1915*. Philadelphia: University of Pennsylvania Press (revised edition, Boston: Beacon Press, 1955).
 - <span id="huxley-1893"></span>**[Huxley, Thomas Henry](/positioning/persons/h/huxley/)** (1893). *Evolution and Ethics*. The Romanes Lecture. London: Macmillan. Collected in [*Evolution and Ethics and Other Essays*](https://www.gutenberg.org/ebooks/2940), *Collected Essays*, vol. 9 (with the Prolegomena and a Preface). London: Macmillan, 1894.
 - <span id="james-1878"></span>**[James, William](/positioning/persons/j/james/)** (1878). Remarks on Spencer's definition of mind as correspondence. *Journal of Speculative Philosophy* 12: 1–18. Quoted from [*Collected Essays and Reviews*](https://archive.org/details/collectedessaysr00jame), 1920.
 - <span id="moore-1903"></span>**[Moore, G. E.](https://en.wikipedia.org/wiki/G._E._Moore)** (1903). [*Principia Ethica*](https://www.gutenberg.org/ebooks/53430). Cambridge: Cambridge University Press.

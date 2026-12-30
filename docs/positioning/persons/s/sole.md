@@ -16,41 +16,31 @@ summary: "Ricard Solé is a physicist and biologist from Barcelona who uses simp
 
 ---
 
-## Minds without a fixed shape
+## Liquid and solid brains
 
-**Liquid and solid brains.** In a *solid brain* the parts, like nerve cells, stay in place and are lastingly connected. In a *liquid brain* they move about and meet in passing: ants, termites, cells of the immune system. Both, he and his co-authors argue, take in information, store it and act on it ([Solé, Melanie Moses and Stephanie Forrest](#sole-2019), 2019).
+**Liquid and solid brains.** In a *solid brain* the parts, like nerve cells, stay in place and are lastingly connected. In a *liquid brain* they move about and meet in passing: ants, termites, cells of the immune system. Both, Solé and his co-authors argue, take in information, store it and act on it ([Solé, Melanie Moses and Stephanie Forrest](#sole-2019), 2019). In a liquid brain, [Jordi Piñero and Solé](#pinero-2019) argue, memory can lie in how many ants or cells are doing each thing, and not in the strength of connections.
 
-**Memory without fixed connections.** In a liquid brain, [Jordi Piñero and Solé](#pinero-2019) argue, memory can lie in how many there are of each kind, not in the strength of connections.
-
-**The cognitive morphospace** is a name he uses for a space of possible minds. In 2019 he and his co-authors sorted them by two questions: do the parts move or stay, and are there nerve cells? A plant is then solid without nerve cells, an ant colony liquid with them ([Solé, Moses and Forrest](#sole-2019)). Such a space also shows which forms are missing ([2026](#sole-2026)).
+**The cognitive morphospace** is Solé's name for a space of possible minds. In 2019 he and his co-authors sorted them by two questions: do the parts move or stay, and are there nerve cells? A plant is then solid without nerve cells, an ant colony liquid with them ([Solé, Moses and Forrest](#sole-2019)). Such a space also shows which forms are missing ([2026](#sole-2026)).
 
 ---
 
 ## Sudden change
 
-**[Phase transitions](/positioning/subjects/p/phase-transitions/)** are sudden changes of a whole from one state to another, as when water freezes. Simple models, he argues, show the same in networks of genes, ant colonies, language and ecosystems that break down ([2011](#sole-2011)).
+**Phase transitions** are sudden changes of a whole from one state to another, as when water freezes. Simple models, Solé argues, show the same in networks of genes, ant colonies, language and ecosystems that break down ([2011](#sole-2011)). More is told under [phase transitions](/positioning/subjects/p/phase-transitions/).
 
 **Critical density in ant colonies.** In small colonies of one kind of ant, at times nobody moves and at times nearly all do. In a model, a thinly peopled colony stays still and above a certain density activity spreads; real colonies seem to be poised near that point, where theory expects the richest behaviour ([Piñero and Solé](#pinero-2019)).
 
-**Extinctions.** In a model of species that depend on each other, the system moves of itself to a critical state, in which a small change can run through the whole (*self-organized criticality*, an idea of [Per Bak](/positioning/persons/b/bak/)). It gives many small extinctions and few great ones in a fixed proportion, a *power law*, close to that of fossils ([Solé and Susanna Manrubia](#sole-1996), 1996).
+**Extinctions.** In a model of species that depend on each other, the system moves of itself to a critical state, in which a small change can run through the whole (*self-organized criticality*, an idea of [Per Bak](/positioning/persons/b/bak/)). It gives many small extinctions and few great ones in a fixed proportion, a *power law*, close to that of fossils ([Solé and Susanna Manrubia](#sole-1996), 1996). [Mark Newman](#newman-1996) (1996) answered that such a pattern does not need a critical state: stresses from the environment explain it more simply.
 
 ---
 
 ## Networks and life
 
-**Language as a network.** Words that occur together in sentences form a net in which one word is on average two or three steps from another ([Ramon Ferrer i Cancho and Solé](#ferrer-2001), 2001). A few words are very frequent and most are rare (*Zipf's law*). George Zipf, after whom it is named, put this down to speaker and hearer both sparing themselves effort; with the same colleague Solé showed in a model that this can work ([2003](#ferrer-2003)).
+**Small worlds.** In a *small world* a few steps lead from anything to anything else. Words that occur together in sentences form a net in which one word is on average two or three steps from another ([Ramon Ferrer i Cancho and Solé](#ferrer-2001), 2001). Solé and José Montoya found the same in *food webs*, who eats whom: in three webs rich in species about two links lead from one species to another ([2002](#montoya-2002)).
 
-**Food webs**, who eats whom, he and José Montoya described as *small worlds*: in three food webs rich in species about two links lead from one species to another ([2002](#montoya-2002)).
+**Zipf's law** says that a few words are very frequent and most are rare. George Zipf, after whom it is named, put this down to speaker and hearer both sparing themselves effort. In a model Solé and Ramon Ferrer i Cancho found that it can arise in this way ([2003](#ferrer-2003)).
 
-**Synthetic transitions.** Life has taken a few great steps, the [major transitions](/positioning/persons/m/maynard-smith/), such as the cell, many-celled bodies and language. Building them anew, in the laboratory or the computer, should, he holds, show how they come about ([2016](#sole-2016)).
-
-**Constraints on life.** Solé, [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/), [David Wolpert](/positioning/persons/w/wolpert/) and others argue that evolution could have gone otherwise, but not anyhow: cells, for example, belong to the logic of life ([2024](#sole-2024)).
-
----
-
-## Criticism
-
-**A power law proves no critical point.** [Mark Newman](#newman-1996) argued against models of this kind that the pattern of extinctions has a much simpler explanation, stresses from the environment.
+**Synthetic transitions.** Life has taken a few great steps, called the *major transitions* by [John Maynard Smith](/positioning/persons/m/maynard-smith/) and Eörs Szathmáry, such as the cell, many-celled bodies and language. Building them anew, in the laboratory or the computer, should, Solé holds, show how they come about ([2016](#sole-2016)). What can be built also bears on what is possible for life at all. Evolution could have gone otherwise, Solé, [Artemy Kolchinsky](/positioning/persons/k/kolchinsky/), [David Wolpert](/positioning/persons/w/wolpert/) and others argue, but not anyhow. Cells, for example, are for them something that any life would have to come to ([2024](#sole-2024)).
 
 ---
 

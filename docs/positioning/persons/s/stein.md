@@ -20,15 +20,13 @@ summary: "Edith Stein was a German phenomenologist who asked how we experience w
 
 **Empathy** (*Einfühlung*) is the experience of what goes on in another ([*On the Problem of Empathy*](#stein-1917), 1917). I carry out the act myself, but the joy it shows me is lived at first hand only by the other. So it is not, she argued, a conclusion drawn from behaviour, not an inner copying, not catching a mood and not sympathy.
 
-**Seen in the body.** We see the distress in a face, Stein held, and do not work it out, for another's body is to us a living body and not a mere thing ([Thomas Szanto and Dermot Moran](#szanto-2024)). [Scheler](/positioning/persons/s/scheler/) had argued in 1913 that we see what others feel and do not infer it.
+**The living body.** We see the distress in a face, Stein held, and do not work it out, for another's body is to us a living body and not a mere thing ([Thomas Szanto and Dermot Moran](#szanto-2024)). [Scheler](/positioning/persons/s/scheler/) had argued in 1913 that we see what others feel and do not infer it. For Stein such seeing is only the beginning of empathy: the distress itself is not given to us as it is to the one who lives it.
 
-**Three steps.** Empathy, for Stein, can go through three steps. First I see that someone is sad. Then I may be drawn in and follow what the sadness is about. Last, it stands before me again, as theirs ([Szanto and Moran](#szanto-2024)).
+**The three steps of empathy.** Empathy, for Stein, can go through three steps. First I see that someone is sad. Then I may be drawn in and follow what the sadness is about. Last, it stands before me again, as theirs ([Szanto and Moran](#szanto-2024)).
 
-**Learning about oneself.** By empathy with people unlike me I also learn what I am not ([1917](#stein-1917)).
+**The we.** People who share a feeling form a *we*, and in it each remains an I. Stein's example is a special edition of a newspaper: the fortress has fallen, and all who hear it rejoice. Do the walls between them come down? Not entirely, she answered. A *we* arises, "a subject of a higher level", and by empathy each finds sides of the joy that were closed to them. Yet I, you and he remain within it ([1917](#stein-1917)).
 
-**The we that keeps the I.** People who share a feeling form a *we*, and in it each remains an I. Stein's example is a special edition of a newspaper: the fortress has fallen, and all who hear it rejoice. Do the walls between them come down? Not entirely, she answered. A *we* arises, "a subject of a higher level", and by empathy each finds sides of the joy that were closed to them. Yet I, you and he remain within it ([1917](#stein-1917)).
-
-**One shared world** (*intersubjectivity*). Alone, she argued, I would know the world only as it appears to me. By empathy I learn that it appears to others from other sides, and so that it does not depend on me ([1917](#stein-1917)).
+**One shared world** (*intersubjectivity*). Alone, she argued, I would know the world only as it appears to me. By empathy I learn that it appears to others from other sides, and so that it does not depend on me ([1917](#stein-1917)). By empathy with people unlike me I also learn something about myself, namely what I am not.
 
 ---
 
@@ -38,9 +36,7 @@ summary: "Edith Stein was a German phenomenologist who asked how we experience w
 
 **The state.** What makes a state is for Stein its *sovereignty*: it gives itself its own laws. It rests neither on a contract nor simply on a people ([1925](#stein-1925)).
 
-**Life-power** (*Lebenskraft*), a term older than Stein, is for her the store of strength behind our feeling fresh or tired, which colours all we experience. It works as a *cause*. A *motive* is something else, a reason that we see ([1922](#stein-1922)).
-
-**Feelings and values.** Feelings, she held, show us what has value, and they reach to different depths of the person ([Szanto and Moran](#szanto-2024)).
+**Life-power** (*Lebenskraft*), a term older than Stein, is for her the store of strength behind our feeling fresh or tired, which colours all we experience. It works as a *cause*. A *motive* is something else, a reason that we see ([1922](#stein-1922)). Feelings are for Stein more than states of this strength. They show us what has value, and they reach to different depths of the person ([Szanto and Moran](#szanto-2024)).
 
 **From consciousness to being.** After her conversion she translated [Aquinas](/positioning/persons/a/aquinas/) and set phenomenology in dialogue with Thomism. Husserl, she objected, looks for what is objective from within the subject ([Szanto and Moran](#szanto-2024)). Her own [*Finite and Eternal Being*](#stein-1950a), published after her death, starts from being instead.
 

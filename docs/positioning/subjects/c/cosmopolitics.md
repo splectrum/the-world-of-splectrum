@@ -30,7 +30,7 @@ She set it out in [*Cosmopolitiques*](#stengers-1996), seven short books of 1996
 
 **Reciprocal capture** is a relation in which two practices, or two living beings, take account of each other, each for its own good, and both become what they are through it ([*Cosmopolitics I*](#stengers-1996); [Karolina Rybačiauskaitė](#rybaciauskaite-2024)).
 
-**Against tolerance.** Whoever tolerates others looks down on them, Stengers objects, and does not take what they hold seriously ([*Cosmopolitics II*](#stengers-1996)).
+**Tolerance.** Whoever tolerates others looks down on them, Stengers objects, and does not take what they hold seriously ([*Cosmopolitics II*](#stengers-1996)).
 
 ---
 

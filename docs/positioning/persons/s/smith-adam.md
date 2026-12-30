@@ -50,15 +50,15 @@ summary: "Adam Smith was a Scottish moral philosopher and political economist wh
 
 **The invisible hand** is Smith's image for how people bring about a good that they did not intend. He uses the words three times. In the *Theory* the rich, who cannot eat more than others, feed all who work for them, and so share out what people need almost as if the land had been divided equally. In *The Wealth of Nations* a merchant who invests at home because it is safer, and in whatever trade brings most there, is "led by an invisible hand to promote an end which was no part of his intention" (book IV). In an essay on the history of astronomy ([1795](#smith-1795)) it is the hand of the god Jupiter, in which people once saw the cause of thunder.
 
-**The man of system** wants to arrange a whole society by a plan, as one moves the pieces on a chessboard. But in human society, says Smith, every piece also moves by itself. He added this to the last edition of the [*Theory*](#smith-1759), in 1790.
+**Systems in science.** A system in science, Smith writes in the same essay, is an imaginary machine that connects what we see happening, and so calms our wonder. Whoever has been behind the scenes of the opera no longer wonders at the effects.
 
-**Science as an imagined machine.** A system in science, Smith writes, is an imaginary machine that connects what we see happening, and it calms our wonder ([1795](#smith-1795)). Whoever has been behind the scenes of the opera no longer wonders at the effects.
+**The man of system** wants to arrange a whole society by a plan, as one moves the pieces on a chessboard. But in human society, says Smith, every piece also moves by itself. He added this to the last edition of the [*Theory*](#smith-1759), in 1790.
 
 ---
 
 ## Criticism
 
-**The limits of the spectator.** The impartial spectator is built out of the feelings of the society around us, and so can hardly correct its prejudices, objects [Samuel Fleischacker](#fleischacker-2025). [Amartya Sen](#sen-2009) (2009) reads Smith otherwise: *any* fair spectator may look, also one from far away.
+**The spectator and society.** The impartial spectator is built out of the feelings of the society around us, and so can hardly correct its prejudices, objects [Samuel Fleischacker](#fleischacker-2025). [Amartya Sen](#sen-2009) (2009) reads Smith otherwise: *any* fair spectator may look, also one from far away.
 
 **The "Adam Smith problem"** is the question whether the two books contradict each other, the one resting on sympathy and the other on self-interest. Some scholars have thought so since the late nineteenth century. Most today do not, reports [Jack Russell Weinstein](#weinstein-iep).
 

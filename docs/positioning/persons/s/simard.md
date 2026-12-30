@@ -18,27 +18,23 @@ summary: "Suzanne Simard is a Canadian forest ecologist who studies how trees ar
 
 ## Trees and fungi
 
-**Mycorrhizal networks** are formed when one fungus joins the roots of several trees, also of different kinds ([CBC](#cbc-2021)). The fungi bring the trees water and nutrients and get sugar for it: a case of [mutualism](/positioning/subjects/m/mutualism/biology/).
+**Mycorrhizal networks** are formed when one fungus joins the roots of several trees, also of different kinds ([CBC](#cbc-2021)). The fungi bring the trees water and nutrients and get sugar for it: a case of [mutualism](/positioning/subjects/m/mutualism/biology/). Their popular name is the *wood-wide web*.
 
-**Carbon passes between trees.** In the forest Simard gave birch and fir each a different marked carbon, and found that it had gone both ways. On balance the fir gained, and how much depended on how deeply it was shaded ([1997](#simard-1997)). Cedar, which has other fungi, got much less, and she takes this to show that the fungi carried most of it ([Simard and others](#simard-2025)). The amounts can be small: in a later field study by her group, seedlings got at most 0.0063 per cent of the carbon an old tree had taken up, and less from larger trees ([Teste and others](#teste-2009)).
-
-**The wood-wide web** is the popular name for these networks. The journal *Nature* put it on the cover of the issue with her paper ([her site](#simard-site)).
+**Carbon transfer.** In the forest Simard fed birch and fir each a different traceable form of carbon, and found that carbon had gone both ways. On balance the fir gained, and how much depended on how deeply it was shaded ([1997](#simard-1997)). Cedar, which has other fungi, got much less, and she takes this to show that the fungi carried most of it ([Simard and others](#simard-2025)). The amounts can be very small, as a later field study by her group found ([Teste and others](#teste-2009)).
 
 **Mother trees** are her name for the *hub trees* of a network, large old trees linked to many others. In a plot of old Douglas fir forest, the larger a tree, the more others it was linked to ([Beiler and others](#beiler-2010)). She calls them mothers for what she sees as their nurturing part in the forest ([2009](#simard-2009); [CBC](#cbc-2021)).
 
-**Kin recognition.** Douglas firs, she holds, recognise their relatives and favour them ([CBC](#cbc-2021); [Simard and others](#simard-2025)). One study by her group, on pairs of seedlings, found more transfer between siblings in two of four families ([Pickles and others](#pickles-2017)).
+**Kin and warning signals.** More than carbon may pass through the network, Simard holds. Douglas firs, on her account, recognise their relatives and favour them ([CBC](#cbc-2021); [Simard and others](#simard-2025)). One study by her group, on pairs of seedlings, found more transfer between siblings in two of four families ([Pickles and others](#pickles-2017)). In another, Douglas fir seedlings in pots were stripped of their needles. The pine seedlings beside them then raised their defences, mainly by way of the fungi, she and her colleagues reported ([Song and others](#song-2015)).
 
-**Warning signals.** When potted Douglas fir seedlings were stripped of their needles, carbon passed to pine seedlings beside them, and the pines raised their defences, mainly by way of the fungi, she and her colleagues reported ([Song and others](#song-2015)).
-
-**Forestry.** As a young forester she had doubted that birch must be cleared away as a competitor of the planted firs ([CBC](#cbc-2021)). She now argues against clear-cutting: old trees should be left standing and several kinds grown together ([CBC](#cbc-2021); [Simard and others](#simard-2025)). Since 2015 her Mother Tree Project has been testing it ([her site](#simard-site)). [*Finding the Mother Tree*](#simard-2021) (2021) tells the research and her life.
+**Forestry.** As a young forester she had doubted that birch must be cleared away as a competitor of the planted firs ([CBC](#cbc-2021)). She now argues against clear-cutting: old trees should be left standing and several kinds grown together ([CBC](#cbc-2021); [Simard and others](#simard-2025)). Since 2015 her Mother Tree Project has been testing such ways of logging ([her site](#simard-site)). [*Finding the Mother Tree*](#simard-2021) (2021) tells the research and her life.
 
 ---
 
 ## Criticism
 
-**The claims run ahead of the evidence.** [Justine Karst, Melanie Jones and Jason Hoeksema](#karst-2023), Jones an author of the 1997 paper, found too little support that such networks are widespread or help seedlings, and no published evidence that old trees favour their offspring through them. Simard replies that several methods show the networks exist and carry carbon, that their effect depends on the forest, and that her group has studied kin ([Simard and others](#simard-2025)).
+**The evidence for the networks.** [Justine Karst, Melanie Jones and Jason Hoeksema](#karst-2023), Jones an author of the 1997 paper, found too little support that such networks are widespread or help seedlings, and no published evidence that old trees favour their offspring through them. Simard replies that several methods show the networks exist and carry carbon, that their effect depends on the forest, and that her group has studied kin ([Simard and others](#simard-2025)).
 
-**Trees are made into people.** [David Robinson and others](#robinson-2023) object that the mother tree gives plants human traits. To Simard it is an image for the public ([Simard and others](#simard-2025)).
+**Trees and human traits.** [David Robinson and others](#robinson-2023) object that the mother tree gives plants human traits. To Simard it is an image for the public ([Simard and others](#simard-2025)).
 
 ---
 
@@ -56,7 +52,3 @@ summary: "Suzanne Simard is a Canadian forest ecologist who studies how trees ar
 - <span id="simard-site"></span>**Simard, Suzanne** (n.d.). [Research](https://suzannesimard.com/research/). Her own site.
 - <span id="song-2015"></span>**Song, Yuan Yuan**, Suzanne W. Simard, Allan Carroll, William W. Mohn and Ren Sen Zeng (2015). [Defoliation of interior Douglas-fir elicits carbon transfer and stress signalling to ponderosa pine neighbors through ectomycorrhizal networks](https://doi.org/10.1038/srep08495). *Scientific Reports* 5: 8495.
 - <span id="teste-2009"></span>**Teste, François P.** and others (2009). [Access to mycorrhizal networks and roots of trees: importance for seedling survival and resource transfer](https://doi.org/10.1890/08-1884.1). *Ecology* 90(10): 2808–2822.
-
----
-
-See also: [Complex Adaptive Systems](/positioning/subjects/c/complex-adaptive-systems/)
