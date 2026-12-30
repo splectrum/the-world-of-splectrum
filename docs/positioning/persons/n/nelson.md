@@ -18,29 +18,25 @@ summary: "Richard R. Nelson was an American economist who described how firms ch
 
 ## How economies change
 
-**The evolutionary theory of economic change.** Nelson and [Sidney Winter](#nelson-1982) explained how an economy changes by variation and selection among the ways firms work. Standard theory has firms work out the best of all choices. Nelson and Winter held instead that firms do what they have learned to do, and look for something new when results no longer satisfy ([1982](#nelson-1982); [Jan Fagerberg](#fagerberg-2003)).
+**The evolutionary theory of economic change.** Nelson and [Sidney Winter](#nelson-1982) explained how an economy changes by variation and selection among the ways firms work ([1982](#nelson-1982)). In standard theory a firm works out the best of all choices. Nobody can calculate all that, they held with Herbert Simon. Firms do what they have learned to do, and look for something new when results no longer satisfy. Their computer models of many competing firms reproduced the growth of the United States quite well ([Jan Fagerberg](#fagerberg-2003)).
 
-**Routines** are the regular ways in which a firm does things. They are its memory, kept up by use. They play the part of genes: they last, are passed on and are selected ([1982](#nelson-1982)).
+**Routines** are the regular ways in which a firm does things. They are its memory, kept up by use, and they play the part of genes: they last, are passed on and are selected. A firm in trouble tries to improve its routines or copies those of others. Firms with better routines earn more and grow, and so their routines spread ([1982](#nelson-1982)).
 
-**Search and selection.** A firm in trouble tries to improve its routines or copies those of others. Firms with better routines earn more and grow, so their routines spread ([1982](#nelson-1982)).
-
-**Lamarckian change.** Firms change on purpose, in response to trouble, and keep what they learned. So the authors called their theory *Lamarckian* ([1982](#nelson-1982)). See [Lamarck](/positioning/subjects/e/evolution/lamarck/).
-
-**Computer models** of competing firms gave growth figures like those that standard theory explains ([Fagerberg](#fagerberg-2003)).
+**Lamarckian change.** Firms change on purpose, in response to trouble, and pass on what they have learned. The authors therefore called their theory *Lamarckian* ([1982](#nelson-1982)), after the view that what is acquired in life is inherited. This view is told under [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 **Competition through innovation.** From [Schumpeter](/positioning/persons/s/schumpeter/) the authors took the picture of competition as innovation under uncertainty, never at rest. Their approach, they wrote, could as well be called *neo-Schumpeterian* ([Fagerberg](#fagerberg-2003)).
 
-**Universal Darwinism** is the view that variation and selection explain change in every field, and not only in biology. Nelson rejected a narrow form, with memes as the counterparts of genes, and accepted a broad one, in which variation and selection work by different means in each field. In culture new variants are often sought on purpose, and people choose by their own aims ([2006a](#nelson-2006)).
+**Universal Darwinism** is the view that variation and selection explain change in every field, and not only in biology. Nelson rejected a narrow form, with *memes*, units of culture that are copied from head to head, as the counterparts of genes, and accepted a broad one, in which variation and selection work by different means in each field. In culture new variants are often sought on purpose, and people choose by their own aims ([2006](#nelson-2006)).
 
 ---
 
 ## Research and know-how
 
-**Basic research.** A firm cannot keep the gains of basic research to itself, Nelson argued, so firms do too little of it ([1959](#nelson-1959)). Later he found this too narrow a reason for public support ([2006b](#nelson-2006b)).
+**Basic research**, which looks for knowledge without a use in view, serves many beyond the firm that pays for it. A firm cannot keep the gains of basic research to itself, Nelson argued, and so firms do too little of it ([1959](#nelson-1959)).
 
-**Education and growth.** Education pays most, he argued, where technology changes fast ([with Edmund Phelps](#nelson-1966), 1966).
+**Education and growth.** Education, he argued with [Edmund Phelps](#nelson-1966) (1966), pays most where technology changes fast, since educated people take up what is new sooner.
 
-**Uneven progress.** Know-how grows fast in some fields and hardly in others. It grows, Nelson argued, where a practice can be described exactly, tried out under controlled conditions and backed by strong science. Medicine is such a field and teaching is not ([1977](#nelson-1977); [2003a](#nelson-2003)). His book *The Moon and the Ghetto* asked why a country that can reach the moon cannot mend its slums.
+**Uneven progress.** Why can a country that reaches the moon not mend its slums? Nelson asked this in [*The Moon and the Ghetto*](#nelson-1977) (1977). Know-how, he answered, grows fast in some fields and hardly in others. It grows where a practice can be described exactly, tried out under controlled conditions and backed by strong science. Medicine is such a field and teaching is not ([2003a](#nelson-2003)).
 
 **National innovation systems** are the firms, universities, state laboratories and policies that together make new technology in a country. He led a comparison of fifteen countries ([1993](#nelson-1993)). Others had used the idea first, among them [Christopher Freeman](#freeman-1987) and [Bengt-Åke Lundvall](#lundvall-1992).
 
@@ -50,9 +46,9 @@ summary: "Richard R. Nelson was an American economist who described how firms ch
 
 ## Criticism
 
-**"Lamarckian" misleads.** If routines are the genes, a changed routine is a changed gene, and not something learned that is written back into the genes, argued [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2006) (2006).
+**The word *Lamarckian*.** If routines are the genes, a changed routine is a changed gene, and not something learned that is written back into the genes, argued [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2006) (2006).
 
-**The central term is unclear.** Researchers do not agree on what a routine is, [Markus Becker](#becker-2004) found (2004).
+**The concept of a routine.** Researchers do not agree on what a routine is, [Markus Becker](#becker-2004) found (2004). Some mean by it what people in a firm do again and again, others the rules behind it.
 
 ---
 
@@ -71,8 +67,7 @@ summary: "Richard R. Nelson was an American economist who described how firms ch
 - <span id="nelson-2001"></span>**Nelson, Richard R.** and Bhaven N. Sampat (2001). [Making sense of institutions as a factor shaping economic performance](https://doi.org/10.1016/S0167-2681(00)00152-9). *Journal of Economic Behavior and Organization* 44(1): 31–54.
 - <span id="nelson-2003"></span>**Nelson, Richard R.** (2003a). [On the uneven evolution of human know-how](https://doi.org/10.1016/S0048-7333(02)00093-8). *Research Policy* 32(6): 909–922.
 - <span id="nelson-2003b"></span>**Nelson, Richard R.** (2003b). [Physical and social technologies, and their evolution](https://www.lem.sssup.it/WPLem/files/2003-09.pdf). LEM Working Paper 2003/09. Pisa: Sant'Anna School of Advanced Studies.
-- <span id="nelson-2006"></span>**Nelson, Richard R.** (2006a). [Evolutionary social science and universal Darwinism](https://doi.org/10.1007/s00191-006-0025-5). *Journal of Evolutionary Economics* 16(5): 491–510.
-- <span id="nelson-2006b"></span>**Nelson, Richard R.** (2006b). [Reflections on "The simple economics of basic scientific research": looking back and looking forward](https://doi.org/10.1093/icc/dtl022). *Industrial and Corporate Change* 15(6): 903–917.
+- <span id="nelson-2006"></span>**Nelson, Richard R.** (2006). [Evolutionary social science and universal Darwinism](https://doi.org/10.1007/s00191-006-0025-5). *Journal of Evolutionary Economics* 16(5): 491–510.
 
 ---
 

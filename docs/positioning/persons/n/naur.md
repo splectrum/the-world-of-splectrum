@@ -12,15 +12,15 @@ summary: "Peter Naur was a Danish computer scientist who helped to shape how pro
 
 {% include person-summary.html %}
 
-[Naur](https://amturing.acm.org/award_winners/naur_1024454.cfm) was born in Frederiksberg in 1928, began as an astronomer, worked at Regnecentralen, the Danish computing centre, from 1959, and was Copenhagen's first professor of *datalogi* (computer science) from 1969 to 1998. He received the Turing Award for 2005 and died in 2016 ([Edda Sveinsdottir and Erik Frøkjær](#sveinsdottir-1988); [Frøkjær and Weng](#frokjaer-lex)).
+[Naur](https://amturing.acm.org/award_winners/naur_1024454.cfm) was born in Frederiksberg in 1928, began as an astronomer, worked at Regnecentralen, the Danish computing centre, from 1959, and was Copenhagen's first professor of *datalogi* from 1969 to 1998. This was the name he had used since 1966 for the science of data, their nature and use, and it is still the Danish word for computer science. He received the Turing Award for 2005 and died in 2016 ([Edda Sveinsdottir and Erik Frøkjær](#sveinsdottir-1988); [Frøkjær and Weng](#frokjaer-lex)).
 
 ---
 
 ## Languages for programs
 
-**ALGOL 60** is a language for writing down methods of calculation, settled by thirteen people in 1960. Naur ran the bulletin where their views were exchanged, came to the last meeting with a draft and edited the [report](#naur-1960). Much later work on languages was based on it ([Sveinsdottir and Frøkjær](#sveinsdottir-1988); [award citation](#acm-2006)).
+**ALGOL 60** is a language for writing down methods of calculation, settled by thirteen people in 1960. Naur ran the bulletin where their views were exchanged, came to the last meeting with a draft and edited the [report](#naur-1960). Many later languages were built on it ([Sveinsdottir and Frøkjær](#sveinsdottir-1988); [award citation](#acm-2006)).
 
-**Backus–Naur form** is a notation for the grammar of a programming language. Short rules say how each part may be built from smaller parts: a digit, for example, is 0 or 1, and so on to 9. [John Backus](#backus-1959) made the notation; Naur changed it and used it for the whole language ([award citation](#acm-2006); [Formal languages](/positioning/subjects/l/language/formal-languages/)). [Donald Knuth](#knuth-1964) proposed the name.
+**Backus–Naur form** is a notation for the grammar of a programming language. Short rules say how each part may be built from smaller parts: a digit, for example, is 0 or 1, and so on to 9. [John Backus](#backus-1959) made the notation; Naur changed it and used it for the whole language ([award citation](#acm-2006)). [Donald Knuth](#knuth-1964) proposed the name. Its place among grammars is told under [formal languages](/positioning/subjects/l/language/formal-languages/).
 
 **General snapshots** are notes written beside points in a program saying what must be true each time they are reached. From them one can show that the program does what it should: an early technique for proving programs correct ([1966](#naur-1966); [1974](#naur-1974)). They are now called *assertions*.
 
@@ -28,21 +28,17 @@ summary: "Peter Naur was a Danish computer scientist who helped to shape how pro
 
 ## Programming and understanding
 
-**Programming as theory building.** What programmers build, Naur argued, is first of all a *theory*: an understanding of how the matter in hand and the program fit together. Text and documents come second for him, since they cannot hold it all. The word has [Ryle](/positioning/persons/r/ryle/)'s sense: whoever has the theory can do the thing, and also explain it, justify it and answer questions about it ([1985](#naur-1985); [Balbir Barn and Tony Clark](#barn-2011)).
+**Programming as theory building.** What programmers build, Naur argued, is first of all a *theory*: an understanding of how the matter in hand and the program fit together. Text and documents come second for him, since they cannot hold it all. *Theory* has the sense that [Gilbert Ryle](/positioning/persons/r/ryle/) gave it: whoever has the theory can do the thing, and also explain it, justify it and answer questions about it ([1985](#naur-1985); [Balbir Barn and Tony Clark](#barn-2011)).
 
-**The life and death of a program.** A program, he held, lives as long as people who have its theory look after it. When they are gone it is dead, and papers alone do not bring it back ([1985](#naur-1985); [Barn and Clark](#barn-2011)).
+**The life and death of a program.** A program, Naur held, lives as long as people who have its theory look after it. When they are gone it is dead, and papers alone do not bring it back ([1985](#naur-1985); [Barn and Clark](#barn-2011)).
 
-**No right method.** No set of rules, he held, leads to such a theory ([1985](#naur-1985)), and formal notation is good only where it helps the programmer's own understanding ([1982](#naur-1982); [Sveinsdottir and Frøkjær](#sveinsdottir-1988)). Formal proofs of programs he called usually impractical ([1974](#naur-1974)), and he doubted the ideas of Dijkstra and Wirth on *structured programming*, as first put forward, as a guide for people at work ([Sveinsdottir and Frøkjær](#sveinsdottir-1988)).
-
-***Datalogi*** is the name he used from 1966 for the field: the science of data, their nature and use ([Sveinsdottir and Frøkjær](#sveinsdottir-1988)). Danish still uses the word ([Frøkjær and Weng](#frokjaer-lex)).
+**Method.** No set of rules, he held, leads to such a theory ([1985](#naur-1985)), and formal notation is good only where it helps the programmer's own understanding ([1982](#naur-1982); [Sveinsdottir and Frøkjær](#sveinsdottir-1988)). Formal proofs of programs he called usually impractical ([1974](#naur-1974)), and he doubted that *structured programming*, the building of programs from a few simple forms as Edsger Dijkstra and Niklaus Wirth first put it forward, is a guide for people at work ([Sveinsdottir and Frøkjær](#sveinsdottir-1988)). The sciences of language, mind and computing too, he held later, give logic and rules too central a place ([1995](#naur-1995)).
 
 ---
 
 ## Mind
 
-**The mind is not a computer.** A computer's work, Naur argued, leaves the machine as it was, while a person's thinking changes the nervous system, as habits form. So thinking, he concluded, is not information processing. His *synapse-state theory* builds on [William James](/positioning/persons/j/james/) ([2008](#naur-2008)).
-
-**Against logic and rules.** The sciences of language, mind and computing, he argued, give logic and rules too central a place ([1995](#naur-1995); [Frøkjær and Weng](#frokjaer-lex)).
+**Mind and computer.** A computer's work, Naur argued, leaves the machine as it was, while a person's thinking changes the nervous system, as habits form. So thinking, he concluded, is not information processing. In his *synapse-state theory* he explained habit and thought, following [William James](/positioning/persons/j/james/), by lasting changes in the places where nerve cells meet ([2008](#naur-2008)).
 
 ---
 

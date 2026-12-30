@@ -18,7 +18,7 @@ summary: "Martha Nussbaum is an American philosopher who holds that a society sh
 
 ## Justice
 
-**The capabilities approach** asks what people "are actually able to do and to be" ([2003](#nussbaum-2003)). Rights and resources alone do not tell this. A woman may have the right to vote, but if she is threatened with violence when she leaves the house, she cannot really use it. The approach was begun by Sen. Nussbaum developed it into a theory of what justice requires at least ([*Women and Human Development*](#nussbaum-2000), 2000; [Ingrid Robeyns and Morten Fibieger Byskov](#robeyns-2025)).
+**The capabilities approach** asks what people "are actually able to do and to be" ([2003](#nussbaum-2003)). Rights and resources alone do not tell this. A woman may have the right to vote, but if she is threatened with violence when she leaves the house, she cannot really use it. The approach was begun by Sen. Nussbaum developed it into a theory of what justice requires at least ([*Women and Human Development*](#nussbaum-2000), 2000; [Ingrid Robeyns and Morten Fibieger Byskov](#robeyns-2025)). Applied to whole countries, it measures their development by what people there can do and be, and not by average income (*human development*; [*Creating Capabilities*](#nussbaum-2011), 2011).
 
 **The ten central human capabilities** are life; bodily health; bodily integrity; senses, imagination and thought; emotions; practical reason; affiliation; living with other species; play; and control over one's environment. Two of them shape all the others: *practical reason*, planning one's own life, and *affiliation*, living with others and being respected. Each country can fill in the list in its own way, and it can be changed. Nobody has to *do* what they are able to do. Whoever fasts could eat, and whoever starves could not.
 
@@ -28,8 +28,6 @@ summary: "Martha Nussbaum is an American philosopher who holds that a society sh
 
 **Political liberalism** is the idea, from [John Rawls](/positioning/persons/r/rawls/), that the principles of a state should be acceptable to people of very different faiths. At first Nussbaum had argued from Aristotle to what a human life needs. From the 1990s she offers the list for political purposes only, so that people can agree on it for different reasons ([Thomas Wells](#wells-iep)).
 
-**The human development approach** applies the capabilities approach to whole countries, and measures their development by what people there can do and be, and not by average income ([*Creating Capabilities*](#nussbaum-2011), 2011).
-
 **Beyond the social contract.** Justice, Nussbaum argues, must also cover those whom the picture of a social contract leaves out: disabled people, people in poorer countries and animals ([*Frontiers of Justice*](#nussbaum-2006), 2006). In that picture a state is a contract between people who are about equally strong. But we all begin as helpless children, she answers, and many need others all their lives.
 
 ---
@@ -38,7 +36,7 @@ summary: "Martha Nussbaum is an American philosopher who holds that a society sh
 
 **The fragility of goodness** means that a good life can be destroyed by bad luck, however well one acts ([1986](#nussbaum-1986)). Nussbaum finds this in the Greek tragedies and in Aristotle, and sets it against the view that what matters most cannot be touched by misfortune. A good person is like a vine, in an image of the poet Pindar, and needs good weather and care. For her, being vulnerable belongs to what is good in human beings. The tragedies also show conflicts in which one does wrong whatever one does. Agamemnon must either sacrifice his daughter or abandon his army.
 
-**Emotions as judgements of value.** An emotion, Nussbaum argues, is a judgement that something which we do not control matters for our own life ([*Upheavals of Thought*](#nussbaum-2001), 2001). Whoever grieves for their mother judges that somebody important to them is gone. So emotions, on this view, belong to reason and can be right or wrong. This is a form of *cognitivism*. She calls her own form *neo-Stoic*: the Stoics held it too, but wanted to be free of the emotions, and she does not.
+**Emotions as judgements of value.** An emotion, Nussbaum argues, is a judgement that something which we do not control matters for our own life ([*Upheavals of Thought*](#nussbaum-2001), 2001). Whoever grieves for their mother judges that somebody important to them is gone. So emotions, on this view, belong to reason and can be right or wrong. This is a form of *cognitivism*, the view that an emotion contains a thought about the world. She calls her own form *neo-Stoic*: the Stoics held it too, but wanted to be free of the emotions, and she does not.
 
 **Anger** contains a wish for payback, and this makes no sense, she argues, because it does not bring back what was lost ([2016](#nussbaum-2016)). Only *transition-anger* is useful for her. It turns at once to the thought that this must not happen again.
 
@@ -50,9 +48,9 @@ summary: "Martha Nussbaum is an American philosopher who holds that a society sh
 
 ## Criticism
 
-**A Western list?** Critics find the list too American and liberal ([Wells](#wells-iep)). After years of conversations with people in other cultures, above all in India, it was still much the same, objected [Susan Moller Okin](#okin-2003) (2003). Nussbaum [replied](#nussbaum-2004) that to justify the list is one thing and to put it into practice another. The second is for the people themselves to decide.
+**A Western list?** The list shows the values of an American liberal of today rather than timeless ones, objected Frances Stewart (reported by [Wells](#wells-iep)). After years of conversations with people in other cultures, above all in India, it was still much the same, objected [Susan Moller Okin](#okin-2003) (2003). Nussbaum [replied](#nussbaum-2004) that to justify the list is one thing and to put it into practice another. The second is for the people themselves to decide.
 
-**Recalcitrant emotions** are those that go against what one knows, such as the fear of flying in somebody who knows that it is safe. If fear is a judgement, they judge two opposite things at once. Nussbaum accepts this, but the word *judgement* is stretched too far here, critics object (reported by [Andrea Scarantino and Ronald de Sousa](#scarantino-2018)).
+**Recalcitrant emotions** are those that go against what one knows, such as the fear of flying in somebody who knows that it is safe. If fear is a judgement, they judge two opposite things at once. Nussbaum accepts this. Bennett Helm objects that it charges people with the wrong kind of irrationality. For [Andrea Scarantino and Ronald de Sousa](#scarantino-2018) (2018), who report this, the word *judgement* is stretched too far here.
 
 ---
 

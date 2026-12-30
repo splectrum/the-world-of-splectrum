@@ -18,17 +18,15 @@ summary: "Otto Neurath was an Austrian philosopher and social scientist of the V
 
 ## Knowledge
 
-**The Vienna Circle** was a group of philosophers and scientists who wanted a scientific view of the world. Neurath gave it its name and signed its manifesto with [Hans Hahn and Carnap](#hahn-1929) (1929). In 1928 he joined the secretariat of the *Verein Ernst Mach*, the society named for [Mach](/positioning/persons/m/mach/) through which the Circle addressed the public ([Thomas Uebel](#uebel-2024)).
+**The Vienna Circle** was a group of philosophers and scientists who wanted a scientific view of the world. Neurath gave it its name and signed its manifesto with [Hans Hahn and Carnap](#hahn-1929) (1929). Their public society bore the name of [Ernst Mach](/positioning/persons/m/mach/) ([Thomas Uebel](#uebel-2024)).
 
-**Physicalism**, for him, is the rule that all science be said in one language, that of things and events in space and time, which anyone can check. It is a rule about language, not a claim about what exists. [Carnap](/positioning/persons/c/carnap/)'s version was narrower: the language of physics ([Cat](#cat-2024)).
+**Physicalism**, for him, is the rule that all science be said in one language, that of things and events in space and time, which anyone can check. It is a rule about language, not a claim about what exists. [Carnap](/positioning/persons/c/carnap/)'s version was narrower: the language of physics ([Cat](#cat-2024)). Every language is shared, he argued: even Robinson Crusoe, alone, must understand today what he wrote yesterday ([1932](#neurath-1932)).
 
-**No private language.** Every language is shared, he argued: even Robinson Crusoe, alone, must understand today what he wrote yesterday ([1932](#neurath-1932)).
-
-**Protocol statements** record an observation: who saw what, and when, in ordinary, inexact words. They too, he held, can be given up: if one conflicts with a theory, one may drop either ([1932](#neurath-1932); [1934](#neurath-1934)).
-
-**Statements meet statements.** A statement is not compared with reality, on his account, but with the other statements; it is called correct if it fits into those already accepted ([Cat](#cat-2024)).
+**Protocol statements** record an observation: who saw what, and when, in ordinary, inexact words. They too, he held, can be given up: if one conflicts with a theory, one may drop either ([1932](#neurath-1932); [1934](#neurath-1934)). So a statement is not compared with reality, on his account, but with other statements. It is called correct if it fits in with those already accepted (*coherence*; [Cat](#cat-2024)).
 
 **Neurath's boat.** We are "like sailors who have to rebuild their ship on the open sea", never able to take it into dock ([1932](#neurath-1932)). So knowledge, for him, has no sure ground to start from; one mends it part by part. [Quine](/positioning/persons/q/quine/) took up the image ([1960](#quine-1960)).
+
+**The auxiliary motive** is what settles a decision that insight cannot settle, if need be the toss of a coin. To believe that reasoning always settles it he called *pseudorationalism* ([1913](#neurath-1913); [Cat](#cat-2024)).
 
 ---
 
@@ -36,17 +34,15 @@ summary: "Otto Neurath was an Austrian philosopher and social scientist of the V
 
 **Unified science** is the aim of joining all the sciences through one language. To foresee a single event, he argued, one needs laws of many sciences: whether a forest burns depends on the weather and on what people do ([Cat](#cat-2024)).
 
-**An encyclopedia, not a system.** The sciences, he held, are joined by cross-links and a shared language, with gaps and disagreements, and none stands above the others: "An encyclopedia and not a system is the genuine model of science as a whole" ([1938](#neurath-1938)). He led the *Unity of Science movement*, organised its congresses from 1935 and edited the *International Encyclopedia of Unified Science* ([Uebel](#uebel-2024)). What became of the unity of science is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
+**An encyclopedia, not a system.** The sciences, he held, are joined by cross-links and a shared language, with gaps and disagreements, and none stands above the others: "An encyclopedia and not a system is the genuine model of science as a whole" ([1938](#neurath-1938)). He led the *Unity of Science movement* and edited its *International Encyclopedia of Unified Science* ([Uebel](#uebel-2024)). What became of the unity of science is told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
-**Common ground.** Against [Spengler](/positioning/persons/s/spengler/), for whom each culture has its own truth, he argued that what people have inherited and built together lets them form communities and understand one another, so that in practice truth does not fall apart into separate worlds ([*Anti-Spengler*](#neurath-1921), 1921; [Cat](#cat-2024)).
+**Truth across cultures.** For [Spengler](/positioning/persons/s/spengler/) each culture has its own truth. Neurath argued against him that people can form communities and understand one another through what they have inherited and built together. In practice, then, truth does not fall apart into separate worlds ([*Anti-Spengler*](#neurath-1921), 1921; [Cat](#cat-2024)).
 
 ---
 
 ## Economy and pictures
 
-**Economy in kind** is the planned economy without money that Neurath argued for; it reckons in several measures that cannot be turned into one ([Cat](#cat-2024)).
-
-**The auxiliary motive** is what settles a decision that insight cannot settle, if need be the toss of a coin. To believe that reasoning always settles it he called *pseudorationalism* ([1913](#neurath-1913); [Cat](#cat-2024)).
+**Economy in kind** is the planned economy without money that Neurath argued for. What makes a life good or bad has many sides, he held: how people are housed, how much they work, how often they fall ill. These cannot be turned into one measure, so a plan has to be chosen by comparing whole pictures of how people would live ([Cat](#cat-2024)).
 
 **Isotype** is a picture language for statistics, meant to be understood by everyone: one sign stands for a fixed number of things, and more things are shown by more signs, not bigger ones ([1936](#neurath-1936); [Cat](#cat-2024)). Gerd Arntz drew the signs, and Marie Reidemeister turned figures into pictures.
 
@@ -54,11 +50,9 @@ summary: "Otto Neurath was an Austrian philosopher and social scientist of the V
 
 ## Criticism
 
-**Without money one cannot reckon**, so such an economy cannot be rational, Ludwig von Mises objected; [Hayek](/positioning/persons/h/hayek/) added that knowledge is spread over many people and carried by prices ([Cat](#cat-2024)).
+**Economic calculation.** Without money one cannot reckon, and so such an economy cannot be rational, objected Ludwig von Mises; [Hayek](/positioning/persons/h/hayek/) added that knowledge is spread over many people and carried by prices ([Cat](#cat-2024)).
 
-**Without a foundation nothing is sure.** If protocol statements can be given up, they are little more than hypotheses, Moritz Schlick objected; he wanted a foundation in what one sees at this moment ([1934](#schlick-1934); [Cat](#cat-2024)).
-
-**Empiricism without research.** Neurath's work on foundations, Edgar Zilsel objected, was an empiricism without empirical research ([Cat](#cat-2024)).
+**The foundation of knowledge.** If protocol statements can be given up, they are little more than hypotheses, Moritz Schlick objected; he wanted a foundation in what one sees at this moment ([1934](#schlick-1934); [Cat](#cat-2024)).
 
 ---
 

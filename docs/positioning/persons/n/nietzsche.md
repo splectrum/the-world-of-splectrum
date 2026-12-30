@@ -18,15 +18,15 @@ summary: "Friedrich Nietzsche was a German philosopher who asked where our value
 
 ## Art
 
-**The Apollonian and the Dionysian** are two drives in art. The one is like a dream: clear figures, each for itself. For this stands the god Apollo. The other is like intoxication, in which the limits between one person and another fall away. For this stands Dionysus, and music is its art. Greek tragedy joined the two. It died of the spirit of [Socrates](https://en.wikipedia.org/wiki/Socrates), for whom everything had to be intelligible in order to be beautiful ([*The Birth of Tragedy*](#nietzsche-1872), 1872).
+**The Apollonian and the Dionysian** are two drives in art. The one is like a dream: clear figures, each for itself. For this stands the god Apollo. The other is like intoxication, in which the limits between one person and another fall away. For this stands Dionysus, and music is its art. Greek tragedy joined the two. It died, he held, of the spirit of [Socrates](https://en.wikipedia.org/wiki/Socrates), for whom everything had to be intelligible in order to be beautiful ([*The Birth of Tragedy*](#nietzsche-1872), 1872).
 
-**The aesthetic justification of the world.** The world is justified "only as an æsthetic phenomenon", says the same book, and not by morality, as its preface of 1886 adds. In a [notebook](#nietzsche-1870) of these years Nietzsche calls his philosophy an *inverted Platonism*: the further something is from what truly is, the more beautiful and the better it is.
+**The aesthetic justification of the world.** The world is justified "only as an æsthetic phenomenon", says the same book, and not by morality, as its preface of 1886 adds. In a [notebook](#nietzsche-1870) of these years Nietzsche calls his philosophy an *inverted Platonism*: the further something is from what truly is, the more beautiful and the better it is. Its place in the philosophy of art is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 
 ## Morality
 
-**The death of God.** The Christian God, Nietzsche held, can no longer be believed in. Most people have not noticed how much rested on it, above all the whole of European morality. In [*The Gay Science*](#nietzsche-1882) (1882) a madman runs into the market place with a lantern and cries that we have killed God. He sees that he has come too early (§125, and §343, added in 1887).
+**The death of God.** The Christian God, Nietzsche held, can no longer be believed in. Most people have not noticed how much rested on it, above all the whole of European morality (§343). In [*The Gay Science*](#nietzsche-1882) (1882) a madman runs into the market place with a lantern and cries that we have killed God. He sees that he has come too early (§125).
 
 **Nihilism** is the state in which the highest values lose their value. Nietzsche saw it coming with the death of God. He did not recommend it but looked for a way through it, which he found in affirming this life ([Anderson](#anderson-r-2026)).
 
@@ -36,7 +36,7 @@ summary: "Friedrich Nietzsche was a German philosopher who asked where our value
 
 **Master and slave morality.** The noble and strong, he argued, once called themselves *good*, and others *bad*. The weak, who could not defend themselves, took revenge in thought: they called the strong *evil* and themselves good ([*Beyond Good and Evil*](#nietzsche-1886), 1886, §260; *Genealogy* I). This wish for revenge, which cannot act and so creates values, he calls ***ressentiment***. Christianity, he argued, made this morality prevail, and even Christian love grew out of *ressentiment* (*Genealogy* I.8).
 
-**The doer and the deed.** There is no doer behind what people do, Nietzsche held. There is only the doing. Language misleads us: we say that the lightning flashes, as if there were first the lightning and then what it does. So we come to think that the strong were free to be weak, and are to blame for being strong (*Genealogy* I.13). In the same habit of language he saw where the concept of *being* comes from ([1889](#nietzsche-1889); see [the genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/)).
+**The doer and the deed.** There is no doer behind what people do, Nietzsche held. There is only the doing. Language misleads us: we say that the lightning flashes, as if there were first the lightning and then what it does. So we come to think that the strong were free to be weak, and are to blame for being strong (*Genealogy* I.13). In the same habit of language he saw where the concept of *being* comes from ([1889](#nietzsche-1889)).
 
 **The revaluation of values.** Values, for Nietzsche, do not lie in things. We have given them to things (*The Gay Science* §301). The inherited values can therefore be questioned and reversed. This is the task of the philosophers to come, who do not only examine values but create them (*Beyond Good and Evil* §§203, 211).
 
@@ -46,25 +46,25 @@ summary: "Friedrich Nietzsche was a German philosopher who asked where our value
 
 **Concepts and metaphors.** A concept, he argued, arises when we make equal what is not equal. No leaf is quite like another, but we leave out the differences, say *leaf*, and come to think that somewhere there is *the* leaf of which all others are copies. Truth is "a mobile army of metaphors" that people have used so long that they no longer notice it ([1873](#nietzsche-1873), not published by him).
 
-**Perspectivism.** "There is only a seeing from a perspective" (*Genealogy* III.12). This does not mean that one view is as good as another. The more eyes we can use for the same thing, the more complete our knowledge of it is. In a [notebook](#nietzsche-1886b) he says against those who want to keep to facts alone that there are no facts, only interpretations. Whether he denies that there is truth, or only that one can see it from nowhere, is disputed ([Anderson](#anderson-r-2026)).
+**Perspectivism.** "There is only a seeing from a perspective" (*Genealogy* III.12). The more eyes we can use for the same thing, he adds, the more complete our knowledge of it is. In a [notebook](#nietzsche-1886b) he says against those who want to keep to facts alone that there are no facts, only interpretations. Whether he denies that there is truth, or only that one can see it from nowhere, is disputed ([Anderson](#anderson-r-2026)).
 
-**Thought and consciousness.** A thought comes when *it* wishes, and not when *I* wish (*Beyond Good and Evil* §17). Most of our life goes on without consciousness, which grew from the need to communicate (*The Gay Science* §354). For such distrust of what we think we know about ourselves [Paul Ricoeur](/positioning/persons/r/ricoeur/) placed him beside [Karl Marx](/positioning/persons/m/marx/) and [Sigmund Freud](/positioning/persons/f/freud/) as masters of suspicion ([1965](#ricoeur-1965)). The approach is called the *hermeneutics of suspicion*.
+**Thought and consciousness.** A thought comes when *it* wishes, and not when *I* wish (*Beyond Good and Evil* §17). Most of our life goes on without consciousness, which grew from the need to communicate (*The Gay Science* §354). For such distrust of what we think we know about ourselves [Paul Ricoeur](/positioning/persons/r/ricoeur/) placed him beside [Karl Marx](/positioning/persons/m/marx/) and [Sigmund Freud](/positioning/persons/f/freud/) as masters of suspicion ([1965](#ricoeur-1965)), and the approach is called the *hermeneutics of suspicion*.
 
-**The uses of history.** History can serve life in three ways. *Monumental* history gives models for action, *antiquarian* history preserves and reveres, and *critical* history judges the past. Too much of it harms life ([1874](#nietzsche-1874)).
+**The uses of history.** For Nietzsche history can serve life in three ways. *Monumental* history gives models for action, *antiquarian* history preserves and reveres, and *critical* history judges the past. Too much of it harms life ([1874](#nietzsche-1874)).
 
-**Philosophy and science.** That scientists declare themselves independent of philosophy he counts among the after-effects of democracy, and does not welcome it (*Beyond Good and Evil* §204).
+**Philosophy and science.** That scientists declare themselves independent of philosophy he counts among the after-effects of democracy, and does not welcome it (*Beyond Good and Evil* §204). The dispute is told under [philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/).
 
 ---
 
 ## Life and world
 
-**The true world became a fable.** [Plato](/positioning/persons/p/plato/) had set a true world above the one we see. In *Twilight of the Idols* ([1889](#nietzsche-1889)) Nietzsche tells its history in six steps. It is promised to the Christian for later; for [Immanuel Kant](/positioning/persons/k/kant/) it cannot be proved but still commands; at last it is of no use and is done away with. What is left is not the world of appearance, since without a true world it is no longer mere appearance. The true world was invented, he holds, because philosophers hate becoming and take revenge on this life with a better one.
+**The true world became a fable.** [Plato](/positioning/persons/p/plato/) had set a true world above the one we see. In *Twilight of the Idols* ([1889](#nietzsche-1889)) Nietzsche tells its history in six steps. It is promised to the Christian for later; for [Immanuel Kant](/positioning/persons/k/kant/) it cannot be proved but still commands; at last it is of no use and is done away with. What is left is not the world of appearance, since without a true world it is no longer mere appearance. The true world was invented, he holds, because philosophers hate becoming and take revenge on this life with a better one. More is told under [the genealogical branch](/positioning/subjects/m/metaphysics/the-genealogical-branch/).
 
 **Eternal recurrence** is the thought that one's life returns again and again without end, every pain and every joy in the same order. Nietzsche puts it as a question: would you despair, or welcome it (*The Gay Science* §341)? It is mostly read as a test of whether one can affirm one's life ([Anderson](#anderson-r-2026)). Nietzsche called it the basic idea of [*Thus Spoke Zarathustra*](#nietzsche-1883) (1883–85) ([*Ecce Homo*](#nietzsche-1908)).
 
 **The *Übermensch*.** Man is something that is to be overcome, says Zarathustra. The goal he sets is the *Übermensch* (overman, [1883–85](#nietzsche-1883)), who remains true to the earth and does not look for another world.
 
-**The will to power.** What lives, Nietzsche held, does not above all want to survive. It wants to let out its strength (*Beyond Good and Evil* §13). This is directed against Schopenhauer's *will to life* and his pessimism. Whether it is meant as a doctrine about everything, about living things or about human beings is disputed. For some it means above all overcoming oneself, or wanting to overcome resistance. Nietzsche also says that to live is to injure and overpower what is weaker (§259; [Anderson](#anderson-r-2026)).
+**The will to power.** What lives, Nietzsche held, does not above all want to survive. It wants to let out its strength (*Beyond Good and Evil* §13). This is directed against Schopenhauer's *will to life* and his pessimism. To live, he also says, is to injure and overpower what is weaker (§259). Bernard Reginster takes it as the drive to overcome resistance. Maudemarie Clark finds in it no claim about the world at all, but an expression of what Nietzsche values ([Anderson](#anderson-r-2026)).
 
 ---
 
@@ -72,7 +72,7 @@ summary: "Friedrich Nietzsche was a German philosopher who asked where our value
 
 **Christian love.** *Ressentiment* does create values, wrote [Max Scheler](/positioning/persons/s/scheler/) ([1915](#scheler-1915)), but the core of Christian ethics did not grow out of it. What did is the morality of the modern bourgeoisie.
 
-**The lone creator of values.** For [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1981](#macintyre-1981)) Nietzsche saw rightly that modern morality had lost its ground. But whoever stands alone and gives himself his own values is only the last form of this same morality. What is good is found together with others, in what people do in common ([Lutz](#lutz-iep)).
+**Values and community.** For [Alasdair MacIntyre](/positioning/persons/m/macintyre/) ([1981](#macintyre-1981)) Nietzsche saw rightly that modern morality had lost its ground. But whoever stands alone and gives himself his own values is only the last form of this same morality. What is good, for MacIntyre, is found together with others, in what people do in common ([Lutz](#lutz-iep)).
 
 ---
 

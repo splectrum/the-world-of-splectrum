@@ -221,3 +221,10 @@ Paths under `docs/positioning/`; persons by name.
 | Technology as evolution (Mokyr) | Mokyr, `subjects/e/evolution/technology`, `subjects/e/evolution/lamarck` |
 | Morgan's canon, the terrier, Sober's objection | Morgan (C. Lloyd), Sober, `subjects/c/cognition/philosophy/biology` |
 | Natural piety | Morgan (C. Lloyd), Alexander |
+| Hayes and Taber on *own nature*; Nyāya and Śaṅkara against emptiness | Nāgārjuna, `subjects/m/madhyamaka` |
+| Moral luck | Nagel, Williams (B.) |
+| Shared history against Spengler's closed cultures | Neurath, Spengler |
+| How the true world became a fable; the doer and the deed | Nietzsche, `subjects/m/metaphysics/the-genealogical-branch` |
+| The aesthetic justification of the world, inverted Platonism | Nietzsche, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Scheler and MacIntyre against Nietzsche | Nietzsche, Scheler, MacIntyre |
+| A definite list of capabilities | Nussbaum, Sen |

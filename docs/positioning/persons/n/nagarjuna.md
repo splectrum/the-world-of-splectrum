@@ -22,15 +22,15 @@ summary: "Nāgārjuna was the Indian Buddhist philosopher with whom the Madhyama
 
 **Dependent origination** (*pratītyasamutpāda*). That things arise in dependence on conditions is a teaching of all Buddhists. Nāgārjuna identifies it with emptiness: "Whatever is dependently co-arisen, / That is explained to be emptiness" (MMK 24.18, tr. [Garfield](#garfield-1995)). An opponent objects that if everything is empty, nothing can come to be or pass away, and the Buddha's teaching falls. It is the other way about, Nāgārjuna answers. What existed by its own nature could never come to be, change or cease, and there could be no release from suffering. Emptiness is what makes all this possible.
 
-**The middle way, against nihilism.** To say of things "it is" is to hold that they last for ever; to say "it is not" is to hold that they are annihilated. The wise rest on neither (MMK 15.10). Nāgārjuna thus sets aside the view that there is nothing as well as its opposite. Emptiness has nevertheless often been read as nihilism, the view that nothing exists at all. [Jan Westerhoff](#westerhoff-2026) rejects this reading, since the school says plainly that it avoids both extremes. Wrongly understood, Nāgārjuna warns, emptiness is like a snake seized in the wrong way (24.11).
+**The middle way.** To say of things "it is" is to hold that they last for ever; to say "it is not" is to hold that they are annihilated. The wise rest on neither (MMK 15.10). Nāgārjuna thus sets aside the view that there is nothing as well as its opposite. Emptiness has nevertheless often been read as nihilism, the view that nothing exists at all. [Jan Westerhoff](#westerhoff-2026) rejects this reading, since the school says plainly that it avoids both extremes. Wrongly understood, Nāgārjuna warns, emptiness is like a snake seized in the wrong way (24.11).
 
-**The emptiness of emptiness.** Emptiness is not a deeper reality behind things. It is itself a dependent designation (24.18), and as empty as everything else. The phrase *emptiness of emptiness* is used by Nāgārjuna's commentator [Candrakīrti](/positioning/persons/c/candrakirti/) ([Thakchoe](#thakchoe-2022)), and the thought is central to the reading of [Jay Garfield](/positioning/persons/g/garfield/) and Graham Priest ([2003](#garfield-2003)).
+**The emptiness of emptiness.** Emptiness is not a deeper reality behind things. It is itself a *dependent designation* (24.18), a name given in dependence on other things, and as empty as everything else. The phrase *emptiness of emptiness* is used by Nāgārjuna's commentator [Candrakīrti](/positioning/persons/c/candrakirti/) ([Thakchoe](#thakchoe-2022)), and the thought is central to the reading of [Jay Garfield](/positioning/persons/g/garfield/) and Graham Priest ([2003](#garfield-2003)).
 
 ---
 
 ## Truth and views
 
-**The two truths.** The Buddhas teach by two truths, the *conventional* truth of everyday life and the *ultimate* truth (24.8). The first is not simply an error, for without it the ultimate cannot be taught, and without the ultimate *nirvāṇa* cannot be reached (24.10). Nor is release somewhere else: between *nirvāṇa* and the round of births and deaths there is not the slightest difference (25.20). Candrakīrti worked the distinction out further.
+**The two truths.** The Buddhas teach by two truths, the *conventional* truth of everyday life and the *ultimate* truth (24.8). The first is not simply an error, for without it the ultimate cannot be taught, and without the ultimate one cannot reach *nirvāṇa*, release from suffering (24.10). Nor is release somewhere else: between *nirvāṇa* and the round of births and deaths there is not the slightest difference (25.20). Candrakīrti worked the distinction out further.
 
 **Letting go of all views.** Emptiness is taught so that one may let go of all views, and whoever makes a view of emptiness itself cannot be helped (13.8). The work closes with homage to the Buddha, who taught the truth for the abandoning of all views (27.30).
 
@@ -46,17 +46,17 @@ summary: "Nāgārjuna was the Indian Buddhist philosopher with whom the Madhyama
 
 ## Readings
 
-The modern readings differ on what emptiness comes to, and they are told under [Madhyamaka](/positioning/subjects/m/madhyamaka/). For [Garfield](#garfield-nihilism) it says what the existence of things is, and not that they lack it. Mark Siderits, whom [Garfield and Priest](#garfield-2003) (2003) quote, finds in it that there is no ultimate truth; they themselves find in it a contradiction that is true. [C. W. Huntington](#huntington-2007) (2007) objects to reading Nāgārjuna with modern logic, as if he had put forward a doctrine and proved it. The physicist [Carlo Rovelli](/positioning/persons/r/rovelli/) finds in him a frame for a physics of relations.
+The modern readings differ on what emptiness comes to, and they are told under [Madhyamaka](/positioning/subjects/m/madhyamaka/). For [Garfield](#garfield-nihilism) it says what the existence of things is, and not that they lack it. Mark Siderits, whom [Garfield and Priest](#garfield-2003) (2003) quote, finds in it that there is no ultimate truth; they themselves find in it a contradiction that is true. [C. W. Huntington](#huntington-2007) (2007) objects to reading Nāgārjuna with modern logic, as if he had put forward a doctrine and proved it. The physicist [Carlo Rovelli](/positioning/persons/r/rovelli/) finds in him something akin to his own physics of relations.
 
 ---
 
 ## Criticism
 
-**That it refutes itself.** The [*Nyāyasūtra*](#gautama-1913), the basic text of the Indian logicians, discusses a view that nothing exists by itself because each thing is only in relation to another, and answers that it destroys itself (4.1.39–40). Whoever denies that anything can be known for certain cannot know this either (2.1.13). The text names no one; its translator takes the first view to be that of Madhyamaka.
+**Self-refutation.** The [*Nyāyasūtra*](#gautama-1913), the basic text of the Indian logicians, discusses a view that nothing exists by itself because each thing is only in relation to another, and answers that it destroys itself (4.1.39–40). Whoever denies that anything can be known for certain cannot know this either (2.1.13). The text names no one; its translator takes the first view to be that of Madhyamaka.
 
-**That it denies the evident world.** [Śaṅkara](/positioning/persons/s/sankara/) (on the [*Brahmasūtras*](#sankara-1890), 2.2.31) thought the view needed no refutation, since every means of knowledge bears witness to the world. He takes *empty* to mean that nothing exists, the extreme that Nāgārjuna had set aside.
+**The means of knowledge.** [Śaṅkara](/positioning/persons/s/sankara/) (on the [*Brahmasūtras*](#sankara-1890), 2.2.31) thought the view needed no refutation, since every means of knowledge bears witness to the world. He takes *empty* to mean that nothing exists, the reading as nihilism. More critics are told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
 
-**That it rests on an ambiguity.** *Own nature* can mean what a thing is, or that it depends on nothing. From a thing's being dependent it does not follow that it has no definite character ([Hayes](#hayes-1994), 1994). [John Taber](#taber-1998) (1998) sees no fallacy but a conviction behind the arguments: that something can be of a certain kind only if its counterpart exists too.
+**Two senses of *own nature*.** *Own nature* can mean what a thing is, or that it depends on nothing. From a thing's being dependent it does not follow that it has no definite character ([Hayes](#hayes-1994), 1994). [John Taber](#taber-1998) (1998) sees no fallacy but a conviction behind the arguments: that something can be of a certain kind only if its counterpart exists too.
 
 ---
 

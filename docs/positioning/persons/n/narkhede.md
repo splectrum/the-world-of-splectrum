@@ -22,7 +22,7 @@ summary: "Neha Narkhede is a software engineer and entrepreneur from India, work
 
 **Event sourcing** is storing each change as an event in a log, instead of overwriting what was there. Other programs read the log and each builds its own view of the state, and new ones can be added later. The pattern is not hers; she argued that Kafka suits it, and named the price: it is unfamiliar, and the data is harder to query ([2016](#narkhede-2016)).
 
-**Exactly-once semantics** means that each message takes effect one time, neither lost nor counted twice. A sender that gets no answer sends again. Kafka, she reported in 2017, numbers what is sent, drops the repeats, and can write to several places wholly or not at all. This was the work of many engineers. Some call this impossible. She answered that it is hard but can be done, if the programs that send and read do their part ([2017a](#narkhede-2017)).
+**Exactly-once semantics** means that each message takes effect one time, neither lost nor counted twice. A sender that gets no answer sends again, and the message may then arrive twice. Kafka, she reported in 2017, numbers what is sent, drops the repeats, and can write to several places wholly or not at all. Some engineers had said that it cannot be done. She answered that it is hard but possible, if the programs that send and read do their part, and named the many engineers who had done the work ([2017a](#narkhede-2017)).
 
 ---
 

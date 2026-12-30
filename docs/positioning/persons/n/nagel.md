@@ -18,13 +18,9 @@ summary: "Thomas Nagel is an American philosopher who asks how the view of one p
 
 ## Consciousness
 
-**What it is like.** A being is conscious if there is something it is like to be that being ([1974](#nagel-1974)). A bat finds its way by echoes. We could know everything about this sense, Nagel argued, and still not know what it is like for the bat. Such facts, he held, can be grasped only from a certain kind of point of view, and an objective description leaves every particular point of view behind. He did not mean that each mind is closed to all others: the point of view in question is that of a kind of being.
+**What it is like.** A being is conscious if there is something it is like to be that being ([1974](#nagel-1974)). A bat finds its way by echoes. We could know everything about this sense, Nagel argued, and still not know what it is like for the bat. Such facts, he held, can be grasped only from a certain kind of point of view, and an objective description leaves every particular point of view behind. He did not mean that each mind is closed to all others: the point of view in question is that of a kind of being. At the end of the essay he asks for an *objective phenomenology*, a way of describing experience that beings with other senses could understand at least in part.
 
-**What this shows about physicalism.** *Physicalism* is the view that everything is physical. In [1974](#nagel-1974) Nagel concluded not that it is false, but that we do not yet understand how it could be true. In an interview he went further: "a purely physical theory cannot explain the existence of consciousness" ([2026](#lewis-2026)).
-
-**Objective phenomenology** is Nagel's name for a way of describing experience that beings with other senses could understand in part. Perhaps it can be found, he proposed at the end of the essay ([1974](#nagel-1974)).
-
-**An illusion is an experience too.** [Daniel Dennett](/positioning/persons/d/dennett/), as Nagel understands him, calls consciousness an illusion. This cannot be, Nagel objected, since "every illusion is itself a conscious experience" ([2017](#nagel-2017)).
+**Physicalism** is the view that everything is physical. In [1974](#nagel-1974) Nagel concluded not that it is false, but that we do not yet understand how it could be true. In an interview he went further: "a purely physical theory cannot explain the existence of consciousness" ([2026](#lewis-2026)). [Daniel Dennett](/positioning/persons/d/dennett/), as Nagel understands him, calls consciousness an illusion. This cannot be, Nagel objected, since "every illusion is itself a conscious experience" ([2017](#nagel-2017)).
 
 **Panpsychism** is the view that the basic stuff of the world has something of mind in it. If mind cannot be derived from matter as physics describes it, and does not come from nothing, this view is hard to avoid, Nagel argued in [*Mortal Questions*](#nagel-1979) (1979).
 
@@ -44,9 +40,9 @@ summary: "Thomas Nagel is an American philosopher who asks how the view of one p
 
 **Moral luck** is the part that chance has in how we judge people. We think that people can be judged only for what they control, and yet we judge them for much that they do not. Two drivers are equally careless, and a child runs in front of one of them. Only that driver is blamed for a death. Nagel described this as a paradox in our idea of responsibility ([1979](#nagel-1979)). His paper answered one of the same name by [Bernard Williams](/positioning/persons/w/williams-b/) ([1976](#williams-1976)).
 
-**Altruism.** That something is good for another person can by itself be a reason for me to do it, Nagel argued in [*The Possibility of Altruism*](#nagel-1970) (1970). To see this one only has to see oneself as one person among others. Some reasons refer back to the person who acts, such as that something would help *my* friend (*agent-relative*). Others do not, such as that it would help somebody (*agent-neutral*). This distinction goes back to Nagel, and the names to Derek Parfit.
+**Altruism.** That something is good for another person can by itself be a reason for me to do it, Nagel argued in [*The Possibility of Altruism*](#nagel-1970) (1970). To see this one only has to see oneself as one person among others. Some reasons refer back to the person who acts, such as that something would help *my* friend (*agent-relative*). Others do not, such as that it would help somebody (*agent-neutral*). The distinction goes back to Nagel.
 
-**Death** is bad for the one who dies, whenever it comes, Nagel held, because to be alive and to experience is itself good ([1979](#nagel-1979)).
+**Death** is bad for the one who dies, whenever it comes, Nagel held, because to be alive and to experience is itself good ([1979](#nagel-1979)). It takes from us the good that a longer life would have held. How others answer the question is told under [the end of life](/positioning/subjects/l/life/the-end-of-life/).
 
 **The absurd** is for Nagel a clash within ourselves. We take our lives seriously, and can always step back and find that what we take seriously is open to doubt ([1971](#nagel-1971)). How he answers it is told, beside [Albert Camus](https://en.wikipedia.org/wiki/Albert_Camus), under [how to live](/positioning/subjects/l/life/how-to-live/).
 
@@ -62,7 +58,7 @@ summary: "Thomas Nagel is an American philosopher who asks how the view of one p
 
 ## Criticism
 
-**The doubt about natural selection rests largely on intuition**, objected [H. Allen Orr](#orr-2013) (2013) to *Mind and Cosmos*. Living things often become simpler in the course of evolution, he added, and this does not fit a direction towards mind.
+**Natural selection.** Nagel's doubt about natural selection rests largely on intuition, objected [H. Allen Orr](#orr-2013) (2013) to *Mind and Cosmos*. Living things often become simpler in the course of evolution, he added, and this does not fit a direction towards mind.
 
 ---
 
@@ -83,4 +79,4 @@ summary: "Thomas Nagel is an American philosopher who asks how the view of one p
 
 ---
 
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/)
