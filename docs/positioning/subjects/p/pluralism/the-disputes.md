@@ -23,7 +23,7 @@ Pluralists hold that more than one account, value or way of life can be right. T
 
 **Pluralistic relativism.** [David Wong](/positioning/persons/w/wong/) is a relativist and a pluralist at once: there are several true moralities and also false ones, as a bridge can be built in several ways but not in any way whatever ([2006](#wong-2006); [interview](#wong-interview)).
 
-**In science** the charge of relativism was made against [Thomas Kuhn](/positioning/persons/k/kuhn/), who rejected it ([1970a](#kuhn-1970); [Marcum](#marcum-iep)) and pointed to the values that scientists share.
+**In science** the charge of relativism was made against [Thomas Kuhn](/positioning/persons/k/kuhn/), who rejected it in its extreme form ([1970a](#kuhn-1970); [Marcum](#marcum-iep)) and pointed to the values that scientists share.
 
 ---
 

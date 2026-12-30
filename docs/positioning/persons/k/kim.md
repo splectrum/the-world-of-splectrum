@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Jaegwon Kim (1934–2019)"
 description: "Jaegwon Kim: the causal exclusion argument, supervenience, non-reductive physicalism, functional reduction, qualia and downward causation."
 summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how the mind can cause anything in a physical world."
@@ -12,7 +12,7 @@ summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how th
 
 {% include person-summary.html %}
 
-[Kim](https://en.wikipedia.org/wiki/Jaegwon_Kim) was born in Daegu, Korea, in 1934. He began his studies in Seoul, went on to Dartmouth College, and took his doctorate at Princeton in 1962. He taught at Brown University from 1963 to 1967, then for twenty years at the University of Michigan, and from 1987 at Brown again. He died in 2019.
+[Kim](https://en.wikipedia.org/wiki/Jaegwon_Kim) was born in Daegu, Korea, in 1934. He began his studies in Seoul, went on to Dartmouth College, and took his doctorate at Princeton in 1962. He taught at Brown University until 1967, then for twenty years at the University of Michigan, and from 1987 at Brown again. He died in 2019.
 
 ---
 
@@ -20,7 +20,7 @@ summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how th
 
 **The causal exclusion argument** says that a mind which is not itself physical has nothing left to cause ([1989](#kim-1989); [1998](#kim-1998); [2005](#kim-2005)). If the mind is to cause anything in the body, four claims that each seem plausible do not go together, Kim argued. The mental depends on the physical (*supervenience*). A physical event that has a cause has a *sufficient* physical cause, one that is enough to bring it about (*causal closure*). Events do not regularly have two sufficient causes. And the mental cannot be reduced to the physical (*irreducibility*). If the first three hold, he concluded, the physical cause already does all the work. Either the mental is then itself physical, or it does nothing (*epiphenomenalism*). An example with thirst is told under [the philosophical debate on emergence](/positioning/subjects/e/emergence/the-principals/).
 
-**Against non-reductive physicalism.** Many philosophers hold that everything is physical and that the mind still cannot be reduced to physics, among them [Jerry Fodor](/positioning/persons/f/fodor/) and [Donald Davidson](/positioning/persons/d/davidson/). By the exclusion argument this is no stable view, Kim held: whoever wants the mind to cause something must accept reduction ([1998](#kim-1998)).
+**Non-reductive physicalism.** Many philosophers hold that everything is physical and that the mind still cannot be reduced to physics, among them [Jerry Fodor](/positioning/persons/f/fodor/) and [Donald Davidson](/positioning/persons/d/davidson/). By the exclusion argument this is no stable view, Kim held: whoever wants the mind to cause something must accept reduction ([1998](#kim-1998)).
 
 **Supervenience** means that there is no mental difference without a physical one. Kim distinguished weaker and stronger forms of it ([1993](#kim-1993)). It says that the mental goes along with the physical, but not why ([Brian McLaughlin and Karen Bennett](#mclaughlin-2023)). So for him it states the problem of mind and body and does not solve it ([1998](#kim-1998)).
 
@@ -36,17 +36,15 @@ summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how th
 
 ## Knowledge
 
-**Against naturalised epistemology.** [Willard Van Orman Quine](/positioning/persons/q/quine/) proposed to study knowledge as psychology does, by asking how people come to their beliefs. Quine "is asking us to set aside the entire framework of justification-centered epistemology", Kim objected in [1988](#kim-1988). Whoever only describes how beliefs come about no longer asks whether they are justified. "For epistemology to go out of the business of justification is for it to go out of business" (quoted by [Patrick Rysiew](#rysiew-2026)).
+**Naturalised epistemology.** [Willard Van Orman Quine](/positioning/persons/q/quine/) proposed to study knowledge as psychology does, by asking how people come to their beliefs. Kim objected in [1988](#kim-1988). Whoever only describes how beliefs come about no longer asks whether they are justified. "For epistemology to go out of the business of justification is for it to go out of business" (quoted by [Patrick Rysiew](#rysiew-2026)). More is told under [epistemology](/positioning/subjects/e/epistemology/).
 
 ---
 
 ## Criticism
 
-**The mental cause need not compete with the physical one**, objected [Stephen Yablo](#yablo-1992) (1992), since what does the work can be the more general thing. A pigeon that has learned to peck at red pecks at something scarlet, and it was the red that did it. [James Woodward](#woodward-2008) (2008) said the same of an intention that moves a hand. Had the state of the brain that goes with it been slightly different, and the intention the same, the hand would still have moved.
+**Competing causes.** The mental cause need not compete with the physical one, objected [Stephen Yablo](#yablo-1992) (1992), since what does the work can be the more general thing. A pigeon that has learned to peck at red pecks at something scarlet, and it was the red that did it. [James Woodward](#woodward-2008) (2008) said the same of an intention that moves a hand. Had the state of the brain that goes with it been slightly different, and the intention the same, the hand would still have moved. One can also deny, adds [Jessica Wilson](/positioning/persons/w/wilson-jm/) ([2015](#wilson-2015)), that every physical event has a sufficient physical cause.
 
-**Two assumptions can be denied**, answers [Jessica Wilson](/positioning/persons/w/wilson-jm/): that the mental and the physical cause compete, or that every physical event has a sufficient physical cause.
-
-**The argument proves too much.** If it held, biology and geology would have no causes of their own either, objected Jerry Fodor and others ([David Robb, John Heil and Sophie Gibb](#robb-2023)).
+**The generalisation objection.** If the exclusion argument held, biology and geology would have no causes of their own either, objected Jerry Fodor and others ([David Robb, John Heil and Sophie Gibb](#robb-2023)).
 
 ---
 
@@ -62,5 +60,6 @@ summary: "Jaegwon Kim was a Korean-American philosopher of mind who asked how th
 - <span id="melnyk-2005"></span>**Melnyk, Andrew** (2005). [Review of *Physicalism, or Something Near Enough*](https://ndpr.nd.edu/reviews/physicalism-or-something-near-enough/). *Notre Dame Philosophical Reviews*, 17 July.
 - <span id="robb-2023"></span>**Robb, David**, John Heil and Sophie Gibb (2023). [Mental causation](https://plato.stanford.edu/entries/mental-causation/). *Stanford Encyclopedia of Philosophy* (first published 18 December 2003; substantive revision 2 February 2023).
 - <span id="rysiew-2026"></span>**Rysiew, Patrick** (2026). [Naturalism in epistemology](https://plato.stanford.edu/entries/epistemology-naturalized/). *Stanford Encyclopedia of Philosophy* (first published 8 January 2016; substantive revision 4 December 2026).
+- <span id="wilson-2015"></span>**[Wilson, Jessica](/positioning/persons/w/wilson-jm/)** (2015). [Metaphysical emergence: weak and strong](https://doi.org/10.1163/9789004310827_015). In Tomasz Bigaj and Christian Wüthrich (eds.), *Metaphysics in Contemporary Physics*, 345–402. Leiden: Brill.
 - <span id="woodward-2008"></span>**[Woodward, James](https://en.wikipedia.org/wiki/James_Woodward_(philosopher))** (2008). [Mental causation and neural mechanisms](https://doi.org/10.1093/acprof:oso/9780199211531.003.0013). In Jakob Hohwy and Jesper Kallestrup (eds), *Being Reduced*, 218–262. Oxford: Oxford University Press. Open copy: [preprint](https://philsci-archive.pitt.edu/4136/).
 - <span id="yablo-1992"></span>**[Yablo, Stephen](https://en.wikipedia.org/wiki/Stephen_Yablo)** (1992). [Mental causation](https://doi.org/10.2307/2185535). *The Philosophical Review* 101(2): 245–280.

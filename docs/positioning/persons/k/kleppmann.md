@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Martin Kleppmann"
 description: "Martin Kleppmann, computer scientist: Designing Data-Intensive Applications, schema evolution, local-first software, CRDTs."
 summary: "Martin Kleppmann is a computer scientist at Cambridge who explains how large data systems are built, and works on software whose data stays with its users."
@@ -12,15 +12,13 @@ summary: "Martin Kleppmann is a computer scientist at Cambridge who explains how
 
 {% include person-summary.html %}
 
-[Kleppmann](https://martin.kleppmann.com/) studied computer science at Cambridge, co-founded two companies and worked at LinkedIn on processing streams of data ([2015](#kleppmann-2015)). He returned to research, at Cambridge and Munich, and has been an associate professor at Cambridge since 2024.
+[Kleppmann](https://martin.kleppmann.com/) studied computer science at Cambridge, co-founded two companies and worked at LinkedIn on processing streams of data ([2015](#kleppmann-2015)). He returned to research, at Cambridge and Munich, and is now an associate professor at Cambridge. His book *Designing Data-Intensive Applications* ([2017a](#kleppmann-2017)) explains how databases and *distributed systems*, which run on many machines, are built, and what each design gains and gives up.
 
 ---
 
 ## Data
 
-**Designing Data-Intensive Applications** (2017; second edition with Chris Riccomini, 2026) explains the ideas behind databases and *distributed systems*, which run on many machines, and what each design gains and gives up ([2017a](#kleppmann-2017)).
-
-**Schema evolution** is changing the form of data, its *schema*, while old and new programs can still read them; it is needed because data written earlier are still in store when the program changes. Protocol Buffers and Thrift give every field a number, which must never be given to another field. [Avro](/positioning/subjects/a/avro/) stores no numbers: the reading program has the *writer's schema* beside its own, the *reader's schema*, and matches the fields by name ([2012](#kleppmann-2012)). The book treats it too (first edition, ch. 4).
+**Schema evolution** is changing the form of data, its *schema*, while old and new programs can still read the data. It is needed because data written earlier are still in store when the program changes. Protocol Buffers and Thrift, two formats for such data, give every field a number, which must never be given to another field. [Avro](/positioning/subjects/a/avro/schema-resolution/), a third, stores no numbers: the reading program has the *writer's schema* beside its own, the *reader's schema*, and matches the fields by name ([2012](#kleppmann-2012)).
 
 **Turning the database inside out.** A database keeps an internal list of all changes. He proposed to make that list the public centre and to derive tables, indexes and caches from it, each of which can be rebuilt at any time. The ideas, he says, are not new ([2015](#kleppmann-2015)). On the list itself, the *log*, see [Jay Kreps](/positioning/persons/k/kreps/).
 
@@ -30,11 +28,9 @@ summary: "Martin Kleppmann is a computer scientist at Cambridge who explains how
 
 **Local-first software** is the name he and three others gave in 2019 to software in which the copy on one's own device is the main one, and copies on servers are secondary. They set it seven aims: fast, on several devices, usable offline, good for working together, lasting, private and under the user's control ([2019](#kleppmann-2019)).
 
-**CRDTs**, *conflict-free replicated data types*, are forms of data whose copies can be changed separately and then merged automatically ([Marc Shapiro and others](#shapiro-2011), who defined them). He and his co-authors see in them a foundation for local-first software. If two people change the same thing, both values are kept, and the program or the user must choose ([2019](#kleppmann-2019)).
+**CRDTs**, *conflict-free replicated data types*, are forms of data whose copies can be changed separately and then merged automatically. [Marc Shapiro and others](#shapiro-2011) (2011) defined them. Kleppmann and his co-authors see in them a foundation for local-first software. If two people change the same thing, both values are kept, and the program or the user must choose ([2019](#kleppmann-2019)).
 
-**Automerge** is an open-source library of CRDTs, which grew from his work with Alastair Beresford ([2017b](#kleppmann-2017b); [2019](#kleppmann-2019)).
-
-**Machine-checked proof.** With others he had a computer check proofs that three CRDTs bring all copies to the same state ([Victor Gomes and others](#gomes-2017)).
+**Automerge** is a library of CRDTs that anyone can use and change (*open source*). It grew from his work with Alastair Beresford ([2017b](#kleppmann-2017b); [2019](#kleppmann-2019)). But can one be sure that all the copies end up the same? It is easy to go wrong here, and so he and others had a computer check the proof for three CRDTs ([Victor Gomes and others](#gomes-2017)).
 
 **Limits of local-first software.** It suits documents and personal data, the authors say, not banking or trade. With CRDTs the stored history of changes keeps growing, and they do not solve how changes travel between devices ([2019](#kleppmann-2019)).
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Philip Kitcher (1947–)"
 description: "Philip Kitcher: explanation as unification, the division of cognitive labour, well-ordered science, species, mathematics, and the ethical project."
 summary: "Philip Kitcher is a British-born American philosopher who studies science as something people do together, and asks how it can serve a democratic society."
@@ -18,11 +18,11 @@ summary: "Philip Kitcher is a British-born American philosopher who studies scie
 
 ## Science
 
-**Explanation as unification.** To explain is to derive many facts from few patterns of argument that are used again and again, Kitcher held ([1981](#kitcher-1981)). What counts as a cause depends for him on what explains, and not the other way round. Other accounts are told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
+**Explanation as unification.** To explain is to derive many facts from few patterns of argument that are used again and again, Kitcher held ([1981](#kitcher-1981)). [Michael Friedman](#friedman-1974) (1974) had first proposed to understand explanation in this way. What counts as a cause depends for him on what explains, and not the other way round ([1989](#kitcher-1989)). Other accounts are told under [philosophy of science](/positioning/subjects/p/philosophy-of-science/).
 
-**The division of cognitive labour** is the way in which scientists spread over different lines of work. If all follow the one that looks most promising, a solution that lies elsewhere is missed. But somebody who joins a less crowded line may have a better chance of becoming known for a result. The wish for fame can therefore serve the truth, Kitcher argued in [*The Advancement of Science*](#kitcher-1993) (1993). [David Hull](/positioning/persons/h/hull/) had argued in [1988](#hull-1988) that the wish for credit serves science.
+**The division of cognitive labour** is the way in which scientists spread over different lines of work. If all follow the one that looks most promising, a solution that lies elsewhere is missed. [David Hull](/positioning/persons/h/hull/) had argued in [1988](#hull-1988) that the wish for credit serves science, and Kitcher argued with a model that it can do so here. Somebody who joins a less crowded line may have a better chance of becoming known for a result. So the wish for fame can serve the truth ([*The Advancement of Science*](#kitcher-1993), 1993).
 
-**Science is social and can still find the truth.** Sociologists had explained what scientists believe by social causes. Kitcher granted that science is the work of many people with many motives. But a change of view is rational, he held, only if the process behind it leads to success at least as often as any other that human beings have ever used (his *External Standard*, [1993](#kitcher-1993)).
+**The social and the rational.** Sociologists had explained what scientists believe by social causes. Kitcher granted that science is the work of many people with many motives. But a change of view is rational, he held, only if the process behind it leads to success at least as often as any other that human beings have ever used (his *External Standard*, [1993](#kitcher-1993)).
 
 **Well-ordered science** is science whose aims are those that well-informed representatives of the public would choose after discussing them together ([*Science, Truth, and Democracy*](#kitcher-2001), 2001). Nothing in nature, Kitcher argued, says which questions matter.
 
@@ -32,11 +32,11 @@ summary: "Philip Kitcher is a British-born American philosopher who studies scie
 
 **Species pluralism** is the view that there is more than one right way of sorting organisms into species. Some biologists ask how organisms are built, and others how they descend from one another. Each question needs its own way of sorting organisms into species, Kitcher argued ([1984a](#kitcher-1984)). A species is for him a set of organisms. For Hull it is instead an individual with a history.
 
-**Genes and molecules.** The genetics that began with [Gregor Mendel](/positioning/persons/m/mendel/) cannot be reduced to molecular biology, Kitcher argued ([1984b](#kitcher-1984b)). How genes are passed on is explained, he held, by the way in which chromosomes pair and separate, and what they are made of adds nothing to this explanation.
+**The reduction of genetics.** The genetics that began with [Gregor Mendel](/positioning/persons/m/mendel/) cannot be reduced to molecular biology, Kitcher argued ([1984b](#kitcher-1984b)). How genes are passed on is explained, he held, by the way in which chromosomes pair and separate, and what they are made of adds nothing to this explanation.
 
-**Sociobiology** explains social behaviour by evolution. In [*Vaulting Ambition*](#kitcher-1985) (1985) Kitcher kept apart the careful study of animals and what he called *pop sociobiology*, bold claims about human nature for a wide public, which he rejected. He defended [E. O. Wilson](/positioning/persons/w/wilson/), however, against the charge that he held everything to be fixed by the genes.
+**Pop sociobiology.** *Sociobiology* explains social behaviour by evolution. In [*Vaulting Ambition*](#kitcher-1985) (1985) Kitcher kept apart the careful study of animals and what he called *pop sociobiology*, bold claims about human nature for a wide public, which he rejected. He defended [E. O. Wilson](/positioning/persons/w/wilson/), however, against the charge that he held everything to be fixed by the genes.
 
-**Mathematics** is not known independently of all experience (*a priori*), Kitcher argued in [*The Nature of Mathematical Knowledge*](#kitcher-1983) (1983). It began with things that people do, such as collecting and matching. It speaks of what an ideal agent could do in this way, and each generation has built on what the one before had handed down.
+**Mathematical knowledge.** Mathematics is not known independently of all experience (*a priori*), Kitcher argued in [*The Nature of Mathematical Knowledge*](#kitcher-1983) (1983). It began with things that people do, such as collecting and matching. It speaks of what an ideal agent could do in this way, and each generation has built on what the one before had handed down.
 
 ---
 
@@ -50,22 +50,24 @@ summary: "Philip Kitcher is a British-born American philosopher who studies scie
 
 ## Criticism
 
-**Scientists do not know enough to divide the work in this way**, objected [Ryan Muldoon and Michael Weisberg](#muldoon-2011) (2011): they know only in part what others are working on ([Longino](#longino-2025)).
+**The division of labour.** Scientists do not know enough to divide the work in this way, objected [Ryan Muldoon and Michael Weisberg](#muldoon-2011) (2011). They know only in part what others are working on ([Longino](#longino-2025)).
 
-**What counts as a good reason is itself social.** Kitcher measures reason by a standard that stands apart from how scientists work together, writes [Helen Longino](/positioning/persons/l/longino/) ([2025](#longino-2025)), who holds that the two belong together.
+**The External Standard.** Kitcher measures reason by a standard that stands apart from how scientists work together, writes [Helen Longino](/positioning/persons/l/longino/) ([2025](#longino-2025)). For Longino the two belong together, and what counts as a good reason is itself social.
 
-**That ethics began in this way is hard to show**, objected [Ron Mallon](#mallon-2012) (2012). One can also ask, he added, whether something is good because it serves the purpose for which ethics began.
+**The origin of ethics.** That ethics began in this way is hard to show, objected [Ron Mallon](#mallon-2012) (2012). One can also ask, he added, whether something is good because it serves the purpose for which ethics began.
 
 ---
 
 ## References
 
+- <span id="friedman-1974"></span>**Friedman, Michael** (1974). Explanation and scientific understanding. *The Journal of Philosophy* 71: 5–19.
 - <span id="hull-1988"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
 - <span id="kitcher-1981"></span>**Kitcher, Philip** (1981). [Explanatory unification](https://doi.org/10.1086/289019). *Philosophy of Science* 48(4): 507–531.
 - <span id="kitcher-1983"></span>**Kitcher, Philip** (1983). [*The Nature of Mathematical Knowledge*](https://doi.org/10.1093/0195035410.001.0001). New York: Oxford University Press.
 - <span id="kitcher-1984"></span>**Kitcher, Philip** (1984a). [Species](https://doi.org/10.1086/289182). *Philosophy of Science* 51(2): 308–333.
 - <span id="kitcher-1984b"></span>**Kitcher, Philip** (1984b). [1953 and all that: a tale of two sciences](https://doi.org/10.2307/2184541). *Philosophical Review* 93(3): 335–373.
 - <span id="kitcher-1985"></span>**Kitcher, Philip** (1985). *Vaulting Ambition: Sociobiology and the Quest for Human Nature*. Cambridge, MA: MIT Press.
+- <span id="kitcher-1989"></span>**Kitcher, Philip** (1989). Explanatory unification and the causal structure of the world. In Philip Kitcher and Wesley C. Salmon (eds), *Scientific Explanation*, 410–505. Minneapolis: University of Minnesota Press.
 - <span id="kitcher-1993"></span>**Kitcher, Philip** (1993). [*The Advancement of Science: Science Without Legend, Objectivity Without Illusions*](https://doi.org/10.1093/0195096533.001.0001). New York: Oxford University Press.
 - <span id="kitcher-2001"></span>**Kitcher, Philip** (2001). [*Science, Truth, and Democracy*](https://doi.org/10.1093/0195145836.001.0001). New York: Oxford University Press.
 - <span id="kitcher-2011"></span>**Kitcher, Philip** (2011a). [*The Ethical Project*](https://doi.org/10.4159/harvard.9780674063075). Cambridge, MA: Harvard University Press.

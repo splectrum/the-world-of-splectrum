@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Thomas Kuhn (1922–1996)"
 description: "Thomas Kuhn: paradigms, normal science, crisis and scientific revolutions, incommensurability, theory choice, and progress in science without a goal."
 summary: "Thomas Kuhn was an American historian and philosopher of science who argued that science does not grow by steady addition, but passes through revolutions."
@@ -30,9 +30,7 @@ summary: "Thomas Kuhn was an American historian and philosopher of science who a
 
 ## Between two paradigms
 
-**Incommensurability** means that two paradigms have no common measure ([1962](#kuhn-1962)). Standards change, scientists see things differently, and words change their meaning. *Mass* is always conserved for Newton, and for Einstein it can be turned into energy. This does not mean that the two cannot be compared, Kuhn stressed. He came to the thought when he read the physics of [Aristotle](/positioning/persons/a/aristotle/). It seemed absurd to him, until he gave the central words their old meanings, and then it made sense ([Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024)). [Paul Feyerabend](/positioning/persons/f/feyerabend/) used the word in print in the same year. Later Kuhn limited it to groups of words that belong together: they cannot be translated, but one can learn both languages ([2000](#kuhn-2000)).
-
-**Different worlds.** Those who follow different paradigms "practice their trades in different worlds", Kuhn wrote ([1962](#kuhn-1962)). But he denied that a theory makes the world ([Alexander Bird](#bird-2025)).
+**Incommensurability** means that two paradigms have no common measure ([1962](#kuhn-1962)). Standards change, scientists see things differently, and words change their meaning. *Mass* is always conserved for Newton, and for Einstein it can be turned into energy. Those who follow different paradigms "practice their trades in different worlds", he wrote, though he denied that a theory makes the world ([Alexander Bird](#bird-2025)). Nor does it mean that the two cannot be compared. He came to the thought when he read the physics of [Aristotle](/positioning/persons/a/aristotle/). It seemed absurd to him, until he gave the central words their old meanings, and then it made sense ([Eric Oberheim and Paul Hoyningen-Huene](#oberheim-2024)). [Paul Feyerabend](/positioning/persons/f/feyerabend/) used the word in print in the same year. Later Kuhn limited it to groups of words that belong together: they cannot be translated, but one can learn both languages ([2000](#kuhn-2000)).
 
 **Theory choice.** Scientists share certain values, Kuhn held: a theory should be accurate, consistent, wide in scope, simple and fruitful ([1977](#kuhn-1977)). These values guide the choice between two theories but do not settle it, since people weigh them differently. So reasonable scientists can disagree.
 
@@ -44,17 +42,17 @@ summary: "Thomas Kuhn was an American historian and philosopher of science who a
 
 **Specialisation.** As science develops, it works out its theories further and divides into more and more fields. Its stages are "marked by an increase in articulation and specialization", Kuhn wrote ([1962](#kuhn-1962)). Later he compared the branching of fields, each with its own words, with the branching of species ([James Marcum](#marcum-iep)).
 
-**Planck and the quantum.** The break with the older physics did not come in 1900 with Max Planck, Kuhn argued in [*Black-Body Theory and the Quantum Discontinuity*](#kuhn-1978) (1978), but with Albert Einstein and Paul Ehrenfest in 1905 and 1906. Others disagree, as is told under [Max Planck](/positioning/persons/p/planck/).
+**Planck and the quantum.** The break with the older physics did not come in 1900 with Max Planck, Kuhn argued in [*Black-Body Theory and the Quantum Discontinuity*](#kuhn-1978) (1978), but with [Albert Einstein](/positioning/persons/e/einstein/) and Paul Ehrenfest in 1905 and 1906. Others disagree, as is told under [Max Planck](/positioning/persons/p/planck/).
 
 ---
 
 ## Criticism
 
-**Without a rule, a revolution is "a matter for mob psychology"**, of crowds and not of reasons, objected [Imre Lakatos](#lakatos-1970b) (1970). Kuhn rejected this ([1970a](#kuhn-1970)), and the charge of *relativism* too ([Marcum](#marcum-iep)), and pointed to the values that scientists share.
+**The charge of irrationality.** Without a rule, a revolution is "a matter for mob psychology", of crowds and not of reasons, objected [Imre Lakatos](#lakatos-1970b) (1970). Kuhn rejected this ([1970a](#kuhn-1970)), and pointed to the values that scientists share. He also rejected the charge of a harmful *relativism*. That truth is judged within a scheme of concepts he did not deny ([Marcum](#marcum-iep)).
 
-**We can break out of our framework at any time**, if we try, objected [Karl Popper](#popper-1970) (1970), though he granted that we are its prisoners.
+**Popper on the framework.** We can break out of our *framework*, as he called the paradigm, at any time if we try, objected [Karl Popper](#popper-1970) (1970), though he granted that we are its prisoners.
 
-**What can be explained is not so different.** Kuhn tells us in our own words how the older scientists thought. Then their scheme is not so different from ours, objected [Donald Davidson](#davidson-1974) (1974).
+**Conceptual schemes.** Kuhn tells us in our own words how the older scientists thought. Then their scheme is not so different from ours, objected [Donald Davidson](#davidson-1974) (1974).
 
 ---
 
@@ -76,4 +74,4 @@ summary: "Thomas Kuhn was an American historian and philosopher of science who a
 
 ---
 
-See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pluralism](/positioning/subjects/p/pluralism/)
+See also: [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Pluralism and its disputes](/positioning/subjects/p/pluralism/the-disputes/)

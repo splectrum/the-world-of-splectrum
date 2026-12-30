@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Saul Kripke (1940–2022)"
 description: "Saul Kripke: possible-worlds semantics, rigid designators, names passed along a chain, necessity found by experience, and the rule-following paradox."
 summary: "Saul Kripke was an American logician and philosopher who gave the logic of necessity and possibility a clear meaning, and changed how philosophers think about names."
@@ -18,13 +18,13 @@ summary: "Saul Kripke was an American logician and philosopher who gave the logi
 
 ## Necessity and possibility
 
-**Possible-worlds semantics** says when a statement about what must or might be is true ([1959](#kripke-1959)). Think of a set of *possible worlds*, ways things could be, and a relation that says which of them are possible as seen from which. A statement is *necessary* in a world if it is true in all the worlds that are possible as seen from it. Such a model is now called a *Kripke model*. It is used also for time, knowledge and computer programs ([Artemov and others](#artemov-2024)). [Rudolf Carnap](/positioning/persons/c/carnap/) and others had gone part of the way; it is Kripke's version that brings all the parts together ([Roberta Ballarin](#ballarin-2021)).
+**Possible-worlds semantics** says when a statement about what must or might be is true ([1959](#kripke-1959); [1963](#kripke-1963)). Think of a set of *possible worlds*, ways things could be, and a relation that says which of them are possible as seen from which. A statement is *necessary* in a world if it is true in all the worlds that are possible as seen from it. Such a model is now called a *Kripke model*. It is used also for time, knowledge and computer programs ([Artemov and others](#artemov-2024)). [Rudolf Carnap](/positioning/persons/c/carnap/) and others had gone part of the way; it is Kripke's version that brings all the parts together ([Roberta Ballarin](#ballarin-2021)).
 
 ---
 
 ## Names
 
-**Against descriptions.** Many had held *descriptivism*, on which a name stands for a description, so that "Socrates" means something like "the teacher of Plato". This view is associated with [Gottlob Frege](/positioning/persons/f/frege/) and [Bertrand Russell](/positioning/persons/r/russell/). Kripke argued against it in [*Naming and Necessity*](#kripke-1972), lectures of 1970. Socrates might never have taught, and then it would still be Socrates of whom we speak. And people who know of the physicist Richard Feynman only that he was a physicist still speak of him when they say his name.
+**The critique of descriptivism.** Many had held *descriptivism*, on which a name stands for a description, so that "Socrates" means something like "the teacher of Plato". This view is associated with [Gottlob Frege](/positioning/persons/f/frege/) and [Bertrand Russell](/positioning/persons/r/russell/). Kripke argued against it in [*Naming and Necessity*](#kripke-1972), lectures of 1970. Socrates might never have taught, and then it would still be Socrates of whom we speak. And people who know of the physicist Richard Feynman only that he was a physicist still speak of him when they say his name.
 
 **Rigid designators.** A name picks out the same thing in every possible world in which that thing exists, Kripke held. Most descriptions do not. In another world somebody else might have been the teacher of Plato. He called names *rigid designators* ([Joseph LaPorte](#laporte-2022)).
 
@@ -38,7 +38,7 @@ summary: "Saul Kripke was an American logician and philosopher who gave the logi
 
 **The contingent a priori.** Some truths are known without experience and might still have been false, he argued. Whoever fixes the metre by a certain rod knows without measuring that the rod is one metre long, although it could have been longer ([LaPorte](#laporte-2022)).
 
-**Essence.** Things have some properties necessarily, however one describes them, Kripke held, against [Willard Van Orman Quine](/positioning/persons/q/quine/). Nobody could have had other parents than their own, he argued ([1972](#kripke-1972)). The case of the American politician Hubert Humphrey shows what is at stake. "Humphrey might have won" is, for Kripke, about Humphrey himself, and not, as for David Lewis, about somebody very like him in another world.
+**Essence.** Things have some properties necessarily, however one describes them, Kripke held, against [Willard Van Orman Quine](/positioning/persons/q/quine/). Nobody could have had other parents than their own, he argued ([1972](#kripke-1972)). That the politician Hubert Humphrey might have won an election is, for Kripke, about Humphrey himself, and not, as for David Lewis, about somebody very like him in another world. More is told under [the constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/).
 
 **Pain and the brain.** Kripke argued against the view that pain is a state of the brain. If pain were a state of the brain, this would be necessary. Yet it seems that the one could be there without the other. With heat such an appearance can be explained away, Kripke argued, but not with pain ([Artemov and others](#artemov-2024)).
 
@@ -58,11 +58,11 @@ summary: "Saul Kripke was an American logician and philosopher who gave the logi
 
 ## Criticism
 
-**Wittgenstein did not mean to raise a doubt about rules**, object [G. P. Baker and P. M. S. Hacker](#baker-1984) (1984). For them he thought such doubt nonsense. Kripke did not claim to give Wittgenstein's own view ([Stewart Candlish and George Wrisley](#candlish-2019)).
+**The reading of Wittgenstein.** Wittgenstein did not mean to raise a doubt about rules, object [G. P. Baker and P. M. S. Hacker](#baker-1984) (1984). For them he thought such doubt nonsense. Kripke did not claim to give Wittgenstein's own view ([Stewart Candlish and George Wrisley](#candlish-2019)).
 
-**To deny all facts about meaning makes no sense**, argues [Paul Boghossian](#boghossian-1989) (1989): the denial itself would have to mean something.
+**The sceptical solution.** To deny all facts about meaning makes no sense, argues [Paul Boghossian](#boghossian-1989) (1989): the denial itself would have to mean something.
 
-**A theory of names does not by itself give essences.** It needs further premises about what things are, objects Nathan Salmon ([Alexander Bird and Emma Tobin](#bird-2022)).
+**From names to essences.** A theory of names does not by itself give essences. It needs further premises about what things are, objects Nathan Salmon ([Alexander Bird and Emma Tobin](#bird-2022)).
 
 ---
 
@@ -76,7 +76,8 @@ summary: "Saul Kripke was an American logician and philosopher who gave the logi
 - <span id="candlish-2019"></span>**Candlish, Stewart** and George Wrisley (2019). [Private language](https://plato.stanford.edu/entries/private-language/). *Stanford Encyclopedia of Philosophy* (first published 26 July 1996; substantive revision 30 July 2019).
 - <span id="cumming-2023"></span>**Cumming, Sam** (2023). [Names](https://plato.stanford.edu/entries/names/). *Stanford Encyclopedia of Philosophy* (first published 17 September 2008; substantive revision 16 October 2023).
 - <span id="kripke-1959"></span>**Kripke, Saul A.** (1959). [A completeness theorem in modal logic](https://doi.org/10.2307/2964568). *The Journal of Symbolic Logic* 24(1): 1–14.
-- <span id="kripke-1972"></span>**Kripke, Saul A.** (1972). [Naming and necessity](https://doi.org/10.1007/978-94-010-2557-7_9). In [Donald Davidson](/positioning/persons/d/davidson/) and Gilbert Harman (eds), *Semantics of Natural Language*, 253–355, addenda 763–769. Dordrecht: Reidel. Reprinted as a book, with a new preface: [*Naming and Necessity*](https://archive.org/details/namingnecessity0000krip). Cambridge, MA: Harvard University Press, 1980.
+- <span id="kripke-1963"></span>**Kripke, Saul A.** (1963). [Semantical analysis of modal logic I: normal modal propositional calculi](https://doi.org/10.1002/malq.19630090502). *Zeitschrift für mathematische Logik und Grundlagen der Mathematik* 9(5–6): 67–96.
+- <span id="kripke-1972"></span>**Kripke, Saul A.** (1972). [Naming and necessity](https://doi.org/10.1007/978-94-010-2557-7_9). In [Donald Davidson](/positioning/persons/d/davidson/) and [Gilbert Harman](/positioning/persons/h/harman/) (eds), *Semantics of Natural Language*, 253–355, addenda 763–769. Dordrecht: Reidel. Reprinted as a book, with a new preface: [*Naming and Necessity*](https://archive.org/details/namingnecessity0000krip). Cambridge, MA: Harvard University Press, 1980.
 - <span id="kripke-1975"></span>**Kripke, Saul A.** (1975). [Outline of a theory of truth](https://doi.org/10.2307/2024634). *The Journal of Philosophy* 72(19): 690–716.
 - <span id="kripke-1982"></span>**Kripke, Saul A.** (1982). [*Wittgenstein on Rules and Private Language*](https://archive.org/details/wittgensteinonru0000krip). Cambridge, MA: Harvard University Press.
 - <span id="laporte-2022"></span>**LaPorte, Joseph** (2022). [Rigid designators](https://plato.stanford.edu/entries/rigid-designators/). *Stanford Encyclopedia of Philosophy* (first published 24 October 2006; substantive revision 3 February 2022).
@@ -84,4 +85,4 @@ summary: "Saul Kripke was an American logician and philosopher who gave the logi
 
 ---
 
-See also: [Philosophy of language](/positioning/subjects/l/language/philosophy-of-language/) · [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/)
+See also: [Philosophy of language](/positioning/subjects/l/language/philosophy-of-language/)

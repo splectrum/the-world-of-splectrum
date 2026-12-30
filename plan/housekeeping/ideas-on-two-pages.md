@@ -152,3 +152,24 @@ Paths under `docs/positioning/`; persons by name.
 | The mind does not only copy | James, Spencer |
 | The diary sentence on free will | James, Renouvier |
 | A machine serves a purpose but has none | Jonas, Wiener |
+| The Copernican revolution, transcendental idealism, the synthetic a priori, the antinomies | Kant, `subjects/m/metaphysics/the-critical-branch`, `subjects/c/cognition/philosophy/core` |
+| The judgement of taste (the person page says more than the subject) | Kant, `subjects/a/aesthetics-in-philosophy/the-subordination-arc` |
+| Natural purposes | Kant, `subjects/l/life/life-as-organisation` |
+| Unsocial sociability | Kant, `subjects/p/philosophy-of-history/the-speculative-tradition` |
+| Empty formalism | Kant, Hegel |
+| NK landscapes, order for free | Kauffman, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Autonomous agents | Kauffman, `subjects/l/life/definitions` |
+| Autocatalytic sets | Kauffman, `subjects/l/life/life-as-organisation` |
+| Kendon's continuum; gestures from handling; gesture first | Kendon, McNeill |
+| MacIntyre on *Either/Or* | Kierkegaard, MacIntyre |
+| The exclusion argument | Kim, Jessica Wilson, `subjects/e/emergence/the-principals` |
+| Kim against naturalised epistemology | Kim, `subjects/e/epistemology` |
+| Polymorphism as drift | Kimura, Ohta |
+| The cost of selection | Kimura, Haldane |
+| Species pluralism | Kitcher, Hull, Ghiselin |
+| Schema evolution | Kleppmann, `subjects/a/avro/schema-resolution` |
+| No general limit on replicators | Kolchinsky, `subjects/t/thermodynamics/the-working-subject` |
+| Kolmogorov complexity | Kolmogorov, Zenil |
+| Kolmogorov–Sinai entropy | Kolmogorov, `subjects/e/entropy` |
+| The log, replication, data integration | Kreps, `subjects/k/kafka/the-log-and-the-record` |
+| Lakatos and Popper against Kuhn | Kuhn, `subjects/p/philosophy-of-science` |

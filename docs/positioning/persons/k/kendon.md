@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Adam Kendon (1934–2022)"
-description: "Adam Kendon, British scholar of gesture: gesture as part of the utterance, the stroke, the F-formation, sign languages and Naples."
+description: "Adam Kendon: gesture as part of the utterance, gesture units and strokes, sign languages, gaze in conversation and the F-formation."
 summary: "Adam Kendon was a British scholar of gesture and of face-to-face talk, for whom the movements of the hands are as much a part of what is said as the words."
 ---
 
@@ -18,45 +18,41 @@ summary: "Adam Kendon was a British scholar of gesture and of face-to-face talk,
 
 ## Gesture
 
-**Visible action as utterance** is his definition of gesture: visible action by which someone means to tell something, and which others understand as meant so ([*Gesture: Visible Action as Utterance*](#kendon-2004), 2004).
+**Gesture and speech.** An *utterance* is something that a person does in order to tell somebody something. It need not be made of words. Kendon defined gesture as *visible action as utterance*: action that we can see, and that others take as meant to tell them something ([2004](#kendon-2004)). At Cornell University he followed the movements of one speaker in the smallest detail, and found that they went together with the speech ([1972](#kendon-1972); [Müller](#muller-2022)). So he did not see gesture as something added to the words. Words and gestures are two ways of making one utterance, he argued, and the speaker shapes both together ([1980](#kendon-1980)).
 
-**Part of the utterance.** The gesture and the words, he argued, are two ways of making one utterance, and the gesture is as much a part of its design as the words ([1972](#kendon-1972); [1980](#kendon-1980); [2004](#kendon-2004)).
+**The gesture unit.** The hand leaves its place of rest, comes to the main movement, the *stroke*, and goes back. Kendon called the whole excursion a *gesture unit*. With such units one can compare how a gesture runs with how the speech runs beside it. It can hold several *gesture phrases*, each built around a stroke of its own ([2004](#kendon-2004); [John Haviland](#haviland-2014)).
 
-**Gesture unit, phrase and stroke.** The hand leaves its place of rest, comes to the main movement, the *stroke*, and goes back. The whole excursion is a *gesture unit*, and within it are *gesture phrases* built around a stroke ([2004](#kendon-2004); [John Haviland](#haviland-2014)).
+**What gestures do.** Some gestures point, and some show what a thing looks like. Others show what the speaker is doing with the words, such as asking, denying or offering, and these he called *pragmatic*. A palm turned down goes with denying or stopping, a palm turned up with offering or giving ([2004](#kendon-2004)). Many gestures, he thought, are shortened forms of what hands do with things: holding, shaping, brushing aside ([2017a](#kendon-2017)).
 
-**What gestures do.** They point, show what a thing looks like, and, in their *pragmatic* use, show what the speaker is doing, such as asking, denying or offering. A palm turned down goes with denying or stopping, a palm turned up with offering or giving ([2004](#kendon-2004)).
-
-**Gesture and culture.** How much people gesture, he proposed, may depend on how their daily life is lived; in Naples that life may make gesture useful ([2004](#kendon-2004); [Müller](#muller-2022)).
-
-**Gesture and handling.** A gesture, on his account, is a shortened form of what hands do with things: holding, shaping, brushing aside ([2017a](#kendon-2017)).
+**Gesture in Naples.** Kendon recorded everyday talk in Naples, and translated a book of 1832 in which the priest Andrea de Iorio had described the gestures of the city ([Müller](#muller-2022)). Why do people gesture more in some places than in others? It may depend on how they live from day to day, he proposed, and life in Naples may make gesture useful ([2004](#kendon-2004)).
 
 ---
 
 ## Gesture, sign and language
 
-**No sharp line** runs between gesture and sign, he held: both are ways of expressing something with visible action, and should be compared on the same terms. Linguistics, he concluded, should study all the means people use when they speak or sign, not only language as a system ([2008](#kendon-2008); [2014](#kendon-2014)).
+**Gesture and sign.** No sharp line runs between the gestures of speakers and the signs of a sign language, Kendon held. Both are ways of expressing something with visible action, and they should be compared on the same terms. So linguistics should study all the means that people use when they speak or sign, and not only language as a system ([2008](#kendon-2008); [2014](#kendon-2014)).
 
-**Kendon's continuum** is [McNeill](/positioning/persons/m/mcneill/)'s name for a line that runs from the movements made with speech, through pantomime and agreed signs such as thumbs up, to sign languages, built from kinds of gesture Kendon had told apart. For Kendon himself the kinds run into each other ([2004](#kendon-2004)).
+**Sign languages.** In central Australia there are hearing people who use signs when custom forbids them to speak. Kendon studied these *alternate* sign languages for ten years ([1988](#kendon-1988); [Müller](#muller-2022)). He also described a sign language of deaf people in a province of Papua New Guinea ([2020](#kendon-2020)).
 
-**Sign languages.** He described the sign language of deaf people in a province of Papua New Guinea, and those which hearing people in central Australia use when custom forbids speech, *alternate* sign languages ([1988](#kendon-1988); [2020](#kendon-2020); [Müller](#muller-2022)).
+**Kendon's continuum** is [David McNeill](/positioning/persons/m/mcneill/)'s name for a line that is built from kinds of gesture Kendon had told apart. It runs from the movements made with speech, through pantomime and agreed signs such as thumbs up, to sign languages. For Kendon himself the kinds run into each other ([2004](#kendon-2004)).
 
-**The origin of language.** Language did not begin with gesture alone, he argued: hand and voice developed together. The case for "gesture first", the view that language began as gesture and moved to the voice later, he found plausible but not compelling; nor, he added, does it explain why humans became speakers ([2017a](#kendon-2017)).
+**The origin of language.** Some hold that language began as gesture and moved to the voice later (*gesture first*). Kendon found this plausible but not compelling, since it does not explain why human beings became speakers. Hand and voice developed together, he argued ([2017a](#kendon-2017)).
 
 ---
 
 ## Conversation
 
-**Gaze.** In conversation people look at each other and away in step with taking turns; a look serves both to watch and to signal ([1967](#kendon-1967); [Müller](#muller-2022)).
+**Gaze.** People who talk look at each other and away again, and they do so in step with taking turns, Kendon found. A look serves two ends. With it one watches how the other takes what is said, and with it one also gives a signal ([1967](#kendon-1967); [Müller](#muller-2022)).
 
-**The F-formation** is the arrangement in which people who talk stand so that they share the space between them, each with equal and direct access to it ([*Conducting Interaction*](#kendon-1990), 1990; [Francesco Setti and others](#setti-2015)). Computers now use it to find groups of people in pictures.
+**The F-formation** is the way in which people stand when they talk, for instance in a ring. They keep a space between them to which each has equal and direct access ([*Conducting Interaction*](#kendon-1990), 1990). Computers now use this pattern to find groups of people in pictures ([Francesco Setti and others](#setti-2015)).
 
 ---
 
 ## Criticism
 
-**Sign and gesture must be kept apart**, or certain kinds of learning cannot be predicted, [Susan Goldin-Meadow and Diane Brentari](#goldin-meadow-2017) argued. Kendon [replied](#kendon-2017b) that the word "gesture", as they use it, is "vague and not useful".
+**The line between sign and gesture.** The two must be kept apart, or certain kinds of learning cannot be predicted, argued [Susan Goldin-Meadow and Diane Brentari](#goldin-meadow-2017) (2017). Kendon [replied](#kendon-2017b) that the word "gesture", as they use it, is "vague and not useful".
 
-**A practical movement cannot join speech.** [McNeill](/positioning/persons/m/mcneill/) objected on this ground, as Kendon reports, to drawing gestures from the handling of things; Kendon answered that words and gestures alike call up "virtual worlds" ([2017a](#kendon-2017)).
+**Gestures and the handling of things.** Many gestures come for Kendon from handling things. [McNeill](/positioning/persons/m/mcneill/) ([2016](#mcneill-2016)) objected that a movement made for a practical end, unlike a gesture, cannot join with speech. Kendon answered that words and gestures alike call up "virtual worlds" ([2017a](#kendon-2017)).
 
 ---
 
@@ -75,5 +71,6 @@ summary: "Adam Kendon was a British scholar of gesture and of face-to-face talk,
 - <span id="kendon-2017"></span>**Kendon, Adam** (2017a). [Reflections on the "gesture-first" hypothesis of language origins](https://doi.org/10.3758/s13423-016-1117-3). *Psychonomic Bulletin & Review* 24(1): 163–170.
 - <span id="kendon-2017b"></span>**Kendon, Adam** (2017b). [Languages as semiotically heterogenous systems](https://doi.org/10.1017/S0140525X15002940). *Behavioral and Brain Sciences* 40: e59.
 - <span id="kendon-2020"></span>**Kendon, Adam** (2020). [*Sign Language in Papua New Guinea: A Primary Sign Language from the Upper Lagaip Valley, Enga Province*](https://doi.org/10.1075/z.226). Amsterdam: John Benjamins.
+- <span id="mcneill-2016"></span>**[McNeill, David](/positioning/persons/m/mcneill/)** (2016). [*Why We Gesture: The Surprising Role of Hand Movements in Communication*](https://doi.org/10.1017/CBO9781316480526). Cambridge: Cambridge University Press.
 - <span id="muller-2022"></span>**[Müller, Cornelia](https://en.wikipedia.org/wiki/Cornelia_M%C3%BCller)** (2022). [Obituary: Adam Kendon 1934–2022](https://www.gesturestudies.com/in-memoriam-kendon). *Gesture* 21(2–3): 157–166.
 - <span id="setti-2015"></span>**Setti, Francesco** and others (2015). [F-formation detection: individuating free-standing conversational groups in images](https://doi.org/10.1371/journal.pone.0123783). *PLoS ONE* 10(5): e0123783.

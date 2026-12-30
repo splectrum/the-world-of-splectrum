@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Stuart Kauffman (1939–)"
 description: "Stuart Kauffman, American biologist: self-organisation or order for free, autocatalytic sets, NK fitness landscapes and the adjacent possible."
 summary: "Stuart Kauffman is an American biologist who argues that much of the order in living things arises by itself, and that selection works with it."
@@ -20,7 +20,7 @@ summary: "Stuart Kauffman is an American biologist who argues that much of the o
 
 **Order for free.** Some of the order in organisms, Kauffman argues, is not due to selection but arises by itself, as the six corners of a snow crystal do. He does not doubt that selection is a great force. Evolution is for him a marriage of the two ([interview](#kauffman-pbs)): selection works on systems that already have order of their own ([1995](#kauffman-1995b); [*The Origins of Order*](#kauffman-1993), 1993). [*At Home in the Universe*](#kauffman-1995) (1995) tells the argument for general readers.
 
-**Random Boolean networks.** His first evidence was a model of how genes regulate each other ([1969](#kauffman-1969)). Genes are treated as switches that are on or off, connected at random and following random rules. One would expect endless disorder, but if each switch depends on only two others, the network settles into a small pattern that repeats. Kauffman proposed that each such pattern, or *attractor*, corresponds to a kind of cell: all cells of a body have the same genes, and have settled differently. In his simulations the number of patterns grew as the square root of the number of genes; [Björn Samuelsson and Carl Troein](#samuelsson-2003) (2003) proved that in his model it grows much faster.
+**Random Boolean networks.** His first evidence was a model of how genes regulate each other ([1969](#kauffman-1969)). Genes are treated as switches that are on or off, connected at random and following random rules. One would expect endless disorder, but if each switch depends on only two others, the network settles into a small pattern that repeats. Kauffman proposed that each such pattern, or *attractor*, corresponds to a kind of cell: all cells of a body have the same genes, and have settled differently.
 
 **The edge of chaos.** Networks with few connections are nearly frozen, and in those with many a small change spreads through the whole. In between lies a narrow region, the *edge of chaos*, also called *criticality*. There, Kauffman supposes, systems can adapt best, and evolution may bring them there ([1995](#kauffman-1995b)). The name is Norman Packard's and [Christopher Langton](/positioning/persons/l/langton/)'s; Kauffman applied the thought to networks of genes. In a later study with others, 67 models of real gene networks all lay close to it ([2018](#daniels-2018)).
 
@@ -48,9 +48,9 @@ summary: "Stuart Kauffman is an American biologist who argues that much of the o
 
 ## Criticism
 
-**Models and organisms.** [John Maynard Smith](/positioning/persons/m/maynard-smith/) ([1995](#maynard-smith-1995b)) granted that Kauffman does not deny selection, but found the study of complex systems short of facts about living things. The stripes of a fly embryo could have formed by themselves, as chemical patterns can. In fact the fly makes each stripe separately. Whether organisms use the order that comes free can only be found out by looking.
+**Models and organisms.** [John Maynard Smith](/positioning/persons/m/maynard-smith/) ([1995](#maynard-smith-1995b)) granted that Kauffman does not deny selection, but found the study of complex systems short of facts about living things. The stripes of a fly embryo could have formed by themselves, he noted, as chemical patterns can. In fact the fly makes each stripe separately. Whether organisms use the order that comes free can only be found out by looking, he concluded.
 
-**Whether autocatalytic sets can evolve.** [Vera Vasas, Eörs Szathmáry and Mauro Santos](#vasas-2010) (2010) found in a related model that such sets copy themselves too inexactly to evolve. Together with Kauffman they then found that a set can evolve if it contains several cores that can be gained or lost, and if it is enclosed, as in a cell ([2012](#vasas-2012)).
+**Whether autocatalytic sets can evolve.** [Vera Vasas, Eörs Szathmáry and Mauro Santos](#vasas-2010) (2010) found in a related model that such sets copy themselves too inexactly to evolve. Together with Kauffman they then found that a set can evolve if it contains several *cores*, small loops of molecules that make each other, which can be gained or lost, and if it is enclosed, as in a cell ([2012](#vasas-2012)).
 
 ---
 
@@ -74,7 +74,6 @@ summary: "Stuart Kauffman is an American biologist who argues that much of the o
 - <span id="koppl-2018"></span>**Koppl, Roger**, Abigail Devereaux, Jim Herriot and Stuart Kauffman (2018). [A simple combinatorial model of world economic history](https://arxiv.org/abs/1811.04502). arXiv:1811.04502.
 - <span id="longo-2012"></span>**[Longo, Giuseppe](https://en.wikipedia.org/wiki/Giuseppe_Longo)**, Maël Montévil and Stuart Kauffman (2012). [No entailing laws, but enablement in the evolution of the biosphere](https://arxiv.org/abs/1201.2069). *Proceedings of the 14th Annual Conference Companion on Genetic and Evolutionary Computation*, 1379–1392.
 - <span id="maynard-smith-1995b"></span>**[Maynard Smith, John](/positioning/persons/m/maynard-smith/)** (1995). [Life at the edge of chaos?](https://www.nybooks.com/articles/1995/03/02/life-at-the-edge-of-chaos/) *The New York Review of Books*, 2 March 1995.
-- <span id="samuelsson-2003"></span>**Samuelsson, Björn** and Carl Troein (2003). [Superpolynomial growth in the number of attractors in Kauffman networks](https://arxiv.org/abs/cond-mat/0211020). *Physical Review Letters* 90(9): 098701.
 - <span id="tria-2014"></span>**Tria, Francesca**, and others (2014). [The dynamics of correlated novelties](https://doi.org/10.1038/srep05890). *Scientific Reports* 4: 5890.
 - <span id="vaidya-2012"></span>**Vaidya, Nilesh**, and others (2012). [Spontaneous network formation among cooperative RNA replicators](https://doi.org/10.1038/nature11549). *Nature* 491: 72–77.
 - <span id="vasas-2010"></span>**Vasas, Vera**, [Eörs Szathmáry](https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry) and Mauro Santos (2010). [Lack of evolvability in self-sustaining autocatalytic networks constraints metabolism-first scenarios for the origin of life](https://doi.org/10.1073/pnas.0912628107). *Proceedings of the National Academy of Sciences* 107(4): 1470–1475.

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Andrey Kolmogorov (1903–1987)"
 description: "Andrey Kolmogorov: the axioms of probability, the logic of problems, turbulence, KAM theory, entropy, complexity and randomness."
 summary: "Andrey Kolmogorov was a Russian mathematician who gave probability its axioms, and measured how complex a thing is by the shortest program that produces it."
@@ -12,35 +12,33 @@ summary: "Andrey Kolmogorov was a Russian mathematician who gave probability its
 
 {% include person-summary.html %}
 
-[Kolmogorov](https://en.wikipedia.org/wiki/Andrey_Kolmogorov) was born in Tambov in 1903. His mother died at his birth, and her sister brought him up. He went to Moscow University in 1920, did research under Nikolai Luzin and became professor there in 1931 and a member of the Academy in 1939. He died in Moscow in 1987 ([MacTutor](#oconnor-1999)).
+[Kolmogorov](https://en.wikipedia.org/wiki/Andrey_Kolmogorov) was born in Tambov in 1903. He went to Moscow University in 1920, did research under Nikolai Luzin and became professor there in 1931 and a member of the Academy in 1939. He died in Moscow in 1987 ([MacTutor](#oconnor-1999)).
 
 ---
 
 ## Probability
 
-**The axioms of probability.** Kolmogorov laid down a few rules, from which the rest follows. Each event gets a number from nought to one, the certain event gets one, and for events that exclude each other the numbers add, even for infinitely many of them ([1933](#kolmogorov-1933)). This made probability part of *measure theory*, the general theory of size ([Alan Hájek](#hajek-2023)), and answered part of [Hilbert](/positioning/persons/h/hilbert/)'s sixth problem ([MacTutor](#oconnor-1999)).
+**The axioms of probability.** Kolmogorov laid down a few rules, from which the rest follows. Each event gets a number from nought to one, the certain event gets one, and for events that exclude each other the numbers add, even for infinitely many of them ([1933](#kolmogorov-1933)). This made probability part of *measure theory*, the general theory of size ([Alan Hájek](#hajek-2023)), and answered part of the sixth problem of [David Hilbert](/positioning/persons/h/hilbert/), who had asked for axioms of this kind ([MacTutor](#oconnor-1999)).
 
-**What the numbers mean.** Kolmogorov tied the numbers to experience: over many trials the frequency will differ very little from the probability, and what is very improbable will practically not happen in a single trial ([1933](#kolmogorov-1933)).
+**Probability and experience.** The axioms do not say what the numbers mean. Kolmogorov tied them to experience in two ways. Over many trials the frequency will differ very little from the probability. And what is very improbable will practically not happen in a single trial ([1933](#kolmogorov-1933)).
 
-**Random processes.** He laid the foundations of the modern theory of processes that change by chance in continuous time, where the future depends only on the present state (*Markov processes*) ([1931](#kolmogorov-1931); [Paul Vitányi](#vitanyi-2007)).
-
-**Prediction.** He showed how best to continue a series that varies by chance, when its average behaviour is known ([1941b](#kolmogorov-1941b)). [Norbert Wiener](/positioning/persons/w/wiener/) found the same independently.
+**Markov processes and prediction.** Many things change by chance from moment to moment. Kolmogorov laid the foundations for the study of such processes where time runs on without steps and the future depends only on the present state (*Markov processes*) ([1931](#kolmogorov-1931); [Paul Vitányi](#vitanyi-2007)). He also showed how best to continue a series that varies by chance, when its average behaviour is known ([1941b](#kolmogorov-1941b)). [Norbert Wiener](/positioning/persons/w/wiener/) found the same independently.
 
 ---
 
 ## Complexity
 
-**Kolmogorov complexity** of a text is the length of the shortest program that prints it. A million ones are simple, while an irregular series must be written out ([1965](#kolmogorov-1965); [Marcus Hutter](#hutter-2007)). The choice of computer makes only a limited difference, but no general method computes the number. Ray Solomonoff had the idea earlier, and Gregory Chaitin reached it independently ([Pieter Adriaans](#adriaans-2023)). [Bennett](/positioning/persons/b/bennett/), [Gell-Mann](/positioning/persons/g/gell-mann/) and [Zenil](/positioning/persons/z/zenil/) start from this measure, and the debate on [assembly theory](/positioning/subjects/a/assembly-theory/) turns on it.
+**Kolmogorov complexity** of a text is the length of the shortest program that prints it. A million ones are simple, while an irregular series must be written out ([1965](#kolmogorov-1965); [Marcus Hutter](#hutter-2007)). The choice of computer makes only a limited difference, but no general method computes the number. Ray Solomonoff had the idea earlier, and Gregory Chaitin reached it independently ([Pieter Adriaans](#adriaans-2023)). The debate on [assembly theory](/positioning/subjects/a/assembly-theory/) turns on this measure.
 
 **Randomness.** A series of signs is random if it has no description shorter than itself ([Vitányi](#vitanyi-2007)). The axioms of probability cannot say this of a single series ([Hutter](#hutter-2007)).
 
-**Kolmogorov and Shannon.** For simple sources the complexity to be expected comes close to [Shannon](/positioning/persons/s/shannon/)'s [entropy](/positioning/subjects/e/entropy/) ([Peter Grünwald and Vitányi](#grunwald-2004)).
+**Complexity and entropy.** [Claude Shannon](/positioning/persons/s/shannon/)'s entropy belongs to a source: it says how much its messages tell us on average. Kolmogorov complexity belongs to a single text. Still the two come close. For simple sources the average complexity of the messages is nearly the same as the entropy ([Peter Grünwald and Vitányi](#grunwald-2004)). More is told under [entropy](/positioning/subjects/e/entropy/).
 
 ---
 
 ## Motion
 
-**Turbulence.** Large eddies in a fluid pass their energy to smaller ones until friction uses it up. In between, he assumed, the small motions follow the same statistics in every flow, and look alike at every scale ([1941a](#kolmogorov-1941)). The second is not exactly true, but his theory still gives the concepts with which turbulence is understood ([Roberto Benzi and Uriel Frisch](#benzi-2010)).
+**Turbulence.** Large eddies in a fluid pass their energy to smaller ones until friction uses it up. In between, he assumed, the small motions follow the same statistics in every flow, and look alike at every scale ([1941a](#kolmogorov-1941)). The likeness at every scale is not exact, but his theory still gives the concepts with which turbulence is understood ([Roberto Benzi and Uriel Frisch](#benzi-2010)).
 
 **KAM theory**, named after Kolmogorov, Arnold and Moser, asks whether a regular motion survives a small disturbance, a question that came from the motion of the planets round the sun. Most such motions do survive, slightly changed in shape, if certain conditions are met. Kolmogorov argued this in [1954](#kolmogorov-1954). Vladimir Arnold gave the first detailed proof, and Jürgen Moser showed that it holds more widely ([Luigi Chierchia and John Mather](#chierchia-2010)).
 
@@ -52,13 +50,13 @@ summary: "Andrey Kolmogorov was a Russian mathematician who gave probability its
 
 **The logic of problems.** Kolmogorov read *intuitionistic logic*, which does without the *excluded middle*, the law that either a statement or its denial holds, as a logic of problems and not of statements. *a implies b* then means: solve *b*, given a solution of *a* ([1932](#kolmogorov-1932)). With the accounts of [Brouwer](/positioning/persons/b/brouwer/) and Heyting this is now called the *BHK interpretation* ([Mark van Atten](#van-atten-2022)). In 1925 he had given this logic its first, partial, formal system ([1925](#kolmogorov-1925)).
 
-**Functions of several variables.** With Arnold he showed that every continuous function of several variables can be built from continuous functions of one variable and addition, a result that bears on Hilbert's thirteenth problem ([Vitányi](#vitanyi-2007)).
+**The Kolmogorov–Arnold theorem.** To multiply two numbers one can do with adding, subtracting and squaring, and squaring needs only one number at a time. Kolmogorov and Arnold showed that something like this holds in general. Every continuous function of several variables can be built from addition and from continuous functions of one variable. The result bears on the thirteenth of Hilbert's problems ([Vitányi](#vitanyi-2007)).
 
 ---
 
 ## Criticism
 
-**The adding rule goes too far.** Whether the numbers should add for infinitely many events too is disputed among those who study what probability means ([Alan Hájek](#hajek-2023)).
+**Countable additivity** is the rule that the numbers add even for infinitely many events. Bruno de Finetti, for whom probability is a degree of belief, rejected it, and some systems do without it. Kolmogorov himself wrote that he chose it arbitrarily, for models that idealise what happens ([Alan Hájek](#hajek-2023)).
 
 ---
 
@@ -68,8 +66,8 @@ summary: "Andrey Kolmogorov was a Russian mathematician who gave probability its
 - <span id="benzi-2010"></span>**Benzi, Roberto** and [Uriel Frisch](https://en.wikipedia.org/wiki/Uriel_Frisch) (2010). [Turbulence](https://doi.org/10.4249/scholarpedia.3439). *Scholarpedia* 5(3): 3439.
 - <span id="chierchia-2010"></span>**[Chierchia, Luigi](https://en.wikipedia.org/wiki/Luigi_Chierchia)** and [John N. Mather](https://en.wikipedia.org/wiki/John_N._Mather) (2010). [Kolmogorov-Arnold-Moser theory](https://doi.org/10.4249/scholarpedia.2123). *Scholarpedia* 5(9): 2123.
 - <span id="grunwald-2004"></span>**Grünwald, Peter** and Paul Vitányi (2004). [Shannon information and Kolmogorov complexity](https://arxiv.org/abs/cs/0410002). arXiv.
-- <span id="hutter-2007"></span>**[Hutter, Marcus](https://en.wikipedia.org/wiki/Marcus_Hutter)** (2007). [Algorithmic information theory](https://doi.org/10.4249/scholarpedia.2519). *Scholarpedia* 2(3): 2519.
 - <span id="hajek-2023"></span>**Hájek, Alan** (2023). [Interpretations of probability](https://plato.stanford.edu/entries/probability-interpret/). *Stanford Encyclopedia of Philosophy* (first published 21 October 2002; substantive revision 16 November 2023).
+- <span id="hutter-2007"></span>**[Hutter, Marcus](https://en.wikipedia.org/wiki/Marcus_Hutter)** (2007). [Algorithmic information theory](https://doi.org/10.4249/scholarpedia.2519). *Scholarpedia* 2(3): 2519.
 - <span id="kolmogorov-1925"></span>**Kolmogorov, Andrey N.** (1925). O principe tertium non datur. *Matematicheskii Sbornik* 32: 646–667. English: "On the principle of excluded middle", in Jean van Heijenoort (ed.), *From Frege to Gödel*, 416–437. Cambridge, MA: Harvard University Press, 1967. As reported in van Atten (2022).
 - <span id="kolmogorov-1931"></span>**Kolmogorov, Andrey N.** (1931). [Über die analytischen Methoden in der Wahrscheinlichkeitsrechnung](https://doi.org/10.1007/BF01457949). *Mathematische Annalen* 104(1): 415–458.
 - <span id="kolmogorov-1932"></span>**Kolmogorov, Andrey N.** (1932). [Zur Deutung der intuitionistischen Logik](https://doi.org/10.1007/BF01186549). *Mathematische Zeitschrift* 35: 58–65. English in Paolo Mancosu (ed.), *From Brouwer to Hilbert*, 328–334. New York: Oxford University Press, 1998. As reported in van Atten (2022).
