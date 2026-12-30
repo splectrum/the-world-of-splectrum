@@ -26,7 +26,7 @@ summary: "Alfred Schutz was an Austrian-born philosopher who described the world
 
 ## Daily life
 
-**The life-world** is the world of daily life, shared with others and taken for granted. Schutz's book on it was completed by Luckmann ([1973](#schutz-1973)). Of *The Social Construction of Reality*, which Luckmann wrote with Berger, Luckmann said that most of it "is of course Schutz" ([interview](#dreher-2016)).
+**The life-world** is the world of daily life, shared with others and taken for granted. Schutz's book on it was completed by Luckmann ([1973](#schutz-1973)). One of its chapters is Luckmann's own continuation of Schutz, he said later, but "most of the book is of course Schutz". A part of it went in shortened form into *The Social Construction of Reality*, which Luckmann wrote with Berger ([interview](#dreher-2016)).
 
 **Two kinds of motive.** An *in-order-to* motive is what I want to bring about. A *because* motive is what in my past led me to it ([1932](#schutz-1932)).
 
@@ -64,7 +64,7 @@ summary: "Alfred Schutz was an Austrian-born philosopher who described the world
 
 - <span id="barber-2026"></span>**Barber, Michael** (2026). [Alfred Schutz](https://plato.stanford.edu/entries/schutz/). *Stanford Encyclopedia of Philosophy* (first published 29 October 2002; substantive revision 28 November 2026).
 - <span id="dreher-2015"></span>**Dreher, Jochen** and Daniela Griselda López (2015). [Subjectivity and power](https://doi.org/10.1007/s10746-014-9338-9). *Human Studies* 38(2): 197–222.
-- <span id="dreher-2016"></span>**Dreher, Jochen** and Andreas Göttlich (2016). [Structures of a life-work: a reconstruction of the oeuvre of Thomas Luckmann](https://doi.org/10.1007/s10746-016-9392-6). *Human Studies* 39(1): 27–49.
+- <span id="dreher-2016"></span>**Dreher, Jochen** and Andreas Göttlich (2016). [Structures of a life-work: a reconstruction of the oeuvre of Thomas Luckmann](https://doi.org/10.1007/s10746-016-9392-6). Interview with Thomas Luckmann. *Human Studies* 39(1): 27–49 ([open copy](https://kops.uni-konstanz.de/handle/123456789/33565)).
 - <span id="habermas-1981"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1981). *Theorie des kommunikativen Handelns*, 2 vols. Frankfurt am Main: Suhrkamp. English: *The Theory of Communicative Action*, tr. Thomas McCarthy, 2 vols. Boston: Beacon Press, 1984–87.
 - <span id="schutz-1932"></span>**Schutz, Alfred** (1932). [*Der sinnhafte Aufbau der sozialen Welt*](https://doi.org/10.1007/978-3-7091-3108-4). Vienna: Springer. English: *The Phenomenology of the Social World*, tr. George Walsh and Frederick Lehnert. Evanston, IL: Northwestern University Press, 1967.
 - <span id="schutz-1942"></span>**Schutz, Alfred** (1942). Scheler's theory of intersubjectivity and the general thesis of the alter ego. *Philosophy and Phenomenological Research* 2(3): 323–347. Reprinted in [*Collected Papers I*](https://doi.org/10.1007/978-94-010-2851-6), 150–179. As reported in Barber (2026).

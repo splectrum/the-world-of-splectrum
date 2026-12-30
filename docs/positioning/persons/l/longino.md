@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Helen Longino (1944–)"
-description: "Helen Longino, American philosopher of science: background assumptions, values in science, objectivity through criticism."
+description: "Helen Longino, American philosopher of science: background assumptions, values in science, objectivity through criticism, and plural accounts of one thing."
 summary: "Helen Longino is an American philosopher of science who holds that science can be objective because those who take part in it criticise one another."
 ---
 
@@ -18,49 +18,39 @@ summary: "Helen Longino is an American philosopher of science who holds that sci
 
 ## Evidence and values
 
-**Background assumptions.** The same facts, she argues, can count as evidence for different hypotheses, depending on what one already assumes. Between data and theory, on her account, there is a gap, which assumptions fill ([1979](#longino-1979); [2025](#longino-2025)).
+**Background assumptions.** The same facts can count as evidence for different hypotheses, depending on what one already assumes. Chipped stones, for instance, can show that men who hunted shaped our species, or that women who gathered plants did, and the stones do not say which. Between data and theory there is a gap, Longino argues, and assumptions fill it ([1979](#longino-1979); [1990](#longino-1990)).
 
-**Contextual empiricism** is her name for this view: knowledge rests on experience, but what experience is evidence for depends on assumptions, and values can come in with them ([*Science as Social Knowledge*](#longino-1990), 1990).
+**Contextual empiricism** is her name for the view that follows ([*Science as Social Knowledge*](#longino-1990), 1990). Knowledge rests on experience, but the context decides what an experience is evidence for. With the assumptions, values can come in. *Constitutive* values belong to the aims of science itself, such as accuracy. *Contextual* values belong to the society around it. The second kind cannot be shut out by a rule of method, she concludes.
 
-**Constitutive and contextual values.** *Constitutive* values come from the aims of science itself, *contextual* values from the society around it. It is, she wrote, "nonsense to assert the value-freedom of natural science" ([1990](#longino-1990)).
-
-**Simplicity is not neutral.** Later she questioned the line between the two kinds of value. Consistency, simplicity and breadth pass for purely scientific standards, but using them, she argued, brings in political values ([1996](#longino-1996); [Julian Reiss and Jan Sprenger](#reiss-2020)).
+**Cognitive values.** Later Longino questioned the line between the two kinds. Consistency with what is already accepted, simplicity and breadth pass for purely scientific standards. But if what is accepted is biased, then the demand to agree with it keeps the bias. One could as well look for what is new, or for difference and complexity. So these standards too can carry political values ([1996](#longino-1996); [Julian Reiss and Jan Sprenger](#reiss-2020)).
 
 ---
 
 ## Objectivity
 
-**Transformative criticism.** No one is free of bias, she grants, but others can criticise. Objectivity, for her, therefore belongs to a community, not to a single person, and comes in degrees: a method is objective "to the degree that it permits transformative criticism", that is, lets criticism change what is believed ([1990](#longino-1990); [Elizabeth Anderson](#anderson-2024)).
+**Transformative criticism.** No one is free of assumptions, and those that everybody around shares are the hardest to notice. Others, who do not share them, can point them out. Objectivity belongs therefore for Longino to a community and not to a single person, and it comes in degrees: a method is objective "to the degree that it permits transformative criticism", criticism that can change what is believed ([1990](#longino-1990); [Elizabeth Anderson](#anderson-2024)).
 
-**Four conditions.** A community makes such criticism possible, she argues, if it has places for criticism, takes criticism up, has public standards and grants *tempered equality* of intellectual authority: every view can at first have its say, though one who will not answer criticism can lose that standing ([*The Fate of Knowledge*](#longino-2002), 2002; [2025](#longino-2025)).
+**The four conditions of criticism.** A community needs places where criticism can be made, and it has to take the criticism up. It needs public standards to which both sides can appeal. And it has to grant *tempered equality* of intellectual authority: every view can at first have its say, though one who will not answer criticism can lose that standing ([*The Fate of Knowledge*](#longino-2002), 2002; [2025](#longino-2025)).
 
-**Knowing is social.** Observing and reasoning are themselves social, she holds; being rational and being social are not opposites ([2002](#longino-2002)).
-
-**Social epistemology is not social enough.** Much of it, such as Alvin Goldman's, adds up individuals, she objects, and has too thin an idea of what happens between them ([2022](#longino-2022); [2025](#longino-2025)).
-
-**Against Kitcher.** [Kitcher](/positioning/persons/k/kitcher/), she argues, judges reasons by a standard that stands apart from how scientists work together; for her the two belong together ([2025](#longino-2025)).
-
-**Credit and cheating.** [Hull](/positioning/persons/h/hull/) held that the wish for credit keeps scientists honest ([1988](#hull-1988)). Only where cheating is likely to be found out, she replied ([2025](#longino-2025)).
+**Social epistemology** studies how knowledge depends on other people. Much of it, she finds, still begins with single persons who each have their evidence, and asks how they should weigh what others say. Longino asks an earlier question: how does something come to count as evidence at all? For her this happens between people. Observing and reasoning are themselves social, and to be rational and to be social are not opposites ([2002](#longino-2002); [2022](#longino-2022)).
 
 ---
 
 ## Feminism and plural sciences
 
-**Doing science as a feminist.** She asks not what a feminist science would be, but what it is to do science as a feminist ([1987](#longino-1987); [1990](#longino-1990)).
+**Doing science as a feminist.** Is there a feminist science, with a method or a content of its own? Longino puts another question in its place: what is it to do science as a feminist? One chooses, where the evidence leaves room, the assumptions that let women and their activity be seen, and says so openly ([1987](#longino-1987); [1990](#longino-1990)). *Standpoint theory* holds that those lower in society can see what those above do not. Longino objected that it cannot say, without arguing in a circle, which standpoint knows better ([Anderson](#anderson-2024)).
 
-**Against standpoint theory.** Standpoint theory holds that those lower in society can see what those above do not. It cannot say, without arguing in a circle, which standpoint knows better, she argued ([Anderson](#anderson-2024)).
-
-**[Pluralism](/positioning/subjects/p/pluralism/).** For some things, she holds, several accounts will stay, and they need not fit together ([with Kellert and Waters](#kellert-2006), 2006). In research on aggression and sexuality each approach, she concluded, gives a part, but they cannot be joined into one or measured against one another ([2013](#longino-2013); [Angela Potochnik](#potochnik-2013)).
+**Scientific pluralism.** For some things several accounts will stay, and they need not fit together, holds Longino with [Stephen Kellert and Kenneth Waters](#kellert-2006) (2006). She worked this out for research on aggression and sexuality ([2013](#longino-2013)). One approach compares twins, another looks at the family, a third at the brain. Each divides up the possible causes in its own way, and what one measures the other has already left aside. So each gives a part, and the parts cannot be added up ([Angela Potochnik](#potochnik-2013)). More is told under [pluralism](/positioning/subjects/p/pluralism/).
 
 ---
 
 ## Criticism
 
-**Sexists would have to be cultivated.** To balance a possible feminist bias, her account would require science to foster anti-feminist scientists as well, some feminist philosophers have objected. [Daniel Hicks](#hicks-2011), who calls this the *Nazi problem*, finds one answer to it, which appeals to good faith, just as objectionable.
+**The Nazi problem.** If objectivity needs many points of view, must a community then also cultivate those of racists and sexists? [Daniel Hicks](#hicks-2011) (2011) gave this objection its name. Longino's account does not require it, [Christopher ChoGlueck and Elisabeth Lloyd](#choglueck-2023) (2023) reply. On that account values can be tested by what follows from them, and those of the sexist have failed such tests.
 
-**Separate accounts cannot help each other.** If approaches cannot be compared, how can they learn more from one another? [Potochnik](#potochnik-2013) asked.
+**Values and evidence.** Other feminist empiricists, such as Elizabeth Anderson, hold that values themselves should answer to evidence, and not only to criticism by others ([Sharon Crasnow](#crasnow-2025)).
 
-**Values should answer to evidence**, other feminist empiricists hold ([Sharon Crasnow](#crasnow-2025)). On Longino's account they can, [Christopher ChoGlueck and Elisabeth Lloyd](#choglueck-2023) reply.
+**Learning from other approaches.** If approaches cannot be compared, how can they learn from one another, asks [Potochnik](#potochnik-2013) (2013).
 
 ---
 
@@ -70,7 +60,6 @@ summary: "Helen Longino is an American philosopher of science who holds that sci
 - <span id="choglueck-2023"></span>**ChoGlueck, Christopher** and [Elisabeth A. Lloyd](https://en.wikipedia.org/wiki/Elisabeth_Lloyd) (2023). [Values as heuristics: a contextual empiricist account of assessing values scientifically](https://doi.org/10.1007/s11229-023-04198-z). *Synthese* 201(6): 220.
 - <span id="crasnow-2025"></span>**Crasnow, Sharon** (2025). [Feminist perspectives on science](https://plato.stanford.edu/entries/feminist-science/). *Stanford Encyclopedia of Philosophy* (first published 23 December 2009; substantive revision 28 January 2025).
 - <span id="hicks-2011"></span>**Hicks, Daniel** (2011). [Is Longino's conception of objectivity feminist?](https://doi.org/10.1111/j.1527-2001.2010.01160.x) *Hypatia* 26(2): 333–351.
-- <span id="hull-1988"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
 - <span id="kellert-2006"></span>**Kellert, Stephen H.**, Helen E. Longino and [C. Kenneth Waters](https://en.wikipedia.org/wiki/C._Kenneth_Waters) (eds) (2006). *Scientific Pluralism* (Minnesota Studies in the Philosophy of Science 19). Minneapolis: University of Minnesota Press.
 - <span id="longino-1979"></span>**Longino, Helen E.** (1979). [Evidence and hypothesis: an analysis of evidential relations](https://doi.org/10.1086/288849). *Philosophy of Science* 46(1): 35–56.
 - <span id="longino-1987"></span>**Longino, Helen E.** (1987). [Can there be a feminist science?](https://doi.org/10.1111/j.1527-2001.1987.tb01341.x) *Hypatia* 2(3): 51–64.

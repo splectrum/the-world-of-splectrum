@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Charles Lyell (1797–1875)"
 description: "Charles Lyell, geologist: uniformitarianism, the steady state, the incomplete fossil record, the epochs of the Tertiary, and species before Darwin."
 summary: "Charles Lyell was a Scottish geologist who argued that the Earth's past is to be explained by the causes that are still at work, given immense time."
@@ -18,7 +18,7 @@ summary: "Charles Lyell was a Scottish geologist who argued that the Earth's pas
 
 ## The earth
 
-**Uniformitarianism** says that the past is to be explained by the causes at work today, acting with the strength that they have today, over immense time. The subtitle of the *Principles* speaks of "causes now in operation" ([1830](#lyell-1830)). The name comes from a critic, [William Whewell](#whewell-1832) (1832), who set the *uniformitarians* against the *catastrophists*. For *catastrophism* the great changes of the earth had been sudden and violent, unlike anything now seen. [James Hutton](/positioning/persons/h/hutton/) had explained the earth by present causes before Lyell ([1788](#hutton-1788)), and this won acceptance through John Playfair and then through the *Principles*. Most geologists of the time did not grant that the causes had never been stronger than today.
+**Uniformitarianism** says that the past is to be explained by the causes at work today, acting with the strength that they have today, over immense time. The subtitle of the *Principles* speaks of "causes now in operation" ([1830](#lyell-1830)). The name comes from a critic, [William Whewell](#whewell-1832) (1832), who set the *uniformitarians* against the *catastrophists*. For *catastrophism* the great changes of the earth had been sudden and violent, unlike anything now seen. [James Hutton](/positioning/persons/h/hutton/) had explained the earth by present causes before Lyell ([1788](#hutton-1788)), and this won acceptance through John Playfair and then through the *Principles*.
 
 **The steady state.** Lyell first described the earth as changing everywhere without going in any direction. Climate, for instance, depends on how land and sea are spread, and could therefore return to what it had been. Animals of the old kinds might then return too: "The huge iguanodon might reappear in the woods" ([1830](#lyell-1830)). That life had developed from simple to complicated forms seemed to him without foundation. In the [tenth edition](#lyell-1867) (1867–68) he accepted that life had progressed. The wider question is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
 
@@ -32,13 +32,13 @@ summary: "Charles Lyell was a Scottish geologist who argued that the Earth's pas
 
 **The fixity of species.** Lyell at first held that one species does not change into another. The second volume of the *Principles* ([1832](#lyell-1830)) sets out at length the opposite theory of [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/), and rejects it. Species, he held, die out when conditions change and others crowd them, and new ones take their place. How these come about he left open.
 
-**The word *evolution*.** The earliest known use of the noun for species in English is in the second volume of the *Principles* ([1832](#lyell-1830)). It stands there twice in this sense, both times against Lamarck, once in the phrase "fancied evolution of one species out of another". In the [tenth edition](#lyell-1867) Lyell uses it for the change of species that he had come to accept. The later history is told under [the word](/positioning/subjects/e/evolution/the-word/).
+**The word *evolution*.** Lyell used the noun for species in [1832](#lyell-1830), against Lamarck, when he wrote of the "fancied evolution of one species out of another". In the [tenth edition](#lyell-1867) Lyell uses it for the change of species that he had come to accept. The history of the word is told under [the word](/positioning/subjects/e/evolution/the-word/).
 
 **Influence on Darwin.** From the *Principles* Darwin took the habit of explaining great changes by small causes over long times. He had the first volume with him on the *Beagle*, and later wrote: "I always feel as if my books came half out of Lyell's brains" ([1844](#darwin-1844)). In 1858, when [Alfred Russel Wallace](/positioning/persons/w/wallace/) too had arrived at natural selection, Lyell and Joseph Hooker had Wallace's essay and Darwin's papers presented together.
 
 **The antiquity of man.** Human beings once lived among animals that are now extinct. Lyell gathered the evidence for this in [*The Antiquity of Man*](#lyell-1863) (1863).
 
-**Accepting evolution.** Lyell came round to the change of species only late. The book of 1863 reports Darwin's theory without accepting it, which disappointed [Darwin](#darwin-1863). In 1864 he declared for it in public. The descent of human beings from animals seems to have repelled him, his biographer [Leonard Wilson](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/sir-charles-lyell) writes.
+**Accepting evolution.** Lyell came round to the change of species only late. The book of 1863 reports Darwin's theory without accepting it, which disappointed [Darwin](#darwin-1863). In 1864, when Darwin received the Copley Medal, he declared for it in public. The descent of human beings from animals seems to have repelled him, his biographer [Leonard Wilson](#wilson-lyell) writes.
 
 ---
 
@@ -67,3 +67,4 @@ summary: "Charles Lyell was a Scottish geologist who argued that the Earth's pas
 - <span id="sedgwick-1831"></span>**[Sedgwick, Adam](https://en.wikipedia.org/wiki/Adam_Sedgwick)** (1831). [Presidential address](https://archive.org/details/proceedings118261833geol). *Proceedings of the Geological Society of London* 1.
 - <span id="thomson-1868"></span>**[Thomson, William (Lord Kelvin)](https://en.wikipedia.org/wiki/Lord_Kelvin)** (1868). [On geological time](https://zapatopi.net/kelvin/papers/on_geological_time.html). Address to the Geological Society of Glasgow, 27 February 1868.
 - <span id="whewell-1832"></span>**[Whewell, William](https://en.wikipedia.org/wiki/William_Whewell)** (1832). Review of Charles Lyell, *Principles of Geology*, vol. 2. *Quarterly Review* 47: 103–132.
+- <span id="wilson-lyell"></span>**Wilson, Leonard G.** (n.d.). [Lyell, Charles](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/sir-charles-lyell). *Complete Dictionary of Scientific Biography*, at Encyclopedia.com.

@@ -173,3 +173,23 @@ Paths under `docs/positioning/`; persons by name.
 | Kolmogorov–Sinai entropy | Kolmogorov, `subjects/e/entropy` |
 | The log, replication, data integration | Kreps, `subjects/k/kafka/the-log-and-the-record` |
 | Lakatos and Popper against Kuhn | Kuhn, `subjects/p/philosophy-of-science` |
+| The Lambek calculus, "category" as a type of word, "All grammars leak" | Lambek, `subjects/c/ct/category-theory-of-language` |
+| Curry–Howard–Lambek | Lambek, `subjects/c/ct` |
+| Reversible computing; Maxwell's demon; Earman and Norton | Landauer, Bennett, `subjects/t/thermodynamics/information-and-computation` |
+| Langer on music, with Nagel's objection and Floyd's reply | Langer, `subjects/s/symbolic-forms`, `subjects/l/language/music-and-meaning/formalism-and-expression` |
+| The repeated edge-of-chaos experiment | Langton, Mitchell, `subjects/c/complex-adaptive-systems/disputes-and-neighbours` |
+| Strong artificial life: Boden, Varela | Langton, Varela, `subjects/l/life/life-as-organisation` |
+| Lawvere metric spaces | Lawvere, `subjects/c/ct/enriched-category-theory` |
+| Relations between things | Leibniz, Russell |
+| Lévi-Strauss against Sartre on history | Lévi-Strauss, Sartre, `subjects/s/structuralism` |
+| The engineer as a myth | Lévi-Strauss, Derrida |
+| Cognitive light cone, TAME, Jaeger's objection | Levin, `subjects/c/cognition/philosophy/biology` |
+| The three conditions of selection | Lewontin, `subjects/e/evolution/the-criterion` |
+| The brave officer | Locke, Reid |
+| The block of marble | Leibniz, Locke |
+| The H-theorem, Boltzmann's answer | Loschmidt, Boltzmann, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
+| The Darwinian objection to Gaia; Kirchner | Lovelock, `subjects/l/life/life-and-alive` |
+| "Most of the book is of course Schutz" | Luckmann, Schutz |
+| Maturana against Luhmann | Luhmann, Maturana |
+| Two meanings of uniformity | Lyell, Gould |
+| The mark of the cognitive | Lyon, `subjects/b/basal-cognition` |

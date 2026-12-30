@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Susanne K. Langer (1895–1985)"
 description: "Susanne Langer: signs and symbols, presentational symbolism, art as the form of feeling, music, virtual space and time, and mind."
 summary: "Susanne Langer was an American philosopher who held that making symbols is a basic human need, and that art gives form to feeling."
@@ -12,7 +12,7 @@ summary: "Susanne Langer was an American philosopher who held that making symbol
 
 {% include person-summary.html %}
 
-[Langer](https://en.wikipedia.org/wiki/Susanne_Langer) was born in New York in 1895 to German immigrants. She studied at Radcliffe College, where [Whitehead](/positioning/persons/w/whitehead/) was one of her teachers, and taught for many years in temporary posts. Her first permanent post came in 1954, at Connecticut College. A foundation grant later let her write full time. She died in 1985.
+[Langer](https://en.wikipedia.org/wiki/Susanne_Langer) was born in New York in 1895 to German immigrants. She studied at Radcliffe College, where [Whitehead](/positioning/persons/w/whitehead/) was one of her teachers, and taught for many years in temporary posts. Her first permanent post came in 1954, at Connecticut College. A foundation grant later let her write full time. Failing sight cut her last book short, and she died in 1985.
 
 ---
 
@@ -20,11 +20,9 @@ summary: "Susanne Langer was an American philosopher who held that making symbol
 
 **Signs and symbols.** A *sign*, for Langer, tells us that something is there, while a *symbol* lets us think of what is not there. A footprint is a sign that someone has passed; on hearing "Napoleon" nobody looks round for him ([Peter Windle](#windle-iep)). Animals use signs; people make symbols all the time, she argued, in speech, rite, myth and art. This *symbolic transformation* is the "new key" of her title ([*Philosophy in a New Key*](#langer-1942), 1942).
 
-**Discursive and presentational symbols.** A sentence is built of words with fixed meanings, one after another: it is *discursive*. A picture has no such words and is taken in all at once: it is *presentational*, and what it means cannot be put into words without loss. Both carry meaning ([1942](#langer-1942)). What cannot be said may be shown, she held after [Wittgenstein](/positioning/persons/w/wittgenstein/), and showing is meaning too ([Windle](#windle-iep)).
+**Discursive and presentational symbols.** A sentence is built of words with fixed meanings, one after another: it is *discursive*. A picture has no such words and is taken in all at once: it is *presentational*, and what it means cannot be put into words without loss. Both carry meaning ([1942](#langer-1942)). For the early [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/) one must be silent about what cannot be said. Langer held that symbols other than words can express thoughts that language cannot ([Windle](#windle-iep)).
 
-**After Cassirer.** [Cassirer](/positioning/persons/c/cassirer/) had studied the [symbolic forms](/positioning/subjects/s/symbolic-forms/), the ways in which people give shape to their world. She took his account into the theory of art, and translated his [*Language and Myth*](#cassirer-1925).
-
-**Influence.** [Goodman](/positioning/persons/g/goodman/) was among her students, and the anthropologist Clifford Geertz took up her idea of the symbol ([Juliet Floyd](#floyd-2026)).
+**Symbolic forms.** [Ernst Cassirer](/positioning/persons/c/cassirer/) had studied the [symbolic forms](/positioning/subjects/s/symbolic-forms/), the ways in which people give shape to their world. She took his account into the theory of art, and translated his [*Language and Myth*](#cassirer-1925).
 
 ---
 
@@ -34,21 +32,21 @@ summary: "Susanne Langer was an American philosopher who held that making symbol
 
 **Music** she called "a tonal analogue of emotive life" ([1953](#langer-1953)). It rises and falls, tenses and rests as feeling does, but no fixed meaning is ever assigned to it: she called it an *unconsummated symbol* ([1942](#langer-1942)).
 
-**Virtual space and time.** Each art, she held, creates an appearance of its own, its *primary illusion*: painting a space that is only for the eye, music a time that is heard, dance a play of powers, literature a remembered life ([1953](#langer-1953)).
+**Virtual space and time.** Each art, she held, creates an appearance of its own, its *primary illusion*, which is virtual, as a mirror image is: painting a space that is only for the eye, music a time that is heard, dance a play of powers, literature a remembered life ([1953](#langer-1953)).
 
 ---
 
 ## Mind
 
-**Feeling and the act.** In her last work she traced *feeling* from the life of the body up to the human mind. The unit of life is for her the *act*, a process that runs through phases, found from the cell to the whole creature; a feeling is an act, or a phase of one, that is felt ([*Mind*](#langer-1967), 1967–82; [Windle](#windle-iep)). Failing sight cut the third volume short.
+**Feeling and the act.** In her last work she traced *feeling* from the life of the body up to the human mind. The unit of life is for her the *act*, a process that runs through phases, found from the cell to the whole creature. A feeling is a phase of such an act that is felt ([*Mind*](#langer-1967), 1967–82; [Windle](#windle-iep)).
 
 ---
 
 ## Criticism
 
-**Likeness of form is not yet meaning.** That music and feeling share a shape does not make music a symbol of feeling, objected [Ernest Nagel](#nagel-1943) (1943). Floyd answers that Langer never said the likeness was enough ([2026](#floyd-2026)).
+**Likeness and meaning.** That music and feeling share a shape does not make music a symbol of feeling, objected [Ernest Nagel](#nagel-1943) (1943). Floyd answers that Langer never said the likeness was enough ([2026](#floyd-2026)).
 
-**No measure of good art.** Her theory gives no way to tell good works from bad, [Richard Wollheim](https://en.wikipedia.org/wiki/Richard_Wollheim) and others have objected, as Floyd reports ([2026](#floyd-2026)).
+**Good and bad art.** Her theory gives no way to tell good works from bad, objected Richard Wollheim. Langer, answers [Juliet Floyd](#floyd-2026), who reports this, was more interested in helping people to see and hear forms well than in ranking works.
 
 ---
 

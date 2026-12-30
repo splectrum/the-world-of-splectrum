@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Rolf Landauer (1927–1999)"
 description: "Rolf Landauer: the heat that erasing information costs, \"information is physical\", limits on the laws of physics, and conduction in tiny wires."
 summary: "Rolf Landauer was a German-American physicist who asked what computing must cost in energy, and held that information is always something physical."
@@ -22,11 +22,11 @@ summary: "Rolf Landauer was a German-American physicist who asked what computing
 
 **Logical irreversibility** is Landauer's name for a step after which one can no longer tell what went in. The operation AND, for example, gives 0 for three of its four possible inputs. In such a step the machine passes from several possible states into one. Something else must then become more disordered, he argued, and this shows itself as heat ([1961](#landauer-1961)).
 
-**Reversible computing** is computing in which no information is lost. In 1961 Landauer thought that computers cannot do without steps in which some is lost. [Charles Bennett](/positioning/persons/b/bennett/) showed in [1973](#bennett-1973) that every computation can be arranged so that none is lost. Landauer came to share this. Copying a bit, measuring it or moving it need not cost anything either, he wrote, as long as one goes slowly enough ([1991](#landauer-1991)).
+**Reversible computing.** In 1961 Landauer thought that computers cannot do without steps in which information is lost. [Charles Bennett](/positioning/persons/b/bennett/) showed in [1973](#bennett-1973) that they can, and Landauer came to share this. Copying a bit, measuring it or moving it need not cost anything either, he wrote, as long as one goes slowly enough ([1991](#landauer-1991)).
 
-**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics. The demon must clear its memory again and again. By Landauer's principle, Bennett argued in [1982](#bennett-1982), this costs at least as much as the sorting has gained, and so the second law holds. More is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics, by which disorder never decreases by itself. Bennett answered it in [1982](#bennett-1982) with Landauer's principle: the demon must clear its memory again and again, and this costs at least what the sorting has gained. More is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
-**The experiment.** [Antoine Bérut and others](#berut-2012) (2012) erased a bit that consisted of a single tiny bead in a trap with two hollows. The more slowly they did it, the nearer the heat came to Landauer's figure.
+**The experimental test.** [Antoine Bérut and others](#berut-2012) (2012) erased a bit that consisted of a single tiny bead in a trap with two hollows. The more slowly they did it, the nearer the heat came to Landauer's figure.
 
 ---
 
@@ -34,9 +34,9 @@ summary: "Rolf Landauer was a German-American physicist who asked what computing
 
 **Information is physical**, Landauer held ([1991](#landauer-1991); [1996](#landauer-1996)). It is always the state of some thing, such as the charge on one of two electrodes, or a current that flows one way or the other. What can be done with it depends therefore on the laws of physics and on the parts that there are.
 
-**Limits on the laws of physics.** A law of physics is for Landauer a rule for calculating, and calculating needs a real memory. In a finite universe nobody can work out the number π to as many places as they like. Laws that are written in exact mathematics, as if this were possible, are therefore for him only suggestions of how things are. He called this thought speculative himself ([1991](#landauer-1991)). He did not go as far as Konrad Zuse and Edward Fredkin, for whom the universe is itself a computer.
+**Limits on the laws of physics.** A law of physics is for Landauer a rule for calculating, and calculating needs a real memory. In a finite universe nobody can work out the number π to as many places as they like. Laws that are written in exact mathematics, as if this were possible, are therefore for him only suggestions of how things are. He called this thought speculative himself ([1991](#landauer-1991)).
 
-**Doubts about quantum computers.** Such machines might never work in practice, Landauer warned, since small irregularities can throw the calculation back or send it the wrong way ([1991](#landauer-1991)). In [1996](#landauer-1996) he was still pessimistic.
+**Doubts about quantum computers.** Such machines might never work in practice, Landauer warned in [1991](#landauer-1991) and again in [1996](#landauer-1996). In them the calculation moves like a wave, and small irregularities in the machine can throw it back or send it the wrong way.
 
 ---
 
@@ -48,7 +48,7 @@ summary: "Rolf Landauer was a German-American physicist who asked what computing
 
 ## Criticism
 
-**The principle does not save the second law**, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed to stop it. If it does not, the principle cannot stop it either. [Bennett](#bennett-2003) (2003) granted that there is something in this, but held that the principle still explains much. The dispute is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+**Landauer's principle and the second law.** The principle does not save the second law, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed to stop it. If it does not, the principle cannot stop it either. [Bennett](#bennett-2003) (2003) granted that there is something in this, but held that the principle still explains much. The dispute is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Imre Lakatos (1922–1974)"
 description: "Imre Lakatos: theorems through proofs and refutations, research programmes with a hard core, and progressive and degenerating science."
 summary: "Imre Lakatos was a Hungarian philosopher of mathematics and science who held that knowledge grows through criticism and repair."
@@ -18,7 +18,9 @@ summary: "Imre Lakatos was a Hungarian philosopher of mathematics and science wh
 
 ## Mathematics
 
-**Proofs and refutations.** A theorem, Lakatos argued, is not finished when it is proved. Counterexamples show hidden assumptions, and so the statement and its concepts are improved. For many solids, corners minus edges plus faces equals two (*Euler's formula*). A cube with a hollow cube inside gives four, and this forces one to ask what a solid of that kind is ([*Proofs and Refutations*](#lakatos-1976), 1976).
+**Proofs and refutations.** A theorem, Lakatos argued, is not finished when it is proved. Counterexamples show hidden assumptions, and so the statement and its concepts are improved. For many solids, corners minus edges plus faces equals two (*Euler's formula*). A cube with a hollow cube inside gives four, and this forces one to ask what counts as a solid ([*Proofs and Refutations*](#lakatos-1976), 1976).
+
+**Monster-barring** is his name for the easy way out: one changes the definition, so that the awkward solid no longer counts as one. Nothing is learnt in this way, he argued. It is better to search the proof for the step that the counterexample breaks, and to write what that step assumed into the theorem ([1976](#lakatos-1976)).
 
 ---
 
@@ -32,7 +34,7 @@ summary: "Imre Lakatos was a Hungarian philosopher of mathematics and science wh
 
 **Between Popper and Kuhn.** With Popper he wanted an objective standard for science, without the rule, as he read it, that a refuted theory must go. With [Kuhn](/positioning/persons/k/kuhn/) he held that scientists rightly cling to theories, but against Kuhn that several programmes usually compete at once. On Kuhn's account, he objected, a change of theory becomes "a matter for mob psychology" ([1970](#lakatos-1970b)).
 
-**Induction.** That a theory has passed its tests is a sign that it is near the truth only if some principle of *induction* connects the two, he argued in an essay written in 1970, and he asked Popper to grant a little of it. The essay, which also attacked Popper's criterion of science, led to their falling out ([1978](#lakatos-1978); [Musgrave and Pigden](#musgrave-2026)).
+**Induction.** That a theory has passed its tests is a sign that it is near the truth only if some principle of *induction*, reasoning from what has been seen to what has not, connects the two. So he argued in an essay written in 1970, and he asked Popper, who rejected induction, to grant a little of it ([1978](#lakatos-1978); [Musgrave and Pigden](#musgrave-2026)).
 
 **Rational reconstruction.** A history of science told by a standard of what is reasonable is a *rational reconstruction*, and every historian, he held, uses such a standard. *Internal history* tells how knowledge grew by that standard, and *external history* explains the rest ([1971](#lakatos-1971)).
 
@@ -40,7 +42,7 @@ summary: "Imre Lakatos was a Hungarian philosopher of mathematics and science wh
 
 ## Criticism
 
-**The standard binds no one.** If it forbids a degenerating programme, it kills some that would have recovered, and if it only judges, it hardly differs from "anything goes", [Feyerabend](/positioning/persons/f/feyerabend/) objected ([1970](#feyerabend-1970); [*Against Method*](#feyerabend-1975), 1975). Lakatos replied that judging a programme is not telling anyone what to do: one may stay with it, so long as its poor record is admitted ([1971](#lakatos-1971); [1973](#lakatos-1973)). To the charge that this hardly differs from "anything goes" he left no answer, and Musgrave and Pigden call it "still, very much, an open problem" ([2026](#musgrave-2026)). The two had planned a book, [*For and Against Method*](#lakatos-1999); Lakatos never wrote his part, and Feyerabend published his own as *Against Method*.
+**The force of the standard.** If the standard of progress forbids work on a degenerating programme, it kills some that would have recovered. If it only judges, it hardly differs from "anything goes", [Feyerabend](/positioning/persons/f/feyerabend/) objected ([1970](#feyerabend-1970); [*Against Method*](#feyerabend-1975), 1975). Lakatos replied that judging a programme is not telling anyone what to do: one may stay with it, so long as its poor record is admitted ([1971](#lakatos-1971); [1973](#lakatos-1973); letters in [*For and Against Method*](#lakatos-1999)). Whether a standard that only judges still differs from "anything goes" is "still, very much, an open problem" for Musgrave and Pigden ([2026](#musgrave-2026)).
 
 ---
 

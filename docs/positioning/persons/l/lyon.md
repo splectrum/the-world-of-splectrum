@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Pamela Lyon"
 description: "Pamela Lyon, philosopher of biology: the biogenic approach to cognition, the cognitive cell, basal cognition as a field, and valence."
-summary: "Pamela Lyon is a philosopher of biology who studies cognition starting from what all living things do, bacteria included, and not from the human case."
+summary: "Pamela Lyon is a philosopher of biology in Australia who studies cognition starting from what all living things do, bacteria included, and not from the human case."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Lyon
@@ -20,27 +20,27 @@ summary: "Pamela Lyon is a philosopher of biology who studies cognition starting
 
 **The biogenic approach**, as Lyon calls it, studies cognition by starting from the facts of biology and working up to the human case. It asks questions about the mind as questions about living things. The usual way, which she calls *anthropogenic*, takes human cognition as the model and works down. She offers hers as a way in, not as the whole answer ([2006](#lyon-2006)).
 
-**What cognition is for.** It is, on her definition, how an organism becomes familiar with its surroundings, values them and interacts with them, in order to survive, thrive and reproduce ([2015](#lyon-2015)). Among those who asked before her what cognition does for the living thing she names [Maturana](/positioning/persons/m/maturana/) ([2015](#lyon-2015)).
+**What cognition is for.** It is, on her definition, how an organism becomes familiar with its surroundings, values them and interacts with them, in order to survive, thrive and reproduce ([2015](#lyon-2015)). Among those who asked before her what cognition does for the living thing she names [Humberto Maturana](/positioning/persons/m/maturana/).
+
+**Cognition and stress.** When its state is upset, a living thing has to notice this and respond (*stress response*). Cognition and this response evolved together, Lyon proposed, each driving the other ([2014](#lyon-2014)).
 
 **The cognitive cell.** Bacteria have, she argued from the way they process signals, a basic toolkit: sensing, valuing, behaviour, memory, learning, anticipation, decision making and communication. A swimming bacterium keeps a brief trace of what it has just sensed. To call this cognitive is, she wrote, "not wholly metaphorical", though whether the word should be used is for scientists to decide ([2015](#lyon-2015)).
 
 **Valence** is the pull towards something or the push away from it, according to its value for the organism. It need not be conscious, and it is no claim that bacteria have feelings ([with Franz Kuchling](#lyon-2021b), 2021).
 
-**Stress.** Cognition and the response of the body to stress evolved together, she proposed, each driving the other ([2014](#lyon-2014)).
-
 ---
 
 ## A field
 
-**Basal cognition** is the study of cognition in organisms without a nervous system and in the simplest that have one, on the rule of biology to begin with the simplest case. On the field's working definition, cognition is the set of abilities by which organisms become familiar with their surroundings, value them, make use of what helps and avoid what harms ([2021a](#lyon-2021a)). With Fred Keijzer she used the name at a workshop in 2018, and with Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/) she edited two theme issues on it in 2021 and set out its programme ([2021a](#lyon-2021a)).
+**Basal cognition** is the study of cognition in organisms without a nervous system and in the simplest that have one, on the rule of biology to begin with the simplest case. With Fred Keijzer, Detlev Arendt and [Michael Levin](/positioning/persons/l/levin/) she set out its programme ([2021a](#lyon-2021a)). What is found out about it is told under [basal cognition](/positioning/subjects/b/basal-cognition/).
 
-**Against "minimal cognition".** The label suggests something less than the real thing. Cognition is like breathing, she argued: every living thing has it, because staying alive requires it ([2020](#lyon-2020)).
+**The term *minimal cognition*.** The label suggests something less than the real thing. Cognition is like breathing, she argued: every living thing has it, because staying alive requires it ([2020](#lyon-2020)).
 
 ---
 
 ## Criticism
 
-**A mark of the cognitive is missing.** There must be a mark by which to tell what is cognitive, [Fred Adams and Ken Aizawa](#adams-2001) argued (2001), first of all content of its own, not borrowed as a word borrows its meaning from thought. Their argument was aimed at the theory of the *extended mind* and has been carried over to this field. Adams later weighed the claims that plants and bacteria have cognition ([2018](#adams-2018)). The dispute, with Lyon's answer, is told under [basal cognition](/positioning/subjects/b/basal-cognition/).
+**The mark of the cognitive.** What counts as cognitive, and what does not? [Fred Adams and Ken Aizawa](#adams-2001) (2001) asked for a test, a *mark of the cognitive*, and Adams ([2018](#adams-2018)) later asked for it from those who find cognition in plants and bacteria. The dispute, with Lyon's answer, is told under [basal cognition](/positioning/subjects/b/basal-cognition/).
 
 ---
 

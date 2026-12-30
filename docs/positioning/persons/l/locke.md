@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "John Locke (1632–1704)"
 description: "John Locke, English philosopher: empiricism, the blank slate, primary and secondary qualities, personal identity, natural rights, consent and toleration."
 summary: "John Locke was an English philosopher who held that all our ideas come from experience, and that government rests on the consent of people who are by nature free and equal."
@@ -22,7 +22,7 @@ summary: "John Locke was an English philosopher who held that all our ideas come
 
 **The blank slate** (*tabula rasa*). There are no *innate ideas*: no truths are stamped on the mind from birth. If there were any, everybody would know them, and small children do not. Locke's own image is "white paper, void of all characters" ([*Essay*](#locke-1689a) II.i.2). He means that we are born without knowledge, not that we are born without abilities ([Uzgalis](#uzgalis-2022)). The debate over innate ideas is told under [nativism](/positioning/subjects/n/nativism/).
 
-**Ideas.** What the mind deals with directly is its own ideas, and it knows things only through them ([*Essay*](#locke-1689a) IV.iv.3). This is often read as a *representative theory of perception*, though whether he held one is disputed ([Uzgalis](#uzgalis-2022)). [Thomas Reid](/positioning/persons/r/reid/) made it his main target.
+**Ideas.** What the mind deals with directly is its own ideas, and it knows things only through them ([*Essay*](#locke-1689a) IV.iv.3). This is often read as a *representative theory of perception*, in which ideas stand between us and things ([Uzgalis](#uzgalis-2022)). [Thomas Reid](/positioning/persons/r/reid/) made it his main target.
 
 **Primary and secondary qualities.** Solidity, size, shape, motion and number belong to a body itself, and our ideas of them resemble it. Colour and warmth are only powers in the body to produce certain ideas in us, and nothing in it resembles these. A fire gives us both warmth and pain, and nobody thinks that the pain is in the fire. There is no more reason to think that the warmth is ([*Essay*](#locke-1689a) II.viii). The terms come from Boyle.
 
@@ -30,7 +30,7 @@ summary: "John Locke was an English philosopher who held that all our ideas come
 
 **The limits of knowledge.** To know is to see that our ideas agree or do not agree. We know with certainty that we exist, and can prove truths of mathematics and, he holds, the existence of God. The senses assure us of the things around us. In most of life we must go by what is probable ([*Essay*](#locke-1689a) IV).
 
-**The task of philosophy.** Beside great scientists such as Boyle and Newton it is enough to be "an under-labourer in clearing the ground a little", who removes the rubbish that lies in the way of knowledge ([*Essay*](#locke-1689a), Epistle to the Reader).
+**The task of philosophy.** Beside great scientists such as Boyle and Newton it is enough, Locke writes, to be "an under-labourer in clearing the ground a little", who removes the rubbish that lies in the way of knowledge ([*Essay*](#locke-1689a), Epistle to the Reader).
 
 **The three sciences.** At the end of the *Essay* the sciences fall into three: the knowledge of things, or natural philosophy, which for Locke includes God and spirits as well as bodies; the knowledge of how to act, chiefly ethics; and the *doctrine of signs*, which studies ideas and words and is another name for logic (IV.xxi).
 
@@ -48,15 +48,13 @@ summary: "John Locke was an English philosopher who held that all our ideas come
 
 **The state of nature and natural law.** People without a government are free and equal, but not without law. Reason teaches that no one ought to harm another in "life, health, liberty, or possessions". What is lacking is a settled law, an impartial judge and the power to carry out judgements ([*Second Treatise*](#locke-1689b) §§6, 124–126).
 
-**Natural rights** are those that people have before there is any government, for Locke above all the rights to life, liberty and property. The idea is older than Locke, and whether rights or the law of nature comes first in his thought is disputed ([Tuckness](#tuckness-2020)).
+**Natural rights** are those that people have before there is any government, for Locke above all the rights to life, liberty and property. Some readers take the rights as the root of his thought, and others the law of nature, from which the rights then follow ([Tuckness](#tuckness-2020)).
 
 **Consent and the social contract.** Nobody is subject to a government without having consented. By an "original compact" people form one body and accept the decision of the majority ([*Second Treatise*](#locke-1689b) §§95–97). Consent can also be *tacit*, as when someone uses the roads of a country (§119). How this was argued over is told under [authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
 
 **Property.** The earth was given to all in common. But each person owns their own body and its work, and whoever mixes this work with something makes it theirs, provided that "enough, and as good" is left for others ([*Second Treatise*](#locke-1689b) §27). By this rule the peoples of America owned the deer they hunted but not their land, as James Tully and others have pointed out ([Tuckness](#tuckness-2020)).
 
-**The separation of powers.** The power that makes the laws is supreme, and it is dangerous if the same people also carry them out ([*Second Treatise*](#locke-1689b) §§143, 149).
-
-**The right of resistance.** If a government sets out to destroy the lives, liberties and estates it is there to protect, it puts itself at war with the people, who owe it no more obedience ([*Second Treatise*](#locke-1689b) §222).
+**The limits of government.** The power that makes the laws is supreme among the powers of the state, and it is dangerous if the same people also carry them out ([*Second Treatise*](#locke-1689b) §§143, 149). But it is given in trust. If a government sets out to destroy the lives, liberties and estates it is there to protect, it puts itself at war with the people, who owe it no more obedience and have a right to resist (§222).
 
 **Toleration.** Force cannot make anyone believe, so the care of souls is not the business of the state. Locke set limits: he excluded those whose faith binds them to a foreign ruler, and atheists, since in his view an oath could not bind them ([*Letter*](#locke-1689c)).
 
@@ -64,9 +62,9 @@ summary: "John Locke was an English philosopher who held that all our ideas come
 
 ## Criticism
 
-**Inborn structure.** [Gottfried Wilhelm Leibniz](/positioning/persons/l/leibniz/) answered the *Essay* chapter by chapter. The mind is not like white paper but like a block of marble whose veins already mark out a figure. Nothing is in the mind that was not first in the senses, except the mind itself ([*New Essays*](#leibniz-1896)).
+**Inborn structure.** [Gottfried Wilhelm Leibniz](/positioning/persons/l/leibniz/) answered the *Essay* chapter by chapter. The mind is not like white paper, he wrote, but like a block of marble whose veins already mark out a figure. Nothing is in the mind that was not first in the senses, except the mind itself ([*New Essays*](#leibniz-1896)).
 
-**All qualities are in the mind.** [George Berkeley](#berkeley-1710) (1710) could not conceive of a thing that has size and moves but has no colour or any other quality of sense. If colour is only in the mind, he argued, size is there too.
+**Primary qualities.** [George Berkeley](#berkeley-1710) (1710) could not conceive of a thing that has size and moves but has no colour or any other quality of sense. If colour is only in the mind, he argued, size is there too.
 
 **Identity and memory.** Locke's rule, that the same consciousness makes the same person, contradicts itself, objected [Thomas Reid](#reid-1785) (1785). An old general remembers what he did as an officer, and the officer remembered what he did as a boy, but the general has forgotten the boy. By that rule the general is the same person as the officer, and the officer the same as the boy, but the general is not the same as the boy. Some readers reply that consciousness in Locke is more than memory ([Gordon-Roth](#gordon-roth-2025)).
 

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Gottfried Wilhelm Leibniz (1646–1716)"
 description: "Gottfried Wilhelm Leibniz, German philosopher and mathematician: sufficient reason, monads, relational space, innate ideas, the calculus and its notation."
 summary: "Gottfried Wilhelm Leibniz was a German philosopher and mathematician for whom everything has a reason, and the world consists of simple substances that each mirror the whole."
@@ -12,7 +12,7 @@ summary: "Gottfried Wilhelm Leibniz was a German philosopher and mathematician f
 
 {% include person-summary.html %}
 
-[Leibniz](https://plato.stanford.edu/entries/leibniz/) was born in Leipzig in 1646 and became a doctor of law in 1667. In Paris from 1672 to 1676 he learnt mathematics from Christiaan Huygens and built a calculating machine. After that he served the dukes in Hanover for forty years as librarian, historian and councillor. He never set out his philosophy in a single book; it is in short papers and in letters to more than 1,100 people. He died in Hanover in 1716.
+[Leibniz](https://plato.stanford.edu/entries/leibniz/) was born in Leipzig in 1646 and became a doctor of law in 1667. In Paris from 1672 to 1676 he learnt mathematics from Christiaan Huygens and designed a calculating machine. After that he served the dukes in Hanover for forty years as librarian, historian and councillor. He never set out his philosophy in a single book; it is in short papers and in letters to more than 1,100 people. He died in Hanover in 1716.
 
 ---
 
@@ -30,17 +30,19 @@ summary: "Gottfried Wilhelm Leibniz was a German philosopher and mathematician f
 
 ## Space and time
 
-**Relational space.** For [Isaac Newton](/positioning/persons/n/newton/) space exists in itself, with or without things in it. Leibniz held against this, in letters of 1715 and 1716 to Newton's defender Samuel Clarke ([printed 1717](#clarke-1717)), that space is "an Order of Coexistences, as Time is an Order of Successions". It is the way things lie beside one another, and without things there is no space, only the possibility of placing them. His argument is the principle of sufficient reason. If space were something in itself, every place in it would be like every other, and there could be no reason why the world is here and not a little further on. Clarke answered that motion has real effects: if the world turned round, its parts would be driven outwards. Until the twentieth century no one offered a rival theory that did without absolute space ([Huggett and others](#huggett-2021)).
+**Relational space.** For [Isaac Newton](/positioning/persons/n/newton/) space exists in itself, with or without things in it. Leibniz held against this, in letters of 1715 and 1716 to Newton's defender Samuel Clarke ([printed 1717](#clarke-1717)), that space is "an Order of Coexistences, as Time is an Order of Successions". It is the way things lie beside one another, and without things there is no space, only the possibility of placing them. His argument is the principle of sufficient reason. If space were something in itself, every place in it would be like every other, and there could be no reason why the world is here and not a little further on. Clarke answered that motion has real effects: if the world turned round, its parts would be driven outwards.
 
 ---
 
 ## Knowledge
 
-**Innate ideas.** [John Locke](/positioning/persons/l/locke/) had compared the mind to white paper on which experience writes. Leibniz replied with the [*New Essays*](#leibniz-1896), written in 1704 and printed in 1765. Some ideas and principles, he argued, are in the mind from the start, as dispositions that experience brings out. The mind is like a block of marble whose veins already trace a figure, though work is needed to bring it out. Nothing is in the understanding that was not first in the senses, except the understanding itself. The debate goes on under [nativism](/positioning/subjects/n/nativism/).
+**Truths of reason and truths of fact.** A truth of reason is necessary: its opposite is impossible, and one can take it apart step by step until one reaches what is plainly true. A truth of fact could have been otherwise. It too has a reason, but that reason leads to further ones without end, and for Leibniz it rests at last in God ([*Monadology*](#leibniz-1898) §§33–38).
+
+**Innate ideas.** [John Locke](/positioning/persons/l/locke/) had compared the mind to white paper on which experience writes. Leibniz replied with the [*New Essays*](#leibniz-1896), written in 1704 and printed in 1765. Some ideas and principles, he argued, are in the mind from the start, as dispositions that experience brings out. The mind is like a block of marble whose veins already trace a figure, he wrote, though work is needed to bring it out. Nothing is in the understanding that was not first in the senses, he added, except the understanding itself. The debate goes on under [nativism](/positioning/subjects/n/nativism/).
 
 **Small perceptions** (*petites perceptions*). The mind perceives much more than it notices. We hear the sea roar, and so we must in some way hear each single wave, although we are not aware of it ([*New Essays*](#leibniz-1896)).
 
-**Clear and confused knowledge.** Knowledge is *clear* if I can recognise the thing. It is still *confused* if I cannot say by which marks I do so. Painters judge a work well, yet can often say only that something is missing. Through Christian Wolff this distinction reached [Alexander Baumgarten](/positioning/persons/b/baumgarten/), who built aesthetics on it ([Guyer](#guyer-2026)).
+**Clear and confused knowledge.** In a short paper of [1684](#leibniz-1684) Leibniz sorts knowledge into kinds. It is *clear* if I can recognise the thing. It is still *confused* if I cannot say by which marks I do so. Painters judge a work well, yet can often say only that something is missing. Through Christian Wolff this distinction reached [Alexander Baumgarten](/positioning/persons/b/baumgarten/), who built aesthetics on it ([Guyer](#guyer-2026)).
 
 ---
 
@@ -54,13 +56,13 @@ summary: "Gottfried Wilhelm Leibniz was a German philosopher and mathematician f
 
 ## China
 
-The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 1699) sets Europe and China side by side as the two high cultures of the world. Europe leads in logic and mathematics, China in ethics and politics, he writes, and he proposes that the Chinese send missionaries to Europe to teach natural theology. How European philosophers of the time read China is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
+**Europe and China.** The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 1699) sets Europe and China side by side as the two high cultures of the world. Europe leads in logic and mathematics, China in ethics and politics, he writes, and he proposes that the Chinese send missionaries to Europe to teach natural theology. How European philosophers of the time read China is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
 ---
 
 ## Criticism
 
-[Bertrand Russell](/positioning/persons/r/russell/) ([1903](#russell-1903)) attacked the view, which he found in Leibniz, that a relation between two things can be resolved into properties of each. If *L* is longer than *M*, one can try to make this a property of *L* alone; but the property is that of being longer than *M*, and *M* is there again. So relations between things, Russell concluded, are real, and cannot be dissolved into properties of single things.
+**Relations.** [Bertrand Russell](/positioning/persons/r/russell/) ([1903](#russell-1903)) attacked the view, which he found in Leibniz, that a relation between two things can be resolved into properties of each. If *L* is longer than *M*, one can try to make this a property of *L* alone; but the property is that of being longer than *M*, and *M* is there again. So relations between things, Russell concluded, are real, and cannot be dissolved into properties of single things.
 
 ---
 
@@ -70,7 +72,7 @@ The preface of the [*Novissima Sinica*](#leibniz-1699) (1697, second edition 169
 - <span id="cajori-1928"></span>**[Cajori, Florian](https://en.wikipedia.org/wiki/Florian_Cajori)** (1928–29). *A History of Mathematical Notations*, [vol. 1](https://archive.org/details/b29980343_0001) and [vol. 2](https://archive.org/details/b29980343_0002). Chicago: Open Court.
 - <span id="clarke-1717"></span>**[Clarke, Samuel](https://en.wikipedia.org/wiki/Samuel_Clarke)** (ed.) (1717). [*A Collection of Papers, which Passed between the Late Learned Mr. Leibnitz, and Dr. Clarke, in the Years 1715 and 1716*](https://archive.org/details/b30520022). London: James Knapton.
 - <span id="guyer-2026"></span>**Guyer, Paul** (2026). [18th century German aesthetics](https://plato.stanford.edu/entries/aesthetics-18th-german/). *Stanford Encyclopedia of Philosophy* (first published 2007).
-- <span id="huggett-2021"></span>**Huggett, Nick**, Carl Hoefer and James Read (2021). [Absolute and relational space and motion: post-Newtonian theories](https://plato.stanford.edu/entries/spacetime-theories/). *Stanford Encyclopedia of Philosophy* (first published 2006).
+- <span id="leibniz-1684"></span>**Leibniz, Gottfried Wilhelm** (1684). Meditationes de cognitione, veritate et ideis. *Acta Eruditorum*, November 1684: 537–542. English title: Meditations on knowledge, truth, and ideas.
 - <span id="leibniz-1699"></span>**Leibniz, Gottfried Wilhelm** (1699). [*Novissima Sinica historiam nostri temporis illustratura*](https://archive.org/details/bub_gb_l335fd0Ku6UC), 2nd edition. First edition 1697.
 - <span id="leibniz-1710"></span>**Leibniz, Gottfried Wilhelm** (1710). *Essais de théodicée*. Amsterdam. Quoted from [*Theodicy*](https://www.gutenberg.org/ebooks/17147), tr. E. M. Huggard.
 - <span id="leibniz-1890"></span>**Leibniz, Gottfried Wilhelm**. Fragment XIV of the preparatory papers on the general characteristic. In C. I. Gerhardt (ed.), [*Die philosophischen Schriften*, vol. 7](https://archive.org/details/11172348bsb). Berlin: Weidmann, 1890.

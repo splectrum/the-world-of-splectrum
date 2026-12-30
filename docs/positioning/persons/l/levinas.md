@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Emmanuel Levinas (1906–1995)"
 description: "Emmanuel Levinas, philosopher: ethics as first philosophy, the face, alterity and infinity, enjoyment and separation, the Saying and the Said, justice."
 summary: "Emmanuel Levinas was a French philosopher for whom ethics comes first: in the face of another person I find a claim on me that I did not choose."
@@ -34,11 +34,9 @@ summary: "Emmanuel Levinas was a French philosopher for whom ethics comes first:
 
 **Separation.** A being that enjoys and has a home has an inner life of its own, its *interiority*. Only somebody who is separate in this way can receive another. Separation is therefore for Levinas a condition of ethics, and not what ethics has to overcome. The home makes it possible to welcome someone, in *hospitality* ([Bergo](#bergo-2025)).
 
-**A common world through language.** Two people who speak with each other do not share a world beforehand, Levinas holds. They are separate, and each addresses the other. By naming things to another I offer what was mine: to speak is "to make the world common" ([1961](#levinas-1961), quoted in French by [Hiraishi](#hiraishi-2016)).
+**A common world through language.** Two people who speak with each other do not share a world beforehand, Levinas holds. They are separate, and each addresses the other. By naming things to another I offer what was mine: to speak is "to make the world common" ([1961](#levinas-1961), quoted by [Hiraishi](#hiraishi-2016)).
 
-**The Saying and the Said** are two sides of language ([*Otherwise than Being*](#levinas-1974), 1974). The *Said* is what is stated. The *Saying* is the turning to somebody in which it is stated, and in which the speaker is open to the other. Whatever is said presupposes the Saying.
-
-**Substitution** is to answer in the place of another. The self, for Levinas, has not chosen the claim of the other. It is *hostage* to it, and nobody else can answer in its stead ([1974](#levinas-1974)).
+**The Saying and the Said** are two sides of language ([*Otherwise than Being*](#levinas-1974), 1974). The *Said* is what is stated. The *Saying* is the turning to somebody in which it is stated, and in which the speaker is open to the other. Whatever is said presupposes the Saying. In it, for Levinas, the self is already bound to the other by a claim that it has not chosen. It answers in the place of the other, which he calls *substitution*, and nobody can answer in its stead ([1974](#levinas-1974)).
 
 ---
 
@@ -50,23 +48,21 @@ summary: "Emmanuel Levinas was a French philosopher for whom ethics comes first:
 
 ## Being without the other
 
-**The *il y a*,** the "there is", is being without anyone or anything, as in a night without sleep ([*Existence and Existents*](#levinas-1947a), 1947). Levinas asks how a self gets out of it. In [*Time and the Other*](#levinas-1947b) (1947) the way leads through the relation to another, who brings a time that is not my own. Death is one example of otherness in this book, and otherness is seen most fully, he writes, in the feminine.
+**The *il y a*,** the "there is", is being without anyone or anything, as in a night without sleep ([*Existence and Existents*](#levinas-1947a), 1947). Levinas asks how a self gets out of it. In [*Time and the Other*](#levinas-1947b) (1947) the way leads through the relation to another, who brings a time that is not my own. Death is one example of otherness in this book. The fullest one, he writes, is the feminine.
 
-**Against Heidegger.** Levinas's objection is that Heidegger, like much of Western philosophy, puts being before the other person ([Bergo](#bergo-2025)). He had come to Freiburg as an admirer. After Heidegger had joined the Nazi Party, Levinas wrote of a deep need to leave the climate of Heidegger's philosophy ([1947a](#levinas-1947a)).
+**The break with Heidegger.** Levinas's objection is that Heidegger, like much of Western philosophy, puts being before the other person ([Bergo](#bergo-2025)). He had come to Freiburg as an admirer. After Heidegger had joined the Nazi Party, Levinas wrote of a deep need to leave the climate of Heidegger's philosophy ([1947a](#levinas-1947a)).
 
 ---
 
 ## Criticism
 
-**Can one leave the language of being?** Levinas wants to go beyond the philosophy of being and must do so in its language, objected [Jacques Derrida](/positioning/persons/d/derrida/) ([1964](#derrida-1964)), and an other who was wholly other could not be met at all. *Otherwise than Being* is in part an answer ([Bergo](#bergo-2025)). In [1997](#derrida-1997) Derrida called *Totality and Infinity* a "treatise on hospitality", and made this a theme of his own.
+**Can one leave the language of being?** Levinas wants to go beyond the philosophy of being and must do so in its language, objected [Jacques Derrida](/positioning/persons/d/derrida/) ([1964](#derrida-1964)), and an other who was wholly other could not be met at all. *Otherwise than Being* is in part an answer ([Bergo](#bergo-2025)).
 
 **Politics.** The social and political steps that lead from the single face to all people are lacking, objected [Gillian Rose](#rose-1992) (1992). [Annabel Herzog](#herzog-2020) (2020) finds them in the readings of the Talmud, where politics is first of all care for people's hunger.
 
-**Give and take.** [Paul Ricoeur](/positioning/persons/r/ricoeur/) sets a mutual give and take against the asymmetry ([1990](#ricoeur-1990)). In a letter to Levinas he wrote that the face of the other can summon me only if it can awaken self-esteem in me ([Sautereau](#sautereau-2013)).
+**Reciprocity.** [Paul Ricoeur](/positioning/persons/r/ricoeur/) sets a mutual give and take against the asymmetry ([1990](#ricoeur-1990)). In a letter to Levinas he wrote that the face of the other can summon me only if it can awaken self-esteem in me ([Sautereau](#sautereau-2013)).
 
-**The feminine.** [Simone de Beauvoir](/positioning/persons/b/beauvoir/) ([1949](#beauvoir-1949)) objected that Levinas deliberately takes a man's point of view here. When he calls woman a mystery, he means a mystery for man, and a description that is meant to be objective asserts a male privilege.
-
-**The theological turn.** Phenomenology should keep to what shows itself, holds [Dominique Janicaud](#janicaud-1991) (1991). Levinas is for him among those who carried it over into theology.
+**The feminine.** [Simone de Beauvoir](/positioning/persons/b/beauvoir/) ([1949](#beauvoir-1949)) objected that Levinas deliberately takes a man's point of view in *Time and the Other*. When he calls woman a mystery, he means a mystery for man, and a description that is meant to be objective asserts a male privilege.
 
 ---
 
@@ -76,11 +72,9 @@ summary: "Emmanuel Levinas was a French philosopher for whom ethics comes first:
 - <span id="bergo-2025"></span>**Bergo, Bettina** (2025). [Emmanuel Levinas](https://plato.stanford.edu/entries/levinas/). *Stanford Encyclopedia of Philosophy* (first published 23 July 2006, revised 29 September 2025).
 - <span id="cook-2022"></span>**Cook, Daniel** (2022). [The more-than-human other of Levinas's *Totality & Infinity*](https://doi.org/10.5195/jffp.2022.1008). *Journal of French and Francophone Philosophy* 30(1): 58–78.
 - <span id="derrida-1964"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1964). Violence et métaphysique: essai sur la pensée d'Emmanuel Levinas. *Revue de métaphysique et de morale* 69(3): 322–354 and 69(4): 425–473. Reprinted in *L'écriture et la différence*. Paris: Éditions du Seuil, 1967. English: "Violence and metaphysics", in *Writing and Difference*, tr. Alan Bass. Chicago: University of Chicago Press, 1978.
-- <span id="derrida-1997"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1997). *Adieu à Emmanuel Lévinas*. Paris: Galilée. English: *Adieu to Emmanuel Levinas*, tr. Pascale-Anne Brault and Michael Naas. Stanford: Stanford University Press, 1999.
 - <span id="herzog-2020"></span>**Herzog, Annabel** (2020). *Levinas's Politics: Justice, Mercy, Universality*. Philadelphia: University of Pennsylvania Press.
 - <span id="hiraishi-2016"></span>**Hiraishi, Koki** (2016). [*Le statut philosophique de l'enseignement chez Emmanuel Levinas*](https://publication-theses.unistra.fr/public/theses_doctorat/2016/Hiraishi_Koki_2016_ED520.pdf). Doctoral thesis, Université de Strasbourg.
 - <span id="husserl-1931"></span>**[Husserl, Edmund](/positioning/persons/h/husserl/)** (1931). *Méditations cartésiennes: introduction à la phénoménologie*, tr. Gabrielle Peiffer and Emmanuel Levinas. Paris: Armand Colin. German: *Cartesianische Meditationen und Pariser Vorträge*, ed. Stephan Strasser, Husserliana 1. The Hague: Martinus Nijhoff, 1950. English: *Cartesian Meditations*, tr. Dorion Cairns. The Hague: Martinus Nijhoff, 1960.
-- <span id="janicaud-1991"></span>**[Janicaud, Dominique](https://en.wikipedia.org/wiki/Dominique_Janicaud)** (1991). *Le tournant théologique de la phénoménologie française*. Combas: Éditions de l'Éclat.
 - <span id="levinas-1930"></span>**Levinas, Emmanuel** (1930). *Théorie de l'intuition dans la phénoménologie de Husserl*. Paris: Alcan. English: *The Theory of Intuition in Husserl's Phenomenology*, tr. André Orianne. Evanston: Northwestern University Press, 1973.
 - <span id="levinas-1947a"></span>**Levinas, Emmanuel** (1947a). *De l'existence à l'existant*. Paris: Fontaine. English: *Existence and Existents*, tr. Alphonso Lingis. The Hague: Martinus Nijhoff, 1978.
 - <span id="levinas-1947b"></span>**Levinas, Emmanuel** (1947b). "Le temps et l'autre". In Jean Wahl (ed.), *Le Choix, le Monde, l'Existence*. Grenoble and Paris: Arthaud. English: *Time and the Other*, tr. Richard A. Cohen. Pittsburgh: Duquesne University Press, 1987.

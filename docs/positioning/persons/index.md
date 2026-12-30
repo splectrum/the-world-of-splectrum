@@ -275,7 +275,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Lambek, Joachim (1922–2014)](/positioning/persons/l/lambek/) · mathematician<span class="kw">{% include person-summary.html of="l/lambek" %}</span>
 - [Landauer, Rolf (1927–1999)](/positioning/persons/l/landauer/) · physicist<span class="kw">{% include person-summary.html of="l/landauer" %}</span>
 - [Langer, Susanne K. (1895–1985)](/positioning/persons/l/langer/) · philosopher<span class="kw">{% include person-summary.html of="l/langer" %}</span>
-- [Langton, Christopher (1948–)](/positioning/persons/l/langton/) · computer scientist<span class="kw">{% include person-summary.html of="l/langton" %}</span>
+- [Langton, Christopher (c. 1948–)](/positioning/persons/l/langton/) · computer scientist<span class="kw">{% include person-summary.html of="l/langton" %}</span>
 - [Laski, Harold (1893–1950)](/positioning/persons/l/laski/) · political theorist<span class="kw">{% include person-summary.html of="l/laski" %}</span>
 - [Latour, Bruno (1947–2022)](/positioning/persons/l/latour/) · philosopher, sociologist of science<span class="kw">{% include person-summary.html of="l/latour" %}</span>
 - [Lawvere, F. William (1937–2023)](/positioning/persons/l/lawvere/) · mathematician<span class="kw">{% include person-summary.html of="l/lawvere" %}</span>

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Jean-François Lyotard (1924–1998)"
 description: "Jean-François Lyotard, philosopher: incredulity toward metanarratives, language games, performativity, the differend, the figural and the sublime."
 summary: "Jean-François Lyotard was a French philosopher who described the postmodern as disbelief in the great stories about the goal of history, and asked how justice is possible without them."
@@ -12,7 +12,7 @@ summary: "Jean-François Lyotard was a French philosopher who described the post
 
 {% include person-summary.html %}
 
-[Lyotard](https://plato.stanford.edu/entries/lyotard/) was born in Vincennes in 1924. He studied at the Sorbonne and from 1950 taught at a school in Constantine, in Algeria. For some years he belonged to the Marxist group *Socialisme ou Barbarie*, with [Cornelius Castoriadis](/positioning/persons/c/castoriadis/), but by 1966 he had lost his belief in Marxism as a theory of the whole. Later he taught at Vincennes and in the United States, at Irvine and Emory. He died in Paris in 1998 ([Ashley Woodward](#woodward-iep)).
+[Lyotard](https://plato.stanford.edu/entries/lyotard/) was born near Paris in 1924. He studied at the Sorbonne and from 1950 taught at a school in Constantine, in Algeria. For some years he belonged to the Marxist group *Socialisme ou Barbarie*, with [Cornelius Castoriadis](/positioning/persons/c/castoriadis/), but by 1966 he had lost his belief in Marxism as a theory of the whole. Later he taught at Vincennes and in the United States, at Irvine and Emory. He died in Paris in 1998 ([Ashley Woodward](#woodward-iep)).
 
 ---
 
@@ -24,11 +24,9 @@ summary: "Jean-François Lyotard was a French philosopher who described the post
 
 **The heterogeneity of language games** means that the many ways of speaking each have rules of their own. Lyotard took the term *language game* from [Ludwig Wittgenstein](/positioning/persons/w/wittgenstein/). To describe, to tell a story and to command are different games, and none of them, he argues, can set the rules for the others.
 
-**Consensus** cannot be the goal of discourse for Lyotard, for it puts what is different under one rule. This is aimed at [Jürgen Habermas](/positioning/persons/h/habermas/), for whom speakers who argue are bound to rules that all share, and argument aims at agreement ([Gary Aylesworth](#aylesworth-2015)). What is needed, Lyotard writes, is an idea of justice that does not depend on consensus and that respects the difference between the games. [Ian Erickson](#erickson-1991) reports that Habermas classed Lyotard among the "neoconservatives".
+**Consensus** cannot be the goal of discourse for Lyotard, for it puts what is different under one rule. This is aimed at [Jürgen Habermas](/positioning/persons/h/habermas/), for whom speakers who argue are bound to rules that all share, and argument aims at agreement ([Gary Aylesworth](#aylesworth-2015)). What is needed, Lyotard writes, is an idea of justice that does not depend on consensus and that respects the difference between the games.
 
-**Performativity** is Lyotard's name for the rule that knowledge counts by its efficiency. When the great stories lose their force, he argues, this rule takes their place. One no longer asks whether something is true, but what use it is.
-
-**Paralogy** is the search for new moves that change the rules of the game. Lyotard sets it against performativity.
+**Performativity** is Lyotard's name for the rule that knowledge counts by its efficiency. When the great stories lose their force, he argues, this rule takes their place. One no longer asks whether something is true, but what use it is. Against this Lyotard sets *paralogy*, the search for new moves that change the rules of the game.
 
 ---
 
@@ -40,7 +38,7 @@ summary: "Jean-François Lyotard was a French philosopher who described the post
 
 **Bearing witness.** A verdict cannot put such a wrong right. But one can show that there is a differend, and look for new ways of saying what could not be said. For Lyotard this is a task of politics and above all of art ([Woodward](#woodward-iep)).
 
-**Phrases** take the place of language games in *The Differend*. A phrase is for Lyotard anything that happens and calls for another phrase to follow, and a gesture or a silence can be one too ([Woodward](#woodward-iep)). Each belongs to a *regimen*, such as describing, commanding or questioning. Phrases of different regimens cannot be translated into one another. But they can be linked, and *genres* of discourse say to what end.
+**Phrases** take the place of language games in *The Differend*. A phrase is for Lyotard anything that happens and calls for another phrase to follow, and a gesture or a silence can be one too ([Woodward](#woodward-iep)). Each belongs to a *regimen*, such as describing, commanding or questioning. Phrases of different regimens cannot be translated into one another. But they can be linked. A *genre* of discourse sets the goal for this: in comedy a command may be followed by something that makes people laugh, on a battlefield by action ([Woodward](#woodward-iep)).
 
 ---
 
@@ -58,7 +56,7 @@ summary: "Jean-François Lyotard was a French philosopher who described the post
 
 ## Criticism
 
-**Between Lyotard and Habermas.** One can agree with Lyotard "that we need no more metanarratives, but with Habermas that we need less dryness", wrote [Richard Rorty](#rorty-1984) (1984, quoted by [Erickson](#erickson-1991)). He missed in Lyotard the sense of belonging to a community.
+**Community.** One can agree with Lyotard "that we need no more metanarratives, but with Habermas that we need less dryness", wrote [Richard Rorty](#rorty-1984) (1984, quoted by [Erickson](#erickson-1991)). He missed in Lyotard the sense of belonging to a community.
 
 **A rule for all games.** Lyotard asks that the plurality of games be respected. But this is itself a rule that holds for all of them, notes [Woodward](#woodward-iep), and Lyotard admits it.
 

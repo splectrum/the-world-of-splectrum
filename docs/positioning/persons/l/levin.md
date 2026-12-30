@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Michael Levin (1969–)"
 description: "Michael Levin: bioelectric signals in growth, two-headed worms, xenobots, cells as agents, the cognitive light cone and TAME."
 summary: "Michael Levin is an American biologist who studies how electrical signals between cells help to shape a body, and treats cells as agents with goals of their own."
@@ -12,33 +12,31 @@ summary: "Michael Levin is an American biologist who studies how electrical sign
 
 {% include person-summary.html %}
 
-[Levin](https://en.wikipedia.org/wiki/Michael_Levin_(biologist)) was born in Moscow in 1969, and his family moved to the United States in 1978. He studied computer science and biology at Tufts and took his doctorate in genetics at Harvard with Clifford Tabin. He had his own laboratory at the Forsyth Institute from 2000, and since 2008 has been at Tufts, where he directs the Allen Discovery Center.
+[Levin](https://en.wikipedia.org/wiki/Michael_Levin_(biologist)) was born in Moscow in 1969, and his family moved to the United States in 1978. He studied computer science and biology at Tufts and took his doctorate in genetics at Harvard with Clifford Tabin. He had his own laboratory at the Forsyth Institute from 2000, and since 2009 has been at Tufts, where he directs the Allen Discovery Center.
 
 ---
 
 ## Bodies
 
-**Bioelectric signals.** All cells, not only nerve cells, keep a voltage across their outer membrane. Patterns of it help to decide what grows where, a *bioelectric code* ([with Christopher Martyniuk](#levin-2018), 2018).
+**Bioelectric signals.** All cells, not only nerve cells, keep a voltage across their outer membrane. Patterns of this voltage help to decide what grows where, and Levin calls them a *bioelectric code* ([with Christopher Martyniuk](#levin-2018), 2018). In frog embryos his group changed the voltage of cells that would have become something else. Some of them then formed well-shaped eyes, even far from the head ([Vaibhav Pai and others](#pai-2012), 2012).
 
-**Eyes in the wrong place.** Changing the voltage of other cells in a frog embryo made them form well-shaped eyes, even far from the head ([Vaibhav Pai and others](#pai-2012), 2012).
-
-**Pattern memory: two-headed flatworms.** A brief disturbance of the electrical links between cells can make a cut worm grow two heads. Cut again, in plain water, it grows two heads again, though its genes are unchanged, and another treatment sets it back ([Néstor Oviedo and others](#oviedo-2010), 2010; [Fallon Durant and others](#durant-2017), 2017). Levin calls this a *pattern memory*: the tissue keeps the shape it will regrow, and not in its genes ([2022](#levin-2022)).
+**Pattern memory.** A flatworm that is cut in two grows whole again. A brief disturbance of the electrical links between cells can make a cut worm grow two heads. Cut again, in plain water, it grows two heads again, though its genes are unchanged, and another treatment sets it back ([Néstor Oviedo and others](#oviedo-2010), 2010; [Fallon Durant and others](#durant-2017), 2017). Levin calls this a *pattern memory*: the tissue keeps the shape it will regrow, and not in its genes ([2022](#levin-2022)).
 
 **Xenobots and anthrobots.** *Xenobots* are small moving bodies built with [Josh Bongard](https://en.wikipedia.org/wiki/Josh_Bongard)'s group from frog cells after designs found by computer ([Sam Kriegman and others](#kriegman-2020), 2020). Later ones gather loose cells into new xenobots ([2021](#kriegman-2021)). *Anthrobots* form by themselves from human lung cells, and in a dish helped scratched nerve tissue to close ([Gizem Gumuskaya and others](#gumuskaya-2023), 2023).
 
-**Learning and wholes.** In 17 of 19 models of gene networks that could learn, training raised a measure of how far the whole is more than its parts ([with Federico Pigozzi and Adam Goldstein](#pigozzi-2025), 2025).
+**Learning without a brain.** Genes switch one another on and off, and so form a network. In computer models such a network can learn as Pavlov's dog did, to answer one signal as it answers another. After such training the network as a whole told more about what it would do next than its parts did one by one. Levin takes this as a sign that learning binds parts into one agent ([with Federico Pigozzi and Adam Goldstein](#pigozzi-2025), 2025).
 
 ---
 
 ## Minds
 
-**Cells as agents.** A cell may be treated as an agent with goals of its own, Levin and [Daniel Dennett](/positioning/persons/d/dennett/) argued; it need not be conscious ([2020](#levin-2020)).
+**Cells as agents.** A cell may be treated as an agent with goals of its own, Levin and [Daniel Dennett](/positioning/persons/d/dennett/) argued, and it need not be conscious for this. One then need not steer every cell. A simple signal, such as the voltage that says "build an eye here", is enough, and the cells do the rest and stop when the organ is done ([2020](#levin-2020)).
 
 **The cognitive light cone** is the size, in space and time, of the largest goal something can pursue. By it he compares minds: it is small for a cell and large for a human being ([2019](#levin-2019)).
 
 **TAME**, the *Technological Approach to Mind Everywhere*, holds that cognition is a matter of degree, with no "clear bright line" between "true" cognition and "just physics". How much agency to ascribe is for him a matter for experiment: the best description is the one that gives the best prediction and control ([2022](#levin-2022)).
 
-**[Basal cognition](/positioning/subjects/b/basal-cognition/)** is cognition as found before and without brains. With [Pamela Lyon](/positioning/persons/l/lyon/) and others he edited a collection on it ([2021](#lyon-2021)).
+**Basal cognition** is cognition as found before and without brains. With [Pamela Lyon](/positioning/persons/l/lyon/) and others he set out its programme ([2021](#lyon-2021)). More is told under [basal cognition](/positioning/subjects/b/basal-cognition/).
 
 **Platonic space** is his name for a realm of patterns, not physical, from which, he proposes, forms and ways of behaving come ([2026](#levin-2026)). [Sara Walker](/positioning/persons/w/walker/) and [Ricard Solé](/positioning/persons/s/sole/), who have worked with him, are sceptical ([Natalie Wolchover](#wolchover-2026)).
 
@@ -46,7 +44,7 @@ summary: "Michael Levin is an American biologist who studies how electrical sign
 
 ## Criticism
 
-**Intelligence is more than solving problems.** Levin reduces it to that, argued [Johannes Jaeger](#jaeger-2024) (2024), leaves open where goals come from, and passes over what sets living things apart, that they make themselves. Jaeger did not doubt the experiments.
+**Intelligence and solving problems.** Levin reduces intelligence to solving problems, argued [Johannes Jaeger](#jaeger-2024) (2024), who does not doubt the experiments. This leaves open where goals come from, and who decides what the problem is. It also passes over what sets living things apart, that they make themselves.
 
 ---
 

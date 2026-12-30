@@ -18,15 +18,15 @@ summary: "Edward Lorenz was an American meteorologist who showed that a system c
 
 ## Chaos
 
-**Deterministic chaos** is behaviour that follows fixed laws and still never repeats and cannot be predicted far ahead ([Robert Bishop](#bishop-2024)). Lorenz's paper of [1963](#lorenz-1963) is usually taken as its discovery. The word came later, with [David Ruelle and Floris Takens](#ruelle-1971) (1971) and above all with [Tien-Yien Li and James Yorke](#li-1975) (1975).
+**Deterministic chaos** is behaviour that follows fixed laws and still never repeats and cannot be predicted far ahead ([Robert Bishop](#bishop-2024)). Lorenz's paper of [1963](#lorenz-1963) is usually taken as its discovery. The word for it came later, *chaotic* with [David Ruelle and Floris Takens](#ruelle-1971) (1971), and *chaos* above all with [Tien-Yien Li and James Yorke](#li-1975) (1975).
 
 **Sensitive dependence on initial conditions** means that two states which differ very little develop into quite different ones. It is a mark of chaos ([Bishop](#bishop-2024)). Lorenz met it by accident. He let a computer repeat a piece of a calculated weather, and typed in the numbers with three decimals instead of six. After two months of this weather the two runs had nothing in common any more ([1991](#lorenz-1991)).
 
-**Determined but not predictable.** If one knows the present exactly, the equations give the next state exactly. But nobody knows the present exactly, and so, Lorenz concluded, no method can foretell the distant future of such a system ([1963](#lorenz-1963)).
+**Determinism and prediction.** If one knows the present exactly, the equations give the next state exactly. But nobody knows the present exactly, and so, Lorenz concluded, no method can foretell the distant future of such a system ([1963](#lorenz-1963)).
 
 **The Lorenz equations** are three equations, with nothing in them left to chance, for a fluid that is heated from below ([1963](#lorenz-1963)). Lorenz had cut them down from a larger model of Barry Saltzman's.
 
-**The Lorenz attractor** is the figure that these equations draw in space. A point that stands for the state circles in one spiral, crosses over to the other, and comes back, without ever repeating or leaving a certain region. That it never repeats he had calculated, he said, and not proved. The two spirals seem to merge into one sheet. But two paths can never join, he argued, and so there must be infinitely many sheets, very close together. Such a figure is now called a *strange attractor*, a term of [Ruelle and Takens](#ruelle-1971).
+**The Lorenz attractor** is the figure that these equations draw in space. A point that stands for the state circles in one spiral, crosses over to the other, and comes back, without ever repeating or leaving a certain region. That it never repeats he had calculated, he said, and not proved. The two spirals seem to merge into one sheet. But two paths can never join, he argued, and so there must be infinitely many sheets, very close together ([1963](#lorenz-1963)). Such a figure is now called a *strange attractor*, a term of [Ruelle and Takens](#ruelle-1971).
 
 **Before Lorenz.** [Henri Poincaré](/positioning/persons/p/poincare/) had already written that small differences at the start may make very great ones at the end, so that prediction becomes impossible ([1908](#poincare-1908)). Lorenz showed this in a very simple system that loses energy (*dissipative*), where it had been assumed that such behaviour could not occur ([Kerry Emanuel](#emanuel-2011)).
 

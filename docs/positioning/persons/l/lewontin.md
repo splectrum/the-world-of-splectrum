@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Richard Lewontin (1929–2021)"
 description: "Richard Lewontin, geneticist: the conditions of natural selection, the critique of adaptationism, organism and environment, heritability, human diversity."
 summary: "Richard Lewontin was an American geneticist who measured how much living populations vary, and warned against explaining too much by genes and by selection."
@@ -24,21 +24,23 @@ summary: "Richard Lewontin was an American geneticist who measured how much livi
 
 **Spandrels and the adaptationist programme.** Some traits of an organism were not selected for but come along with others, and what a thing is used for now need not be why it is there. The *spandrels* of San Marco in Venice are the example. A dome on round arches leaves a tapering space between each pair of arches. These spaces hold fine mosaics, but they were not made for them. With [Stephen Jay Gould](/positioning/persons/g/gould/) Lewontin turned this against the *adaptationist programme*, which takes an animal apart into traits and finds for each a story of what it is good for ([1979](#gould-1979)). An organism is a whole. Its descent, its development and its general plan set limits to what selection can do (*constraints*).
 
-**What selection does not explain.** The principles of natural selection do not by themselves explain the actual forms of life, Lewontin wrote in a review of [Jerry Fodor](/positioning/persons/f/fodor/) and Massimo Piattelli-Palmarini's *What Darwin Got Wrong* ([2010](#lewontin-2010)). Why did animals with a backbone give up their front legs to get wings, when insects have wings and six legs? Nor did he find a law of progress in Darwin's theory ([2005](#richards-2005)).
+**The limits of selection as an explanation.** The principles of natural selection do not by themselves explain the actual forms of life, Lewontin wrote in a review of [Jerry Fodor](/positioning/persons/f/fodor/) and Massimo Piattelli-Palmarini's *What Darwin Got Wrong* ([2010](#lewontin-2010)). Why did animals with a backbone give up their front legs to get wings, when insects have wings and six legs? That wings were useful does not answer this. Nor does Darwin's theory hold a law of progress, he wrote in an exchange of [2005](#richards-2005), told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
 
 **Does culture evolve?** With [Joseph Fracchia](#fracchia-1999) (1999) Lewontin argued that human history is not explained by calling it evolution. Models of [cultural evolution](/positioning/subjects/d/darwinism/cultural-extensions/) leave out power, he added in [2005](#lewontin-2005): in Germany in 1555 it was the princes who were allowed to settle the religion of their lands. The debate is set out under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
-**Game theory.** In [1961](#lewontin-1961) he was the first to apply the theory of games explicitly to evolution ([Alexander](#alexander-2021)). The idea became important with [John Maynard Smith](/positioning/persons/m/maynard-smith/).
+**Game theory** studies choices whose outcome depends on what others do. In [1961](#lewontin-1961) Lewontin was the first to apply it explicitly to evolution ([Alexander](#alexander-2021)). He treated a species as a player against nature. With [John Maynard Smith](/positioning/persons/m/maynard-smith/) the players became animals of one species.
 
 ---
 
 ## Genes and organisms
 
-**Genetic variation in populations.** How much do the members of one species differ in their genes? Lewontin and John Hubby let proteins from many strains of a fruit fly run through a gel, in which different forms move at different speeds (*gel electrophoresis*). Of 18 genes, chosen without knowing which of them varied, half did ([1966](#lewontin-1966)). With Harry Harris's study of human beings from the same year this gave the first relatively unbiased picture, and opened the modern study of genetic variation at the level of molecules (*molecular population genetics*; [Charlesworth and others](#charlesworth-2016)). For [Motoo Kimura](/positioning/persons/k/kimura/) ([1971](#kimura-1971), with Tomoko Ohta) most of this variation makes no difference to the animal (the *neutral theory*). Theory now had its facts, wrote Lewontin, and did not know what to do with them ([*The Genetic Basis of Evolutionary Change*](#lewontin-1974), 1974b).
+**Genetic variation in populations.** How much do the members of one species differ in their genes? Lewontin and John Hubby let proteins from many strains of a fruit fly run through a gel, in which different forms move at different speeds (*gel electrophoresis*). Of 18 genes, chosen without knowing which of them varied, half did ([1966](#lewontin-1966)). With Harry Harris's study of human beings from the same year this gave the first relatively unbiased picture, and opened the modern study of genetic variation at the level of molecules (*molecular population genetics*; [Charlesworth and others](#charlesworth-2016)).
+
+**Neutral variation.** For [Motoo Kimura](/positioning/persons/k/kimura/) ([1971](#kimura-1971), with Tomoko Ohta) most of this variation makes no difference to the animal (the *neutral theory*). Theory now had its facts, wrote Lewontin, and did not know what to do with them ([*The Genetic Basis of Evolutionary Change*](#lewontin-1974), 1974b).
 
 **Organism and environment.** An environment is not there first, waiting to be filled. What belongs to it depends on what the organism does, and the organism changes it. An earthworm lives in tunnels that it has dug ([*The Dialectical Biologist*](#levins-1985), 1985, with Richard Levins; [*The Triple Helix*](#lewontin-2000), 2000). Lewontin called this *construction*. Organism and environment make each other, and this is what he and Levins called *dialectical*. Others developed from it the theory of *niche construction* ([Odling-Smee and others](#odling-smee-2003)).
 
-**The norm of reaction.** Genes alone do not settle what an organism will be. The *norm of reaction* of a set of genes shows how a trait comes out in each of many surroundings. Pieces of one yarrow plant grown at different altitudes come out tall in one place and short in another, and for another plant it may be the reverse. Lewontin made this older idea the centre of his argument ([1974a](#lewontin-1974a); [2000](#lewontin-2000)).
+**The norm of reaction.** Genes alone do not settle what an organism will be. The *norm of reaction* of a set of genes shows how a trait comes out in each of many surroundings. Pieces of one yarrow plant grown at different altitudes come out tall in one place and short in another, and for another plant it may be the reverse. Lewontin made this older idea the centre of his argument against dividing a trait into a share of genes and a share of surroundings ([1974a](#lewontin-1974a); [2000](#lewontin-2000)).
 
 **Heritability** says how much of the *difference* between the people of one population goes with differences in their genes. That height is 76 per cent heritable does not mean that 76 per cent of a person's height comes from the genes. If the same people lived otherwise, the figure would be another. How genes and surroundings work together in one person it does not say ([1974a](#lewontin-1974a); [2011](#lewontin-2011)).
 
@@ -54,7 +56,7 @@ summary: "Richard Lewontin was an American geneticist who measured how much livi
 
 ## Criticism
 
-**The use of adaptationism.** To ask what an organ is for has led to every advance in physiology, answered [Ernst Mayr](/positioning/persons/m/mayr/) ([1983](#mayr-1983)). [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) ([2001](#godfrey-smith-2001)) keeps two claims apart: that selection is by far the strongest cause in evolution, and that looking for what a thing is good for is the best way to study it. One can hold the second without the first.
+**The use of adaptationism.** To ask what an organ is for has led to every advance in physiology, answered [Ernst Mayr](/positioning/persons/m/mayr/) ([1983](#mayr-1983)). [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) ([2001](#godfrey-smith-2001)) keeps several claims apart, among them that selection is by far the strongest cause in evolution, and that looking for what a thing is good for is the best way to study it. One can hold the second without the first.
 
 **Lewontin's fallacy.** One gene tells little about where a person's forebears lived, but many together tell a great deal, because they vary together, objected [A. W. F. Edwards](#edwards-2003) (2003). [John Novembre](#novembre-2022) (2022) finds that the two answer different questions. That one can tell from many genes where someone comes from, he writes, does not make the differences between peoples large.
 

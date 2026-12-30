@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Joachim Lambek (1922–2014)"
 description: "Joachim Lambek: grammar as a calculation with types, pregroup grammars, categories as systems of proof, and the lambda calculus."
 summary: "Joachim Lambek was a German-born Canadian mathematician who made grammar a calculation that tests whether a string of words is a sentence."
@@ -20,9 +20,9 @@ summary: "Joachim Lambek was a German-born Canadian mathematician who made gramm
 
 **The Lambek calculus**, which he called the *syntactic calculus*, is a way to find by calculation whether words form a sentence. There are two basic types, *n* for a name and *s* for a sentence, and others are built from them. *Works* has the type *n*\\*s*: with a name on its left it gives a sentence. So *John works* is *n* followed by *n*\\*s*, which gives *s* ([1958](#lambek-1958)). This is a logic in which order counts and nothing may be dropped or used twice ([Michael Moortgat](#moortgat-2010)).
 
-**Categorial grammar** gives each word a type and builds sentences from the types. It was begun by [Kazimierz Ajdukiewicz](#ajdukiewicz-1935), carried on by [Yehoshua Bar-Hillel](#bar-hillel-1953), and Lambek built on both. "Category" here means a type of word, not the categories of mathematics. He warned that his system leaks, and took comfort in the words of [Sapir](/positioning/persons/s/sapir/): "All grammars leak" ([1958](#lambek-1958)). His calculus had an effect on computational linguistics only from the 1980s ([Moortgat](#moortgat-2010)).
+**Categorial grammar** gives each word a type and builds sentences from the types. It was begun by [Kazimierz Ajdukiewicz](#ajdukiewicz-1935), carried on by [Yehoshua Bar-Hillel](#bar-hillel-1953), and Lambek built on both. "Category" here means a type of word, not the categories of mathematics. He warned that his system does not fit every sentence, and took comfort in the words of [Sapir](/positioning/persons/s/sapir/): "All grammars leak" ([1958](#lambek-1958)). His calculus had an effect on computational linguistics only from the 1980s ([Moortgat](#moortgat-2010)). More is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
 
-**Pregroup grammar.** In this simpler version of the calculus each type has a left and a right partner, its *adjoints*. Neighbours that fit cancel out, and the words are a sentence if *s* is left ([1999](#lambek-1999); [*From Word to Sentence*](#lambek-2008), 2008). The approach was, he wrote, "already implicit in the work of [Zellig Harris](/positioning/persons/h/harris/)" ([2008](#lambek-2008)).
+**Pregroup grammar.** In this simpler version of the calculus each type has a left and a right partner, its *adjoints*. Neighbours that fit cancel out, and the words are a sentence if *s* is left ([1999](#lambek-1999); [*From Word to Sentence*](#lambek-2008), 2008). Looking back, Lambek found the approach already implicit in the work of the linguist [Zellig Harris](/positioning/persons/h/harris/) ([2008](#lambek-2008)).
 
 ---
 
@@ -30,23 +30,23 @@ summary: "Joachim Lambek was a German-born Canadian mathematician who made gramm
 
 **Categories as deductive systems.** A *category* is a system of objects and arrows between them. In 1968 he proposed to read it as a system of proofs, the objects being statements and the arrows proofs leading from one to another, and he read his calculus of 1958 in the same way ([1968](#lambek-1968); [Jean-Pierre Marquis](#marquis-2019)).
 
-**The Curry–Howard–Lambek correspondence** says that proofs, programs and the arrows of a certain kind of category match one another. Curry and Howard had linked proofs with programs, and Lambek added categories. The *lambda calculus* writes functions as formulas; with types added, it amounts to the same thing as a *cartesian closed category* ([1980](#lambek-1980); [with P. J. Scott](#lambek-1986), 1986; [Thierry Coquand](#coquand-2026)), a notion he credits to Lawvere ([2008](#lambek-2008)).
+**The Curry–Howard–Lambek correspondence** says that proofs, programs and the arrows of a certain kind of category match one another. Curry and Howard had linked proofs with programs, and Lambek added categories. The *lambda calculus* is a way to write functions as formulas. If one adds types to it, he showed, it amounts to the same thing as a *cartesian closed category*, one in which the arrows between two objects can themselves be gathered into an object ([1980](#lambek-1980); [with P. J. Scott](#lambek-1986), 1986; [Thierry Coquand](#coquand-2026)). The cartesian closed category he credits to Lawvere ([2008](#lambek-2008)).
 
-**The free topos** he proposed as a foundation of mathematics on which people of different philosophies might agree ([Marquis](#marquis-2019)).
+**The free topos.** A *topos* is a category in which one can do mathematics much as one does it with sets. The *free* topos is the one that contains only what the rules themselves produce. Lambek proposed it as a foundation of mathematics on which people of different philosophies might agree ([Marquis](#marquis-2019)).
 
 ---
 
-## Other mathematics
+## Computing
 
-He wrote a book on rings ([1966](#lambek-1966)), and described a very simple computing machine, the *infinite abacus*, that can do all a Turing machine can ([1961](#lambek-1961b)).
+**The infinite abacus** is a very simple computing machine that Lambek described in [1961](#lambek-1961b): places without end, and counters that are put down or taken away one at a time. It can compute whatever any computer can.
 
 ---
 
 ## Criticism
 
-**Only a small part of language.** Types of this kind describe only a small share of sentences, and the rest must be got from them by transformations, [Chomsky](/positioning/persons/c/chomsky/) held, as Lambek reports him ([1958](#lambek-1958)).
+**The reach of type grammars.** Types of this kind describe only a small share of sentences, and the rest must be got from them by transformations, [Chomsky](/positioning/persons/c/chomsky/) held, as Lambek reports him ([1958](#lambek-1958)).
 
-**Some languages are out of reach.** Both his grammars are [*context-free*](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/), a limited class ([Mati Pentus](#pentus-1993); [Wojciech Buszkowski](#buszkowski-2001)), and such grammars cannot describe Dutch or Swiss German. Lambek said so himself of pregroup grammar and had no full answer ([2008](#lambek-2008)).
+**Context-free grammars** describe sentences as phrases set within phrases, and cannot follow links that cross one another. Both of Lambek's grammars are of this kind ([Mati Pentus](#pentus-1993); [Wojciech Buszkowski](#buszkowski-2001)). In Swiss German and in Dutch, verbs and the nouns that belong to them can cross in this way, and so pregroup grammar alone does not reach them, as Lambek himself points out ([2008](#lambek-2008)). More is told under [natural and formal languages](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/).
 
 ---
 
@@ -58,7 +58,6 @@ He wrote a book on rings ([1966](#lambek-1966)), and described a very simple com
 - <span id="coquand-2026"></span>**[Coquand, Thierry](https://en.wikipedia.org/wiki/Thierry_Coquand)** (2026). [Type theory](https://plato.stanford.edu/entries/type-theory/). *Stanford Encyclopedia of Philosophy* (first published 8 February 2006; substantive revision 20 November 2026).
 - <span id="lambek-1958"></span>**Lambek, Joachim** (1958). [The mathematics of sentence structure](https://doi.org/10.1080/00029890.1958.11989160). *The American Mathematical Monthly* 65(3): 154–170. Scan of the issue: [Internet Archive](https://archive.org/details/sim_american-mathematical-monthly_1958-03_65_3).
 - <span id="lambek-1961b"></span>**Lambek, Joachim** (1961). [How to program an infinite abacus](https://doi.org/10.4153/CMB-1961-032-6). *Canadian Mathematical Bulletin* 4(3): 295–302.
-- <span id="lambek-1966"></span>**Lambek, Joachim** (1966). *Lectures on Rings and Modules*. Waltham, MA: Blaisdell.
 - <span id="lambek-1968"></span>**Lambek, Joachim** (1968). [Deductive systems and categories I](https://doi.org/10.1007/BF01703261). *Mathematical Systems Theory* 2(4): 287–318.
 - <span id="lambek-1980"></span>**Lambek, Joachim** (1980). From λ-calculus to cartesian closed categories. In J. Seldin and J. Hindley (eds), *To H. B. Curry: Essays on Combinatory Logic, λ-calculus and Formalism*, 375–402. London: Academic Press.
 - <span id="lambek-1986"></span>**Lambek, Joachim** and P. J. Scott (1986). [*Introduction to Higher Order Categorical Logic*](https://archive.org/details/introductiontohi0000lamb) (Cambridge Studies in Advanced Mathematics 7). Cambridge: Cambridge University Press.
@@ -68,7 +67,3 @@ He wrote a book on rings ([1966](#lambek-1966)), and described a very simple com
 - <span id="mcgill-2014"></span>**McGill University, Faculty of Science** (2014). [Resolution on the death of Emeritus Professor Joachim (Jim) Lambek](https://www.mcgill.ca/science/files/science/facultyagendadocuments-december_2_2014-_one_file_combined_0.pdf), read by [Henri Darmon](https://en.wikipedia.org/wiki/Henri_Darmon). Minutes of the meeting of 21 October 2014, in the agenda documents for 2 December 2014.
 - <span id="moortgat-2010"></span>**Moortgat, Michael** (2010). [Typelogical grammar](https://plato.stanford.edu/entries/typelogical-grammar/). *Stanford Encyclopedia of Philosophy* (first published 7 September 2010).
 - <span id="pentus-1993"></span>**Pentus, Mati** (1993). [Lambek grammars are context free](https://doi.org/10.1109/LICS.1993.287565). In *Proceedings of the Eighth Annual IEEE Symposium on Logic in Computer Science*, 429–433.
-
----
-
-See also: [Category theory of language](/positioning/subjects/c/ct/category-theory-of-language/)
