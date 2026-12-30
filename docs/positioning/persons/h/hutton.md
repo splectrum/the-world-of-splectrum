@@ -22,7 +22,7 @@ summary: "James Hutton was a Scottish natural philosopher, often called a founde
 
 **The cycle of the land** is his answer. What is washed into the sea is laid down there in layers, hardened into rock, and raised again as new land, which then begins to wear away in its turn. The ground we stand on is made from the ruins of an older land.
 
-**Inner heat.** One and the same power hardens the layers under the sea and lifts them up: the heat inside the earth, which makes matter expand with great force ([1788](#hutton-1788), 266). Hutton had seen steam engines with [James Watt](https://en.wikipedia.org/wiki/James_Watt) in 1774, and the historian [Gordon Davies](#davies-1969) (1969) finds a source of his theory there. Others, the school of [Abraham Gottlob Werner](https://en.wikipedia.org/wiki/Abraham_Gottlob_Werner), held that rocks such as granite had formed in water. They were called *Neptunists*, after the god of the sea, and those on Hutton's side *Plutonists*, after the god of the underworld.
+**Inner heat.** One and the same power hardens the layers under the sea and lifts them up: the heat inside the earth, which makes matter expand with great force ([1788](#hutton-1788), 266). Hutton had seen steam engines with [James Watt](https://en.wikipedia.org/wiki/James_Watt) in 1774, and the historian [Gordon Davies](#davies-1969) (1969) finds a source of his theory there. Geologists of another school, that of [Abraham Gottlob Werner](https://en.wikipedia.org/wiki/Abraham_Gottlob_Werner), held that rocks such as granite had formed in water. They were called *Neptunists*, after the god of the sea, and those on Hutton's side *Plutonists*, after the god of the underworld.
 
 **Reasoning from the present.** How can we know what happened when nobody was there to see it? From what we see at work today, Hutton answers, we can reason to what has been, provided that nature works evenly ([1788](#hutton-1788), 217). [Charles Lyell](/positioning/persons/l/lyell/) later built his geology on this thought, and it became known as *uniformitarianism*.
 
@@ -38,7 +38,7 @@ summary: "James Hutton was a Scottish natural philosopher, often called a founde
 
 **The unconformity at Siccar Point.** In 1788 Hutton sailed along the coast east of Edinburgh with his friends John Playfair and James Hall. At Siccar Point they saw layers of rock that stood upright, and across them other layers that lay nearly flat. Such a break is now called an *unconformity*. The lower layers must have been laid down, hardened, tilted and worn away before the upper ones were laid on them, so that one could see two rounds of the cycle in one place. "The mind seemed to grow giddy by looking so far into the abyss of time", [Playfair](#playfair-1805) wrote.
 
-**Reception.** Hutton's own writing is long-winded and hard to follow, finds [Eyles](#eyles-1972) (1972). It was Playfair who made the theory easier to read, in his [*Illustrations*](#playfair-1802) (1802), and after him came Lyell. It began to be generally accepted only after 1830.
+**Reception.** Hutton's own writing is long-winded and hard to follow, finds [Eyles](#eyles-1972) (1972). It was Playfair who made the theory easier to read, in his [*Illustrations*](#playfair-1802) (1802). It began to be generally accepted only after 1830, with Lyell's *Principles of Geology* ([Eyles](#eyles-1972)).
 
 ---
 
@@ -46,7 +46,7 @@ summary: "James Hutton was a Scottish natural philosopher, often called a founde
 
 **The eternity of the world.** If every land is made from an older one, the series has no beginning, objected the chemist [Richard Kirwan](#kirwan-1793) (1793), and this is a contradiction. Hutton and Playfair answered that to find no beginning is not to say that there was none ([1795](#hutton-1795); [1802](#playfair-1802)).
 
-**Heat and water.** Hutton left almost everything to heat. Water can also bind loose grains into rock, by the minerals it leaves between them, and mere pressure can pack them together. The first he ruled out and the second he overlooked, writes the geologist [Mike Leeder](#leeder-2021) (2021).
+**Heat and water.** Hutton left almost everything to heat, objects the geologist [Mike Leeder](#leeder-2021) (2021). Water can also bind loose grains into rock, by the minerals it leaves between them, and mere pressure can pack them together. The first he ruled out and the second he overlooked, he writes.
 
 **Theory and fieldwork.** Did Hutton read his theory in the rocks? He reasoned his way to it as the answer to a problem, argued [Gould](#gould-1987) (1987), and did not draw it from what he saw in the field. [Dennis Dean](#dean-1992) (1992) answered that he did not simply think it out early and test it afterwards: his ideas developed over time.
 

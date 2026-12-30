@@ -80,6 +80,7 @@ Sources read: where it is (`docs/index.md`, `about.md`, `seed/`, `reality/`, `la
 Strands as in `scheduled-tasks.md`. Captures are in `submissions/`; research notes (`*-research.md`) are named only where the task list ties them to a strand, and were not read. Posts are in `docs/_posts/`, given as `MM-DD-slug` (prefix `2026-` and `.md` left out). "Differs" lines note where pages, plans and posts disagree; the more recent wins (`process/organic-ecosystem.md`).
 
 **Life** (active)
+- *(2026-12-30: the subject is at rest and `plan/life/` is removed; its files are in git, and `seed-and-origin-of-life.md` is now in `plan/evolution-follow-on/`.)*
 - Plan: `plan/life/life-meta-subject.md`, `life-coverage.md`, `seed-and-origin-of-life.md`, `homes-of-life-research.md`, `definitions-of-life-research.md`.
 - Captures: `blinding-light-and-the-cognition-corridor.md` (widen life, or uncouple cognition from alive); `origin-of-expression.md` (the arc from no expression); `new-ideas-need-new-languages.md` (assembly theory; proteins as lines that build algorithms).
 - Posts: `11-08-life-alive-or-what`, `12-08-part-of-the-same-life`, `10-01-a-revolution-in-cognition`, `09-24-the-field-that-waited-a-century`, `10-04-where-basal-cognition-and-splectrum-meet`, `06-16-no-life-without-death`, `05-06-splectrum-and-first-principles`.

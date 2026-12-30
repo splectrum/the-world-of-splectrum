@@ -128,3 +128,18 @@ Paths under `docs/positioning/`; persons by name.
 | The theological turn | Henry, `subjects/p/phenomenology` |
 | Zahavi's objection to Henry | Henry, Zahavi |
 | The decision problem | Hilbert, Turing, `subjects/l/language/formal-languages` |
+| The design features, with Morse code and the bee dance | Hockett, `subjects/l/language/what-makes-a-language`, `subjects/l/language/biology/animal-communication` |
+| Code-duality, semiotic freedom, scaffolding | Hoffmeyer, `subjects/b/biosemiotics` |
+| Barbieri: codes without interpretation | Hoffmeyer, Sebeok, `subjects/b/biosemiotics`, `subjects/s/semiotics` |
+| The Royal Road (source given as 1993 on one, 1998 on the others) | Holland, Mitchell, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Adaptive agents and complex adaptive systems | Holland, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Species as individuals, no laws about a species | Hull, Ghiselin |
+| Hume's fork | Hume, `subjects/m/metaphysics/the-deflationary-branch` |
+| A series of causes without a first | Hume, Aquinas |
+| Reid's day and night | Hume, Reid |
+| The solipsism charge | Husserl, Sartre, Habermas |
+| Julian Huxley on progress | Huxley-J, `subjects/e/evolution/progress-and-direction` |
+| The *élan locomotif* | Huxley-J, Bergson |
+| *Evolution and Ethics* | Huxley, Spencer, `subjects/d/darwinism/social-darwinism` |
+| The Wallace Line | Huxley, Wallace |
+| Speech community | Hymes, Gumperz |

@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Charles F. Hockett (1916–2000)"
 description: "Charles F. Hockett, American linguist: the design features of language, duality of patterning, and his break with Chomsky."
 summary: "Charles F. Hockett was an American linguist who listed the features of human language in order to compare it with the signals of animals."
@@ -18,35 +18,33 @@ summary: "Charles F. Hockett was an American linguist who listed the features of
 
 ## The design features
 
-**Design features** are properties by which human language can be compared with the signals of animals. He named seven "key properties" in a textbook of 1958 and thirteen design features in 1960, later sixteen ([1958](#hockett-1958); [1960](#hockett-1960); [Sławomir Wacewicz and Przemysław Żywiczyński](#wacewicz-2015)). His claim was about the whole set: no known animal system has them all, though some have one or another.
+**Design features** are properties by which human language can be compared with the signals of animals. Hockett named seven "key properties" in a textbook of 1958 and thirteen design features in 1960, later sixteen ([1958](#hockett-1958); [1960](#hockett-1960); [Sławomir Wacewicz and Przemysław Żywiczyński](#wacewicz-2015)). Some animals have one or another of them, but no known animal, he held, has the whole set. The comparison was to help find out how language began, as he tried to do with the archaeologist [Robert Ascher](#hockett-1964) in 1964 ([Gair](#gair-2007)). The list and what has been made of it are told under [what makes a language](/positioning/subjects/l/language/what-makes-a-language/).
 
-**The main ones.** *Arbitrariness*: a word does not resemble what it means. *Productivity*: one can say what was never said before. *Displacement*: one can speak of what is not here and now. *Interchangeability*: whoever can receive a message can also send one. *Specialisation*: the signal does not itself bring about what it asks for. *Cultural transmission*: a language is learned. Others are the *vocal-auditory channel*, first on the list of 1960, *semanticity* (signals have fixed meanings) and *discreteness* (they are distinct, not graded).
+**Productivity and displacement** are two of these features. A language is *productive* because one can say, and be understood in saying, what was never said before. It has *displacement* because one can speak of what is not here and now. Productivity is not found in people alone. The dance of the honeybee can report a source of food that no bee has reported before, so for Hockett it is productive too ([1958](#hockett-1958)).
 
-**Duality of patterning.** The units that mean are built from a few units that do not, as words from sounds. Morse code has it; the bee dance, Hockett found, does not, though it is productive: it can report a new source of food ([1958](#hockett-1958)). He counted it the most important feature and thought it the last to arise ([1960](#hockett-1960); [Gair](#gair-2007)). [André Martinet](#martinet-1960) called it *double articulation*; see [semiotics](/positioning/subjects/s/semiotics/).
-
-**The origin of speech.** The lists were part of an attempt to find how language began ([with Robert Ascher](#hockett-1964), 1964; [Gair](#gair-2007)).
+**Duality of patterning** means that the units which have a meaning are built from a few units which have none, as words are built from sounds. Morse code has it, since dots and dashes mean nothing by themselves. The bee dance, Hockett found, does not have it ([1958](#hockett-1958)). He counted it the most important of the features, and thought that it was the last to arise ([1960](#hockett-1960); [Gair](#gair-2007)). [André Martinet](#martinet-1960) called the same property *double articulation*.
 
 ---
 
 ## Linguistics
 
-**After Bloomfield.** Hockett was a leading figure in American structural linguistics. He counted Leonard Bloomfield as his master, called his own textbook a commentary on Bloomfield's *Language*, and edited what Bloomfield left unfinished. The textbook brought in the terms *surface* and *deep grammar*, for ties between words that do not stand side by side ([Gair](#gair-2007)).
+**American structuralism.** Hockett worked in American structural linguistics, which describes a language by its units and how they are arranged. He counted Leonard Bloomfield as his master, and called his own textbook a commentary on Bloomfield's *Language*. The textbook brought in the terms *surface grammar* and *deep grammar*, for ties between words that do not stand side by side ([Gair](#gair-2007)).
 
-**Language is not a fixed system.** Generative grammar, he objected, treats a language as exactly determined, like a calculation. For Hockett it is a set of habits with some stable parts, always open to change: we speak by analogy and blending, and correct ourselves ([1967](#hockett-1967); [1968](#hockett-1968)). He liked [Sapir](/positioning/persons/s/sapir/)'s saying that "all grammars leak".
+**Language as habit.** For Hockett a language is a set of habits. Some parts of it are stable, but it is always open to change. People speak by *analogy*, making new forms on the pattern of old ones, and by *blending* two forms into one, and they correct themselves as they go ([1967](#hockett-1967); [Gair](#gair-2007)). He quoted with approval what his teacher [Sapir](/positioning/persons/s/sapir/) had said, that "all grammars leak" ([1921](#sapir-1921)).
 
-**The break with Chomsky.** He first praised [Chomsky](/positioning/persons/c/chomsky/)'s *Syntactic Structures*. After *Aspects* of 1965 he rejected the approach, and *The State of the Art* (1968) made him its best-known critic ([Gair](#gair-2007)).
+**The break with Chomsky** came from this view. Hockett first praised [Noam Chomsky](/positioning/persons/c/chomsky/)'s *Syntactic Structures* of 1957. But generative grammar, he came to object, treats a language as something exactly determined, like a calculation, and a language is not a system of that kind. *The State of the Art* ([1968](#hockett-1968)) made him the best-known critic of the approach ([Gair](#gair-2007)).
 
-**The hearer.** He asked for a grammar of the hearer, one that explains how we know what is said when we hear a language we know. He gave no worked-out programme ([1987](#hockett-1987); [Gair](#gair-2007)).
+**A grammar for the hearer.** How do we know what is said when we hear a language we know? A grammar, Hockett held in a late book, should explain this too, and not only how sentences are formed ([1987](#hockett-1987)). He did not work out such a grammar himself ([Gair](#gair-2007)).
 
-**Anthropology.** Linguistics, for him, belonged to anthropology; he thought his textbook [*Man's Place in Nature*](#hockett-1973) (1973) his most important work ([Gair](#gair-2007)).
+**Linguistics and anthropology** were not two subjects for him: the study of language belongs to the study of human beings. He thought his textbook of anthropology, [*Man's Place in Nature*](#hockett-1973) (1973), his most important work ([Gair](#gair-2007)).
 
 ---
 
 ## Criticism
 
-**A list of a code, not of abilities.** The list treats language as a product and leaves out what its users can do, [Wacewicz and Żywiczyński](#wacewicz-2015) argued, while granting its value as description.
+**Code and abilities.** Hockett's list treats language as a finished product and leaves out what its users can do, [Wacewicz and Żywiczyński](#wacewicz-2015) (2015) argue. To see how language evolved, they hold, one has to look at those abilities. As a description they grant the list its value.
 
-**Built on speech.** Several features concern the voice and ear, which sign languages do without. [Wendy Sandler and colleagues](#sandler-2011) point this out. They also find that a young sign language supports Hockett's view that duality comes late.
+**Sign languages.** Several of the features concern the voice and the ear, and sign languages do without these, [Wendy Sandler and colleagues](#sandler-2011) (2011) point out. On another point they support Hockett. In a young sign language they found that duality of patterning was still coming about, which fits his view that it comes late.
 
 ---
 
@@ -62,8 +60,9 @@ summary: "Charles F. Hockett was an American linguist who listed the features of
 - <span id="hockett-1987"></span>**Hockett, Charles F.** (1987). [*Refurbishing Our Foundations: Elementary Linguistics from an Advanced Point of View*](https://doi.org/10.1075/cilt.56). Amsterdam: John Benjamins.
 - <span id="martinet-1960"></span>**[Martinet, André](https://en.wikipedia.org/wiki/Andr%C3%A9_Martinet)** (1960). [*Éléments de linguistique générale*](https://archive.org/details/elementsdelingui0000andr). Paris: Armand Colin (linked copy: 1967 printing).
 - <span id="sandler-2011"></span>**[Sandler, Wendy](https://en.wikipedia.org/wiki/Wendy_Sandler)**, [Mark Aronoff](https://en.wikipedia.org/wiki/Mark_Aronoff), [Irit Meir](https://en.wikipedia.org/wiki/Irit_Meir) and [Carol Padden](https://en.wikipedia.org/wiki/Carol_Padden) (2011). [The gradual emergence of phonological form in a new language](https://doi.org/10.1007/s11049-011-9128-2). *Natural Language & Linguistic Theory* 29(2): 503–543.
+- <span id="sapir-1921"></span>**[Sapir, Edward](/positioning/persons/s/sapir/)** (1921). [*Language: An Introduction to the Study of Speech*](https://www.gutenberg.org/ebooks/12629). New York: Harcourt, Brace.
 - <span id="wacewicz-2015"></span>**Wacewicz, Sławomir** and Przemysław Żywiczyński (2015). [Language evolution: why Hockett's design features are a non-starter](https://doi.org/10.1007/s12304-014-9203-2). *Biosemiotics* 8(1): 29–46.
 
 ---
 
-See also: [What makes a language](/positioning/subjects/l/language/what-makes-a-language/) · [Animal communication](/positioning/subjects/l/language/biology/animal-communication/)
+See also: [Animal communication](/positioning/subjects/l/language/biology/animal-communication/)

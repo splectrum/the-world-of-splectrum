@@ -13,7 +13,7 @@ Plan work and research tracking. Drafted posts are not tracked here (`process/dr
 
 - **Layer review, persons and subjects** (`process/reviews/persons-and-subjects.md`, pilot) — started 2026-12-27 in `reviews/layer-review-2026-12.md`: exploration on current `main`; the context phase and the evolution pilot read a stale 12-14 copy (template tuned, recheck in the note). Next: rerun the context phase and the evolution strand on current `main`; settle the Darwinism question (does a subject count as needed one hop through a site-linked meta subject?); then the remaining strands, at most about 50k words each.
 
-- **Quality review, persons and subjects** (`process/reviews/persons-and-subjects-quality.md`, pilot) — started 2026-12-27 in `reviews/quality-review-2026-12.md`: full run done the same day, all 567 pages scored (401 fine, 151 targeted, 15 repair); repairs added to `plan/housekeeping/pages-to-rework.md`. Decided (Jules, 2026-12-27): labels are neutral names, not claims, also under *Criticism*, in the spirit of *is like* rather than *is* (`process/page-structure.md`). Since 2026-12-29 with a ninth aspect, Flow, and run in batches on the person pages, letter by letter, each batch reviewed and repaired before the next, with a stop after each (Jules). A to G and the first half of H, up to *Hilbert* (152 pages), are all fine, not yet deployed. Table: 576 pages, 445 fine, 118 targeted, 13 repair (all thirteen are subject pages). **Next: the second half of H**, *Hobbes* to *Hymes*, then I to Z (225 pages in all; the small letters joined with a neighbour), then the subjects. How a batch goes and what stays open per letter: the review note. Ideas told on two pages: `plan/housekeeping/ideas-on-two-pages.md`, to be settled afterwards.
+- **Quality review, persons and subjects** (`process/reviews/persons-and-subjects-quality.md`, pilot) — started 2026-12-27 in `reviews/quality-review-2026-12.md`: full run done the same day, all 567 pages scored (401 fine, 151 targeted, 15 repair); repairs added to `plan/housekeeping/pages-to-rework.md`. Decided (Jules, 2026-12-27): labels are neutral names, not claims, also under *Criticism*, in the spirit of *is like* rather than *is* (`process/page-structure.md`). Since 2026-12-29 with a ninth aspect, Flow, and run in batches on the person pages, letter by letter, each batch reviewed and repaired before the next, with a stop after each (Jules). A to H (168 pages) are all fine, not yet deployed. Table: 576 pages, 449 fine, 114 targeted, 13 repair (all thirteen are subject pages). **Next: I and J**, *Ito* to *Jung*, then K to Z (209 pages from I on; the small letters joined with a neighbour), then the subjects. How a batch goes and what stays open per letter: the review note. Ideas told on two pages: `plan/housekeeping/ideas-on-two-pages.md`, to be settled afterwards.
 
 - **Reading path** (`docs/real-life/spl/start-here/index.md`, part of the Real Life topic) — check when a new blog series starts or a section changes shape.
 
@@ -23,7 +23,7 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 ## Research
 
-**Order of work (state 2026-12-23):** 1. Life (active) · 2. AI.
+**Order of work (state 2026-12-30):** 1. AI.
 
 - [ ] **Subject review** (Jules, 2026-12-27; run 2026-12-28) — report: `reviews/subject-collection-review-2026-12.md` (which subjects stand alone, which are a subsection, which are displayed, what is missing). **Jules adds to it first (its section 7); then the points one at a time.** Behind it: `plan/subjects/all-subjects.md`, `subjects-audit.md` and `missing-subjects.md`. Template: `process/reviews/collection-of-subjects.md`; rule: `process/page-structure.md`, *Which subjects*.
 
@@ -31,11 +31,11 @@ Lives in `plan/`, one folder per topic; discussion captures not yet placed go to
 
 - [ ] **New person pages** — `plan/thursday-sweeps/plan.md`: the remaining candidates (`plan/person-housekeeping/candidates.md`), with the brief for a page.
 
-- [ ] **Life** — active: reviewed against the site project report (`reviews/life-review-2026-12.md`) and reworked on it (2026-12-28): the landing in three groups, ten pages, trimmed, linked both ways with its neighbours. Next deciding which persons are discussed, and whether life and power (biopolitics) gets a page. `plan/life/`: the life doorway (`life-meta-subject.md`), the definitions collected (`definitions-of-life-research.md`), the homes of the word (`homes-of-life-research.md`), origin of life with two post candidates.
-
 - [ ] **AI** — `plan/ai/`: the AI doorway. Page rework with it, as part of "training is sharing" (Jules, 2026-12-23): the sharing-knowledge unit on the seed ring (`/positioning/seed/sharing-knowledge/`: the landing, *Human Ways of Sharing*, *Tools Shared, Use Private*); see the AI plan, §7.
 
 ### Not yet scheduled
+
+- [ ] **Life** — at rest (Jules, 2026-12-30): a strong unit as it stands, ten pages under one landing; nothing to be added now. If it is taken up again: life and power (biopolitics), and person pages for Simmel and perhaps Canguilhem. The notes are in git (`plan/life/`, removed 2026-12-30).
 
 - [ ] **Sourcing, authority and currency of the reference pages** — `reviews/approach-benchmark-2026-12.md` (2026-12-27): how the person and subject pages compare with Wikipedia and the SEP. Stronger on getting ideas across, neutrality and linking; less depth by design; visible sourcing and authority are the gap. Jules: the right path, on a project that needs at least five years to mature. To discuss when the work reaches it: how much citing the pages carry, how the site shows who stands behind them, whether upkeep keeps pace; benchmark again as the site matures.
 

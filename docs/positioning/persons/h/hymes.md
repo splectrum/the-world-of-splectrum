@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Dell Hymes (1927–2009)"
 description: "Dell Hymes, American linguistic anthropologist: ethnography of speaking, communicative competence, SPEAKING and ethnopoetics."
 summary: "Dell Hymes was an American linguistic anthropologist who held that to know a language is also to know what is fitting to say, to whom and when."
@@ -18,33 +18,44 @@ summary: "Dell Hymes was an American linguistic anthropologist who held that to 
 
 ## Speaking
 
-**The ethnography of speaking**, later *of communication*, is the study of how a community uses speech: who may speak, to whom, when and how. Grammar alone, he argued, does not tell this ([1962](#hymes-1962); [1964](#hymes-1964); [Barbara Johnstone and William Marcellino](#johnstone-2011)). With [John Gumperz](/positioning/persons/g/gumperz/) he edited two collections that set it out ([1964](#gumperz-1964); [1972](#gumperz-1972)).
+**The ethnography of speaking.** Who may speak in a community, to whom, when and how? What does it mean there to be silent? A grammar does not answer such questions, Hymes argued. One has to go and see how the people use speech, as an *ethnographer* studies any other part of their life ([1962](#hymes-1962); [Barbara Johnstone and William Marcellino](#johnstone-2011)). Later he spoke of the ethnography of *communication*, since people do not communicate by speech alone ([1964](#hymes-1964)). With [John Gumperz](/positioning/persons/g/gumperz/) he edited two collections that set it out ([1964](#gumperz-1964); [1972](#gumperz-1972)).
 
-**Communicative competence** is knowing not only what is grammatical but what is fitting. A child who said any correct sentence at any moment "would be a social monster", he wrote ([1974](#hymes-1974); [Johnstone and Marcellino](#johnstone-2011)). He set it against [Chomsky](/positioning/persons/c/chomsky/)'s *competence*, the knowledge of grammar alone. Communicative competence, he held, is learned, and people have it in different measure ([1972b](#hymes-1972b); [Johnstone and Marcellino](#johnstone-2011)). Courtney Cazden sees in it also an answer to a public concern of the time, the language of disadvantaged children at school ([Hornberger](#hornberger-2011)).
+**Communicative competence** is the knowledge of what is fitting to say, and not only of what is grammatical. A child who said any correct sentence at any moment "would be a social monster", Hymes wrote ([1974](#hymes-1974), quoted by [Johnstone and Marcellino](#johnstone-2011)). He set it against [Noam Chomsky](/positioning/persons/c/chomsky/)'s *competence*, which is the knowledge of grammar alone. Communicative competence is learned, he held, and people have it in different measure ([1972b](#hymes-1972b); [Johnstone and Marcellino](#johnstone-2011)). The idea was also meant for the schools of the time, in which the language of poor children was held to be deficient, as Courtney Cazden points out ([Nancy Hornberger](#hornberger-2011)).
 
-**Four questions.** Of anything said one can ask whether it is formally possible, whether it is feasible, whether it is appropriate, and whether it is in fact done. Without rules of use, he argued, the rules of grammar would be useless ([1972b](#hymes-1972b)).
+**Four questions.** Of anything that is said one can ask whether it is formally possible, that is, grammatical. One can ask whether it is feasible, since a correct sentence may be too long to follow. One can ask whether it is appropriate where it is said. And one can ask whether people in fact say it. Without rules of use, Hymes argued, the rules of grammar would be useless ([1972b](#hymes-1972b)).
 
-**A speech community** is for him a group that shares rules for using speech, and not only a language ([1972a](#hymes-1972)).
+**The speech community** is for Hymes a group that shares rules for using speech, and not only a language ([1972a](#hymes-1972)). Two groups may speak the same language and differ in when one speaks and when one is silent. Another account of the idea is told under [John Gumperz](/positioning/persons/g/gumperz/).
 
-**Ways of speaking** have two sides, he held: the *means of speech* open to speakers, and the *speech economy* they take part in ([Sherzer and others](#sherzer-2010)).
+**Ways of speaking.** A community has its *means of speech*: the languages, styles and forms that are open to its speakers. It also has a *speech economy*, an order in which these are shared out and used. To describe its ways of speaking, for Hymes, is to describe the two together ([Joel Sherzer and others](#sherzer-2010)).
 
-**SPEAKING** is his aid to memory for eight things to ask about an occasion of speech: setting, participants, ends, act sequence, key, instrumentalities, norms and genre ([1972a](#hymes-1972)). He told apart the *situation* (a party), the *event* (a conversation at it) and the *act* (a joke in the conversation) ([Johnstone and Marcellino](#johnstone-2011)).
+**SPEAKING** is Hymes's aid to memory for what to ask about an occasion of speech ([1972a](#hymes-1972)). Each letter stands for one thing:
+
+- *setting*: where and when it takes place;
+- *participants*: who speaks and who listens;
+- *ends*: what it is for;
+- *act sequence*: what is said, and in what order;
+- *key*: the tone, such as serious or joking;
+- *instrumentalities*: the means, such as speech or writing, and which language;
+- *norms*: the rules that hold for it;
+- *genre*: the kind of speech it is, such as a prayer or a joke.
+
+**Situation, event and act.** Hymes told three sizes of such an occasion apart. A party is a *speech situation*, a conversation at the party a *speech event*, and a joke in the conversation a *speech act* ([Johnstone and Marcellino](#johnstone-2011)).
 
 ---
 
 ## Stories
 
-**Ethnopoetics** studies the poetic form of spoken art. Native American tales printed as prose, he argued, have lines and verses, ordered by relations between lines; set out so, the art of the teller shows again ([1981](#hymes-1981); [1994](#hymes-1994); [Sherzer and others](#sherzer-2010)).
+**Ethnopoetics** studies the poetic form of spoken art. Many Native American tales were written down from dictation and printed as prose. Hymes argued that they have lines and verses. What makes them is not rhyme or metre, but the way the lines are related and grouped. Printed in this way, the art of the teller shows again ([1981](#hymes-1981); [1994](#hymes-1994); [Sherzer and others](#sherzer-2010)).
 
-**Voice.** Everybody can tell stories, he wrote, but whether one is heard "is partly at the mercy of others" ([1996](#hymes-1996); [Johnstone and Marcellino](#johnstone-2011)).
+**Performance.** To report what happens in a tale is not yet to tell it. In a performance the teller "assumes responsibility to an audience", as Hymes puts it: they answer for doing it well ([1981](#hymes-1981), quoted by [Johnstone and Marcellino](#johnstone-2011)).
+
+**Voice** is for Hymes the power to tell one's story so that it is heard. With language everybody has the possibility of it. Whether it comes about "is partly at the mercy of others" ([1996](#hymes-1996), quoted by [Johnstone and Marcellino](#johnstone-2011)).
 
 ---
 
 ## Criticism
 
-**The order may be the analyst's.** Different analysts divide a text differently ([Johnstone and Marcellino](#johnstone-2011)). Hymes had himself written that any way of printing a tale "implies a hypothesis as to its form", prose paragraphs included ([1994](#hymes-1994)).
-
-**Hard to teach.** His way of analysing verse is hard to teach or learn, and so has not been much taken up ([Johnstone and Marcellino](#johnstone-2011)).
+**The analyst's part.** Is the pattern of verses in the tale, or does the reader put it there? Different analysts divide the same text differently, observe [Johnstone and Marcellino](#johnstone-2011) (2011), so that the order may in part be an interpretation. Hymes had himself written that any way of printing a tale "implies a hypothesis as to its form", prose paragraphs included ([1994](#hymes-1994)). The method is also hard to teach or learn, they add, and so has not been much taken up.
 
 ---
 

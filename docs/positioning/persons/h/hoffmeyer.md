@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Jesper Hoffmeyer (1942–2019)"
 description: "Jesper Hoffmeyer, Danish biosemiotician: signs from the living cell upward, semiotic freedom, code-duality and scaffolding."
 summary: "Jesper Hoffmeyer was a Danish biochemist who studied living things as beings that make and interpret signs, down to the single cell."
@@ -18,33 +18,29 @@ summary: "Jesper Hoffmeyer was a Danish biochemist who studied living things as 
 
 ## Signs in living things
 
-**Signs from the cell upward.** Sign processes, he held, do not begin with animals that have brains. With the first living cells, he argued, came interpretation: a cell answers its surroundings in a way that depends on its own state and history, and not on physical law alone. In his example, of two like immune cells meeting the same substance, one may move towards it and the other, with another history, begin to divide ([2010](#hoffmeyer-2010), 387).
+**The reach of semiosis.** *Semiosis* is the working of signs: something is taken as a sign of something else. It does not begin with animals that have brains, Hoffmeyer argued, but with the first living cells. A cell, on his account, answers its surroundings in a way that depends on its own state and history, and not on physical law alone. Of two like immune cells that meet the same substance, one may move towards it, and the other, with another history, may begin to divide ([2010](#hoffmeyer-2010), 387). That signs reach exactly as far as life does is [Thomas Sebeok](/positioning/persons/s/sebeok/)'s thesis, which Hoffmeyer worked out ([2008a](#hoffmeyer-2008a)). How others in the field see this is told under [biosemiotics](/positioning/subjects/b/biosemiotics/).
 
-**Life and semiosis are coextensive:** sign processes (*semiosis*) reach exactly as far as life does. The thesis is [Sebeok](/positioning/persons/s/sebeok/)'s; Hoffmeyer worked it out ([2008a](#hoffmeyer-2008a)). Below life he made no such claim.
+**Genes and interpretation.** All cells of a body have the same genes, and yet a nerve cell is not a liver cell. Genes do not say by themselves how they are to be read, Hoffmeyer concluded: the cell reads them. Biology therefore needs a theory of interpretation, and he found one in [Charles Peirce](/positioning/persons/p/peirce/), for whom a sign always calls up a further sign in whoever takes it up. He meant this to extend [Darwin](/positioning/persons/d/darwin/), not to replace him ([2010](#hoffmeyer-2010), 368).
 
-**Information needs an interpreter.** Genes, he argued, do not say by themselves how they are to be read: all cells of a body have the same genes and yet differ. Biology therefore needs, in his view, a theory of interpretation, and can take it from [Peirce](/positioning/persons/p/peirce/). He meant this to extend [Darwin](/positioning/persons/d/darwin/), not to replace him ([2010](#hoffmeyer-2010), 368).
-
-**Semiotic freedom** is the depth of meaning that a living system can communicate or interpret. It tends to grow in evolution, he held: mammals have more than reptiles. It cannot easily be measured, he granted ([2010](#hoffmeyer-2010), 376–379).
-
-**The semiotic niche** is the set of cues around an animal that it must read rightly in order to live ([2010](#hoffmeyer-2010), 378).
+**Semiotic freedom** is the depth of meaning that a living system can communicate or interpret. An animal with more of it can make more of what it meets. The cues around it that it must read rightly in order to live are its *semiotic niche*. Such freedom tends to grow in evolution, Hoffmeyer held, so that mammals have more of it than reptiles, though he granted that it cannot easily be measured ([2010](#hoffmeyer-2010), 376–379).
 
 ---
 
 ## Two codes and scaffolds
 
-**Code-duality**, put forward with Claus Emmeche, is the idea that life is carried in two codes: the *digital* code of DNA, written in separate units, and the *analog* code of the living organism. Growth translates the first into the second. Reproduction carries what the population has been through back into DNA, by way of selection ([1991](#emmeche-1991)).
+**Code-duality** is the idea that life is carried in two codes, which Hoffmeyer put forward with Claus Emmeche. The *digital* code is that of DNA, written in separate units. The *analog* code is the living organism itself. When an organism grows, the first is translated into the second. When organisms reproduce, what the population has been through is carried back into DNA, by way of selection ([1991](#emmeche-1991)).
 
-**Semiotic scaffolding** is Hoffmeyer's name for the sign processes that narrow what a living system may do next, and so guide it along a definite course ([Claus Emmeche](#emmeche-2015)).
+**Semiotic scaffolding** is Hoffmeyer's name for the sign processes that narrow what a living system may do next. A scaffold holds up a building while it is made. In the same way, these processes guide the system along a definite course ([Emmeche](#emmeche-2015), 2015).
 
-**Bateson as forerunner.** Hoffmeyer counted [Gregory Bateson](/positioning/persons/b/bateson/) among the forerunners of biosemiotics, and edited a volume on Bateson's legacy ([2008b](#hoffmeyer-2008b)).
+**Bateson as forerunner.** [Gregory Bateson](/positioning/persons/b/bateson/) had looked for one pattern in mind and in living nature. Hoffmeyer counted him among the forerunners of biosemiotics, and edited a volume on what he left to it ([2008b](#hoffmeyer-2008b)).
 
 ---
 
 ## Criticism
 
-**Codes are enough; a cell does not interpret.** There are codes and meaning in every cell, [Marcello Barbieri](#barbieri-codebiology) agrees. But several codes working together, he holds, already explain why cells react differently in different conditions, without interpretation. He wrote this against Sebeok, whose view Hoffmeyer shares.
+**Codes without interpretation.** Does a cell interpret? There are codes and meaning in every cell, [Marcello Barbieri](#barbieri-codebiology) agrees, but no interpretation. That cells react differently in different conditions is already explained, he argues, by several codes working together. He wrote this against Sebeok, whose view Hoffmeyer shared.
 
-**Meaning is not yet a sign.** Life itself may be meaning, but from the cell to what we call a sign is a long way, [Göran Sonesson](#sonesson-2012) objected.
+**Meaning and sign.** Life itself may be meaning, grants [Göran Sonesson](#sonesson-2012) (2012), but not everything that has meaning is a sign. Between the meaning a cell finds in its surroundings and what we call a sign there is a distance, he objects, which the theory still has to bridge.
 
 ---
 
@@ -61,4 +57,4 @@ summary: "Jesper Hoffmeyer was a Danish biochemist who studied living things as 
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Biosemiotics](/positioning/subjects/b/biosemiotics/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/)

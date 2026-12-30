@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Wilhelm von Humboldt (1767–1835)"
 description: "Wilhelm von Humboldt: language as activity, language and thought, views of the world, translation, the limits of the state and the university."
 summary: "Wilhelm von Humboldt was a German scholar and statesman who held that language does not only pass on thoughts but forms them, and that each language has its own view of the world."
@@ -18,47 +18,46 @@ summary: "Wilhelm von Humboldt was a German scholar and statesman who held that 
 
 ## Language
 
-**Language forms thought.** Without language, Humboldt held, thoughts would not take shape. Language is "the formative organ of thought", and languages are less a means of stating a truth already known than of discovering what was unknown ([1820](#humboldt-1820); [1836](#humboldt-1836)).
+**Language and thought.** Without language, Humboldt held, thoughts would not take shape. Language is "the formative organ of thought" ([1836](#humboldt-1836)). It does not only state a truth that is already known, but helps far more to discover what was not known before ([1820](#humboldt-1820)). That thought depends on language had been worked out before him, above all by Johann Gottfried Herder, from whom Humboldt took much ([Michael Forster](#forster-2022)).
 
-**Activity, not a finished work.** For him language is not a product (*ergon*) but an activity (*energeia*): it exists in being spoken ([1836](#humboldt-1836)).
+***Ergon* and *energeia*.** Is a language a thing, such as a dictionary and a grammar could hold? For Humboldt it is not a finished work (*ergon*) but an activity (*energeia*). It exists in being spoken, and is made anew each time ([1836](#humboldt-1836)). With limited means it has to meet everything that can be thought, and so it must "make infinite use of finite means". [Noam Chomsky](/positioning/persons/c/chomsky/) has made this phrase a motto of his own view of grammar ([2017](#chomsky-2017)).
 
-**View of the world.** Languages differ, he wrote, not in sounds and signs but in how they present the world (*Weltansicht*) ([1820](#humboldt-1820)). Each draws a circle around its speakers, which one leaves only by entering another, so that learning a language wins a new standpoint ([1836](#humboldt-1836)). What became of the idea is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
+**View of the world.** Languages differ, Humboldt wrote, not in sounds and signs but in how they present the world (*Weltansicht*) ([1820](#humboldt-1820)). Each draws a circle around its speakers, and one can leave it only by stepping into the circle of another. To learn a language is therefore to win a new standpoint ([1836](#humboldt-1836)). The structures of thinking, he held all the same, are common to all people, and each language is one form of a capacity that all of them share ([Kurt Mueller-Vollmer and Markus Messling](#mueller-vollmer-2022)). What became of the idea is told under [language and thought](/positioning/subjects/l/language/language-and-thought/).
 
-**What all languages share.** The structures of thinking, he held, are the same in all people, and each language is one form of a common human capacity ([Kurt Mueller-Vollmer and Markus Messling](#mueller-vollmer-2022)).
+**Understanding.** No two people think exactly the same with a word, Humboldt wrote. All understanding is therefore also a not-understanding, and all agreement also a drifting apart ([1836](#humboldt-1836)).
 
-**Infinite use of finite means.** Language, he wrote, faces everything that can be thought, and so must make infinite use of finite means ([1836](#humboldt-1836)). [Noam Chomsky](#chomsky-2017) took up the phrase.
-
-**Understanding is never complete.** No two people, he wrote, think exactly the same with a word, so all understanding is also a not-understanding ([1836](#humboldt-1836)). Thinking, he held, needs a *you*, and all speech is directed at someone ([Mueller-Vollmer and Messling](#mueller-vollmer-2022)).
+**The *I* and the *you*.** Speech is always directed at somebody. For Humboldt this goes down into thought itself: to think, one needs a *you* that answers to the *I*. *He* is only what is not I, but *you* is the one I act and speak with. In this pair Humboldt saw the prototype of all language, and he studied how the pronouns of many languages express it ([Mueller-Vollmer and Messling](#mueller-vollmer-2022)).
 
 ---
 
 ## Languages
 
-**Comparing languages.** He studied Basque, languages of the Americas, Sanskrit, Chinese and those of the Pacific. He is counted the founder of Basque studies, and was the first to show conclusively that the Austronesian languages form one family ([Mueller-Vollmer and Messling](#mueller-vollmer-2022)).
+**Comparing languages.** To see what language is, Humboldt thought, one has to study many languages, each by its own structure and not by the rules of Latin grammar. He worked on Basque, languages of the Americas, Sanskrit, Chinese and those of the Pacific. [Mueller-Vollmer and Messling](#mueller-vollmer-2022) count him as the founder of Basque studies, and as the first to show conclusively that the Austronesian languages form one family.
 
-**Inflection.** He ranked inflecting languages, Sanskrit above all, highest, since only they, in his view, keep the principle of language pure. To grade the languages between Sanskrit and Chinese by this alone would, he added, be one-sided ([1836](#humboldt-1836)).
+**Inflection** is a change in the form of a word that shows its tense, say, or its part in the sentence, as in *sing* and *sang* or *he* and *him*. Humboldt ranked the languages that rely on it highest, Sanskrit above all, since only they, in his view, keep the principle of language pure. Chinese, which does without it, stood for him at the other end. But to grade the languages between them by this alone would, he added, be one-sided ([1836](#humboldt-1836)).
 
-**Translation**, he held, should be faithful and will have "a certain colour of foreignness". The reader should feel what is foreign, but not mere strangeness ([1816](#humboldt-1816)).
+**Translation** should be faithful, Humboldt held, and will then have "a certain colour of foreignness" ([1816](#humboldt-1816)). More is told under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
 
 ---
 
 ## State and education
 
-**Bildung and the limits of the state.** The purpose of a human being, he argued, is the fullest and most balanced development of their powers (*Bildung*), which needs freedom and varied situations. So the state should provide security and not look after its citizens' welfare ([1851](#humboldt-1851), written in 1792). [John Stuart Mill](#mill-1859) took his motto for *On Liberty* from it.
+***Bildung* and the limits of the state.** The purpose of a human being, Humboldt argued, is the fullest and most balanced development of their powers (*Bildung*). This needs freedom and varied situations. The state should therefore provide security, and not look after the welfare of its citizens ([1851](#humboldt-1851), written in 1792). [John Stuart Mill](#mill-1859) took his motto for *On Liberty* from the book.
 
-**The University of Berlin** was founded in 1810 on his plan. In the plan teaching and research belong together: scholarship is a problem never wholly solved, and teachers and students are both there for its sake ([1903](#humboldt-1903), written 1809–10). [Schleiermacher](/positioning/persons/s/schleiermacher/) helped to shape it. Its structures became the model for universities in most Western countries, hold [Mueller-Vollmer and Messling](#mueller-vollmer-2022). That it became famous as a model only around 1900 is argued by [Sylvia Paletschek](#paletschek-2002) and others.
+**The unity of teaching and research** was the idea behind the University of Berlin, which was founded in 1810 on Humboldt's plan. [Friedrich Schleiermacher](/positioning/persons/s/schleiermacher/) helped to shape it. Scholarship is a problem that is never wholly solved, and teachers and students are both there for its sake ([1903](#humboldt-1903), written 1809–10). Its structures became the model for universities in most Western countries, hold [Mueller-Vollmer and Messling](#mueller-vollmer-2022). That it became famous as a model only around 1900 is argued by [Sylvia Paletschek](#paletschek-2002) (2002).
 
 ---
 
 ## Criticism
 
-**Language lives between people, not in one mind.** [Valentin Voloshinov](/positioning/persons/v/voloshinov/) called the line that runs from Humboldt *individualistic subjectivism*, since it places language in the expression of a single mind ([1929](#voloshinov-1929)).
+**Individualistic subjectivism** is what [Valentin Voloshinov](/positioning/persons/v/voloshinov/) called the line of thought that begins with Humboldt. It looks for language in what a single mind expresses. Language lives between people, he objected, in what they say to one another ([1929](#voloshinov-1929)).
 
 ---
 
 ## References
 
 - <span id="chomsky-2017"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (2017). [The Galilean challenge](https://inference-review.com/article/the-galilean-challenge). *Inference* 3(1).
+- <span id="forster-2022"></span>**[Forster, Michael N.](https://en.wikipedia.org/wiki/Michael_N._Forster)** (2022). [Johann Gottfried von Herder](https://plato.stanford.edu/entries/herder/). *Stanford Encyclopedia of Philosophy* (first published 23 October 2001; substantive revision 19 May 2022).
 - <span id="humboldt-1816"></span>**Humboldt, Wilhelm von** (1816). Introduction to *Aeschylos Agamemnon metrisch übersetzt*. Leipzig: Gerhard Fleischer. Also in [*Gesammelte Schriften*](https://archive.org/details/gesammelteschrif08humbuoft), vol. 8. Berlin: B. Behr. Quoted in the page's own English.
 - <span id="humboldt-1820"></span>**Humboldt, Wilhelm von** (1820). Ueber das vergleichende Sprachstudium in Beziehung auf die verschiedenen Epochen der Sprachentwicklung. Lecture, printed in *Abhandlungen der historisch-philologischen Klasse der Königlich Preußischen Akademie der Wissenschaften aus den Jahren 1820–1821*, 239–260. Berlin, 1822. Also in [*Gesammelte Schriften*](https://archive.org/details/gesammelteschrif04humbuoft), vol. 4, 1–34. Berlin: B. Behr, 1905.
 - <span id="humboldt-1836"></span>**Humboldt, Wilhelm von** (1836). *Über die Verschiedenheit des menschlichen Sprachbaues und ihren Einfluss auf die geistige Entwickelung des Menschengeschlechts*. Introduction to [*Über die Kawi-Sprache auf der Insel Java*](https://archive.org/details/uberdiekawisprac01humb), vol. 1, ed. Eduard Buschmann, I–CCCCXXX. Berlin: Königliche Akademie der Wissenschaften (3 vols, 1836–1839). Also in [*Gesammelte Schriften*](https://archive.org/details/1gesammelteschri07humbuoft), vol. 7, 1–344. Berlin: B. Behr, 1907. Published translation (not quoted): [*On Language: The Diversity of Human Language-Structure and Its Influence on the Mental Development of Mankind*](https://archive.org/details/onlanguagedivers0000humb), tr. Peter Heath. Cambridge: Cambridge University Press, 1988. Quoted in the page's own English.

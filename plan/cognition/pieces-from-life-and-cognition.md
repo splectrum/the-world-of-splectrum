@@ -71,7 +71,7 @@ Notes, 2026-12-27. The page *Life and cognition* (`docs/positioning/subjects/l/l
 
 - Pages that link to it: the Life landing, *Definitions of life*, *Life as organisation*, and the persons *Kant*, *Friston* and *Di Paolo*.
 - *Definitions of life*, § *Agency*, sends the reader there and would have to stand alone.
-- The research behind the page is `plan/life/life-and-cognition-research.md`.
+- The research behind the page is now only in git (`plan/life/life-and-cognition-research.md`, removed 2026-12-30).
 
 ---
 

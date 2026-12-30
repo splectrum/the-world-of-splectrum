@@ -5,7 +5,7 @@ date: 2026-12-28
 
 # The Life subject held against the site: review 2026-12
 
-Made with `process/reviews/persons-and-subjects.md`, in two steps by two readers: first what the site asks of life, from its own pages and without seeing the Life pages; then the twelve Life pages (working copy of 2026-12-28) held against that. It leans on the first `site-project-report.md`, not yet corrected by Jules. Each item is a case for Jules, not a verdict; on 2026-12-28 Jules approved the rework, and most of it has been applied since (`plan/life/life-meta-subject.md`); the text below is the review as it was made.
+Made with `process/reviews/persons-and-subjects.md`, in two steps by two readers: first what the site asks of life, from its own pages and without seeing the Life pages; then the twelve Life pages (working copy of 2026-12-28) held against that. It leans on the first `site-project-report.md`, not yet corrected by Jules. Each item is a case for Jules, not a verdict; on 2026-12-28 Jules approved the rework, and most of it has been applied since; the text below is the review as it was made.
 
 ## Life subject: strand briefing
 

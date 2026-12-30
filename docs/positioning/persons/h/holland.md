@@ -12,7 +12,7 @@ summary: "John Holland was an American computer scientist who let programs find 
 
 {% include person-summary.html %}
 
-[Holland](https://www.santafe.edu/news/item/in-memoriam-john-holland/) was born in 1929. He studied at MIT, and in the 1950s worked at IBM on a computer model of how nerve cells learn. His doctorate at the University of Michigan in 1959 was one of the first in computer science. He taught there for more than fifty years, both psychology and computer science, and also worked at the Santa Fe Institute. He looked for one theory of how systems of many kinds adapt ([Forrest and Mitchell](#forrest-2016)). With [Robert Axelrod](/positioning/persons/a/axelrod/), Arthur Burks and Michael Cohen he formed the *BACH group* at Michigan, which met from the 1980s to discuss adaptation. He died in Ann Arbor in 2015.
+[Holland](https://www.santafe.edu/news/item/in-memoriam-john-holland/) was born in 1929. He studied at MIT, and in the 1950s worked at IBM on a computer model of how nerve cells learn. His doctorate at the University of Michigan in 1959 was one of the first in computer science. He taught there for more than fifty years, both psychology and computer science, and also worked at the Santa Fe Institute ([Stephanie Forrest and Melanie Mitchell](#forrest-2016)). With [Robert Axelrod](/positioning/persons/a/axelrod/), Arthur Burks and Michael Cohen he formed the *BACH group* at Michigan, which met from the 1980s to discuss adaptation. He died in Ann Arbor in 2015.
 
 ---
 
@@ -26,7 +26,7 @@ summary: "John Holland was an American computer scientist who let programs find 
 
 **Implicit parallelism.** Each row contains very many schemata. Whoever tests a few thousand rows therefore tests a far larger number of schemata at the same time ([1992](#holland-1992)).
 
-**Exploration and exploitation.** Every system that adapts has to balance trying out what is new (*exploration*) and using what works (*exploitation*). A chess player who only uses the opening that works is unlikely to find a better one ([1992](#holland-1992)). One who only tries out new ones gets nothing from what he has found ([Forrest and Mitchell](#forrest-2016)).
+**Exploration and exploitation.** Every system that adapts, Holland argued, has to balance trying out what is new (*exploration*) and using what works (*exploitation*). A chess player who only uses the opening that works is unlikely to find a better one ([1992](#holland-1992)). One who only tries out new ones gets nothing from what he has found ([Forrest and Mitchell](#forrest-2016)).
 
 ---
 
@@ -36,21 +36,21 @@ summary: "John Holland was an American computer scientist who let programs find 
 
 **The bucket brigade** passes reward back to the rules that prepared a success. In chess many moves prepare the one that wins, and only the last brings success ([1992](#holland-1992)). Each rule therefore passes on a part of what it has earned to the rules that made its success possible ([Forrest and Mitchell](#forrest-2016)).
 
-**Internal models.** Rules for what follows on what are a picture of the world, with which a system can be prepared for what is to come. A person who thinks ahead has such an *internal model*. So has a bacterium that swims to where there is more food, without knowing it ([*Hidden Order*](#holland-1995), 1995).
+**Internal models.** Rules for what follows on what are for Holland a picture of the world, with which a system can be prepared for what is to come. A person who thinks ahead has such an *internal model*. So has a bacterium that swims to where there is more food, without knowing it ([*Hidden Order*](#holland-1995), 1995).
 
 ---
 
 ## Complex adaptive systems
 
-**Adaptive agents and complex adaptive systems.** An *agent* is adaptive if it behaves so as to do better over time, by some measure such as payoff or fitness. A [complex adaptive system](/positioning/subjects/c/complex-adaptive-systems/) consists of many such agents, each of which is part of the surroundings of the others ([1991](#holland-1991), with John Miller). A market is one, and so are a forest and the immune system. From what the agents do a behaviour of the whole arises that can be described without knowing each of them in detail. Such a system does not come to rest.
+**Adaptive agents and complex adaptive systems.** An *agent* is adaptive if it behaves so as to do better over time, by some measure such as payoff or fitness. A [complex adaptive system](/positioning/subjects/c/complex-adaptive-systems/) consists of many such agents, each of which is part of the surroundings of the others ([1991](#holland-1991), with John Miller). A market is one, and so are a forest and the immune system. From what the agents do a behaviour of the whole arises that can be described without knowing each of them in detail. Such a system, he held, never comes to rest.
 
-**Tags and aggregation.** Agents carry marks, or *tags*, by which they recognise each other. They form groups, and the groups form larger ones. People come and go, and yet the economy remains ([*Hidden Order*](#holland-1995)).
+**Tags and aggregation.** Agents carry marks, or *tags*, by which they recognise each other. They form groups, and the groups form larger ones. ([*Hidden Order*](#holland-1995)).
 
 **Echo** is a small world in the computer in which creatures with such tags fight, trade and mate. It was meant as a thought experiment and not as a prediction ([*Hidden Order*](#holland-1995)).
 
 **The artificial stock market** is a model, built with [W. Brian Arthur](/positioning/persons/a/arthur/) and others, in which traders use rules that compete as in a classifier system ([1997](#arthur-1997)).
 
-**Signals and boundaries.** Cells, ecosystems and markets are made of layers of boundaries, across which signals pass. Whoever wants to steer them has to understand how these arose ([2012a](#holland-2012)).
+**Signals and boundaries.** Cells, ecosystems and markets are for Holland made of layers of boundaries, across which signals pass. Whoever wants to steer them, he argued, has to understand how these arose ([2012a](#holland-2012)).
 
 ---
 
@@ -64,9 +64,9 @@ summary: "John Holland was an American computer scientist who let programs find 
 
 ## Criticism
 
-**The Royal Road.** Melanie Mitchell, Stephanie Forrest and Holland tested whether building blocks do the work. They made up a problem that consists of nothing but building blocks, in which the genetic algorithm should be at its best ([1992](#mitchell-1992)). In later experiments a much simpler program (*hill climbing*), which changed one sign at a time and kept what did no harm, was about ten times faster. When a good piece spreads, the useless signs next to it are carried along (*hitchhiking*), and good pieces elsewhere are lost ([1993](#mitchell-1993b)). How far real systems follow Holland's principles is still disputed ([Forrest and Mitchell](#forrest-2016)).
+**The Royal Road.** Do building blocks do the work? [Melanie Mitchell](/positioning/persons/m/mitchell/), Stephanie Forrest and Holland himself tested it. They made up a problem, the *Royal Road*, that consists of nothing but building blocks, in which the genetic algorithm should be at its best ([1992](#mitchell-1992)). In later experiments a much simpler program (*hill climbing*), which changed one sign at a time and kept what did no harm, was about ten times faster. When a good piece spreads, the useless signs next to it are carried along (*hitchhiking*), and good pieces elsewhere are lost ([1993](#mitchell-1993b)).
 
-**What Echo shows.** [Richard Smith and Mark Bedau](#smith-2000) (2000) ran Echo and found no groups that formed larger groups. Tags and models were there only because they had been built in. They conclude that the theory is not yet well understood, and not that it is wrong.
+**What Echo shows.** [Richard Smith and Mark Bedau](#smith-2000) (2000) ran Echo and found no groups that formed larger groups. Tags and models were there only because they had been built in. They conclude that the theory is not yet well understood, and not that it is wrong. [Forrest and Mitchell](#forrest-2016) read the runs of Echo differently: its creatures did come to trade with one another, and to form groups that live together.
 
 **What is emergent.** [Cosma Shalizi](#shalizi-1998) (1998) finds in Holland's *Emergence* no definition of the word, as Holland himself admits, and no way to find the right description of the higher level among all that are possible.
 
@@ -74,7 +74,7 @@ summary: "John Holland was an American computer scientist who let programs find 
 
 ## References
 
-- <span id="arthur-1997"></span>**Arthur, W. Brian**, John H. Holland, Blake LeBaron, [Richard Palmer](https://en.wikipedia.org/wiki/Richard_G._Palmer) and Paul Tayler (1997). [Asset pricing under endogenous expectations in an artificial stock market](https://doi.org/10.1201/9780429496639-2). In W. Brian Arthur, Steven N. Durlauf and David A. Lane (eds), *The Economy as an Evolving Complex System II*, 15–44. Reading, MA: Addison-Wesley (linked: the CRC Press reissue, 2018).
+- <span id="arthur-1997"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)**, John H. Holland, Blake LeBaron, [Richard Palmer](https://en.wikipedia.org/wiki/Richard_G._Palmer) and Paul Tayler (1997). [Asset pricing under endogenous expectations in an artificial stock market](https://doi.org/10.1201/9780429496639-2). In W. Brian Arthur, Steven N. Durlauf and David A. Lane (eds), *The Economy as an Evolving Complex System II*, 15–44. Reading, MA: Addison-Wesley (linked: the CRC Press reissue, 2018).
 - <span id="forrest-2016"></span>**[Forrest, Stephanie](https://en.wikipedia.org/wiki/Stephanie_Forrest)** and [Melanie Mitchell](/positioning/persons/m/mitchell/) (2016). [Adaptive computation: the multidisciplinary legacy of John H. Holland](https://doi.org/10.1145/2964342). *Communications of the ACM* 59(8): 58–63.
 - <span id="holland-1975"></span>**Holland, John H.** (1975). [*Adaptation in Natural and Artificial Systems*](https://doi.org/10.7551/mitpress/1090.001.0001). Ann Arbor: University of Michigan Press (linked: the MIT Press reissue, 1992).
 - <span id="holland-1978"></span>**Holland, John H.** and Judith S. Reitman (1978). [Cognitive systems based on adaptive algorithms](https://doi.org/10.1016/B978-0-12-737550-2.50020-8). In *Pattern-Directed Inference Systems*, 313–329. Academic Press.

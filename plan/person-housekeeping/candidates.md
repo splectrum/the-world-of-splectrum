@@ -31,7 +31,7 @@ Named in the research of these strands: Solomonoff, Rissanen, Chaitin, Weyl, Hey
 
 ### From the Life coverage check (2026-12-22): on the new-persons list
 
-From `plan/life/life-coverage.md`. Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
+From the coverage report on Life (2026-12-22, now only in git). Jules, 2026-12-22: improvement plans are to be done, so these go straight onto the new-persons list; names marked as already listed are not repeated; each page's own research round confirms the principal.
 
 - **Georg Simmel** (step 3): Lebensphilosoph, "more-life, more-than-life"; zero hits on the site.
 - **Georges Canguilhem** (step 7) **[listed, weak]**: principal of the normativity of the living; the strongest lived-life idea missing. The research argues for promoting him to strong.
