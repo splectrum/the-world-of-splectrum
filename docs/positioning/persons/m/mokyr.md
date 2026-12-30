@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Joel Mokyr (1946–)"
 description: "Joel Mokyr, economic historian of technology: macroinventions, useful knowledge, the Industrial Enlightenment and A Culture of Growth."
-summary: "Joel Mokyr is an economic historian who asks why lasting technical progress began in Europe in the eighteenth century, and finds the reason in how knowledge was shared."
+summary: "Joel Mokyr is an American and Israeli economic historian who asks why lasting technical progress began in Europe in the eighteenth century, and finds the reason in how knowledge was shared."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mokyr
@@ -18,7 +18,7 @@ summary: "Joel Mokyr is an economic historian who asks why lasting technical pro
 
 ## Invention and knowledge
 
-**Macroinventions and microinventions.** A *macroinvention* is a radical new idea, such as the steam engine; *microinventions* are the small steps that improve and spread it. Without new ideas of the first kind, he argued, the small steps soon yield less and less ([*The Lever of Riches*](#mokyr-1990), 1990; [Nobel background](#nobel-background-2025)).
+**Macroinventions and microinventions.** A *macroinvention* is a radical new idea, such as the steam engine; *microinventions* are the small steps that improve and spread it. Without new ideas of the first kind, Mokyr argued, the small steps soon yield less and less ([*The Lever of Riches*](#mokyr-1990), 1990; [Nobel background](#nobel-background-2025)).
 
 **Useful knowledge**, a term of Simon Kuznets's, is what a society knows about nature and how to make use of it. *Propositional* knowledge says what is the case, *prescriptive* knowledge how to do something, and the two, he argued, feed each other ([*The Gifts of Athena*](#mokyr-2002), 2002; [Nobel background](#nobel-background-2025)).
 
@@ -28,21 +28,21 @@ summary: "Joel Mokyr is an economic historian who asks why lasting technical pro
 
 **A culture of growth** is what, on his account, set Europe apart. Early modern scholars wrote to one another across borders, in the *Republic of Letters*, and judged new ideas, and in a divided Europe, he argued, no ruler could stop them ([*A Culture of Growth*](#mokyr-2016), 2016). Francis Bacon and Isaac Newton he calls *cultural entrepreneurs*, who changed what educated people believed about knowledge and progress ([2013](#mokyr-2013)).
 
-**Resistance to new technology.** Those who stand to lose from an invention fight it, so, he argued, no country stays inventive for long (*Cardwell's Law*); Britain's parliament helped the new to win ([Nobel background](#nobel-background-2025)).
+**Resistance to new technology.** Those who stand to lose from an invention fight it, so, he argued, no country stays inventive for long. He calls this *Cardwell's Law*, after the historian Donald Cardwell ([Nobel background](#nobel-background-2025)).
 
 ---
 
 ## Technology and evolution
 
-**Technology as evolution.** Technology can be described as evolving, Mokyr held, but only up to a point. His unit is the *technique*, "a set of instructions on how to do something that involves production" ([2000](#mokyr-2000)). What is known limits which techniques are possible, he argued, much as the *genotype* limits the *phenotype*. But techniques also act back on what is known, whereas "in nature there is no feedback from the manifest entity to the underlying structure". This feedback he calls the main [Lamarckian](/positioning/persons/l/lamarck/) trait of technology. "The biological paradigm is too limiting", he wrote, to explain "cultural phenomena such as technology".
+**Technology as evolution.** Technology can be described as evolving, Mokyr held, but only up to a point. His unit is the *technique*, "a set of instructions on how to do something that involves production" ([2000](#mokyr-2000)). What is known limits which techniques are possible, he argued, much as the genes (*genotype*) limit what the living thing becomes (*phenotype*). But techniques also act back on what is known, and in nature, he held, the living thing does not act back on its genes. He calls this feedback the main [Lamarckian](/positioning/persons/l/lamarck/) trait of technology, since in Lamarck's theory what is acquired in life is passed on. Biology alone, he concluded, is too narrow a model for technology. The wider question is told under [technology](/positioning/subjects/e/evolution/technology/).
 
 ---
 
 ## Criticism
 
-**Wages and coal explain Britain's lead better.** British wages were high and coal cheap, so machines that saved labour paid there, [Robert Allen](#allen-2009) argued. Few inventors in textiles and metals had links with science, he added, so the Industrial Enlightenment mattered little, as [Nicholas Crafts](#crafts-2011) reports; Crafts thinks the two accounts may prove complementary. Mokyr, with Morgan Kelly and Cormac Ó Gráda, [answered](#kelly-2014) that wages were high because British workers were stronger and more skilled.
+**High wages and cheap coal.** British wages were high and coal cheap, so machines that saved labour paid there, [Robert Allen](#allen-2009) argued. Few inventors in textiles and metals had links with science, he added, so the Industrial Enlightenment mattered little, as [Nicholas Crafts](#crafts-2011) reports; Crafts thinks the two accounts may prove complementary. Mokyr, with Morgan Kelly and Cormac Ó Gráda, [answered](#kelly-2014) that wages were high because British workers were stronger and more skilled.
 
-**The gap came late.** China was level with Europe until about 1800, and coal and the Americas made the difference, [Kenneth Pomeranz](#pomeranz-2000) argued.
+**The great divergence.** Another account does not look for the cause in Europe's culture. China was level with Europe until about 1800, and coal and the Americas made the difference, [Kenneth Pomeranz](#pomeranz-2000) argued (2000).
 
 ---
 
@@ -64,4 +64,4 @@ summary: "Joel Mokyr is an economic historian who asks why lasting technical pro
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Technology](/positioning/subjects/e/evolution/technology/)
+See also: [Evolution](/positioning/subjects/e/evolution/)

@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Gregor Mendel (1822–1884)"
 description: "Gregor Mendel, naturalist: dominant and recessive characters, segregation, independent assortment, and hereditary factors that are not blended."
-summary: "Gregor Mendel was a monk in Brno whose experiments with peas became the foundation of genetics."
+summary: "Gregor Mendel was an Augustinian friar in Brno, then in the Austrian Empire, who found by crossing peas that characters are passed on by separate factors, in fixed ratios."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Mendel
@@ -30,7 +30,7 @@ summary: "Gregor Mendel was a monk in Brno whose experiments with peas became th
 
 The names of the laws are later than Mendel ([Monaghan and Corcos](#monaghan-1984)).
 
-**Hereditary factors.** Behind the characters that can be seen Mendel supposed something in the germ cells that passes them on. He mostly called it an *element*, once a *factor*. The word *gene* is later. He did not say that a plant has two copies of each, or where in the cell they are.
+**Hereditary factors.** Behind the characters that can be seen Mendel supposed something in the germ cells, the pollen and the egg, that passes them on. He mostly called it an *element*, once a *factor*. The word *gene* is later. Where in the cell these elements are, his paper does not say.
 
 **The law of segregation.** In the hybrid, two unlike *elements* have come together. When it forms its own germ cells they part again, so that each germ cell carries the one or the other. For Mendel this was a hypothesis. [Hugo de Vries](/positioning/persons/d/de-vries/) seems to have been the first to call it a law of Mendel's, in 1900.
 
@@ -48,9 +48,9 @@ The names of the laws are later than Mendel ([Monaghan and Corcos](#monaghan-198
 
 ## Criticism
 
-**Two kinds or many shades.** The zoologist [W. F. R. Weldon](#weldon-1902) (1902) found every shade from green to yellow in one variety that seedsmen sold, and doubted that Mendel's two kinds are always clearly apart. He also objected that Mendel leaves out all ancestors but the parents. [William Bateson](/positioning/persons/b/bateson-w/) replied that there may be steps between the seeds, while the germ cells carry one or the other. The debate between Mendel's followers and the *biometricians* is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Two kinds or many shades.** The zoologist [W. F. R. Weldon](#weldon-1902) (1902) found every shade from green to yellow in one variety that seedsmen sold, and doubted that Mendel's two kinds are always clearly apart. He also objected that Mendel leaves out all ancestors but the parents. [William Bateson](/positioning/persons/b/bateson-w/) replied that there may be steps between the seeds, while the germ cells carry one or the other. The debate between Mendel's followers and the *biometricians*, who studied heredity by measuring and by statistics, is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
-**Too good to be true.** By [Fisher](#fisher-1936)'s calculation (1936) Mendel's counts lie nearer to the rule than chance would lead one to expect. [Noel Ellis and others](#ellis-2019) (2019) find nothing remarkable in them, and [Gregory Radick](#radick-2015) (2015) grants that they are improbably good but sees no evidence of fraud.
+**Mendel's numbers.** By [Fisher](#fisher-1936)'s calculation (1936) Mendel's counts lie nearer to the rule than chance would lead one to expect. [Noel Ellis and others](#ellis-2019) (2019) find nothing remarkable in them, and [Gregory Radick](#radick-2015) (2015) grants that they are improbably good but sees no evidence of fraud.
 
 ---
 

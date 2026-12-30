@@ -210,3 +210,14 @@ Paths under `docs/positioning/`; persons by name.
 | Fact-free science; parasites in the hypercycle | Maynard Smith, Kauffman, Eigen |
 | Darwin's five theories | Mayr, `subjects/e/evolution/biology` |
 | The biological species concept | Mayr, Dobzhansky, `subjects/d/darwinism/integration-with-genetics` |
+| Kendon's continuum | McNeill, Kendon |
+| The growing block | McTaggart, Broad |
+| Mutation accumulation | Medawar, Williams (G. C.), Hamilton, `subjects/l/life/the-course-of-a-life` |
+| Weldon's objection and Bateson's reply | Mendel, Bateson (W.) |
+| Particulate and blending inheritance | Mendel, Fisher |
+| Derrida and Irigaray on touch and the flesh | Merleau-Ponty, `subjects/m/metaphysics/where-the-stances-combine` |
+| The Royal Road | Mitchell, Holland, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| The edge of chaos, Packard's experiment repeated | Mitchell, Langton, `subjects/c/complex-adaptive-systems/disputes-and-neighbours` |
+| Technology as evolution (Mokyr) | Mokyr, `subjects/e/evolution/technology`, `subjects/e/evolution/lamarck` |
+| Morgan's canon, the terrier, Sober's objection | Morgan (C. Lloyd), Sober, `subjects/c/cognition/philosophy/biology` |
+| Natural piety | Morgan (C. Lloyd), Alexander |

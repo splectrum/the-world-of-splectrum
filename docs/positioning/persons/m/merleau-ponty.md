@@ -22,11 +22,13 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 **The lived body** (*corps propre*) is the body that we are, and not a thing that we have. Husserl had begun to describe it, and Merleau-Ponty put it at the centre of [phenomenology](/positioning/subjects/p/phenomenology/). It is neither a pure subject nor an object, Merleau-Ponty held, but the way in which there is a world for us: "The body is our general medium for having a world" ([1945](#merleau-ponty-1945), tr. Smith). In a *phantom limb* people still feel an arm that they have lost. He explained this by habit: the body still reaches for what it can no longer grasp. [Enactivism](/positioning/subjects/e/enactivism/) later built on this view of the body.
 
-**Motor intentionality** is the directedness of a movement at a thing, without a thought in between. A hand that reaches for a cup already knows the cup's place and shape. Merleau-Ponty showed this by its loss. A brain-injured man called Schneider could still slap a mosquito on his skin, but could not simply point to the spot when he was asked.
+**Motor intentionality** is the directedness of a movement at a thing, without a thought in between. A hand that reaches for a cup already knows the cup's place and shape. Merleau-Ponty argued this from a case in which the ability is lost. A brain-injured man called Schneider, a patient of Adhémar Gelb and Kurt Goldstein, could still slap a mosquito on his skin, but could not simply point to the spot when he was asked.
 
 **The body schema** is the order in which the movements and positions of our body belong together, before we are conscious of it. By it we know without looking where our body is and what it can do here and now ([Ted Toadvine](#toadvine-2023)).
 
 **Habit**, or the *habitual body*, is past activity that has settled in the body. Whoever has learnt to dance no longer thinks of the steps. For Merleau-Ponty such a skill becomes general and almost anonymous, and every new perception meets a body that has been shaped in this way ([1945](#merleau-ponty-1945)).
+
+**The incomplete reduction.** Husserl had asked philosophers to step back from their belief in the world (*reduction*). What one learns by trying, Merleau-Ponty held, is that it can never be done completely, since we are in the world already when we begin to think.
 
 **Behaviour as form.** A living thing does not merely receive stimuli, he had argued in [*The Structure of Behavior*](#merleau-ponty-1942) (1942), but helps to settle what counts as one. Its behaviour is a whole that is more than its parts (*form*, or *Gestalt*). Matter, life and mind are for him three levels of such order.
 
@@ -36,23 +38,19 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 **Speech as gesture.** A word carries its meaning in itself, as an angry gesture carries the anger, and does not only stand for a thought behind it, Merleau-Ponty held. "The gesture does not make me think of anger, it is anger itself." So speech does not translate a finished thought, but "accomplishes it" ([1945](#merleau-ponty-1945), tr. Smith).
 
-**Speaking and spoken speech.** Merleau-Ponty distinguished *speaking speech*, in which a meaning comes into being for the first time, from *spoken speech*, which uses meanings that are settled already. What is new in the one becomes settled in the other.
-
-**Signs and their differences.** From [Ferdinand de Saussure](/positioning/persons/s/saussure/) he later took the idea that signs mean something only by their differences ([*Signs*](#merleau-ponty-1960), 1960).
+**Speaking and spoken speech.** Merleau-Ponty distinguished *speaking speech*, in which a meaning comes into being for the first time, from *spoken speech*, which uses meanings that are settled already. What is new in the one becomes settled in the other. Later he took from [Ferdinand de Saussure](/positioning/persons/s/saussure/) the idea that signs mean something only by their differences ([*Signs*](#merleau-ponty-1960), 1960).
 
 **Intercorporeality** is Merleau-Ponty's later word for the way in which people meet each other: through the body, before they infer anything about each other. The other and I "are like organs of one single intercorporeality", he wrote ([1960](#merleau-ponty-1960), tr. McCleary). In dialogue two people come to share a common ground. Yet I never live the experience of another, and this is for him the truth in *solipsism*, the view that I can be sure only of myself. But one need not choose, he held: "Solitude and communication cannot be the two horns of a dilemma, but two 'moments' of one phenomenon" ([1945](#merleau-ponty-1945), tr. Smith).
 
 **Situated freedom.** Freedom is neither total nor nothing, Merleau-Ponty held in the last chapter of the book of [1945](#merleau-ponty-1945). Habits, earlier choices and circumstances have weight, but they are also the ground from which we act. He argued this against Sartre, for whom freedom was absolute.
 
-**The reduction cannot be completed.** Husserl had asked philosophers to step back from their belief in the world (*reduction*). What one learns by trying, Merleau-Ponty held, is that it can never be done completely, since we are in the world already when we begin to think.
-
 ---
 
 ## Painting and flesh
 
-**Painting** shows how things become visible, Merleau-Ponty held. On his reading, Paul Cézanne tried to paint how the world comes to be seen, before we have sorted it into things (["Cézanne's Doubt"](#merleau-ponty-1948), 1945). In ["Eye and Mind"](#merleau-ponty-1961) (1961) he argued against [René Descartes](/positioning/persons/d/descartes/), who explained seeing as a work of thought. A painter can see and paint things, he answered, because the painter's body is of the same stuff as they are. More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Painting** shows how things become visible, Merleau-Ponty held. On his reading, Paul Cézanne tried to paint how the world comes to be seen, before we have sorted it into things (["Cézanne's Doubt"](#merleau-ponty-1948), 1945). In ["Eye and Mind"](#merleau-ponty-1961) (1961) he argued against [René Descartes](/positioning/persons/d/descartes/), who explained seeing as a work of thought. A painter can see and paint things, he answered, because the painter's body is of the same stuff as they are. The place of these essays in aesthetics is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
-**Flesh** (*la chair*) is his name for what body and world have in common. He did not mean a material, but an *element* in the old sense, as people once spoke of water or air ([*The Visible and the Invisible*](#merleau-ponty-1964), 1964). Whoever sees can be seen, and the hand that touches can be touched (*reversibility*). The two sides cross over into each other, and he called this crossing the *chiasm*. But they never coincide: a gap always remains between touching and being touched (*écart*). More is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
+**Flesh** (*la chair*) is his name for what body and world have in common. He did not mean a material, but an *element* in the old sense, as people once spoke of water or air ([*The Visible and the Invisible*](#merleau-ponty-1964), 1964). Whoever sees can be seen, and the hand that touches can be touched (*reversibility*). The two sides cross over into each other, and he called this crossing the *chiasm*. But they never coincide: a gap always remains between touching and being touched (*écart*). The place of the flesh in metaphysics is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
 ---
 
@@ -66,9 +64,7 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 ## Criticism
 
-**Too much closeness.** Merleau-Ponty's account of touch tends to favour closeness and unity over distance, objected [Jacques Derrida](#derrida-2000) (2000), though he left the final judgement open ([Toadvine](#toadvine-2023)).
-
-**Sexual difference.** The *flesh* borrows images of the feminine and maternal, and passes over the difference between the sexes, objected [Luce Irigaray](#irigaray-1984) (1984; [Toadvine](#toadvine-2023)).
+**Closeness and difference.** Merleau-Ponty's account of touch tends to favour closeness and unity over distance, objected [Jacques Derrida](#derrida-2000) (2000). [Luce Irigaray](#irigaray-1984) (1984) had found difference lacking in it too: the *flesh* borrows images of the feminine and maternal, and passes over the difference between the sexes ([Toadvine](#toadvine-2023)).
 
 ---
 
@@ -81,7 +77,7 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 - <span id="merleau-ponty-1947a"></span>**Merleau-Ponty, Maurice** (1947a). Le primat de la perception et ses conséquences philosophiques. *Bulletin de la Société française de philosophie* 41(4). English: "The primacy of perception and its philosophical consequences", in *The Primacy of Perception*, ed. James M. Edie. Evanston: Northwestern University Press, 1964.
 - <span id="merleau-ponty-1947b"></span>**Merleau-Ponty, Maurice** (1947b). *Humanisme et terreur: Essai sur le problème communiste*. Paris: Gallimard. English: *Humanism and Terror*, tr. John O'Neill. Boston: Beacon Press, 1969.
 - <span id="merleau-ponty-1948"></span>**Merleau-Ponty, Maurice** (1948). *Sens et non-sens*. Paris: Nagel. Contains "Le doute de Cézanne", first published in *Fontaine* 8 (47), 1945. English: *Sense and Non-Sense*, tr. Hubert L. Dreyfus and Patricia Allen Dreyfus. Evanston: Northwestern University Press, 1964.
-- <span id="merleau-ponty-1955"></span>**Merleau-Ponty, Maurice** (1955). *Les aventures de la dialectique*. Paris: Gallimard. Quoted from *Adventures of the Dialectic*, tr. Joseph Bien. Evanston: Northwestern University Press, 1973.
+- <span id="merleau-ponty-1955"></span>**Merleau-Ponty, Maurice** (1955). *Les aventures de la dialectique*. Paris: Gallimard. English: *Adventures of the Dialectic*, tr. Joseph Bien. Evanston: Northwestern University Press, 1973.
 - <span id="merleau-ponty-1960"></span>**Merleau-Ponty, Maurice** (1960). *Signes*. Paris: Gallimard. Quoted from *Signs*, tr. Richard C. McCleary. Evanston: Northwestern University Press, 1964.
 - <span id="merleau-ponty-1961"></span>**Merleau-Ponty, Maurice** (1961). L'Œil et l'esprit. *Art de France* 1. English: "Eye and mind", tr. Carleton Dallery, in *The Primacy of Perception*, ed. James M. Edie. Evanston: Northwestern University Press, 1964.
 - <span id="merleau-ponty-1964"></span>**Merleau-Ponty, Maurice** (1964). *Le visible et l'invisible*, ed. [Claude Lefort](https://en.wikipedia.org/wiki/Claude_Lefort). Paris: Gallimard. English: *The Visible and the Invisible*, tr. Alphonso Lingis. Evanston: Northwestern University Press, 1968.

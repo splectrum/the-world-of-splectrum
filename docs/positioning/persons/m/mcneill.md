@@ -12,17 +12,15 @@ summary: "David McNeill is an American psychologist who argued that the gestures
 
 {% include person-summary.html %}
 
-[McNeill](https://mcneilllab.uchicago.edu/members/McNeill.html), born in 1933, studied psychology at Berkeley and was professor at the University of Chicago from 1969 to 2001 ([lab page](#mcneill-lab); [Wikipedia](https://en.wikipedia.org/wiki/David_McNeill)). With Roger Brown he described the *tip of the tongue*, knowing a word and not finding it ([1966](#brown-1966)). His books include [*Hand and Mind*](#mcneill-1992) (1992), [*How Language Began*](#mcneill-2012) (2012) and [*Language Is Gesture*](#mcneill-2025) (2025).
+[McNeill](https://en.wikipedia.org/wiki/David_McNeill), born in 1933, studied psychology at Berkeley and was professor at the University of Chicago from 1969 to 2001 ([lab page](#mcneill-lab)). With Roger Brown he described the *tip of the tongue*, knowing a word and not finding it ([1966](#brown-1966)). His books include [*Hand and Mind*](#mcneill-1992) (1992), [*How Language Began*](#mcneill-2012) (2012) and [*Language Is Gesture*](#mcneill-2025) (2025).
 
 ---
 
 ## Gesture and speech
 
-**One system.** Gestures made in talk are, he argued, part of saying something, not an ornament to it. His grounds: they fall together with the words in time, carry the same idea, develop together in children and break down together in illness ([1985](#mcneill-1985)). He dates the turn to this view to [Adam Kendon](/positioning/persons/k/kendon/) ([2000a](#mcneill-2000)).
+**One system.** Gestures made in talk are, McNeill argued, part of saying something, not an ornament to it. His grounds: they fall together with the words in time, carry the same idea, develop together in children and break down together in illness ([1985](#mcneill-1985)). He dates the turn to this view to [Adam Kendon](/positioning/persons/k/kendon/) ([2000a](#mcneill-2000)).
 
-**Retelling a cartoon.** His method: people watch a cartoon and tell it to a listener. In the cartoon a cat climbs a drainpipe and a bowling ball is sent down it. One speaker said "and drops it down the drainpipe" while both hands pushed down, exactly on "it down" ([*Gesture and Thought* in brief](#mcneill-2005b), 2005).
-
-**Two ways of meaning at once.** The gesture, he held, shows its meaning as a whole; speech builds it from parts, word after word. In the example the hands show the ball as a force coming down, and the words name it and its direction ([2002](#mcneill-2002); [2005](#mcneill-2005b)).
+**Two ways of meaning at once.** The gesture, he held, shows its meaning as a whole; speech builds it from parts, word after word ([2002](#mcneill-2002)). To see this he let people watch a cartoon and tell it to a listener. In the cartoon a cat climbs a drainpipe and a bowling ball is sent down it. One speaker said "and drops it down the drainpipe" while both hands pushed down, exactly on "it down". The hands show the ball as a force coming down, and the words name it and its direction ([*Gesture and Thought* in brief](#mcneill-2005b), 2005).
 
 **Four kinds of gesture**, set out with Elena Levy: *iconic* ones picture a thing or action, *metaphoric* ones give an idea a shape, *deictic* ones point, and *beats* mark time with speech. Later he held that these are not separate kinds but sides that one gesture may combine ([manuscript](#mcneill-gesture)).
 
@@ -34,25 +32,21 @@ summary: "David McNeill is an American psychologist who argued that the gestures
 
 **The growth point** is the first moment of a thought on its way to speech: an image and a word or two that belong together, "an image with a foot in the door of language" ([lab page](#mcneill-growth-point)). On his account the two do not fit, and the tension drives the speaker on until a sentence settles it ([2005](#mcneill-2005b)).
 
-**Against a background.** A growth point is what is new against what went before, an idea he takes from [Lev Vygotsky](/positioning/persons/v/vygotsky/) ([2002](#mcneill-2002)).
+**Context and catchment.** A growth point holds what is new against what went before, an idea he takes from [Lev Vygotsky](/positioning/persons/v/vygotsky/) ([2002](#mcneill-2002)). What went before can be seen in the hands too. A shape or movement that returns through a story shows which parts the speaker takes together, and this he calls a *catchment* ([lab page](#mcneill-growth-point)).
 
-**Catchment** is his word for a shape or movement of the hands that returns through a story, showing which parts the speaker takes together ([lab page](#mcneill-growth-point)).
-
-**Thinking for speaking** is Dan Slobin's idea that a language leads its speakers to pick out what it says easily ([Language and thought](/positioning/subjects/l/language/language-and-thought/)). With Susan Duncan he argued that gesture gives a second view of this: the gestures for one cartoon are clearly alike in some ways across languages, and differ where the languages do ([2000b](#mcneill-2000b); [manuscript](#mcneill-gesture)).
+**Thinking for speaking** is Dan Slobin's idea that a language leads its speakers to pick out what it says easily ([Language and thought](/positioning/subjects/l/language/language-and-thought/)). McNeill argued, with Susan Duncan, that gesture gives a second view of this: the gestures for one cartoon are clearly alike in some ways across languages, and differ where the languages do ([2000b](#mcneill-2000b); [manuscript](#mcneill-gesture)).
 
 ---
 
 ## The origin of language
 
-**Speech and gesture began together.** He rejects the *gesture-first* view, held by [Tomasello](/positioning/persons/t/tomasello/) among others ([Kendon](#kendon-2017)), that language started as gesture alone with speech replacing it later: we still use the two as one, so what evolved was their joining ([2008](#mcneill-2008); [2012](#mcneill-2012)). He proposed that brain cells that answer to the acts of others (*mirror neurons*) came to answer to one's own gestures, *Mead's Loop* ([2008](#mcneill-2008)).
-
-**A practical movement cannot join speech.** On this ground, [Kendon](#kendon-2017) reports, McNeill ([2016](#mcneill-2016)) rejected the view that gestures come from the handling of things. Kendon replied that words and gestures alike call up virtual worlds.
+**Gesture-first and Mead's Loop.** McNeill rejects the *gesture-first* view, held by [Tomasello](/positioning/persons/t/tomasello/) among others ([Kendon](#kendon-2017)), that language started as gesture alone with speech replacing it later: we still use the two as one, so what evolved was their joining ([2008](#mcneill-2008); [2012](#mcneill-2012)). He proposed that brain cells that answer to the acts of others (*mirror neurons*) came to answer to one's own gestures as if they were another's. He calls this *Mead's Loop*, after the philosopher [George Herbert Mead](https://en.wikipedia.org/wiki/George_Herbert_Mead) ([2008](#mcneill-2008)).
 
 ---
 
 ## Criticism
 
-**Gesture and speech are not so tightly bound.** Gestures are not matched to words so closely in time and do not do the same work; they run on their own and are linked to speech at several points, [Brian Butterworth and Uri Hadar](#butterworth-1989) argued. McNeill [answered](#mcneill-1989) that they had overlooked the exchange between image and language.
+**How closely gesture and speech are bound.** Gestures are not matched to words so closely in time and do not do the same work; they run on their own and are linked to speech at several points, [Brian Butterworth and Uri Hadar](#butterworth-1989) argued (1989). McNeill [answered](#mcneill-1989) that they had overlooked the exchange between image and language.
 
 ---
 
@@ -70,7 +64,6 @@ summary: "David McNeill is an American psychologist who argued that the gestures
 - <span id="mcneill-2005b"></span>**McNeill, David** (2005). [Précis of *Gesture and Thought*](https://mcneilllab.uchicago.edu/pdfs/Gesture&Thought.pdf). Author's manuscript, dated 19 September 2005, on the McNeill Lab site, University of Chicago.
 - <span id="mcneill-2008"></span>**McNeill, David**, Susan D. Duncan, Jonathan Cole, [Shaun Gallagher](https://en.wikipedia.org/wiki/Shaun_Gallagher) and Bennett Bertenthal (2008). [Growth points from the very beginning](https://doi.org/10.1075/is.9.1.09mcn). *Interaction Studies* 9(1): 117–132.
 - <span id="mcneill-2012"></span>**McNeill, David** (2012). [*How Language Began: Gesture and Speech in Human Evolution*](https://doi.org/10.1017/CBO9781139108669). Cambridge: Cambridge University Press.
-- <span id="mcneill-2016"></span>**McNeill, David** (2016). [*Why We Gesture: The Surprising Role of Hand Movements in Communication*](https://doi.org/10.1017/CBO9781316480526). Cambridge: Cambridge University Press.
 - <span id="mcneill-2025"></span>**McNeill, David** (2025). [*Language Is Gesture*](https://doi.org/10.7551/mitpress/15805.001.0001). Cambridge, MA: MIT Press.
 - <span id="mcneill-gesture"></span>**McNeill, David** (n.d.). [Gesture: a psycholinguistic approach](https://mcneilllab.uchicago.edu/pdfs/gesture.a_psycholinguistic_approach.cambridge.encyclop.pdf). Author's manuscript, undated, headed "For Psycholinguistics Section, The Encyclopedia of Language and Linguistics", on the McNeill Lab site, University of Chicago.
 - <span id="mcneill-growth-point"></span>**McNeill, David** (n.d.). [The growth point](https://mcneilllab.uchicago.edu/writing/growth_points.html). McNeill Lab, Department of Psychology, University of Chicago.

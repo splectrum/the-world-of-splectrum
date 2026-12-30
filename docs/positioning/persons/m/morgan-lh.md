@@ -2,7 +2,7 @@
 layout: default
 lastmod: 2026-12-24
 title: "Lewis Henry Morgan (1818–1881)"
-description: "Lewis Henry Morgan: the Iroquois, kinship systems, the history of the family, savagery, barbarism and civilisation, and property."
+description: "Lewis Henry Morgan: kinship systems, the history of the family, savagery, barbarism and civilisation, and property."
 summary: "Lewis Henry Morgan was an American lawyer and anthropologist who compared the words for relatives across the world, and ordered all human history in one line of progress."
 ---
 
@@ -12,29 +12,25 @@ summary: "Lewis Henry Morgan was an American lawyer and anthropologist who compa
 
 {% include person-summary.html %}
 
-[Morgan](https://en.wikipedia.org/wiki/Lewis_H._Morgan) was born near Aurora, New York, in 1818. He practised law in Rochester and grew rich from railways and iron. A young men's club modelled on the Iroquois led him to study them, with the help of a young Seneca, Ely S. Parker. He took their side in a fight over land, and was adopted by the Seneca. He served in the state assembly and senate, never held a university post, and died in 1881 ([Leslie White](#white-1968)).
+[Morgan](https://en.wikipedia.org/wiki/Lewis_H._Morgan) was born near Aurora, New York, in 1818. He practised law in Rochester and made a modest fortune in mining and railways. A young men's club modelled on the Iroquois led him to study them, with the help of a young Seneca, Ely S. Parker. He took their side in a fight over land, and was adopted by the Seneca. His first book described how the confederacy of the Iroquois (Haudenosaunee) was governed and how its people lived ([*League*](#morgan-1851), 1851). He served in the state assembly and senate, never held a university post, and died in 1881 ([Leslie White](#white-1968)).
 
 ---
 
 ## Kinship
 
-**The Iroquois.** His first book described how the confederacy of the Iroquois (Haudenosaunee) was governed and lived, written with Parker's help ([*League*](#morgan-1851), 1851).
+**Classificatory and descriptive kinship.** Morgan distinguished two kinds of kinship system. *Descriptive* ones, like the English, have separate words for father and uncle; *classificatory* ones put them under one word, so that among the Seneca the father's brother is also called "father". Morgan collected the terms of peoples on several continents ([*Systems of Consanguinity and Affinity*](#morgan-1871), 1871), and on [Thomas Trautmann](#trautmann-1987)'s account this made kinship a field of study.
 
-**Classificatory and descriptive kinship.** Morgan found two kinds of kinship system. *Descriptive* ones, like the English, have separate words for father and uncle; *classificatory* ones put them under one word, so that among the Seneca the father's brother is also called "father". Morgan collected the terms of peoples on several continents ([*Systems of Consanguinity and Affinity*](#morgan-1871), 1871), and on [Thomas Trautmann](#trautmann-1987)'s account this made kinship a field of study.
-
-**The history of the family.** Words for relatives, he argued, outlive the marriages they came from, so older forms of the family can be read from them. His order ran from brothers and sisters married in a group, through loose pairs, to the single couple ([*Ancient Society*](#morgan-1877), 1877). The sequence is now given up ([White](#white-1968)).
+**The history of the family.** Words for relatives, he argued, outlive the marriages they came from, so older forms of the family can be read from them. His order ran from brothers and sisters married in a group, through loose pairs, to the single couple ([*Ancient Society*](#morgan-1877), 1877). The sequence has since been given up ([White](#white-1968), 1968).
 
 ---
 
 ## Human history
 
-**Savagery, barbarism, civilisation.** Human history, he held, falls into three *ethnical periods*. The first two each have a lower, middle and upper stage. Periods and stages are marked by inventions such as fishing and fire, the bow, pottery, tame animals and irrigation, iron, and writing ([1877](#morgan-1877)). See [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
+**Savagery, barbarism, civilisation.** Human history, he held, falls into three *ethnical periods*. The first two each have a lower, middle and upper stage. Periods and stages are marked by inventions such as fishing and fire, the bow, pottery, tame animals and irrigation, iron, and writing ([1877](#morgan-1877)). Other such orders are told under [the stage schemes](/positioning/subjects/e/evolution/the-stage-schemes/).
 
-**One line of progress.** All peoples, he held, pass through the same stages in the same order: "The history of the human race is one in source, one in experience, and one in progress" ([1877](#morgan-1877)). Living peoples, on this view, show more or less what our own ancestors once were. See [deep time](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+**Unilinear evolution.** All peoples, he held, pass through the same stages in the same order: "The history of the human race is one in source, one in experience, and one in progress" ([1877](#morgan-1877)). Living peoples, on this view, show more or less what our own ancestors once were. The place of this view in the philosophy of history is told under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
-**Society and state.** Early government, he argued, rests on persons and on the *gens*, a group of common descent. The *state* rests on territory and property ([1877](#morgan-1877)).
-
-**Property.** Morgan did not think that the pursuit of property would have the last word. "A mere property career is not the final destiny of mankind," he wrote. A later stage would revive, "in a higher form", the liberty, equality and fraternity of the old descent groups ([1877](#morgan-1877)).
+**Society, state and property.** Early government, Morgan argued, rests on persons and on the *gens*, a group of common descent. The *state* rests on territory and property. But he did not think that the pursuit of property would have the last word: "A mere property career is not the final destiny of mankind." A later stage would revive, "in a higher form", the liberty, equality and fraternity of the old descent groups ([1877](#morgan-1877)).
 
 **Marx and Engels.** [Marx](#marx-1972) made notes on the book, and [Engels](#engels-1884) built on them, holding that Morgan had found anew the materialist view of history ([1884](#engels-1884)). Morgan himself, [White](#white-1968) notes, had no thought of a workers' revolution.
 
@@ -42,9 +38,9 @@ summary: "Lewis Henry Morgan was an American lawyer and anthropologist who compa
 
 ## Criticism
 
-**Kinship words are only forms of address.** The terms are a "system of mutual salutations" and say nothing of blood-ties, argued [John McLennan](#mclennan-1876) (1876). He too traced them to early marriage law, but by another history of the family.
+**Kinship terms as forms of address.** The terms are a "system of mutual salutations" and say nothing of blood-ties, argued [John McLennan](#mclennan-1876) (1876). He too traced them to early marriage law, but by another history of the family.
 
-**Same custom, different causes.** Like customs may arise from unlike causes, so they cannot be set in one sequence, [Franz Boas](#boas-1896) argued against the comparative method of anthropologists such as Morgan ([1896](#boas-1896)). [Leslie White](/positioning/persons/w/white-l/) later took Morgan's side.
+**The comparative method.** Like customs may arise from unlike causes, so they cannot be set in one sequence, [Franz Boas](#boas-1896) argued against anthropologists such as Morgan (1896).
 
 ---
 

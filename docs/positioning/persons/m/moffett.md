@@ -12,31 +12,29 @@ summary: "Mark Moffett is an American biologist who asks what holds a society to
 
 {% include person-summary.html %}
 
-[Moffett](https://www.doctorbugs.com/bio/) was born in Salida, Colorado, in 1958. He took his doctorate at Harvard in 1987 with [E. O. Wilson](/positioning/persons/w/wilson/), for a study of the marauder ant in Asia. As a boy he had read Wilson's [*The Insect Societies*](#wilson-1971). Later he looked after Harvard's collection of ants. He lives by writing and photography, and his books include [*Adventures Among Ants*](#moffett-2010) (2010) and [*The Human Swarm*](#moffett-2019) (2019).
+[Moffett](https://www.doctorbugs.com/bio/) was born in Salida, Colorado, in 1958. He took his doctorate at Harvard in 1987, for a study of the marauder ant in Asia, with [E. O. Wilson](/positioning/persons/w/wilson/), whose [*The Insect Societies*](#wilson-1971) he had read as a boy. Later he looked after Harvard's collection of ants. He lives by writing and photography, and his books include [*Adventures Among Ants*](#moffett-2010) (2010) and [*The Human Swarm*](#moffett-2019) (2019).
 
 ---
 
 ## What a society is
 
-**A society** is for Moffett a group whose members can tell who belongs to it and who does not. In [2012](#moffett-2012) he defined it as a cooperative group that can tell its members from outsiders *and rejects outsiders on that basis*. By 2025 ([2025a](#moffett-2025)) he had left out cooperation: a society is an *identity group* that lasts for generations and holds a space of its own. A hermit who helps nobody still belongs to a country, he argues, and people who work together every day may belong to different ones ([2020](#moffett-2020)).
+**A society** is for Moffett a group whose members can tell who belongs to it and who does not. In [2012](#moffett-2012) he defined it as a cooperative group that can tell its members from outsiders and rejects outsiders on that basis. By 2025 ([2025a](#moffett-2025)) he had left out cooperation: a society is an *identity group* that lasts for generations and holds a space of its own. A hermit who helps nobody still belongs to a country, he argues, and people who work together every day may belong to different ones ([2020](#moffett-2020)).
 
 **Individual recognition societies** are those in which every member knows every other ([2012](#moffett-2012)). Whoever is not known does not belong. Most vertebrates that form societies live in this way, for example chimpanzees, wolves and lions. Their societies stay small, mostly under a hundred members, and with chimpanzees hardly more than two hundred.
 
-**Anonymous societies** are those in which members know one another by shared signs, and need never have met. The term is Moffett's. Ants live in this way and so do humans, but few other animals with a backbone. Nothing in the signs themselves limits how large such a society can grow. All human societies were small for a very long time, he adds, though the signs were already there ([2020](#moffett-2020)).
+**Anonymous societies** are those in which members know one another by shared signs, and need never have met. The term is Moffett's. Ants live in this way and so do humans, but few other animals with a backbone. Nothing in the signs themselves, he argues, limits how large such a society can grow. All human societies were small for a very long time, he adds, though the signs were already there ([2020](#moffett-2020)).
 
 **Identity markers** are the signs by which members know one another ([2025a](#moffett-2025)). With ants it is a smell. With humans it is language, dress, greetings, rituals and much else, often without our noticing it. An ant cannot change its smell for that of another society. Humans can go over to another society, and a society can take in strangers.
 
-**All societies are imagined**, Moffett holds: their members carry a picture of the whole in their minds, even in a troop of gorillas ([2025a](#moffett-2025)). [Benedict Anderson](/positioning/persons/a/anderson-b/) had said this of nations, and of every community too large for its members to know one another, and called them *imagined communities* ([1983](#anderson-1983)).
+**Imagined societies.** All societies are imagined, Moffett holds: their members carry a picture of the whole in their minds, even in a troop of gorillas ([2025a](#moffett-2025)). [Benedict Anderson](/positioning/persons/a/anderson-b/) had said this of nations, and of every community too large for its members to know one another, and called them *imagined communities* ([1983](#anderson-1983)).
 
 ---
 
 ## Ants and humans
 
-**A supercolony** is an ant colony that can grow without bounds where the conditions are right ([2012](#moffett-2012)). The word is older, and the definition is Moffett's. He proposed to use it from about a million ants on, and commentators had doubts about such a threshold. One colony of Argentine ants, with billions of members, reaches from San Francisco to the Mexican border. An ant can be moved from one end to the other and goes on as if nothing had happened, but a few steps over the border of the next colony it is killed. So this colony is for him one society.
+**A supercolony** is an ant colony that can grow without bounds where the conditions are right ([2012](#moffett-2012)). The word is older, and the definition is Moffett's. He proposed to use it from about a million ants on. What he counts as one colony of Argentine ants, with billions of members, reaches from San Francisco to the Mexican border. An ant can be moved from one end to the other and goes on as if nothing had happened, but a few steps over the border of the next colony it is killed. So this colony is for him one society.
 
-**More like ants than apes.** In the size of our societies and in how they work we are more like ants than like the apes, our nearest relatives, Moffett holds ([2011](#moffett-2011)).
-
-**War.** Among ants, roughly, the larger the society, the more it goes to war ([2011](#moffett-2011)). Since humans can change their signs and let strangers in, he thinks that for us war can be avoided.
+**Size and war.** In the size of our societies and in how they work we are more like ants than like the apes, our nearest relatives, Moffett holds. Among ants, roughly, the larger the society, the more it goes to war ([2011](#moffett-2011)). Since humans can change their signs and let strangers in, he thinks that for us war can be avoided.
 
 **How societies divide.** Most societies do not collapse but split, he argues, when the signs of two parts drift apart ([2025a](#moffett-2025)). Healthy societies never freely become one, he holds. The large ones were joined by force, and only later accepted the conquered as members ([2020](#moffett-2020)).
 
@@ -44,13 +42,13 @@ summary: "Mark Moffett is an American biologist who asks what holds a society to
 
 ## The canopy
 
-**Canopy biology** is for Moffett the study of life in all parts of plants above the ground, in a meadow as well as in a rainforest, and not only in the tops of trees ([2000](#moffett-2000)). A good definition, he holds, does not only mark off its subject. It also breaks down where things become interesting.
+**Canopy biology** is for Moffett the study of life in all parts of plants above the ground, in a meadow as well as in a rainforest, and not only in the tops of trees ([2000](#moffett-2000)). A good definition, he holds, does more than mark off its subject. It also fails at the borders, and shows there which cases are worth a closer look.
 
 ---
 
 ## Criticism
 
-**One society or many?** [Nicole Heller, Krista Ingram and Deborah Gordon](#heller-2008) (2008) found that Argentine ants share food only among nests up to fifty metres apart. So the great colony is for them a mosaic of many small ones. A society, [Gordon and Heller](#gordon-2012) (2012) hold, is a unit that functions on its own (as reported by [Moffett](#moffett-2025)). For Gordon a supercolony is a group of related colonies that does not work as one (quoted by [Moffett](#moffett-2012), 2012). The ground keeps the nests apart, Moffett answers, and not a line that the ants draw.
+**One society or many?** [Nicole Heller, Krista Ingram and Deborah Gordon](#heller-2008) (2008) found that Argentine ants share food only among nests up to fifty metres apart. So the great colony is for them a mosaic of many small ones. A society, [Gordon and Heller](#gordon-2012) (2012) hold, is a unit that functions on its own (as reported by [Moffett](#moffett-2025)). The ground keeps the nests apart, Moffett answers, and not a line that the ants draw.
 
 **What is the definition good for?** It explains nothing and predicts nothing, objects [Paul Smaldino](#smaldino-2025) (2025). ["Exactly"](#moffett-2025b), Moffett answers: first one must know what one is talking about, and then one can explain it.
 

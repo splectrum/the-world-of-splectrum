@@ -24,7 +24,7 @@ summary: "Thomas Hunt Morgan was an American geneticist who, with his students, 
 
 **Linkage** is the tendency of genes on the same chromosome to be inherited together. By the rule of [Gregor Mendel](/positioning/persons/m/mendel/), to which Morgan gave the name *independent assortment*, two characters are passed on independently of each other. [William Bateson](/positioning/persons/b/bateson-w/) and Reginald Punnett had found exceptions, which they called *coupling*. Morgan explained them: the genes concerned lie on the same chromosome. If a black fly with stunted wings is crossed with a grey one with long wings, for example, the daughters mostly pass on the two old combinations.
 
-**Crossing over** is the exchange of pieces between two paired chromosomes ([1911](#morgan-1911)). It explains why linked genes are sometimes parted all the same. If they lie close together, a break seldom falls between them. If they lie far apart, it often does.
+**Crossing over** is the exchange of pieces between two paired chromosomes ([1911](#morgan-1911)). The cytologist Frans Alfons Janssens had seen paired chromosomes lie across each other, and Morgan built on this. Crossing over explains why linked genes are sometimes parted all the same. If they lie close together, a break seldom falls between them. If they lie far apart, it often does.
 
 **The gene map** shows in which order the genes lie. [Sturtevant](#sturtevant-1913) (1913), then still a student, drew the first one. The more often two genes are parted, the farther apart he placed them. The distances are therefore frequencies. Whether they are also the real distances nobody could know, he added.
 

@@ -12,17 +12,17 @@ summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds o
 
 {% include person-summary.html %}
 
-[Morgan](https://en.wikipedia.org/wiki/C._Lloyd_Morgan) was born in London in 1852. He studied at the Royal School of Mines, worked for a year under [T. H. Huxley](/positioning/persons/h/huxley/), and taught near Cape Town. From 1884 he was in Bristol, first as professor of geology and zoology, then as head of the college, and in 1909 as first vice-chancellor of the new university. Finally he was professor of psychology there, until he retired ([1932](#morgan-1932)). He died in Hastings in 1936.
+[Morgan](https://en.wikipedia.org/wiki/C._Lloyd_Morgan) was born in London in 1852. He studied at the Royal School of Mines, worked for a year under [T. H. Huxley](/positioning/persons/h/huxley/), and taught near Cape Town. From 1884 he was in Bristol, first as professor of geology and zoology, then as head of the college, and in 1909 as first vice-chancellor of the new university. Finally he was professor of psychology there, until he retired in 1919. He died in Hastings in 1936.
 
 ---
 
 ## The minds of animals
 
-**Morgan's canon** is the rule that one should not explain what an animal does by a higher ability of the mind if a lower one is enough ([1894](#morgan-1894)). His reason was not that the lower explanation is simpler, for what is simpler, he wrote, is not necessarily true. His reason was evolution. The higher abilities have developed out of the lower ones, and so an animal may not yet have them. In [1903](#morgan-1903) he added a limit: where there is independent evidence that an animal has the higher ability, one may explain by it.
+**Morgan's canon** is the rule that one should not explain what an animal does by a higher ability of the mind if a lower one is enough ([1894](#morgan-1894)). His reason was not that the lower explanation is simpler, for what is simpler, he wrote, is not necessarily true. His reason was evolution. The higher abilities have developed out of the lower ones, and so an animal may not yet have them. In [1903](#morgan-1903) he added a limit: where there is independent evidence that an animal has the higher ability, one may explain by it. What the rule has meant for the study of animals is told under [cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/).
 
 **Trial and error** is learning by trying until something happens to work. Morgan's terrier Tony could open the garden gate. Whoever saw only this might think that the dog understood the latch. But Morgan had watched how he learned it. Tony put his head between the bars to look out, lifted the latch by accident, and it took nearly three weeks until he did it at once ([1894](#morgan-1894)).
 
-**Against anecdotes.** George Romanes and others had collected striking stories about clever animals. On such stories no science can be built, Morgan held ([1932](#morgan-1932)). One must know how an animal has come to do what it does.
+**The anecdotal method.** George Romanes and others had collected striking stories about clever animals. On such stories no science can be built, Morgan held ([1932](#morgan-1932)). One must know how an animal has come to do what it does.
 
 **Instinct and habit.** To see what is inborn and what is learned, Morgan hatched chicks in an incubator, where no hen could teach them ([*Habit and Instinct*](#morgan-1896a), 1896). They pecked at once at any small thing. But they walked through water without heeding it, until they happened to peck at it, and then they drank. Pecking is therefore inborn, and what water is for has to be learned.
 
@@ -34,11 +34,9 @@ summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds o
 
 **Emergent evolution** is the view that evolution brings forth things that are new and could not have been predicted ([*Emergent Evolution*](#morgan-1923), 1923). Carbon and sulphur together form a compound. Its weight is the sum of their weights, and can be calculated beforehand. This Morgan calls a *resultant*. Other properties of the compound, he held, cannot be known before one has seen it. These are *emergent*. In the same way, he argued, life came out of matter, and mind out of life. He took the word from [G. H. Lewes](#lewes-1875). With [Samuel Alexander](/positioning/persons/a/alexander-s/) and [C. D. Broad](/positioning/persons/b/broad/) he is now counted among the *British emergentists*. More is told under [emergence](/positioning/subjects/e/emergence/).
 
-**No gap in nature.** The new thing is for Morgan a turning point in the course of events, and not a break in it. What is new is the way in which things that were already there are now related to one another ([1923](#morgan-1923)).
+**Continuity.** The new thing is for Morgan a turning point in the course of events, and not a break in it. What is new is the way in which things that were already there are now related to one another ([1923](#morgan-1923)). Why it came cannot be explained, he held, and one accepts it with what [Alexander](/positioning/persons/a/alexander-s/) called *natural piety*.
 
-**Natural piety** is the attitude in which one accepts what is new, without being able to explain why it came. Morgan took this over from Alexander.
-
-**Neither a machine nor a life force.** Morgan rejected the view that life can be explained as a machine. He did not accept a special force of life either, which he called "questionable metaphysics" ([1923](#morgan-1923)).
+**Mechanism and vitalism.** Morgan rejected the view that life can be explained as a machine. He did not accept a special force of life either, which he called "questionable metaphysics" ([1923](#morgan-1923)).
 
 **God in evolution.** The whole course of evolution is for Morgan the expression of the activity of God. This activity is present in everything, he held, and never steps in from outside ([1923](#morgan-1923)).
 
@@ -46,11 +44,11 @@ summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds o
 
 ## Criticism
 
-**The lower ability should not be preferred without evidence**, objected [Elliott Sober](/positioning/persons/s/sober/) ([2005](#sober-2005)): that the higher abilities may not yet have evolved does not show that an animal lacks them. With Hayley Clatterbuck, Sober has since argued that Morgan had a good argument after all, given two assumptions of Morgan's own ([2025](#clatterbuck-2025)).
+**The argument from evolution.** The lower ability should not be preferred without evidence, objected [Elliott Sober](/positioning/persons/s/sober/) ([2005](#sober-2005)): that the higher abilities may not yet have evolved does not show that an animal lacks them. With Hayley Clatterbuck, Sober has since argued that Morgan had a good argument after all ([2025](#clatterbuck-2025)). It rests on two of his assumptions: whoever has a higher ability also has the lower one, and a new ability evolves only if it brings a new advantage.
 
-**One can also credit animals with too little**, objects [Frans de Waal](#waal-1999) (1999). To refuse from the start that they share abilities with us is a mistake too, which he calls *anthropodenial*.
+**Anthropodenial.** One can also credit animals with too little, objects [Frans de Waal](#waal-1999) (1999). To refuse from the start that they share abilities with us is a mistake too, which he calls *anthropodenial*.
 
-**Chemistry, the main example of emergence, has been explained.** Quantum mechanics has shown how compounds come about, and with this British emergentism lost its main support, argued [Brian McLaughlin](#mclaughlin-1992) (1992).
+**The chemical example.** Chemistry was the main example of emergence. Quantum mechanics has shown how compounds come about, and with this British emergentism lost its main support, argued [Brian McLaughlin](#mclaughlin-1992) (1992).
 
 ---
 
@@ -71,4 +69,4 @@ summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds o
 
 ---
 
-See also: [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)
+See also: [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/)
