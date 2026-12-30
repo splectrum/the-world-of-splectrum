@@ -34,7 +34,7 @@ summary: "Jakob von Uexküll was a Baltic German biologist who described how eve
 
 **Signs in living nature.** Uexküll described what an animal perceives as signs. [Thomas Sebeok](/positioning/persons/s/sebeok/) made him known from the 1970s as a forerunner of *biosemiotics*, the study of signs in living nature ([1998](#sebeok-1998)). More is told under [biosemiotics](/positioning/subjects/b/biosemiotics/).
 
-**The Plan, against Darwin.** Nature follows a plan (*Planmäßigkeit*), Uexküll held. Every animal, on his view, fits its world perfectly, and so none is better adapted than another. For him natural selection could not explain this, and he rejected Darwinism.
+**The plan of nature.** Nature follows a plan (*Planmäßigkeit*), Uexküll held. Every animal, on his view, fits its world perfectly, and so none is better adapted than another. For him natural selection could not explain this, and he rejected Darwinism.
 
 ---
 
@@ -42,15 +42,15 @@ summary: "Jakob von Uexküll was a Baltic German biologist who described how eve
 
 **The state as an organism.** In *Staatsbiologie* ([1920a](#von-uexkull-1920a)) Uexküll described the state as a living body, in which everybody has to stay in their place. The book speaks of people of foreign race as "parasites", and says that the downfall of the European states is only a question of time. The edition of 1933 adds that for Germany Hitler had averted this danger ([Schnödl and Sprenger](#schnodl-2021)).
 
-**Under the Nazis.** In 1933 Uexküll signed the vow of allegiance of German professors to Hitler, and in the same year he wrote a letter against the dismissal of Jewish colleagues. In 1934 he took part in the first meetings of a committee for the philosophy of law, with [Martin Heidegger](/positioning/persons/h/heidegger/) and Carl Schmitt. The theory of the Umwelt and these politics cannot be separated, hold [Schnödl and Sprenger](#schnodl-2021) (2021), since in both everything has its right place.
+**Under the Nazis.** In 1933 Uexküll signed the vow of allegiance of German professors to Hitler, and in the same year he protested in a letter against the persecution of the Jews. In 1934 he took part in the first meetings of a committee for the philosophy of law, with [Martin Heidegger](/positioning/persons/h/heidegger/) and Carl Schmitt ([Schnödl and Sprenger](#schnodl-2021)). For Schnödl and Sprenger the theory of the Umwelt and these politics cannot be separated, since in both everything has its right place. [Andrea Gentili](#gentili-2026) (2026) answers that Uexküll's political writings are occasional and inconsistent, and that nothing in the theory of the Umwelt leads to them.
 
 ---
 
 ## Criticism
 
-**Without history there is no adaptation.** Uexküll left out how animals have evolved, objected the zoologist Konrad Lorenz, who had learned much from him. Lorenz also objected that Uexküll shuts every animal up in a world of its own ([Carlo Brentari](#brentari-2009)).
+**Evolution and adaptation.** Uexküll left out how animals have evolved, objected the zoologist Konrad Lorenz, who had learned much from him ([Carlo Brentari](#brentari-2009)).
 
-**There is one world and not many**, objected Martin Fultot and Michael Turvey, of the school of [ecological psychology](/positioning/subjects/e/ecological-psychology/), in 2019. Animals live in one world, on their view. What a thing in it means for an animal depends on that animal, but is not made by it ([Tim Elmo Feiten](#feiten-2020)).
+**One world or many.** Uexküll shuts every animal up in a world of its own, Lorenz also objected ([Brentari](#brentari-2009)). Animals live in one world and not in many, objected Martin Fultot and Michael Turvey, of the school of [ecological psychology](/positioning/subjects/e/ecological-psychology/), in 2019. What a thing in it means for an animal depends on that animal, they hold, but is not made by it ([Tim Elmo Feiten](#feiten-2020)).
 
 ---
 
@@ -58,6 +58,7 @@ summary: "Jakob von Uexküll was a Baltic German biologist who described how eve
 
 - <span id="brentari-2009"></span>**Brentari, Carlo** (2009). [Konrad Lorenz's epistemological criticism towards Jakob von Uexküll](https://doi.org/10.12697/SSS.2009.37.3-4.13). *Sign Systems Studies* 37(3/4): 637–660.
 - <span id="feiten-2020"></span>**Feiten, Tim Elmo** (2020). [Mind after Uexküll](https://doi.org/10.3389/fpsyg.2020.00480). *Frontiers in Psychology* 11.
+- <span id="gentili-2026"></span>**Gentili, Andrea** (2026). [The serpent's egg and its surroundings: a political mystification of Jakob von Uexküll's Umweltlehre](https://doi.org/10.1007/s12304-026-09649-x). *Biosemiotics* 19(3): 623–642. Known here from its abstract.
 - <span id="schnodl-2021"></span>**Schnödl, Gottfried** and Florian Sprenger (2021). [*Uexkülls Umgebungen: Umweltlehre und rechtes Denken*](https://doi.org/10.14619/1921). Lüneburg: meson press. English: [*Uexküll's Surroundings: Umwelt Theory and Right-Wing Thought*](https://doi.org/10.14619/2010). Lüneburg: meson press, 2022.
 - <span id="sebeok-1998"></span>**[Sebeok, Thomas A.](/positioning/persons/s/sebeok/)** (1998). [The Estonian connection](https://web.archive.org/web/20070610011251/http://www.ut.ee/SOSE/sss/articles/sebeok_26.htm). *Sign Systems Studies* 26: 20–41.
 - <span id="von-uexkull-1909"></span>**von Uexküll, Jakob** (1909). [*Umwelt und Innenwelt der Tiere*](https://doi.org/10.5962/bhl.title.1150). Berlin: J. Springer.

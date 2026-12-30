@@ -20,41 +20,29 @@ summary: "Valentin Voloshinov was a Russian linguist of the circle around Bakhti
 
 **The sign and ideology.** Every sign, he held, carries the values of some social position, and so belongs to *ideology*. By this he meant the whole field of shared meaning, science, art, religion and law, not only politics. "Without signs there is no ideology," and a sign "reflects and refracts another reality" ([*Marxism and the Philosophy of Language*](#voloshinov-1929), 1929).
 
-**Many accents.** Different classes use the same signs with different accents, he argued, so the sign is *multiaccentual* and becomes an arena of class struggle. The ruling class tries to give it a single accent ([1929](#voloshinov-1929)).
+**Multiaccentuality.** Different classes use the same signs with different accents, he argued, so the sign is *multiaccentual* and becomes an arena of class struggle. The ruling class tries to give it a single accent ([1929](#voloshinov-1929)).
 
-**Inner speech.** We think in signs, he argued, and signs arise only between people, so that consciousness is itself a kind of *inner speech*, made of what passes among us ([1929](#voloshinov-1929)).
+**Inner speech.** We think in signs, he argued, and signs arise only between people, so that consciousness is itself a kind of *inner speech*, made of what passes among us ([1929](#voloshinov-1929)). In the same way he argued against [Freud](/positioning/persons/f/freud/) that the unconscious and its conflicts come from the speech of a society and not from biology ([1927](#voloshinov-1927); [Brandist](#brandist-iep)).
 
 ---
 
 ## Language
 
-**Two schools rejected.** *Abstract objectivism*, as in [Saussure](/positioning/persons/s/saussure/), makes language a fixed system, cut off from actual speaking. *Individualistic subjectivism*, in the line from [Humboldt](/positioning/persons/h/humboldt/), makes it the expression of one mind. Both, he objected, miss where language lives ([1929](#voloshinov-1929); [Craig Brandist](#brandist-iep)).
+**The utterance.** Voloshinov set himself against two schools. *Abstract objectivism* is his name for the view, which he found in [Saussure](/positioning/persons/s/saussure/), that language is a fixed system, cut off from actual speaking. *Individualistic subjectivism*, in the line from [Humboldt](/positioning/persons/h/humboldt/), makes it the expression of one mind. Both, he objected, miss where language lives: when people speak to one another, and every *utterance* is addressed to someone and answers something ([1929](#voloshinov-1929); [Craig Brandist](#brandist-iep)). A work of art, too, is for him such an exchange: judgements that people share and leave unspoken are condensed in it and give it its form ([essay of 1926](#voloshinov-1927); [Brandist](#brandist-iep)).
 
-**The utterance.** Language lives, he held, when people speak to one another: every *utterance* is addressed to someone and answers something ([1929](#voloshinov-1929)).
-
-**Reported speech** is how one utterance takes up another. In *quasi-direct discourse* two voices sound in one sentence ([1929](#voloshinov-1929)).
-
-**Discourse in life and in art.** In an essay of 1926 he argued that a work of art, too, is a social exchange: judgements that people share and leave unspoken are condensed in it and give it its form ([Brandist](#brandist-iep)).
-
----
-
-## Mind
-
-**Against [Freud](/positioning/persons/f/freud/).** The unconscious and its conflicts come from the speech of a society and not from biology, he argued ([1927](#voloshinov-1927); [Brandist](#brandist-iep)).
+**Reported speech** is speech in which one utterance takes up another, and Voloshinov studied its forms ([1929](#voloshinov-1929)). In one of them, *quasi-direct discourse*, two voices sound in one sentence.
 
 ---
 
 ## Authorship
 
-From about 1970 his books were ascribed to Bakhtin. He neither agreed nor objected, writes [Craig Brandist](#brandist-iep); by [Serge Zenkine](#zenkine-2014)'s account he claimed them himself. Some still ascribe them to him, but today they are commonly published under the names of those who signed them ([Zenkine](#zenkine-2014)). The question is told under [dialogism](/positioning/subjects/d/dialogism/).
+From about 1970 Voloshinov's books were ascribed to Bakhtin. Today they are commonly published under the names of those who signed them ([Serge Zenkine](#zenkine-2014)). The question is told under [dialogism](/positioning/subjects/d/dialogism/#the-authorship-question).
 
 ---
 
 ## Criticism
 
-**He stays on Humboldt's side.** He claims the middle between the two schools but remains near Humboldt's, treats groups as if they were persons, and lets the context settle meaning entirely, [Brandist](#brandist-iep) has argued.
-
-**Saussure is still needed.** His own account of the utterance presupposes the system it sets aside, [José Ángel García Landa](#garcia-landa-1988) has objected.
+**Between the two schools.** Voloshinov claims the middle between the two schools but remains near Humboldt's, [Brandist](#brandist-iep) has argued. Voloshinov, on his reading, treats groups as if they were persons and lets the context settle meaning entirely. [José Ángel García Landa](#garcia-landa-1988) has objected that Voloshinov's own account of the utterance presupposes the system it sets aside.
 
 ---
 

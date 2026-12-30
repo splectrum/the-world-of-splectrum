@@ -34,7 +34,7 @@ summary: "Heinz von Foerster was an Austrian-born physicist and cybernetician wh
 
 **Eigenbehaviour** is behaviour that has become stable because it is repeated on its own results. In mathematics an *eigenvalue* is what an operation gives back unchanged. The things that we call objects are for von Foerster signs of such stable behaviour of our own ([1976](#von-foerster-1976), explained by [Louis Kauffman](https://arxiv.org/abs/1109.1892)).
 
-**Constructivism**, the view that knowledge is built by the knower and not copied from outside, owes much to him. He himself declined the name, because he disliked every "-ism" ([Müller](#mueller-constructivism)). [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/), with whom he wrote a book, called his own form of it *radical constructivism*. The wider field is told under [constructivism](/positioning/subjects/c/constructivism/).
+**Constructivism**, the view that knowledge is built by the knower and not copied from outside, is often linked with von Foerster. He himself declined the name, because he disliked every "-ism" ([Müller](#mueller-constructivism)). [Ernst von Glasersfeld](/positioning/persons/v/von-glasersfeld/) called his own form of it *radical constructivism*. The wider field is told under [constructivism](/positioning/subjects/c/constructivism/).
 
 ---
 
@@ -42,7 +42,7 @@ summary: "Heinz von Foerster was an Austrian-born physicist and cybernetician wh
 
 **Order from noise** is the principle that a system which orders itself can make use of disturbance ([1960](#von-foerster-1960)). Nothing that is cut off from everything else can become more ordered, by the second law of thermodynamics. So a self-organising system takes energy and order from its surroundings, as [Erwin Schrödinger](/positioning/persons/s/schrodinger/) had said of living things. But it can also use what has no order. If one shakes a box of small cubes with magnets on their sides, they join into a structure that nobody planned.
 
-**Trivial and non-trivial machines.** A *trivial machine* always gives the same answer to the same question. A *non-trivial machine* is changed inside by each answer, so that next time it may give another, and it can be impossible to find out its rule from what it does ([Riegler](https://web.archive.org/web/20040803132733/http://www.univie.ac.at/constructivism/HvF.htm)). Von Foerster regarded most education as *trivialisation*, since it makes people predictable, as a trivial machine is. He objected to it ([Glanville](#glanville-2003)).
+**Trivial and non-trivial machines.** A *trivial machine* always gives the same answer to the same question. A *non-trivial machine* is changed inside by each answer, so that next time it may give another, and it can be impossible to find out its rule from what it does ([Riegler](https://web.archive.org/web/20040803132733/http://www.univie.ac.at/constructivism/HvF.htm)). Von Foerster objected that most education is *trivialisation*, since it makes people predictable, as a trivial machine is ([Glanville](#glanville-2003)).
 
 ---
 
@@ -56,9 +56,9 @@ summary: "Heinz von Foerster was an Austrian-born physicist and cybernetician wh
 
 ## Criticism
 
-**The origin of the observer.** Von Foerster begins with the observer, while Maturana explains how observers came about in the course of life. The sociologist [Loet Leydesdorff](#leydesdorff-2006) (2006) points out this difference between two authors who seem to say the same.
+**The origin of the observer.** For the sociologist [Loet Leydesdorff](#leydesdorff-2006) (2006) two authors who seem to say the same differ here: von Foerster begins with the observer, while Maturana explains how observers came about in the course of life.
 
-**Observing and steering.** The observer in von Foerster's definitions does nothing but observe, objects [Mick Ashby](#ashby-2022) (2022). Whoever steers a real system has a goal and a model of it, and these too belong in the theory. Nor does a system become ethical because its observer has been taken into it.
+**Observing and steering.** The observer in von Foerster's definitions does nothing but observe, objects [Mick Ashby](#ashby-2022) (2022). Whoever steers a real system, he argues, has a goal and a model of it, and these too belong in the theory. Nor does a system, for him, become ethical because its observer has been taken into it.
 
 ---
 

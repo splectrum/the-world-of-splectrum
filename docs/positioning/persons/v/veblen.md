@@ -12,23 +12,21 @@ summary: "Thorstein Veblen was an American economist who studied how habits and 
 
 {% include person-summary.html %}
 
-[Veblen](https://www.encyclopedia.com/people/social-sciences-and-law/economics-biographies/thorstein-veblen) was born in Wisconsin in 1857, on the farm of parents who had come from Norway. He took his doctorate in philosophy at Yale, where [William Graham Sumner](/positioning/persons/s/sumner/) was among his teachers. For seven years after that he found no post, and he lived on the farm and read. In 1891 he began again with economics. He taught in Chicago for fourteen years, and then at Stanford, in Missouri and in New York. He died in California in 1929.
+[Veblen](https://www.encyclopedia.com/people/social-sciences-and-law/economics-biographies/thorstein-veblen) was born in Wisconsin in 1857, on the farm of parents who had come from Norway. He took his doctorate in philosophy at Yale, where [William Graham Sumner](/positioning/persons/s/sumner/) was among his teachers. For seven years after that he found no post, and he lived on the family's farm, by then in Minnesota, and read. In 1891 he began again with economics. He taught in Chicago for fourteen years, and then at Stanford, in Missouri and in New York. He died in California in 1929.
 
 ---
 
 ## Economics as an evolutionary science
 
-**Evolutionary economics** studies how an economy changes step by step. For Veblen this meant how its institutions have grown out of one another. He asked for such a science in "Why is economics not an evolutionary science?" ([1898](#veblen-1898)). Economics looks for what is normal, he said, and takes every change for the disturbance of an equilibrium. Modern science asks instead how each state has grown out of the one before. Economics should therefore become "a theory of a cumulative sequence of economic institutions". How others took this up, [Richard Nelson](/positioning/persons/n/nelson/) among them, is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
-
-**Cumulative causation** means that each change is the starting point of the next, without a goal and without a state of rest at the end. The expression is Veblen's.
+**Evolutionary economics** studies how an economy changes step by step. For Veblen this meant how its institutions have grown out of one another. He asked for such a science in "Why is economics not an evolutionary science?" ([1898](#veblen-1898)). Economics looks for what is normal, he said, and takes every change for the disturbance of an equilibrium. Modern science asks instead how each state has grown out of the one before. Economics should therefore become "a theory of a cumulative sequence of economic institutions": each change is the starting point of the next, without a goal and without a state of rest at the end (*cumulative causation*). How others took this up, [Richard Nelson](/positioning/persons/n/nelson/) among them, is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
 
 **The critique of *economic man*.** Economics imagines the human being as "a lightning calculator of pleasures and pains", says Veblen ([1898](#veblen-1898)). Something pushes him this way or that, and in between he remains exactly what he was. For Veblen people have habits and leanings that their past has given them, and what they do changes them again.
 
 **Institutions** are for Veblen "settled habits of thought common to the generality of men" ([1909](#veblen-1909)). Property and the free contract are examples. To business people they seem like laws of nature, but they have grown, and go on changing.
 
-**The natural selection of institutions** means that habits of thought which suit the circumstances spread. Here Veblen applies [Darwin](/positioning/persons/d/darwin/)'s idea to society ([*The Theory of the Leisure Class*](#veblen-1899), 1899, chapter VIII). In their turn these habits favour certain people and certain habits. But a habit fits the time in which it came about. When it has taken hold, times have changed, and so institutions always come too late. Conservatives say that whatever is, is right. One could as well say "Whatever is, is wrong", writes Veblen, meaning only that it never quite fits.
+**The natural selection of institutions** means that habits of thought which suit the circumstances spread. Here Veblen applies [Darwin](/positioning/persons/d/darwin/)'s idea to society ([*The Theory of the Leisure Class*](#veblen-1899), 1899, chapter VIII). In their turn institutions favour people of a certain temperament. But a habit fits the time in which it came about. When it has taken hold, times have changed, and so institutions always come too late. Conservatives say that whatever is, is right. One could as well say "Whatever is, is wrong", writes Veblen, meaning only that it never quite fits.
 
-**Institutional economics** explains economic life from institutions and how they change. This American school started from Veblen. John R. Commons and Wesley Mitchell are usually counted in it. Veblen's successors dropped the Darwinian side of his thought ([Geoffrey Hodgson](#hodgson-2004b), 2004).
+**Institutional economics** explains economic life from institutions and how they change. This American school started from Veblen. John R. Commons and Wesley Mitchell are usually counted in it. Veblen's successors dropped the Darwinian side of his thought, argues [Geoffrey Hodgson](#hodgson-2004b) (2004).
 
 ---
 
@@ -38,7 +36,7 @@ summary: "Thorstein Veblen was an American economist who studied how habits and 
 
 **Conspicuous leisure** is showing that one need not work. It was for Veblen the first way to prove one's wealth. A walking-stick, he says, shows that its owner's hands have no useful work to do.
 
-**Conspicuous consumption** is showing wealth by using up costly things. It takes the lead in large societies, where people must impress strangers. A silver spoon is no better to eat with than one of aluminium, and it is more beautiful, we say. But if it turns out to be a good imitation, we like it much less, and so what we liked was to a large part that it was expensive. The rich cannot consume enough by themselves, and so wives and servants do it on their behalf (*vicarious consumption*). Each class copies the one above it.
+**Conspicuous consumption** is showing wealth by using up costly things. It takes the lead in large societies, where people must impress strangers. Veblen's example is a silver spoon. It is no better to eat with than one of aluminium, and people say that it is more beautiful. But if it turns out to be a good imitation, they like it much less, and so, he concludes, what they liked was to a large part that it was expensive (*pecuniary canons of taste*). The rich cannot consume enough by themselves, and so wives and servants do it on their behalf (*vicarious consumption*). Each class copies the one above it. Goods that are bought the more, the more they cost, are now called *Veblen goods*.
 
 **Conspicuous waste** is the use of time or goods for a person's standing, and not for human life as a whole. Conspicuous leisure and conspicuous consumption are both waste in this sense. Veblen says that he does not mean the word as blame. For the person who spends, the spending has its use.
 
@@ -46,7 +44,7 @@ summary: "Thorstein Veblen was an American economist who studied how habits and 
 
 ## Industry and business
 
-**The instinct of workmanship** is the liking for work that is well done and the dislike of what is useless ([1914](#veblen-1914)). It is the reason why waste must always look as if it were good for something. But where people compare themselves with one another, says Veblen, the same instinct turns into rivalry.
+**The instinct of workmanship** is the liking for work that is well done and the dislike of what is useless ([1914](#veblen-1914)). For Veblen it is the reason why waste must always look as if it were good for something. But where people compare themselves with one another, says Veblen, the same instinct turns into rivalry.
 
 **Business against industry.** Industry makes things and business earns money, and for Veblen the two pull against each other. Industry hangs together like one large machine, and wants to run without a break. But it belongs to business people, who want to earn, and one can also earn from a disturbance ([*The Theory of Business Enterprise*](#veblen-1904), 1904). Owners regularly produce less than they could, so that prices stay high, he says, and he applies to them the word that was used of workers who work slowly on purpose: *sabotage* ([*The Engineers and the Price System*](#veblen-1921), 1921).
 

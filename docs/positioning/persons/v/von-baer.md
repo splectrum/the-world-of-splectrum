@@ -3,7 +3,7 @@ layout: default
 lastmod: 2026-12-24
 title: "Karl Ernst von Baer (1792–1876)"
 description: "Karl Ernst von Baer: the mammalian egg, from uniform to varied, the four laws of development, germ layers and four animal types."
-summary: "Karl Ernst von Baer was an Estonian-born embryologist who found the egg of mammals, and showed that an embryo grows from the general to the special."
+summary: "Karl Ernst von Baer was an Estonian-born embryologist who found the egg of mammals, and held that an embryo grows from the general to the special."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Von Baer
@@ -18,35 +18,25 @@ summary: "Karl Ernst von Baer was an Estonian-born embryologist who found the eg
 
 ## Development
 
-**The mammalian egg.** In 1827 he found the egg in the ovary of a dog: every animal that springs from the mating of male and female, he wrote, develops from an egg ([Oppenheimer](#oppenheimer-baer)).
+**Egg and germ layers.** In a work of 1827 von Baer reported the egg he had found in the ovary of a dog: every animal that springs from the mating of male and female, he wrote, develops from an egg. Taking further the work of his friend Christian Pander, he showed how organs grow from layers of the embryo (*germ layers*). He also described the *notochord*, the rod that comes before the backbone ([Oppenheimer](#oppenheimer-baer)).
 
-**From the homogeneous to the heterogeneous.** An embryo, he held, begins as a nearly uniform mass whose parts grow more and more different ([1828](#von-baer-1828)). [Spencer](/positioning/persons/s/spencer/) made this a law of all progress.
+**From the homogeneous to the heterogeneous.** An embryo, he held, begins as a nearly uniform mass whose parts grow more and more different ([1828](#von-baer-1828)). Development therefore makes new parts, and does not unfold a ready miniature (*epigenesis*, against *preformation*; [Oppenheimer](#oppenheimer-baer)). [Spencer](/positioning/persons/s/spencer/) made the change from uniform to varied a law of all progress.
 
-**Von Baer's laws.** He set out four. The general features of a large group appear in the embryo before the special ones. The less general grow out of the more general, until the most special arise. An embryo of one form does not pass through other forms but parts from them. And the embryo of a higher animal never resembles another animal, only its embryo ([1828](#von-baer-1828); [translation](#von-baer-1853)).
+**Von Baer's laws.** He set out four. The general features of a large group appear in the embryo before the special ones. The less general grow out of the more general, until the most special arise. An embryo of one form does not pass through other forms but parts from them. And the embryo of a higher animal never resembles another animal, only its embryo ([1828](#von-baer-1828); [translation](#von-baer-1853)). With the last two he denied what Meckel and Serres held, that a higher embryo passes through the forms of lower animals (*recapitulation*).
 
-**Alike when young.** Young embryos of different classes, he held, can look so alike that they cannot be told apart. He had two in spirit without labels, he wrote, and could not say whether they were lizards, birds or mammals ([1853](#von-baer-1853)).
-
-**Against recapitulation.** Meckel and Serres held that a higher embryo passes through the forms of lower animals; his last two laws deny it. Ernst Haeckel's version of that idea came later.
-
-**Germ layers.** Taking further the work of his friend Christian Pander, he showed how organs grow from layers of the embryo, and he described the *notochord*, the rod that comes before the backbone ([Oppenheimer](#oppenheimer-baer)).
-
-**Against preformation.** Development, he held, makes new parts; it does not unfold a ready miniature ([Oppenheimer](#oppenheimer-baer)).
+**The likeness of embryos.** Young embryos of different classes, he held, can look so alike that they cannot be told apart. He had two in spirit without labels, he wrote, and could not say whether they were lizards, birds or mammals ([1853](#von-baer-1853)). [Darwin](/positioning/persons/d/darwin/) read the likeness of embryos as evidence for common descent.
 
 ---
 
 ## Animals and purpose
 
-**Four types.** Animals, he held, are built on four plans, the radiate, the articulated, the molluscs and the backboned, and so form no single ladder ([1828](#von-baer-1828)).
-
-**Goal-directedness.** Living development runs towards an end, he argued, and this was one ground for his doubts about natural selection ([1876](#von-baer-1876)).
-
-**Doubts about common descent.** He allowed that near relatives, such as all kinds of deer, might have come from one common form, but found no likelihood that all animals did ([1876](#von-baer-1876)). [Darwin](/positioning/persons/d/darwin/) read the same likeness of embryos as evidence for common descent.
+**Purpose and descent.** Living development runs towards an end, he argued, and this was one ground for his doubts about natural selection. He allowed that near relatives, such as all kinds of deer, might have come from one common form, but found no likelihood that all animals did ([1876](#von-baer-1876)).
 
 ---
 
 ## Criticism
 
-**The earliest stages are not the most alike.** Embryos differ at the very start, are most alike in a middle stage and then part again, on the *hourglass model* ([Einat Hazkani-Covo and others](#hazkani-covo-2005)).
+**The hourglass model.** On von Baer's laws embryos are most alike at the start. On a later model they differ at the very start, are most alike in a middle stage and then part again. A test on genes gave it weak support ([Einat Hazkani-Covo and others](#hazkani-covo-2005), 2005).
 
 ---
 

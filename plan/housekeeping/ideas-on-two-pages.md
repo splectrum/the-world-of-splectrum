@@ -324,3 +324,21 @@ Paths under `docs/positioning/`; persons by name.
 | Many mechanisms, massive modularity | Tooby, Cosmides |
 | Trust and the hash in Git | Torvalds, `subjects/g/git/the-distributed-model`, `subjects/g/git/the-object-model` |
 | The decision problem | Turing, Hilbert, `subjects/l/language/formal-languages` |
+| The question to Rovelli's relational theory | Van Fraassen, Rovelli, `subjects/r/relational-quantum-mechanics` |
+| Autopoiesis, structural coupling | Varela, Maturana, `subjects/a/autopoiesis` |
+| Sense-making with the sugar, adaptivity | Varela, Di Paolo, `subjects/e/enactivism`, `subjects/c/cognition/philosophy/biology` |
+| Trained incapacity | Veblen, Kenneth Burke |
+| Economics as an evolutionary science | Veblen, `subjects/e/evolution/economic-change` |
+| Living matter, biosphere, noosphere | Vernadsky, `subjects/l/life/life-and-alive` |
+| Life without a beginning | Vernadsky, Oparin |
+| From the homogeneous to the heterogeneous | Von Baer, Spencer |
+| The likeness of embryos | Von Baer, `subjects/d/darwinism/common-descent` |
+| Where the observer comes from (Leydesdorff) | Von Foerster, Maturana |
+| Radical constructivism and viability | Von Glasersfeld, `subjects/c/constructivism` |
+| The proof against hidden variables | Von Neumann, Bell |
+| Self-reproducing machines | Von Neumann, Langton, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| The tick | Von Uexküll, `subjects/c/cognition/philosophy/biology` |
+| Exaptation | Vrba, Gould |
+| Species sorting | Vrba, Eldredge |
+| Inner speech, the zone of proximal development | Vygotsky, Piaget, `subjects/d/developmental-psychology` |
+| Literacy among the Vai | Vygotsky, Ong |

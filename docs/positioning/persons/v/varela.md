@@ -16,45 +16,45 @@ summary: "Francisco Varela was a Chilean biologist who worked on what makes a li
 
 ---
 
-## Life
+## Living systems
 
-**Autopoiesis** (with Maturana). A living system is a network of processes that produces the very components that keep the network going and mark it off from its surroundings. In a cell, molecules form the membrane, and the membrane holds the molecules together so that they can go on forming it ([Varela, Maturana and Uribe](#varela-1974), 1974; [*Autopoiesis and Cognition*](#maturana-1980), 1980). For the two this is both necessary and sufficient for being alive. Later he said that the theory tries to define what is special about the way life emerges in the form of a cell ([1995](#varela-1995)). The idea has [its own page](/positioning/subjects/a/autopoiesis/).
+**Autopoiesis** (with Maturana). A living system is a network of processes that produces the very components that keep the network going and mark it off from its surroundings. In a cell, molecules form the membrane, and the membrane holds the molecules together so that they can go on forming it ([Varela, Maturana and Uribe](#varela-1974), 1974; [*Autopoiesis and Cognition*](#maturana-1980), 1980). For the two this is both necessary and sufficient for being alive. Later he said that the theory tries to define what is special about the way life emerges in the form of a cell ([1995](#varela-1995)). Against [Christopher Langton](/positioning/persons/l/langton/), for whom life is a pattern that a computer could also carry, Varela held that an organism cannot be separated from its concrete situation and its history ([comment of 1995](#langton-1995)). More is told under [autopoiesis](/positioning/subjects/a/autopoiesis/).
 
 **Structural coupling** (with Maturana). A living thing and its surroundings, or two living things, change through their history with each other until they fit. Neither gives the other instructions ([*The Tree of Knowledge*](#maturana-1984), 1984).
 
 **Biological autonomy and operational closure.** In an autonomous system the processes depend on each other and together make it a unit. Such a system is *operationally closed*. This does not mean isolated, since food and air go in and out: the circle of processes is closed, and not the traffic with the world. Autopoiesis is the special case in which the system produces its own components ([*Principles of Biological Autonomy*](#varela-1979), 1979). In 1981 Varela warned against calling firms and social life autopoietic ([Whitaker](#whitaker-2003)), as [Niklas Luhmann](/positioning/persons/l/luhmann/) soon did with society.
 
-**The immune system.** For Varela the first task of the immune system is not to fight invaders but to establish and maintain the identity of the body. Mice that grow up without germs have a normal immune system all the same ([1995](#varela-1995)).
+**The immune system.** For Varela the first task of the immune system is not to fight invaders but to establish and maintain the identity of the body. As evidence he pointed to mice that grow up without germs and, he said, have a normal immune system all the same ([1995](#varela-1995)).
 
 ---
 
 ## The self
 
-**The virtual self.** Selves emerge at many levels, in the cell, in the body and in life with others. Out of many processes that act on each other comes something that behaves as one, though it cannot be found at any single place. Varela calls such a self *virtual*: it is real in what it does. Why such selves appear everywhere was, he said, the one question of his life ([1995](#varela-1995)). That the self is nowhere to be found is, he held, something Buddhist practice has long known from experience.
-
-**Artificial life.** Against [Christopher Langton](/positioning/persons/l/langton/), for whom life is a pattern that a computer could also carry, Varela held that an organism cannot be separated from its concrete situation and its history ([comment of 1995](#langton-1995)).
+**The virtual self.** For Varela selves emerge at many levels, in the cell, in the body and in life with others. Out of many processes that act on each other comes something that behaves as one, though it cannot be found at any single place. Varela calls such a self *virtual*: it is real in what it does. Why such selves appear everywhere was, he said, the one question of his life ([1995](#varela-1995)). That the self is nowhere to be found is, he held, something Buddhist practice has long known from experience.
 
 ---
 
 ## Mind
 
-**Enaction.** Knowing brings forth a world, through the body and what it does. It does not represent a world that is there ready-made, and does not simply project one from inside. World and mind come about together through a history of action. Colour is the main example. It is found neither in a world independent of living beings nor merely within us, but in the history that eyes and world have had together ([*The Embodied Mind*](#varela-1991), 1991, with [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch)). The book draws on the biology of autopoiesis, on phenomenology, above all that of [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/), and on Buddhist philosophy. What grew out of it is told under [enactivism](/positioning/subjects/e/enactivism/).
+**Enaction.** For Varela and his co-authors knowing brings forth a world, through the body and what it does. It does not represent a world that is there ready-made, and does not simply project one from inside. World and mind come about together through a history of action. Colour is the main example. It is found neither in a world independent of living beings nor merely within us, but in the history that eyes and world have had together ([*The Embodied Mind*](#varela-1991), 1991, with [Evan Thompson](https://en.wikipedia.org/wiki/Evan_Thompson) and [Eleanor Rosch](https://en.wikipedia.org/wiki/Eleanor_Rosch)). The book draws on the biology of autopoiesis, on *phenomenology*, the study of experience as it is lived, above all that of [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/), and on Buddhist philosophy. What grew out of it is told under [enactivism](/positioning/subjects/e/enactivism/).
 
-**Sense-making.** For a living thing its surroundings have meaning. Varela calls this *sense-making*. Evan Thompson gives an example. Sugar is there without the bacterium that swims towards it, but it is *food* only because of the bacterium ([Thompson](#thompson-2011)).
+**Sense-making.** For a living thing, Varela holds, its surroundings have meaning; he calls this *sense-making*. In an example of Evan Thompson's, sugar is there without the bacterium that swims towards it, but it is *food* only because of the bacterium ([Thompson](#thompson-2011)).
 
-**Natural purposes.** With Andreas Weber, Varela connected autopoiesis with [Immanuel Kant](/positioning/persons/k/kant/)'s idea of organisms as natural purposes and with [Hans Jonas](/positioning/persons/j/jonas/)'s philosophy of the organism. A being that has to keep itself going has a purpose of its own ([2002](#weber-2002)).
+**Natural purposes.** With Andreas Weber, Varela connected autopoiesis with [Immanuel Kant](/positioning/persons/k/kant/)'s idea of organisms as natural purposes and with [Hans Jonas](/positioning/persons/j/jonas/)'s philosophy of the organism. A being that has to keep itself going, they argue, has a purpose of its own ([2002](#weber-2002)).
 
-**Neurophenomenology.** What happens in the brain can be measured, but what it is like only the person can say. Varela proposed not another theory of how the two are connected but a way of working. People learn to observe and describe their own experience with care, as phenomenology and meditation can teach, and their descriptions and the measurements limit and correct each other ([1996](#varela-1996)). In one experiment, people who said that they had been ready showed more ordered brain activity before a figure appeared, and answered faster ([Lutz and others](#lutz-2002), 2002). He offered this as a remedy for the *hard problem* of [David Chalmers](/positioning/persons/c/chalmers/), why there is experience at all.
+**Neurophenomenology.** What happens in the brain can be measured, but what it is like only the person can say. Why there is experience at all is the *hard problem* of [David Chalmers](/positioning/persons/c/chalmers/). Varela proposed not another theory of how the two are connected but a way of working. People learn to observe and describe their own experience with care, as phenomenology and meditation can teach, and their descriptions and the measurements limit and correct each other ([1996](#varela-1996)). In one experiment, people who said that they had been ready showed more ordered brain activity before a figure appeared, and answered faster ([Lutz and others](#lutz-2002), 2002).
 
 ---
 
 ## Criticism
 
+More is told under [autopoiesis](/positioning/subjects/a/autopoiesis/) and [enactivism](/positioning/subjects/e/enactivism/).
+
 **Closure and meaning.** For [Mario Villalobos and Dave Ward](#villalobos-2015) (2015) a closed circle of processes does not yet mean anything to itself. A candle flame also keeps itself going, and nobody ascribes a point of view to it.
 
-**Adaptivity.** [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) ([2005](#di-paolo-2005)) adds what he finds missing: a living thing must also notice when things are getting worse for it, and act on it.
+**Adaptivity.** [Ezequiel Di Paolo](/positioning/persons/d/di-paolo/) ([2005](#di-paolo-2005)) adds what he finds missing in autopoiesis alone: a living thing must also notice when things are getting worse for it, and act on it.
 
-**From the cell to human thought.** The idea that life and mind have the same basic form is called *life–mind continuity*. If it holds, the higher should be reachable from the lower. [Tom Froese and Di Paolo](#froese-2009) (2009) ask why this has not succeeded, and look to life with others for the answer. For [Andy Clark and Josefa Toribio](#clark-1994) (1994) some thinking, as about things that are absent, does need inner representations.
+**From the cell to human thought.** The idea that life and mind have the same basic form is called *life–mind continuity*. If it holds, the higher should be reachable from the lower. [Tom Froese and Di Paolo](#froese-2009) (2009) ask why the step from the cell to human thought has not been explained, and look to life with others for the answer. For [Andy Clark and Josefa Toribio](#clark-1994) (1994) some thinking, as about things that are absent, does need inner representations.
 
 ---
 

@@ -12,19 +12,15 @@ lastmod: 2026-12-24
 
 {% include person-summary.html %}
 
-[Van Beneden](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pierre-Joseph_Van_Beneden) was born in Mechelen in 1809, studied medicine at Leuven and zoology in Paris, and was professor at the Catholic University of Leuven from 1836. In 1843 he set up at his own cost a small laboratory on the coast at Ostend, one of the first of its kind ([Flanders Marine Institute](#vliz-2010)). He held that species do not change, and [Darwin](/positioning/persons/d/darwin/)'s theory does not seem to have impressed him ([Geert Vanpaemel](#vanpaemel-2001)). He died in 1894.
+[Van Beneden](https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pierre-Joseph_Van_Beneden) was born in Mechelen in 1809, studied medicine at Leuven and zoology in Paris, and was professor at the Catholic University of Leuven from 1836. In 1843 he set up at his own cost a small marine laboratory at Ostend ([Flanders Marine Institute](#vliz-2010)). He held that species do not change, and [Darwin](/positioning/persons/d/darwin/)'s theory does not seem to have impressed him ([Geert Vanpaemel](#vanpaemel-2001)). From bones found when Antwerp was fortified he went on, with Paul Gervais, to a large work on the skeletons of whales, living and fossil (1868–[1880](#van-beneden-1880)). He died in 1894.
 
 ---
 
 ## Living together
 
-**Commensalism** is sharing a host's table or home without living at the host's expense. The *messmate*, or commensal, is for him a companion at table, while a parasite makes a trade of living at another's expense. Naturalists, he argued, often saw parasites where there were only messmates ([1869](#van-beneden-1869)). Barnacles on a whale ask only for a place, like a traveller in a train, and catch their own food.
+**Commensalism** is sharing a host's table or home without living at the host's expense. The *messmate*, or commensal, is for van Beneden a companion at table, while a parasite makes a trade of living at another's expense. Naturalists, he argued, often saw parasites where there were only messmates ([1869](#van-beneden-1869)). Barnacles on a whale ask only for a place, like a traveller in a train, and catch their own food. Between the two, and free animals, there are "almost insensible gradations", he wrote, and one animal may pass for a messmate or a parasite according to circumstances ([1876](#van-beneden-1875)).
 
-**Mutualism.** Some animals do each other a service, and it is fairer, he held, to call them neither parasites nor messmates but *mutualists* ([1873](#van-beneden-1873)). His examples include the plover that cleans the crocodile's teeth and small crustaceans that clean the skin of fishes ([*Animal Parasites and Messmates*](#van-beneden-1875), 1876).
-
-**A wider sense than today's.** His mutualists are all animals living on one another that are neither parasites nor messmates, some only towed along or given shelter ([1876](#van-beneden-1875)). Today the word asks that both gain.
-
-**No sharp borders.** Between parasites, messmates and free animals there are, he wrote, "almost insensible gradations", and one animal may pass for a messmate or a parasite according to circumstances ([1876](#van-beneden-1875)).
+**Mutualism.** Some animals do each other a service, and it is fairer, he held, to call them neither parasites nor messmates but *mutualists* ([1873](#van-beneden-1873)). His examples include the plover that cleans the crocodile's teeth and small crustaceans that clean the skin of fishes ([*Animal Parasites and Messmates*](#van-beneden-1875), 1876). For van Beneden mutualists are all animals living on one another that are neither parasites nor messmates, some only towed along or given shelter. Today the word asks that both gain.
 
 How biology uses *mutualism* today, and Proudhon's earlier use of the word, is told under [mutualism](/positioning/subjects/m/mutualism/).
 
@@ -32,9 +28,7 @@ How biology uses *mutualism* today, and Proudhon's earlier use of the word, is t
 
 ## Other work
 
-**The life cycle of tapeworms.** Bladder worms are young tapeworms, he argued in 1849, which grow up only when their host is eaten by another animal. Before that they had been taken for strayed or sick tapeworms, or for a kind of their own. Friedrich Küchenmeister first showed the change from bladder worm to tapeworm by feeding dogs, and van Beneden confirmed it ([1858](#van-beneden-1858); [1876](#van-beneden-1875)).
-
-**Fossil whales.** From bones found when Antwerp was fortified he went on, with Paul Gervais, to a large work on the skeletons of whales, living and fossil (1868–[1880](#van-beneden-1880)).
+**The life cycle of tapeworms.** Bladder worms are young tapeworms, he argued, which grow up only when their host is eaten by another animal. Before that they had been taken for strayed or sick tapeworms, or for a kind of their own. Friedrich Küchenmeister first showed the change from bladder worm to tapeworm by feeding experiments, and van Beneden confirmed it ([1858](#van-beneden-1858); [1876](#van-beneden-1875)).
 
 ---
 

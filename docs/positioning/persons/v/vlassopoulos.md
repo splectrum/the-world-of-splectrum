@@ -12,33 +12,31 @@ summary: "Yiannis Vlassopoulos is a mathematician who works on the mathematics o
 
 {% include person-summary.html %}
 
-[Vlassopoulos](https://www.ilsp.gr/en/members/yannis-vlassopoulos-en/) took a degree in mathematics in Athens and a doctorate at Duke University in 1998. In 2002 he went to the Institut des Hautes Études Scientifiques near Paris, at first working with Maxim Kontsevich, and worked there for a long period, until 2019. He has worked on natural language since 2015 and is now at the Athena Research Center in Athens.
+[Vlassopoulos](https://www.ilsp.gr/en/members/yannis-vlassopoulos-en/) took a degree in mathematics in Athens and a doctorate at Duke University in 1998. In 2002 he went to the Institut des Hautes Études Scientifiques near Paris, at first working with Maxim Kontsevich, and stayed until 2019. He has worked on natural language since 2015 and is now at the Athena Research Center in Athens.
 
 ---
 
 ## Geometry
 
-**Pre-Calabi–Yau algebras** are a notion he developed with Kontsevich and later Alex Takeda in *noncommutative geometry*, which treats algebras, in which *ab* and *ba* may differ, as if they were spaces. They are the counterpart there of the *Poisson structure*, which mechanics needs in ordinary geometry ([2025](#kontsevich-2025)).
+**Pre-Calabi–Yau algebras** are a notion he developed with Kontsevich and later Alex Takeda in *noncommutative geometry*, which treats algebras, in which *ab* and *ba* may differ, as if they were spaces. They are the counterpart there of the *Poisson structure*, which in ordinary geometry lets one write equations of motion on a space ([2025](#kontsevich-2025)).
 
 ---
 
-## Language
+## Language and networks
 
-**Tensor networks.** In a text, words far apart depend on one another. A *tensor network* builds one huge table of numbers out of many small linked ones, as physicists do for many particles that depend on one another. With Vasily Pestun he proposed such a model of language ([2017a](#pestun-2017a)), and with Pestun and [Terilla](/positioning/persons/t/terilla/) studied the form that is a chain, the *matrix product state* ([2017b](#pestun-2017b)).
+**Tensor networks.** In a text, words far apart depend on one another. A *tensor network* builds one huge table of numbers out of many small linked ones, as physicists do for many particles that depend on one another. With Vasily Pestun he proposed such a model of language ([2017a](#pestun-2017a)), and with Pestun and [Terilla](/positioning/persons/t/terilla/) studied its simplest form, a chain, the *matrix product state* ([2017b](#pestun-2017b)).
 
-**Texts as an enriched category.** A *category* is a collection of things with arrows between them; it is [*enriched*](/positioning/subjects/c/ct/enriched-category-theory/) when each arrow carries a value. Here the things are texts: an arrow leads from a text to every text that contains it, and carries the probability of that extension. A text's meaning is, they propose, the whole of its extensions with their probabilities ([with Tai-Danae Bradley](#bradley-2021), 2021; [with Bradley and Terilla](#bradley-2022)).
+**Texts as an enriched category.** A *category* is a collection of things with arrows between them; it is [*enriched*](/positioning/subjects/c/ct/enriched-category-theory/) when each arrow carries a value. Here the things are texts: an arrow leads from a text to every text that contains it, and carries the probability of that extension. A text's meaning is, he and his co-authors propose, the whole of its extensions with their probabilities ([with Tai-Danae Bradley](#bradley-2021), 2021; [with Bradley and Terilla](#bradley-2022)). The construction is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
 
 **Distances.** Take minus the logarithm of a probability: a likely continuation is then near, an unlikely one far. The distance has a direction: there is a way from "red" to "red firetruck", and none back ([Bradley and others](#bradley-2022)). Such a distance is a *directed metric* ([with Stéphane Gaubert](#gaubert-2024), 2024).
 
-**The space of meanings.** From these distances he and Gaubert build a many-dimensional body with flat sides, a *polyhedron*. Each text lies on one of its edges, at the right distances from the others. The body has in general many more edges than there are texts, and can, they suggest, be seen as a space of meanings. A text is approximated by a weighted sum of its words, and this they compare to the *attention* step of a language model. The geometry is called *tropical*: it rests on an arithmetic in which one takes the smaller of two numbers instead of adding, and adds instead of multiplying ([2024](#gaubert-2024)).
+**The space of meanings.** From these distances he and Gaubert build a many-dimensional body with flat sides, a *polyhedron*. Each text lies on one of its edges, at the right distances from the others. The body has in general many more edges than there are texts, and can, they suggest, be seen as a space of meanings. A text is approximated by a weighted sum of its words, and this they compare to the *attention* step of a language model, in which each word is weighed against the others.
 
-**Comparing languages.** Since one can translate, the spaces of meaning of two languages should, they expect, be equivalent in a sense that algebra makes precise (*Morita equivalence*). This is a plan, not yet a result ([2024](#gaubert-2024)).
+**Tropical geometry.** The geometry of this body is called *tropical*: it rests on an arithmetic in which one takes the smaller of two numbers instead of adding, and adds instead of multiplying ([2024](#gaubert-2024)).
 
----
+**Comparing languages.** Since one can translate, the spaces of meaning of two languages should, they expect, be equivalent in a sense that algebra makes precise (*Morita equivalence*). They present this as a plan for further work ([2024](#gaubert-2024)).
 
-## Networks
-
-**Neural networks as games.** The output of a common kind of neural network is, they show, the value of a game in which one player wins what the other loses, and training is finding the game from its values ([with Gaubert](#gaubert-2025), 2025).
+**Neural networks as games.** With Stéphane Gaubert he argues that the output of a common kind of neural network is the value of a game in which one player wins what the other loses, and training is finding the game from its values ([2025](#gaubert-2025)).
 
 ---
 
@@ -51,7 +49,3 @@ summary: "Yiannis Vlassopoulos is a mathematician who works on the mathematics o
 - <span id="kontsevich-2025"></span>**[Kontsevich, Maxim](https://en.wikipedia.org/wiki/Maxim_Kontsevich)**, Alex Takeda and Yiannis Vlassopoulos (2025). [Pre-Calabi–Yau algebras and topological quantum field theories](https://doi.org/10.1007/s40879-024-00802-9). *European Journal of Mathematics* 11(1).
 - <span id="pestun-2017a"></span>**Pestun, Vasily** and Yiannis Vlassopoulos (2017a). [Tensor network language model](https://arxiv.org/abs/1710.10248). Preprint, arXiv:1710.10248.
 - <span id="pestun-2017b"></span>**Pestun, Vasily**, [John Terilla](/positioning/persons/t/terilla/) and Yiannis Vlassopoulos (2017b). [Language as a matrix product state](https://arxiv.org/abs/1711.01416). Preprint, arXiv:1711.01416.
-
----
-
-See also: [Category theory of language](/positioning/subjects/c/ct/category-theory-of-language/)
