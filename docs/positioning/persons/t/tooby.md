@@ -12,45 +12,39 @@ summary: "John Tooby was an American anthropologist, among the founders of evolu
 
 {% include person-summary.html %}
 
-[Tooby](https://en.wikipedia.org/wiki/John_Tooby) was born in Saint Paul, Minnesota, in 1952, took a doctorate in anthropology at Harvard and became a professor at the University of California, Santa Barbara. There in 1994 he and [Leda Cosmides](/positioning/persons/c/cosmides/), his wife, founded the Center for Evolutionary Psychology. He died in 2023. Nearly all the ideas below are theirs together.
+[Tooby](https://en.wikipedia.org/wiki/John_Tooby) was born in Saint Paul, Minnesota, in 1952, took a doctorate in anthropology at Harvard and became a professor at the University of California, Santa Barbara. There in 1994 he and [Leda Cosmides](/positioning/persons/c/cosmides/), his wife, founded the Center for Evolutionary Psychology. Nearly all his ideas he worked out with her. He died in 2023.
 
 ---
 
 ## The mind
 
-**Evolutionary psychology** explains the mind as a set of mechanisms that natural selection shaped for the problems of our ancestors, who lived by hunting and gathering ([1992](#tooby-1992)).
+**Evolutionary psychology** explains the mind as a set of mechanisms that natural selection shaped for the problems of our ancestors, who lived by hunting and gathering. What suits every task does none well, they argued, and so the mind consists of many mechanisms, each made for one kind of problem ([1992](#tooby-1992)). The usual name for this view, though not theirs, is *massive modularity*. This *domain specificity* and the experiments on detecting cheats are told under [Cosmides](/positioning/persons/c/cosmides/).
 
-**Massive modularity** is the usual name, though not theirs, for the view that the mind consists of many mechanisms, each made for one kind of problem. What suits every task does none well, they argued ([1992](#tooby-1992)). The experiments on detecting cheats are told under [Cosmides](/positioning/persons/c/cosmides/).
+**A stone age mind.** Our minds, they argued, are fitted to the life of our ancestors and not to the present: "Our modern skulls house a stone age mind" ([*Primer*](#cosmides-1993), 1993). We learn to fear snakes more readily than electric sockets, they said, though sockets are now the greater danger. Nor do people, they held, aim at having many descendants. They act from abilities and wishes that once led to that ([1990](#tooby-1990)).
 
-**A stone age mind.** Our minds, they argued, are fitted to the life of our ancestors and not to the present: "Our modern skulls house a stone age mind" ([*Primer*](#cosmides-1993), 1993). We learn to fear snakes more readily than electric sockets, though sockets are now the greater danger.
+**The environment of evolutionary adaptedness**, a phrase of [Bowlby](/positioning/persons/b/bowlby/)'s, is for them not one place or time but a summary of the conditions that shaped an ability, counted by how often they arose and how much they mattered ([1990](#tooby-1990)).
 
-**The environment of evolutionary adaptedness** is not one place or time. It is a summary of the conditions that shaped an ability, counted by how often they arose and how much they mattered ([1990](#tooby-1990)). The phrase is [Bowlby](/positioning/persons/b/bowlby/)'s.
-
-**Carrying out adaptations.** People, they held, do not aim at having many descendants. They act from abilities and wishes that once led to that: they are "adaptation-executers, not fitness-strivers" ([1990](#tooby-1990)).
-
-**Emotions** are for them programmes that set all the others for one kind of situation. Someone who feels stalked at night hears every creak and is no longer hungry ([2000](#cosmides-2000)).
+**Emotions** are for them programmes that set all the mind's other mechanisms for one kind of situation. Someone who feels stalked at night hears every creak and is no longer hungry ([2000](#cosmides-2000)).
 
 ---
 
 ## Culture
 
-**The Standard Social Science Model** is their name for the view that human nature gives only a general power to learn, and culture supplies all the content. A mind with only general procedures, they argued, could not learn a language or choose a mate. They agreed that differences between peoples are not inborn ([1992](#tooby-1992)).
+**The Standard Social Science Model** is their name for the view that human nature gives only a general power to learn, and culture supplies all the content. A mind with only general procedures, they argued, could not learn a language or choose a mate. They agreed with this model that differences between peoples are not inborn ([1992](#tooby-1992)). [Robert Richardson](#richardson-2007) (2007) has objected that they make the reader choose between their own view and a plainly untenable one, as if there were no other.
 
 **Three kinds of culture.** Some, they held, is shared by all because minds are alike, such as grief at a loss. Some is *evoked*, when the same abilities answer to different conditions. Some is taken over from others, and each learner rebuilds it, as [Sperber](/positioning/persons/s/sperber/) also holds ([1992](#tooby-1992); [1996](#sperber-1996)).
 
-**The cognitive niche.** Plants and animals change their defences only slowly, by evolution. Humans think out new ways round them and pass these on in language ([with Irven DeVore](#tooby-1987), 1987).
+**The cognitive niche** is Tooby and [Irven DeVore](#tooby-1987)'s name for the way of life of humans (1987). The plants and animals that humans live on change their defences only slowly, by evolution. Humans, they argued, think out new ways round them and pass these on in language.
 
-**Groups and race.** People sort others by race, but only, they argued, as a sign of who sides with whom. When the sides wore shirts of two colours, sorting by race became much weaker ([Robert Kurzban and others](#kurzban-2001)).
+**Groups and race.** People sort others by race, but only, Tooby and Cosmides argued, as a sign of who sides with whom. When people watched a quarrel between two teams that wore shirts of different colours, they sorted by race much less ([Robert Kurzban and others](#kurzban-2001)).
 
 ---
 
 ## Criticism
 
-**Evolution did not stop.** It went on after the stone age, and the experiments allow other explanations, argued [David Buller](#buller-2005) ([Stephen Downes](#downes-2024)). To Paul Turke's charge that the past was not stable, Tooby and Cosmides had answered that their idea assumes no constancy ([1990](#tooby-1990)).
+**Ongoing evolution.** Tooby and Cosmides treat the evolution of the mind as finished, objected [David Buller](#buller-2005) (2005), whereas for him it is still going on (reported by [Stephen Downes](#downes-2024)).
 
-**A false choice.** They make the reader choose between their own view and a plainly untenable one, as if there were no other, [Robert Richardson](#richardson-2007) has objected.
-
-**Some thinking cannot be split up.** Reasoning that draws on everything at once resists being divided into parts, [Fodor](/positioning/persons/f/fodor/) argued ([2000](#fodor-2000)).
+**The mind as a whole.** Reasoning, argued [Fodor](/positioning/persons/f/fodor/), can draw on anything a person knows. So it cannot be the work of separate parts, each closed to the others, and the mind cannot be modular throughout ([2000](#fodor-2000)).
 
 ---
 

@@ -15,7 +15,7 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-The quality review runs through the person pages letter by letter; A to S are done, and T is next (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
+The quality review runs through the person pages letter by letter; A to T are done, and V is next (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
 
 1. **23 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score, but the Darwinism review found one that does: *The mechanism*. Suggested batches:
    - Darwinism: *The mechanism*, *Common descent*, *Integration with genetics*, the landing. The review is ready for all but *Integration with genetics*.

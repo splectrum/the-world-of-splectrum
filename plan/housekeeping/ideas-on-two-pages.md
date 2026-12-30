@@ -312,3 +312,15 @@ Paths under `docs/positioning/`; persons by name.
 | Huxley and Moore on evolutionary ethics | Spencer, `subjects/d/darwinism/social-darwinism` |
 | The selection task | Sperber, Cosmides |
 | The ecology of practices | Stengers, `subjects/c/cosmopolitics` |
+| Undefinability of truth | Tarski, Gödel |
+| The Banach–Tarski paradox | Tarski, Zermelo |
+| Kripke's objection to levels of language | Tarski, Kripke |
+| Positive liberty | Taylor, `subjects/p/political-philosophy/liberty-and-the-self` |
+| The enriched category of texts | Terilla, Bradley, Vlassopoulos, `subjects/c/ct/category-theory-of-language` |
+| Formal concepts | Terilla, Bradley, Gastaldi |
+| Types from linear logic | Terilla, Gastaldi |
+| Language as a matrix product state | Terilla, Vlassopoulos |
+| The usage-based theory | Tomasello, `subjects/d/developmental-psychology`, `subjects/n/nativism` |
+| Many mechanisms, massive modularity | Tooby, Cosmides |
+| Trust and the hash in Git | Torvalds, `subjects/g/git/the-distributed-model`, `subjects/g/git/the-object-model` |
+| The decision problem | Turing, Hilbert, `subjects/l/language/formal-languages` |

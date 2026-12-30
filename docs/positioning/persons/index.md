@@ -462,7 +462,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Toynbee, Arnold J. (1889–1975)](/positioning/persons/t/toynbee/) · historian<span class="kw">{% include person-summary.html of="t/toynbee" %}</span>
 - [Trivers, Robert (1943–2026)](/positioning/persons/t/trivers/) · evolutionary biologist<span class="kw">{% include person-summary.html of="t/trivers" %}</span>
 - [Tulving, Endel (1927–2023)](/positioning/persons/t/tulving/) · psychologist<span class="kw">{% include person-summary.html of="t/tulving" %}</span>
-- [Turchin, Peter (1957–)](/positioning/persons/t/turchin/) · population ecologist, historian<span class="kw">{% include person-summary.html of="t/turchin" %}</span>
+- [Turchin, Peter (1957–)](/positioning/persons/t/turchin/) · population ecologist, complexity scientist<span class="kw">{% include person-summary.html of="t/turchin" %}</span>
 - [Turing, Alan (1912–1954)](/positioning/persons/t/turing/) · mathematician<span class="kw">{% include person-summary.html of="t/turing" %}</span>
 
 ## V
@@ -493,7 +493,7 @@ Individual thinkers referenced across the positioning section, each with a short
 - [Walker, Sara Imari](/positioning/persons/w/walker/) · theoretical physicist, astrobiologist<span class="kw">{% include person-summary.html of="w/walker" %}</span>
 - [Wallace, Alfred Russel (1823–1913)](/positioning/persons/w/wallace/) · naturalist, geographer<span class="kw">{% include person-summary.html of="w/wallace" %}</span>
 - [Wallace, David (1976–)](/positioning/persons/w/wallace-d/) · philosopher of physics<span class="kw">{% include person-summary.html of="w/wallace-d" %}</span>
-- [Watson, John B. (1878–1958)](/positioning/persons/w/watson/) · psychologist, founder of behaviourism<span class="kw">{% include person-summary.html of="w/watson" %}</span>
+- [Watson, John B. (1878–1958)](/positioning/persons/w/watson/) · psychologist<span class="kw">{% include person-summary.html of="w/watson" %}</span>
 - [Wheeler, David (1927–2004)](/positioning/persons/w/wheeler-d/) · computer scientist<span class="kw">{% include person-summary.html of="w/wheeler-d" %}</span>
 - [Wheeler, John Archibald (1911–2008)](/positioning/persons/w/wheeler/) · physicist<span class="kw">{% include person-summary.html of="w/wheeler" %}</span>
 - [White, Leslie (1900–1975)](/positioning/persons/w/white-l/) · anthropologist<span class="kw">{% include person-summary.html of="w/white-l" %}</span>
@@ -522,7 +522,7 @@ Individual thinkers referenced across the positioning section, each with a short
 
 - [Zahavi, Dan (1967–)](/positioning/persons/z/zahavi/) · philosopher<span class="kw">{% include person-summary.html of="z/zahavi" %}</span>
 - [Zeh, H. Dieter (1932–2018)](/positioning/persons/z/zeh/) · physicist<span class="kw">{% include person-summary.html of="z/zeh" %}</span>
-- [Zenil, Hector](/positioning/persons/z/zenil/) · computer scientist, complexity researcher<span class="kw">{% include person-summary.html of="z/zenil" %}</span>
+- [Zenil, Hector (1977–)](/positioning/persons/z/zenil/) · computer scientist, complexity researcher<span class="kw">{% include person-summary.html of="z/zenil" %}</span>
 - [Zermelo, Ernst (1871–1953)](/positioning/persons/z/zermelo/) · mathematician<span class="kw">{% include person-summary.html of="z/zermelo" %}</span>
 - [Zhuangzi (c. 369–286 BCE)](/positioning/persons/z/zhuangzi/) · Daoist philosopher<span class="kw">{% include person-summary.html of="z/zhuangzi" %}</span>
 - [Zurek, Wojciech H. (1951–)](/positioning/persons/z/zurek/) · physicist<span class="kw">{% include person-summary.html of="z/zurek" %}</span>

@@ -12,7 +12,7 @@ summary: "Endel Tulving was an Estonian-born psychologist in Canada who set the 
 
 {% include person-summary.html %}
 
-[Tulving](https://en.wikipedia.org/wiki/Endel_Tulving) was born in Petseri, Estonia, in 1927. In 1944 the war separated him from his parents; he finished school in Germany and went to Canada in 1949. He took a doctorate at Harvard in 1957, taught at Toronto, with some years at Yale in the 1970s, later worked at the Rotman Research Institute, and died in 2023 ([Washington University](#washu-tulving); [FABBS](#fabbs-tulving); [Wikipedia](https://en.wikipedia.org/wiki/Endel_Tulving)).
+[Tulving](https://en.wikipedia.org/wiki/Endel_Tulving) was born in Petseri, Estonia, in 1927. In 1944 the war separated him from his parents; he finished school in Germany and went to Canada in 1949. He took a doctorate at Harvard in 1957, taught at Toronto, with some years at Yale in the 1970s, later worked at the Rotman Research Institute, and died in 2023 ([Washington University](#washu-tulving); [FABBS](#fabbs-tulving)).
 
 ---
 
@@ -20,13 +20,9 @@ summary: "Endel Tulving was an Estonian-born psychologist in Canada who set the 
 
 **Episodic and semantic memory.** In 1972 Tulving set two kinds of memory apart. *Semantic* memory is what one knows, such as that Paris is the capital of France. *Episodic* memory is what one has lived through, at a time and place, such as a day in Paris ([1972](#tulving-1972); [*Elements of Episodic Memory*](#tulving-1983), 1983).
 
-**Three ways of being aware.** In *autonoetic*, "self-knowing", awareness I live a past event again as mine; in *noetic* awareness I know it; in *anoetic* I act on what I have learnt without knowing it ([1985](#tulving-1985)).
+**Three ways of being aware.** In *autonoetic*, "self-knowing", awareness I live a past event again as mine; in *noetic* awareness I know it; in *anoetic* I act on what I have learnt without knowing it ([1985](#tulving-1985)). The *remember/know test* asks which kind of awareness comes with a memory. People learn a list, and say of each word that comes back whether they remember seeing it or only know it was there.
 
-**The remember/know test** asks which kind of awareness comes with a memory. People learn a list, and say of each word that comes back whether they remember seeing it or only know it was there ([1985](#tulving-1985)).
-
-**Mental time travel.** For Tulving the same power that takes us back in thought to what we have lived through also takes us forward, to what may happen to us ([1985](#tulving-1985); [2002](#tulving-2002)). [Daniel Schacter and Donna Rose Addis](#schacter-2007) later proposed that memory builds the past out of pieces, partly because the same system must imagine the future: *constructive episodic simulation*, told on the page of [Bartlett](/positioning/persons/b/bartlett/).
-
-**The patient K.C.** After a motorcycle accident K.C. still knew much about the world and about himself, but could not call back one event of his life, nor picture his tomorrow ([Shayna Rosenbaum and others](#rosenbaum-2005); [Schacter and Addis](#schacter-2007)).
+**Mental time travel.** For Tulving the same power that takes us back in thought to what we have lived through also takes us forward, to what may happen to us ([1985](#tulving-1985); [2002](#tulving-2002)). After a motorcycle accident the patient K.C. still knew much about the world and about himself, but could not call back one event of his life, nor picture his tomorrow ([Shayna Rosenbaum and others](#rosenbaum-2005); [Schacter and Addis](#schacter-2007)). [Daniel Schacter and Donna Rose Addis](#schacter-2007) later proposed that memory builds the past out of pieces, partly because the same system must imagine the future: *constructive episodic simulation*, told on the page of [Bartlett](/positioning/persons/b/bartlett/).
 
 ---
 
@@ -34,30 +30,23 @@ summary: "Endel Tulving was an Estonian-born psychologist in Canada who set the 
 
 **Encoding specificity.** A cue helps us to remember if it was part of what we took in at the time. So we may forget not because something is lost but for want of the right cue ([Tulving and Donald Thomson](#tulving-1973), 1973).
 
-**Memory systems.** He held that memory is not one thing but several systems, among them skill (*procedural*), semantic and episodic memory, each resting on the one before ([1985](#tulving-1985)).
+**Memory systems.** He held that memory is not one thing but several systems, among them skill (*procedural*), semantic and episodic memory, each resting on the one before ([1985](#tulving-1985)). In *priming*, having met a word or a thing helps us to recognise it later, without our knowing it. With Schacter he took priming as the work of a further system, the *perceptual representation system* ([1990](#tulving-1990)).
 
-**Priming.** Having met a word or a thing helps us to recognise it later, without our knowing it. With Schacter he took this as the work of a memory system of its own, the *perceptual representation system* ([1990](#tulving-1990)).
-
-**Left and right.** From brain scans he and others proposed that the left forebrain works more when we take in an event, and the right when we call one back (*HERA*; [1994](#tulving-1994)).
+**Encoding and retrieval in the brain.** From brain scans he and others proposed that the front part of the brain works more on the left when we take in an event, and more on the right when we call one back (*hemispheric encoding/retrieval asymmetry*, HERA; [1994](#tulving-1994)).
 
 ---
 
 ## Criticism
 
-**The two do not come apart.** [Larry Squire and Stuart Zola](#squire-1998) found no good evidence that damage to the inner temporal lobe hurts one kind more than the other. Against that stand three people with early damage to the hippocampus, who forgot daily events yet learnt language and facts at school ([Faraneh Vargha-Khadem and others](#vargha-khadem-1997)).
+**Two kinds or one.** [Larry Squire and Stuart Zola](#squire-1998) found no good evidence that damage to the inner temporal lobe hurts one of the two kinds of memory more than the other. Against that stand three people with early damage to the hippocampus, who forgot daily events yet learnt language and facts at school ([Faraneh Vargha-Khadem and others](#vargha-khadem-1997)).
 
-**Depth, not store.** How well we remember depends on how deeply we worked something through (*levels of processing*), not on which store it is kept in, [Fergus Craik and Robert Lockhart](#craik-1972) held.
-
-**Animals may remember too.** Scrub jays know what food they hid, where and how long ago, [Nicola Clayton and Anthony Dickinson](#clayton-1998) found, and called this *episodic-like*, since no behaviour shows reliving. Tulving held that reliving is human only ([2005](#tulving-2005)).
-
-**Remembering need not be reliving.** One can remember an event without reliving it, [Felipe De Brigard](#debrigard-2024) argues.
+**Episodic-like memory in animals.** Scrub jays know what food they hid, where and how long ago, [Nicola Clayton and Anthony Dickinson](#clayton-1998) found, and called this *episodic-like*, since no behaviour shows reliving. Tulving held that reliving is human only ([2005](#tulving-2005)). One can remember an event without reliving it, [Felipe De Brigard](#debrigard-2024) argues.
 
 ---
 
 ## References
 
 - <span id="clayton-1998"></span>**Clayton, Nicola S.** and Anthony Dickinson (1998). [Episodic-like memory during cache recovery by scrub jays](https://doi.org/10.1038/26216). *Nature* 395(6699): 272–274.
-- <span id="craik-1972"></span>**[Craik, Fergus I. M.](https://en.wikipedia.org/wiki/Fergus_I._M._Craik)** and Robert S. Lockhart (1972). [Levels of processing: a framework for memory research](https://doi.org/10.1016/S0022-5371(72)80001-X). *Journal of Verbal Learning and Verbal Behavior* 11(6): 671–684.
 - <span id="debrigard-2024"></span>**De Brigard, Felipe** (2024). [Episodic memory without autonoetic consciousness](https://pmc.ncbi.nlm.nih.gov/articles/PMC11496718/). *Philosophical Transactions of the Royal Society B* (open access).
 - <span id="fabbs-tulving"></span>**Federation of Associations in Behavioral and Brain Sciences** (n.d.). [Endel Tulving, PhD](https://fabbs.org/about/in-honor-of/endel-tulving-phd/).
 - <span id="rosenbaum-2005"></span>**Rosenbaum, R. Shayna** and others (2005). [The case of K.C.: contributions of a memory-impaired person to memory theory](https://doi.org/10.1016/j.neuropsychologia.2004.10.007). *Neuropsychologia* 43(7): 989–1021.

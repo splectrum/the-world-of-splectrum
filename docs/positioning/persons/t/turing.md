@@ -22,13 +22,13 @@ summary: "Alan Turing was an English mathematician who made exact what it is to 
 
 **The universal machine.** The table of any such machine can itself be written on a tape. One machine can then read it and do what the other would have done ([1936](#turing-1936)). For [Jack Copeland](#copeland-2006) this is the idea behind the modern computer, which keeps its program in its memory (*stored program*).
 
-**The decision problem** (*Entscheidungsproblem*). [David Hilbert](/positioning/persons/h/hilbert/) had asked for a procedure that tells of every formula of first-order logic whether it is valid. There is none, [Church](#church-1936b) and Turing showed independently in 1936. To show this, Turing proved that no machine can tell of every machine whether it will go on writing digits for ever.
+**The decision problem** (*Entscheidungsproblem*). [David Hilbert](/positioning/persons/h/hilbert/) had asked for a procedure that tells of every formula of *first-order logic*, the logic of *all* and *some*, whether it holds in every case. There is none, [Church](#church-1936b) and Turing showed independently in 1936. To show this, Turing proved that no machine can tell of every machine whether it will go on writing digits for ever.
 
-**The halting problem** is the question whether a program will at some time come to a stop. No one procedure can answer it for every program. The proof is commonly credited to Turing, but he asked the similar question just given. The halting problem in this form comes from Martin Davis in the 1950s ([Copeland](#copeland-2023)).
+**The halting problem** is the question whether a program will at some time come to a stop. No one procedure can answer it for every program. The proof is commonly credited to Turing, but Turing asked a similar question, whether a machine goes on writing digits. The halting problem in this form comes from Martin Davis in the 1950s ([Copeland](#copeland-2023)).
 
-**The Church–Turing thesis** says that whatever can be worked out by rule, a Turing machine can work out. [Church](#church-1936a) had proposed a definition of his own in the same year, and the two proved equivalent. It is usually said that the thesis cannot be proved, since *by rule* is not an exact term. But it is widely accepted, because very different ways of making the term exact have turned out to agree. The thesis is about people who calculate, and not about everything that a machine or nature can do ([Copeland](#copeland-2023)). [David Deutsch](/positioning/persons/d/deutsch/) later proposed a version for physics.
+**The Church–Turing thesis** says that whatever can be worked out by rule, a Turing machine can work out. [Church](#church-1936a) had proposed a definition of his own in 1936 too, and the two proved equivalent. It is usually said that the thesis cannot be proved, since *by rule* is not an exact term. But it is widely accepted, because very different ways of making the term exact have turned out to agree. The thesis is about people who calculate, and not about everything that a machine or nature can do ([Copeland](#copeland-2023)). [David Deutsch](/positioning/persons/d/deutsch/) later proposed a version for physics.
 
-**Enigma** was the machine with which the German forces enciphered their messages. With Gordon Welchman Turing designed the *bombes*, machines that helped to find its settings. The two built on the work of Polish mathematicians ([Copeland](#copeland-2006)).
+**Breaking Enigma.** Enigma was the machine with which the German forces enciphered their messages. With Gordon Welchman Turing designed the *bombes*, machines that helped to find its settings. The two built on the work of Polish mathematicians ([Copeland](#copeland-2006)).
 
 ---
 
@@ -42,17 +42,17 @@ summary: "Alan Turing was an English mathematician who made exact what it is to 
 
 ## Patterns in nature
 
-**Turing patterns** are stripes, spots and the like that arise when two substances react with each other and spread at different speeds, in a *reaction–diffusion* system ([1952](#turing-1952)). A small chance disturbance can then grow into a lasting pattern. In this way, Turing proposed, a uniform mass of cells can take on a shape (*morphogenesis*). For decades hardly anybody took notice. In 1990 such patterns were shown in a chemical reaction, and there is good evidence that some in animals arise in this way, such as the spacing of fingers ([Philip Ball](#ball-2015)).
+**Turing patterns** are stripes, spots and the like that arise when two substances react with each other and spread at different speeds, in a *reaction–diffusion* system ([1952](#turing-1952)). A small chance disturbance can then grow into a lasting pattern. In this way, Turing proposed, a uniform mass of cells can take on a shape (*morphogenesis*). For decades hardly anybody took notice, writes [Philip Ball](#ball-2015) (2015). In 1990 such patterns were shown in a chemical reaction, and there is good evidence that some patterns in animals arise in this way, such as the spacing of fingers (Ball).
 
 ---
 
 ## Criticism
 
-**A machine can pass the test without understanding anything**, objected [John Searle](/positioning/persons/s/searle/) ([1980](#searle-1980)). In his *Chinese Room* somebody answers in Chinese by a book of rules, and does not understand a word.
+**The Chinese Room.** A machine can pass the test without understanding anything, objected [John Searle](/positioning/persons/s/searle/) ([1980](#searle-1980)). In his *Chinese Room*, somebody answers in Chinese by a book of rules, and does not understand a word.
 
-**A machine could pass with a list of answers.** If all possible conversations were stored in it beforehand, it would only have to look up what to say, objected [Ned Block](#block-1981) (1981), and it would have no intelligence at all.
+**The list of answers.** If all possible conversations were stored in a machine beforehand, the machine would only have to look up what to say. It would pass the test, objected [Ned Block](#block-1981) (1981), and have no intelligence at all.
 
-**Human understanding goes beyond any computer**, argues [Roger Penrose](/positioning/persons/p/penrose/). By the theorem of [Kurt Gödel](/positioning/persons/g/godel/) no consistent system of rules can prove every truth of arithmetic, while we, on his view, can see such truths. This holds only for a machine that makes no mistakes, Turing had answered to this kind of objection in 1947: "if a machine is expected to be infallible, it cannot also be intelligent" ([Andrew Hodges](#hodges-2013)).
+**The argument from Gödel's theorem.** Human understanding goes beyond any computer, argues [Roger Penrose](/positioning/persons/p/penrose/). By the theorem of [Kurt Gödel](/positioning/persons/g/godel/) no consistent system of rules can prove every truth of arithmetic, while we, on Penrose's view, can see such truths. This holds only for a machine that makes no mistakes, Turing had answered to this kind of objection in 1947: "if a machine is expected to be infallible, it cannot also be intelligent" ([Andrew Hodges](#hodges-2013)).
 
 ---
 

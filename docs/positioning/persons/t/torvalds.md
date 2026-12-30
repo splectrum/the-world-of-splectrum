@@ -18,9 +18,9 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 
 ## Linux
 
-**The Linux kernel** is the part of an operating system that shares out the machine among the programs. As a student he wanted to learn what his new computer could do, and wanted something better than Minix, a small teaching system. In August 1991 he announced his work as "just a hobby, won't be big and professional like gnu" ([1992a](#torvalds-1992)). Android's kernel, among others, is now built on Linux ([Android documentation](#android-doc)).
+**The Linux kernel.** A *kernel* is the part of an operating system that shares out the machine among the programs. As a student Torvalds wanted to learn what his new computer could do, and wanted something better than Minix, a small teaching system. In August 1991 he announced his work as "just a hobby, won't be big and professional like gnu" (reprinted in [1992a](#torvalds-1992)). A kernel alone gets you nowhere, he noted: with the tools of the GNU project, which was building a free system but had no kernel yet, it made a whole system ([1991](#torvalds-1991)). Android's kernel, among others, is now built on Linux ([Android documentation](#android-doc)).
 
-**Free licensing.** At first his licence forbade taking money. From 1992 he put the kernel under the GNU General Public License, because users asked ([0.12 notes](#torvalds-1992b)). That [licence](#fsf-1991) lets anyone use, change and pass on the program, and what is passed on stays under the same terms. A kernel alone gets you nowhere, he had noted: with the GNU project's tools it made a whole system ([1991](#torvalds-1991)).
+**Free licensing.** At first his licence forbade taking money. From 1992 he put the kernel under the GNU General Public License, because users asked ([0.12 notes](#torvalds-1992b)). That [licence](#fsf-1991) lets anyone use, change and pass on the program, and what is passed on stays under the same terms.
 
 **Release often.** He put out new versions constantly and treated users as fellow developers, as [Eric Raymond](#raymond-2000) tells it. Raymond drew from this the rule that "given enough eyeballs, all bugs are shallow", and named it *Linus's Law*.
 
@@ -32,7 +32,7 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 
 **[Git](/positioning/subjects/g/git/)** keeps the history of a project's files. He wrote it in 2005, after the kernel lost its free licence for BitKeeper, the system it had used ([Robert McMillan](#mcmillan-2005)). He wanted it distributed, fast, and giving back exactly what was put in ([2007](#torvalds-2007)). Within months he handed it to Junio Hamano ([2005](#torvalds-2005)).
 
-**Distributed version control.** Everyone has a full copy of the history. With one central store, he argued, somebody must decide who may write to it, and people quarrel; with your own copy you may change what you like. Asked whether this only moved the politics, he agreed that somebody must still decide what to merge, but said that this rests on trust ([2007](#torvalds-2007)).
+**Distributed version control.** Everyone has a full copy of the history. With one central store, he argued, somebody must decide who may write to it, and people quarrel; with your own copy you may change what you like ([2007](#torvalds-2007)). More is told under [the distributed model](/positioning/subjects/g/git/the-distributed-model/).
 
 **Names made from content.** Each thing Git stores is named by a number worked out from its content (a *hash*), so that damage shows. He meant this against accidents more than attackers ([2007](#torvalds-2007)).
 
@@ -40,9 +40,7 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 
 ## Criticism
 
-**The design is out of date.** A system whose core is one large block is "a giant step back into the 1970s", [Andrew Tanenbaum](#tanenbaum-1992) wrote in 1992: it should be many small parts (a *microkernel*). Torvalds granted that this is nicer in theory and defended Linux as made for the machine it ran on, and free ([the debate](#debate-wp)).
-
-**His tone drives people away.** In 2018 he apologised for having hurt people and perhaps driven them away, and took time off ([Steven Vaughan-Nichols](#vaughan-nichols-2018)).
+**One large kernel or many small parts.** A system whose core is one large block is "a giant step back into the 1970s", [Andrew Tanenbaum](#tanenbaum-1992) wrote in 1992: it should be many small parts (a *microkernel*). Torvalds granted that this is nicer in theory and defended Linux as made for the machine it ran on, and free ([1992](#tanenbaum-1992)).
 
 ---
 
@@ -60,5 +58,3 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 - <span id="torvalds-1992b"></span>**Torvalds, Linus** (1992b). [Release notes for Linux 0.12](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.12).
 - <span id="torvalds-2005"></span>**Torvalds, Linus** (2005). [Meet the new maintainer..](https://marc.info/?l=git&m=112243466603239). Git mailing list, 27 July 2005.
 - <span id="torvalds-2007"></span>**Torvalds, Linus** (2007). [Talk on Git at Google](https://archive.kernel.org/oldwiki/git.wiki.kernel.org/index.php/LinusTalk200705Transcript.html), May 2007. Transcript.
-- <span id="vaughan-nichols-2018"></span>**Vaughan-Nichols, Steven** (2018). [Linus Torvalds takes a break from Linux](https://www.zdnet.com/article/linus-torvalds-takes-a-break-from-linux/). *ZDNET*, 16 September 2018.
-- <span id="debate-wp"></span>**Wikipedia** (n.d.). [Tanenbaum–Torvalds debate](https://en.wikipedia.org/wiki/Tanenbaum%E2%80%93Torvalds_debate).

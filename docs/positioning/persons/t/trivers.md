@@ -18,39 +18,37 @@ lastmod: 2026-12-24
 
 ## Helping
 
-**Reciprocal altruism** is help to one who is not a relative, which pays because it is later returned. The two must meet more than once, recognise each other, and be able to refuse those who do not return it, the *cheaters* ([1971](#trivers-1971); [Samir Okasha](#okasha-2013)). It can also hold between species. [Robert Axelrod](/positioning/persons/a/axelrod/) later worked the idea out with games.
-
-**The feelings that go with it.** Gratitude, sympathy, trust, suspicion and indignation can be explained, he argued, as ways of managing such exchange ([1971](#trivers-1971)).
+**Reciprocal altruism** is help to one who is not a relative, which pays because it is later returned. The two must meet more than once, recognise each other, and be able to refuse those who do not return it, the *cheaters* ([1971](#trivers-1971); [Samir Okasha](#okasha-2013)). It can also hold between species. Gratitude, sympathy, trust, suspicion and indignation can be explained, Trivers argued, as ways of managing such exchange ([1971](#trivers-1971)). [Robert Axelrod](/positioning/persons/a/axelrod/) later worked the idea out with games.
 
 ---
 
 ## Family
 
-**Parental investment** is what a parent spends on one of its young and so cannot spend on others. In [sexual selection](/positioning/subjects/d/darwinism/the-mechanism/), Trivers argued, the sex that invests more is choosier, and the other competes for it ([1972](#trivers-1972)). The sex that invests more need not be the female.
+**Parental investment** is what a parent spends on one of its young and so cannot spend on others. In [sexual selection](/positioning/subjects/d/darwinism/the-mechanism/#sexual-selection), Trivers argued, the sex that invests more is choosier, and the other competes for it ([1972](#trivers-1972)). The sex that invests more need not be the female.
 
 **The Trivers–Willard hypothesis** says that a mother in good condition should tend to bear more sons, and one in poor condition more daughters. For a strong son can have more young than a strong daughter, and a weak son fewer than a weak daughter ([with Dan Willard](#trivers-1973), 1973).
 
-**Parent–offspring conflict.** Each of the young, Trivers argued, wants more than the parent should give, for instance at weaning. For a parent is equally related to all of them, but each is more closely related to itself than to its brothers and sisters ([1974](#trivers-1974)). This applies [Hamilton](/positioning/persons/h/hamilton/)'s account of relatedness.
+**Parent–offspring conflict.** Applying [Hamilton](/positioning/persons/h/hamilton/)'s account of relatedness, Trivers argued that each of the young wants more than the parent should give, for instance at weaning. For a parent is equally related to all of them, but each is more closely related to itself than to its brothers and sisters ([1974](#trivers-1974)).
 
-**Sex ratios in ants.** Where a colony of ants has one queen, and she has mated with one male, workers are more closely related to their sisters than to their brothers. So, he and H. Hare argued, they should put three times as much into sisters, and in some twenty species the ratio was about that ([1976](#trivers-1976)).
+**Sex ratios in ants.** Where a colony of ants has one queen, and she has mated with one male, workers are more closely related to their sisters than to their brothers, because males grow from unfertilised eggs. So, Trivers and Hare argued, they should put three times as much into sisters, and in some twenty species the ratio was about that ([1976](#trivers-1976)).
 
 ---
 
 ## Mind and genes
 
-**Self-deception.** People who deceive themselves give less away when they deceive others, Trivers proposed, first in a foreword to [Richard Dawkins](/positioning/persons/d/dawkins/)'s *The Selfish Gene* ([1976](#dawkins-1976)) and later at length ([*The Folly of Fools*](#trivers-2011), 2011; [with William von Hippel](#von-hippel-2011), 2011).
+**Genes in conflict.** The genes in one body need not all pull the same way. Some, called *selfish genetic elements*, spread because they get into more than their share of the offspring, although they do not help, or even harm, the organism that carries them ([with Austin Burt](#burt-2006), 2006).
 
-**Genes in conflict.** Some genes, called *selfish genetic elements*, spread although they do not help, or even harm, the organism that carries them ([with Austin Burt](#burt-2006), 2006).
+**Self-deception.** People who deceive themselves give less away when they deceive others, Trivers proposed, first in a foreword to [Richard Dawkins](/positioning/persons/d/dawkins/)'s *The Selfish Gene* ([1976](#dawkins-1976)) and later at length ([*The Folly of Fools*](#trivers-2011), 2011; [with William von Hippel](#von-hippel-2011), 2011).
 
 ---
 
 ## Criticism
 
-**What is repaid is not altruism.** It costs nothing over a lifetime, argued [Stuart West and others](#west-2007) (2007). Clear cases among animals are also few ([Okasha](#okasha-2013)).
+**Whether reciprocity is altruism.** Help that is repaid costs nothing over a lifetime, argued [Stuart West and others](#west-2007) (2007). Clear cases among animals are also few ([Okasha](#okasha-2013)).
 
-**What has been spent is no reason to spend more.** Trivers had argued that females care more for their young because they have already invested more. That is a fallacy, argued [Hanna Kokko and Michael Jennions](#kokko-2008) (2008): what counts is what can still be gained.
+**Past investment.** Trivers had argued that females care more for their young because they have already invested more. That is a fallacy, argued [Hanna Kokko and Michael Jennions](#kokko-2008) (2008): what counts is what can still be gained.
 
-**Self-deception is poorly shown.** People are bad at detecting lies anyway, and often only the self-deceiver is deceived, critics reply ([Ian Deweese-Boyd](#deweese-boyd-2023)).
+**The evidence for self-deception.** People are bad at detecting lies anyway, so that there is little need to hide them better, and often only the self-deceiver is deceived, critics object ([Ian Deweese-Boyd](#deweese-boyd-2023)).
 
 ---
 
@@ -72,4 +70,4 @@ lastmod: 2026-12-24
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Mutualism](/positioning/subjects/m/mutualism/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/)

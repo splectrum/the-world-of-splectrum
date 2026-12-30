@@ -12,33 +12,27 @@ summary: "John Terilla is an American mathematician who uses tools from algebra,
 
 {% include person-summary.html %}
 
-[Terilla](https://jterilla.github.io/) took his doctorate at the University of North Carolina at Chapel Hill in 2001. He is a professor of mathematics at Queens College and the CUNY Graduate Center, where he runs the doctoral programme in mathematics. [Tai-Danae Bradley](/positioning/persons/b/bradley-td/) wrote her doctorate with him.
+[Terilla](https://jterilla.github.io/) took his doctorate at the University of North Carolina at Chapel Hill in 2001. He is a professor of mathematics at Queens College and the CUNY Graduate Center. [Tai-Danae Bradley](/positioning/persons/b/bradley-td/) wrote her doctorate with him. With her and Tyler Bryson he wrote the textbook [*Topology: A Categorical Approach*](#bradley-2020b) (2020), which describes a space by its relations to other spaces and not only from the inside.
 
 ---
 
 ## Probability
 
-**Homotopy probability theory** joins probability with homotopy theory, a branch of topology. The average of two quantities multiplied is in general not the product of their averages. The difference measures how the two vary together, and for more quantities there is a whole series of such corrections, the *cumulants*. Topology knows series of this kind too: where a map fails to respect a structure, the failures have an order of their own. With Gabriel Drummond-Cole, and at first with Jae-Suk Park, he showed that the two series are the same ([2013](#drummond-cole-2013)).
+**Homotopy probability theory** joins probability with homotopy theory, a branch of topology. The average of the product of two quantities is in general not the product of their averages. The difference measures how the two vary together, and for more quantities there is a whole series of such corrections, the *cumulants*. Topology knows series of this kind too: where a map keeps a structure only roughly, the amounts by which it misses form a series. With Gabriel Drummond-Cole, and at first with Jae-Suk Park, Terilla showed that the two series are the same ([2013](#drummond-cole-2013)).
 
 ---
 
 ## Language
 
-**Language as a matrix product state.** In a text, words far apart still depend on each other. In simple statistical models, which look back only a few words, this dependence dies away very fast. Physics has a model for many particles that depend on each other, the *matrix product state*. With Vasily Pestun and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) he proposed it for language, as a first step ([2017](#pestun-2017)). Related work with [Tai-Danae Bradley](/positioning/persons/b/bradley-td/) and Miles Stoudenmire is told on Bradley's page.
+**Language as a matrix product state.** In a text, words far apart still depend on each other. In simple statistical models, which look back only a few words, this dependence dies away very fast. Physics has a model for many particles that depend on each other, the *matrix product state*. With Vasily Pestun and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) he proposed it for language ([2017](#pestun-2017)). Related work with [Tai-Danae Bradley](/positioning/persons/b/bradley-td/) and Miles Stoudenmire is told on Bradley's page.
 
-**An enriched category of texts.** Take texts as the objects of a category, with an arrow from each text to every longer one that contains it, and let the arrow carry the probability of that continuation. A category whose arrows carry such values is called *enriched*. What a text means is then, the authors propose, given by all the ways it can continue ([with Bradley and Vlassopoulos](#bradley-2022), 2022). The construction is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
+**An enriched category of texts.** A *category* is a collection of things with arrows between them. Take texts as the things, with an arrow from each text to every longer one that contains it, and let the arrow carry the probability of that continuation. A category whose arrows carry such values is called *enriched*. What a text means is then, the authors propose, given by all the ways it can continue ([with Bradley and Vlassopoulos](#bradley-2022), 2022). The construction is told under [category theory of language](/positioning/subjects/c/ct/category-theory-of-language/).
 
-**Formal concepts.** A *formal concept* is a group of words together with exactly the contexts they share, each fixing the other. Such groups come out of a table of words and their contexts, as its *nucleus*. With [Bradley](/positioning/persons/b/bradley-td/) and [Juan Luis Gastaldi](/positioning/persons/g/gastaldi/) he took this to support a return to [structuralism](/positioning/subjects/s/structuralism/), the view that a word's meaning lies in its relations to other words ([2024](#bradley-2024)). Objections are told under [the structuralist claim](/positioning/subjects/c/ct/category-theory-of-language/#the-structuralist-claim-and-the-view-it-argues-against).
+**Formal concepts.** A *formal concept* is a group of words together with exactly the contexts they share, each fixing the other. Such groups come out of a table of words and their contexts. With [Bradley](/positioning/persons/b/bradley-td/) and [Juan Luis Gastaldi](/positioning/persons/g/gastaldi/) he took this to support a return to [structuralism](/positioning/subjects/s/structuralism/), the view that a word's meaning lies in its relations to other words ([2024](#bradley-2024)). Objections are told under [the structuralist claim](/positioning/subjects/c/ct/category-theory-of-language/#the-structuralist-claim-and-the-view-it-argues-against).
 
-**Types.** In *linear logic*, types sort expressions by what they can be combined with. With Gastaldi, Samantha Jarvis and Thomas Seiller he showed that such types arise by the same kind of construction as the groups above, though the paper deals with no actual language ([2026](#gastaldi-2026a)).
+**Types.** In *linear logic*, a logic in which every premise is used exactly once, types sort expressions by what they can be combined with. With Gastaldi, Samantha Jarvis and Thomas Seiller he showed that such types arise by the same kind of construction as formal concepts, though the paper deals with no actual language ([2026](#gastaldi-2026a)).
 
 **Tokenisation** is the cutting of text into pieces, the first step of a language model. With Gastaldi and others he set out when the statistics of the pieces still give the right statistics of the text ([2025](#gastaldi-2025)).
-
----
-
-## Topology: A Categorical Approach
-
-With Bradley and Tyler Bryson he wrote the textbook [*Topology: A Categorical Approach*](#bradley-2020b) (2020), which describes a space by its relations to other spaces and not only from the inside.
 
 ---
 
@@ -51,7 +45,3 @@ With Bradley and Tyler Bryson he wrote the textbook [*Topology: A Categorical Ap
 - <span id="gastaldi-2025"></span>**[Gastaldi, Juan Luis](/positioning/persons/g/gastaldi/)**, John Terilla, Luca Malagutti, Brian DuSell, Tim Vieira and Ryan Cotterell (2025). [The foundations of tokenization: statistical and computational concerns](https://arxiv.org/abs/2407.11606). International Conference on Learning Representations (ICLR 2025).
 - <span id="gastaldi-2026a"></span>**[Gastaldi, Juan Luis](/positioning/persons/g/gastaldi/)**, Samantha Jarvis, Thomas Seiller and John Terilla (2026). [A calculus of types in Isbell nuclei](https://arxiv.org/abs/2606.03369). Preprint, arXiv:2606.03369.
 - <span id="pestun-2017"></span>**Pestun, Vasily**, John Terilla and [Yiannis Vlassopoulos](/positioning/persons/v/vlassopoulos/) (2017). [Language as a matrix product state](https://arxiv.org/abs/1711.01416). Preprint, arXiv:1711.01416.
-
----
-
-See also: [Category theory of language](/positioning/subjects/c/ct/category-theory-of-language/)

@@ -18,33 +18,21 @@ summary: "Arnold J. Toynbee was an English historian who compared the civilisati
 
 ## Civilisations
 
-**The civilisation as the unit.** One nation's history cannot be understood by itself, he held, but a civilisation's can. He compared about twenty of them, through their genesis, growth, breakdown and disintegration ([*A Study of History*](#toynbee-1934), 1934–61; [Patrick Gardiner](#gardiner-1967)).
+**The civilisation as the unit.** One nation's history cannot be understood by itself, he held, but a civilisation's can. He compared about twenty of them, through their genesis, growth, breakdown and disintegration ([*A Study of History*](#toynbee-1934), 1934–61; [Patrick Gardiner](#gardiner-1967)). Against [Spengler](/positioning/persons/s/spengler/), who made decline fate, he held that no course is fixed, and wanted an account drawn from the evidence ([McNeill](#mcneill-1978); [Gardiner](#gardiner-1967)).
 
-**Challenge and response.** A civilisation arises, he argued, when a society finds a creative answer to a challenge: hard country, new ground, attack. The challenge must for him be neither too weak nor too strong, and growth lasts while each answer raises a new one that is met too ([1934](#toynbee-1934)).
+**Challenge and response.** A civilisation arises, he argued, when a society finds a creative answer to a challenge: hard country, new ground, attack. The challenge must for him be neither too weak nor too strong, and growth lasts while each answer raises a new challenge that is met too ([1934](#toynbee-1934)). Growth is for him not conquest or technique, but a shift of energy from outward tasks to inward ones, which he calls *etherialisation*.
 
 **Creative minority and mimesis.** In a growing civilisation, on his account, a few find the answers, and the many imitate them (*mimesis*). Such creative people often step back from society and return with something new, his *withdrawal and return* ([1934](#toynbee-1934)).
 
-**Etherialisation.** Growth is for him not conquest or technique, but a shift of energy from outward tasks to inward ones ([1934](#toynbee-1934)).
+**Breakdown and disintegration.** Breakdown comes, he held, from within: the minority that led clings to its old success, finds no more answers and rules by force, a *dominant minority*. Society then splits in three: the rulers build a *universal state*, such as Rome; those inside who no longer feel part of it, the *internal proletariat*, form a *universal church*; those beyond the border, the *external proletariat*, form war-bands ([1939](#toynbee-1934)).
 
-**Breakdown** comes, he held, from within: the minority that led clings to its old success, finds no more answers and rules by force, a *dominant minority* ([1939](#toynbee-1934)).
-
-**Disintegration.** Society then splits, on his account, in three: the rulers build a *universal state*, such as Rome; those inside who no longer feel part of it, the *internal proletariat*, form a *universal church*; those beyond the border, the *external proletariat*, form war-bands ([1939](#toynbee-1934)).
-
-**No fixed span.** Against [Spengler](/positioning/persons/s/spengler/), who made decline fate, he held that no course is fixed, and wanted an account drawn from the evidence ([McNeill](#mcneill-1978); [Gardiner](#gardiner-1967)).
-
-**Religion above civilisation.** In the earlier volumes a church only carries life from a dying civilisation to its heir. Later he reversed the order: civilisations serve the growth of religion, openly from [1948](#toynbee-1948) ([McNeill](#mcneill-1978)).
+**Religion and civilisation.** In the earlier volumes a church only carries life from a dying civilisation to its heir. Later he reversed the order: civilisations serve the growth of religion, openly from [1948](#toynbee-1948) ([McNeill](#mcneill-1978)). [Hugh Trevor-Roper](#trevor-roper-1957) read the work as the scripture of a new religion with Toynbee as its messiah ([Frederick Hale](#hale-2005)).
 
 ---
 
 ## Criticism
 
-**The scheme comes first.** He did not find his laws in the facts, but picked and read the facts to fit them, and challenge and response is so wide that it says nothing, the Dutch historian Pieter Geyl objected ([1955](#geyl-1955)).
-
-**One case for all.** The pattern of Greece and Rome is laid over the rest, critics said; he later granted that one model may be too few ([Gardiner](#gardiner-1967)).
-
-**Prophecy, not history.** [Hugh Trevor-Roper](#trevor-roper-1957) read the work as the scripture of a new religion with Toynbee as its messiah ([Frederick Hale](#hale-2005)).
-
-**A living people called a "fossil".** His word for the Jews, as a remnant of an older society, gave offence, and with his condemnation of Zionism it brought the charge of antisemitism ([McNeill](#mcneill-1978)).
+**Scheme and evidence.** The Dutch historian Pieter Geyl objected ([1955](#geyl-1955)) that Toynbee did not find his laws in the facts, but picked and read the facts to fit them, and that challenge and response is so wide that it says nothing. Others said that he lays the pattern of Greece and Rome over the rest, [Gardiner](#gardiner-1967) reports, and Toynbee later granted that one model may be too few.
 
 ---
 
@@ -60,4 +48,4 @@ summary: "Arnold J. Toynbee was an English historian who compared the civilisati
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)
+See also: [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

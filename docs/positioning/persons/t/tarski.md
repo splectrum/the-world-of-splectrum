@@ -28,19 +28,17 @@ summary: "Alfred Tarski was a Polish-American logician who showed how truth can 
 
 **The liar paradox** is the reason for the two languages. "This sentence is false" is false if it is true, and true if it is false. A language that can name its own sentences and call them true or false (*semantically closed*) is inconsistent, Tarski argued, as long as ordinary logic holds ([1944](#tarski-1944)). The diagnosis came from his teacher Leśniewski ([Woleński](#wolenski-iep)).
 
-**The undefinability theorem.** If a system is consistent and strong enough for arithmetic, truth for its sentences cannot be defined in its own language. A stronger language can define it. The theorem usually bears Tarski's name, and he published it. [Kurt Gödel](/positioning/persons/g/godel/) had found it before him, in 1930, but had not printed it ([Panu Raatikainen](#raatikainen-2025)). The proof is of the same kind as the one Gödel used for incompleteness. What such proofs have in common is told under [F. William Lawvere](/positioning/persons/l/lawvere/).
+**The undefinability theorem.** If a system is *consistent*, that is, free of contradiction, and strong enough for arithmetic, truth for its sentences cannot be defined in its own language. A stronger language can define it. The theorem usually bears Tarski's name, and he published it. [Kurt Gödel](/positioning/persons/g/godel/) had found it before him, in 1930, but had not printed it ([Panu Raatikainen](#raatikainen-2025)). The proof is of the same kind as the one Gödel used for incompleteness. What such proofs have in common is told under [F. William Lawvere](/positioning/persons/l/lawvere/).
 
 **Natural languages.** An exact definition of truth is possible only for languages whose structure is exactly laid down, Tarski held. For the languages that people speak it can, for him, only be approximate ([1944](#tarski-1944)). [Donald Davidson](/positioning/persons/d/davidson/) nevertheless took such a definition as his model for a theory of what sentences of a natural language mean ([1967](#davidson-1967)). More is told under [natural and formal languages](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/).
 
-**Truth as correspondence.** Whether Tarski's definition is a *correspondence theory*, on which truth is agreement with reality, is disputed. He sometimes suggested it himself, but later had reservations about words like *agreement*. His definition speaks of no facts, and those who hold other theories of truth can use it as well ([Michael Glanzberg](#glanzberg-2025); [Woleński](#wolenski-iep)). [Karl Popper](/positioning/persons/p/popper/) understood it as a correspondence theory.
+**Truth as correspondence.** Whether Tarski's definition is a *correspondence theory*, on which truth is agreement with reality, is disputed. [Karl Popper](/positioning/persons/p/popper/) understood it as one. Tarski sometimes suggested it himself, but later had reservations about words like *agreement*. But his definition speaks of no facts, others point out, and those who hold other theories of truth can use it as well ([Michael Glanzberg](#glanzberg-2025); [Woleński](#wolenski-iep)).
 
 ---
 
 ## Logic and mathematics
 
-**Logical consequence.** A sentence follows from others, on Tarski's definition of [1936](#tarski-1936), if it is true in every *model* in which they are true. A model is an interpretation of the words other than the logical ones, such as *and*, *not* and *all*. The thought was already in use, as he said himself, and new was the exact form ([Mario Gómez-Torrente](#gomez-torrente-2023)).
-
-**Logical notions.** In a lecture of 1966 Tarski proposed that a notion is logical if it stays the same however one exchanges the things in the world for one another ([1986](#tarski-1986)).
+**Logical consequence.** A sentence follows from others, on Tarski's definition of [1936](#tarski-1936), if it is true in every *model* in which they are true. A model is an interpretation of all the words except the logical ones (*and*, *not*, *all* and the like). The thought was already in use, as he said himself, and what was new was the exact form ([Mario Gómez-Torrente](#gomez-torrente-2023)). Which words count as logical he had left open. In a lecture of 1966 he proposed that a notion is logical if it stays the same however one exchanges the things in the world for one another (printed [1986](#tarski-1986)).
 
 **Model theory** studies how sentences of a formal language are related to the structures in which they are true. Tarski was one of its founders, with Anatoly Maltsev and Abraham Robinson, and gave it its name in 1954 ([Wilfrid Hodges](#hodges-2026)). With [Robert Vaught](#tarski-1957) he gave, in 1957, the definition of truth in a structure on which today's rests.
 
@@ -52,11 +50,9 @@ summary: "Alfred Tarski was a Polish-American logician who showed how truth can 
 
 ## Criticism
 
-**A language can speak of its own truth.** What people say in everyday life cannot be sorted into fixed levels of language, objected [Saul Kripke](#kripke-1975) (1975). He described a language with a truth predicate of its own, in which some sentences are neither true nor false.
+**The levels of language.** What people say in everyday life cannot be sorted into fixed levels of language, objected [Saul Kripke](#kripke-1975) (1975). He described a language with a truth predicate of its own, in which some sentences are neither true nor false.
 
-**The definition does not tell us what truth is**, objected [Hilary Putnam](#putnam-1985) (1985).
-
-**What ties words to things stays open.** For the simplest words Tarski only lists what they stand for, objected [Hartry Field](#field-1972) (1972), and does not explain it.
+**What the definition explains.** For the simplest words Tarski only lists what they stand for, objected [Hartry Field](#field-1972) (1972), and does not explain what ties them to things. The definition does not tell us what truth is, objected [Hilary Putnam](#putnam-1985) (1985) more broadly.
 
 ---
 
