@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Saunders Mac Lane (1909–2005)"
 description: "Saunders Mac Lane: category theory with Eilenberg, constructions by arrows, coherence, and mathematics as the study of forms."
 summary: "Saunders Mac Lane was an American mathematician who with Samuel Eilenberg created category theory, a theory of mathematical objects and the maps between them."
@@ -12,37 +12,37 @@ summary: "Saunders Mac Lane was an American mathematician who with Samuel Eilenb
 
 {% include person-summary.html %}
 
-[Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) was born in Norwich, Connecticut, in 1909. He studied at Yale and Chicago and took his doctorate at Göttingen, with a thesis in logic, just as the Nazis came to power. He taught at Harvard, Cornell and Chicago, at Harvard from 1938 to 1947 and at Chicago from then on. He died in San Francisco in 2005.
+[Mac Lane](https://mathshistory.st-andrews.ac.uk/Biographies/MacLane/) was born in Norwich, Connecticut, in 1909. He studied at Yale and Chicago and took his doctorate at Göttingen, with a thesis in logic, just as the Nazis came to power. He taught at Harvard from 1938 to 1947 and then at Chicago. He died in San Francisco in 2005.
 
 ---
 
 ## Category theory
 
-**Category theory** studies mathematical objects through the maps, or *arrows*, between them. Mac Lane and [Samuel Eilenberg](/positioning/persons/e/eilenberg/) made it to say exactly when a construction is *natural*, made in the same way everywhere with no arbitrary choice. A *natural transformation* is such a step from one construction to another. To define it they needed *functors*, which lead from one kind of mathematical thing to another, maps included, and for functors *categories*, objects with the arrows between them ([1942](#eilenberg-1942); [1945](#eilenberg-1945); [Jean-Pierre Marquis](#marquis-2019)). He called it a general theory of mathematical structures ([Erich Reck and Georg Schiemer](#reck-2025)). More is told under [Eilenberg](/positioning/persons/e/eilenberg/) and [category theory](/positioning/subjects/c/ct/).
+**Category theory** studies mathematical objects through the maps, or *arrows*, between them. Mac Lane and [Samuel Eilenberg](/positioning/persons/e/eilenberg/) made it to say exactly when a construction is *natural*, made in the same way everywhere with no arbitrary choice. A *natural transformation* is such a step from one construction to another. To define it they needed *functors*, which lead from one kind of mathematical thing to another, maps included, and for functors *categories*, objects with the arrows between them ([1942](#eilenberg-1942); [1945](#eilenberg-1945); [Jean-Pierre Marquis](#marquis-2019)). Mac Lane called it a general theory of mathematical structures ([Erich Reck and Georg Schiemer](#reck-2025)). More is told under [Eilenberg](/positioning/persons/e/eilenberg/) and [category theory](/positioning/subjects/c/ct/).
 
-**Universal constructions.** A basic construction, such as the product of two groups, can be defined by the maps into and out of it alone, without saying what it is made of ([1950](#mac-lane-1950); [Colin McLarty](#mclarty-2005)).
+**Universal constructions.** The pairs that one can make from two sets form a new set, their *product*. Usually one says what it is made of. Mac Lane saw that it can also be defined by the maps into and out of it alone (its *universal property*): a map into the product is the same as one map into each of the two. The same words then serve for groups, for spaces and for much else ([1950](#mac-lane-1950); [Colin McLarty](#mclarty-2005)).
 
-**Coherence** is the question whether different routes to the same result agree. Three things can be combined in two ways, by bracketing the first two or the last two, and often the results are not equal but only match. With four or more there are several routes from one bracketing to another. He proved that in a *monoidal category*, where objects can be combined in this way, all routes built from the basic matches agree ([1963b](#mac-lane-1963b)).
+**Coherence** is the question whether different routes to the same result agree. Three things can be combined in two ways, by bracketing the first two or the last two, and often the results are not equal but only match. With four or more there are several routes from one bracketing to another. Mac Lane proved that in a *monoidal category*, where objects can be combined in this way, all routes built from the basic matches agree ([1963b](#mac-lane-1963b)).
 
-**Enriched categories** are categories in which the arrows between two objects form an object of some other chosen kind. By [Max Kelly](#kelly-1982)'s account Mac Lane was perhaps the first to advocate them in print ([1965](#mac-lane-1965)). See [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/).
+**Enriched categories** are categories in which the arrows between two objects are more than a mere collection. They may form a space, for instance, or be replaced by a number that says how far one object is from the other. By [Max Kelly](#kelly-1982)'s account Mac Lane was perhaps the first to advocate them in print ([1965](#mac-lane-1965)). See [enriched category theory](/positioning/subjects/c/ct/enriched-category-theory/).
 
 ---
 
 ## Algebra and topology
 
-**Eilenberg–Mac Lane spaces.** Topology describes a space by a series of groups, one for each dimension, its *homotopy groups*. With Eilenberg he built spaces in which only one of these is not trivial ([1953](#eilenberg-1953)). Maps into them give an important measure of any other space (its *cohomology*).
+**Eilenberg–Mac Lane spaces.** Topology studies shapes, which it calls *spaces*. It attaches to a space a series of *groups*, collections whose elements can be combined and undone, one group for each dimension (*homotopy groups*). Eilenberg and Mac Lane studied the spaces in which only one of these is not trivial ([1945b](#eilenberg-1945b); [1953](#eilenberg-1953)). They are building blocks from which other spaces can be put together.
 
-**Cohomology of groups.** Cohomology began as a way of studying shapes by algebra. Eilenberg and Mac Lane were among those who applied it to groups themselves ([Wikipedia](https://en.wikipedia.org/wiki/Group_cohomology); [McLarty](#mclarty-2005); [*Homology*](#mac-lane-1963), 1963).
+**Cohomology of groups.** *Cohomology* began as a way of studying shapes by algebra. If a space has only its first homotopy group, Eilenberg and Mac Lane found, its cohomology depends on that group alone. So one can leave the space out and speak of the cohomology of the group itself. It tells, among other things, in how many ways two groups can be put together into a larger one ([*Homology*](#mac-lane-1963), 1963; [McLarty](#mclarty-2005)).
 
-**Textbooks.** *A Survey of Modern Algebra*, with [Garrett Birkhoff](#birkhoff-1941) (1941), brought the new abstract algebra to American students, as a colleague judged it ([MacTutor](#mactutor-maclane)). [*Categories for the Working Mathematician*](#mac-lane-1971) (1971) was so called, a colleague reported, because some mathematicians at first found the theory too abstract for practical mathematics ([University of Chicago](#chicago-2005)).
+**Textbooks.** *A Survey of Modern Algebra*, with [Garrett Birkhoff](#birkhoff-1941) (1941), brought the new abstract algebra to American students ([MacTutor](#mactutor-maclane)). [*Categories for the Working Mathematician*](#mac-lane-1971) (1971) is addressed by its title to those who had found the theory too abstract for practical mathematics ([University of Chicago](#chicago-2005)).
 
 ---
 
 ## Philosophy
 
-**Form and function.** Mathematics, he held, studies forms that can be applied to physical things. For him its statements are proved or not, but not true or false about the world, and it makes no claim about what exists ([*Mathematics: Form and Function*](#mac-lane-1986), 1986; [McLarty](#mclarty-2005)).
+**Form and function.** Mathematics, Mac Lane held, studies forms that can be applied to physical things. For him its statements are proved or not, but not true or false about the world, and it makes no claim about what exists ([*Mathematics: Form and Function*](#mac-lane-1986), 1986; [McLarty](#mclarty-2005)).
 
-**Foundations.** No single foundation justifies mathematics, he held: foundations are proposals for organising it ([McLarty](#mclarty-2005)). He came to think a theory of sets built with categories, as [Lawvere](/positioning/persons/l/lawvere/) proposed, the best working one, and treated *toposes*, categories in which most of ordinary mathematics can be done, as it is with sets ([Marquis](#marquis-2019)), with Ieke Moerdijk ([1992](#mac-lane-1992)).
+**Foundations.** No single foundation justifies mathematics, Mac Lane held: foundations are proposals for organising it ([McLarty](#mclarty-2005)). He came to think a theory of sets built with categories, as [Lawvere](/positioning/persons/l/lawvere/) proposed, the best working one. With Ieke Moerdijk he wrote an introduction to *toposes* ([1992](#mac-lane-1992)), categories in which most of ordinary mathematics can be done as it is with sets ([Marquis](#marquis-2019)).
 
 ---
 
@@ -51,6 +51,7 @@ summary: "Saunders Mac Lane was an American mathematician who with Samuel Eilenb
 - <span id="birkhoff-1941"></span>**[Birkhoff, Garrett](https://en.wikipedia.org/wiki/Garrett_Birkhoff)** and Saunders Mac Lane (1941). [*A Survey of Modern Algebra*](https://doi.org/10.1201/9781315275499). New York: Macmillan (linked: the reprint by A K Peters/CRC Press).
 - <span id="eilenberg-1942"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1942). [Natural isomorphisms in group theory](https://doi.org/10.1073/pnas.28.12.537). *Proceedings of the National Academy of Sciences* 28(12): 537–543.
 - <span id="eilenberg-1945"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1945). [General theory of natural equivalences](https://doi.org/10.1090/S0002-9947-1945-0013131-6). *Transactions of the American Mathematical Society* 58: 231–294.
+- <span id="eilenberg-1945b"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1945b). [Relations between homology and homotopy groups of spaces](https://doi.org/10.2307/1969165). *Annals of Mathematics* 46(3): 480–509.
 - <span id="eilenberg-1953"></span>**[Eilenberg, Samuel](/positioning/persons/e/eilenberg/)** and Saunders Mac Lane (1953). [On the groups *H*(Π, *n*), I](https://doi.org/10.2307/1969820). *Annals of Mathematics* 58(1): 55–106.
 - <span id="kelly-1982"></span>**[Kelly, G. M.](https://en.wikipedia.org/wiki/Max_Kelly)** (1982). [*Basic Concepts of Enriched Category Theory*](http://www.tac.mta.ca/tac/reprints/articles/10/tr10.pdf). London Mathematical Society Lecture Note Series 64. Cambridge: Cambridge University Press (linked: the reprint in *Reprints in Theory and Applications of Categories* 10, 2005).
 - <span id="mac-lane-1950"></span>**Mac Lane, Saunders** (1950). [Duality for groups](https://doi.org/10.1090/S0002-9904-1950-09427-0). *Bulletin of the American Mathematical Society* 56(6): 485–516.

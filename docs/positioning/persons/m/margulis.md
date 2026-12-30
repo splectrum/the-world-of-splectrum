@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Lynn Margulis (1938–2011)"
 description: "Lynn Margulis: the endosymbiotic origin of cells with a nucleus, symbiogenesis, the Gaia hypothesis, autopoiesis and the five kingdoms of life."
 summary: "Lynn Margulis was an American biologist who argued that the cells of plants and animals arose when some microbes came to live inside others for good."
@@ -24,19 +24,17 @@ summary: "Lynn Margulis was an American biologist who argued that the cells of p
 - **Chloroplasts**, or *plastids*, catch the light of the sun in plants and algae. They descend from *cyanobacteria*. This too is accepted, on the same kind of evidence.
 - **Flagella** are the whips with which some cells swim. She held that they descend from *spirochaetes*, bacteria shaped like a corkscrew, and did not give this up. This is not accepted, since no genes of their own have been found in them.
 
-**Forerunners.** The idea was older, as she said herself. Konstantin Mereschkowski had argued for it in 1905 for the chloroplasts, and Paul Portier (1918) and Ivan Wallin in the 1920s for the mitochondria. It was then largely forgotten ([William Martin and others](#martin-2015)). Margulis brought the cases together in one account of the whole cell ([Gray](#gray-2017)).
-
-**Serial endosymbiosis** is the name for her view that the guests came one after another. In 1967 the order was mitochondria, flagella, chloroplasts. Later she put the spirochaetes first ([Martin and others](#martin-2015)).
+**Forerunners.** The idea was older, as she said herself. Konstantin Mereschkowski had argued for it in 1905 for the chloroplasts, and Paul Portier (1918) and Ivan Wallin in the 1920s for the mitochondria. It was then largely forgotten ([William Martin and others](#martin-2015)). Margulis brought the cases together in one account of the whole cell ([Gray](#gray-2017)). That the guests came one after another, as she held, is called *serial endosymbiosis* ([Martin and others](#martin-2015)).
 
 ---
 
 ## How new life comes about
 
-**Symbiogenesis** means that new forms of life come about when different kinds join for good. For Margulis this is the main source of what is new in evolution ([1995](#margulis-1995); [*Acquiring Genomes*](#margulis-2002), 2002, with Dorion Sagan). This is disputed.
+**Symbiogenesis** means that new forms of life come about when different kinds join for good. For Margulis this is the main source of what is new in evolution ([1995](#margulis-1995); [*Acquiring Genomes*](#margulis-2002), 2002, with Dorion Sagan). The gain comes at once and as a whole, she argued: the cell that keeps a green guest has all that is needed to live on light.
 
-**Against neo-Darwinism.** *Neo-Darwinism* explains evolution by natural selection among random changes in the genes (*mutations*). Selection only sorts what is there, Margulis objected ([1995](#margulis-1995)), and random mutations mostly do harm, so that most of the useful variation must come from elsewhere. Those who describe evolution by the mathematics of genes leave out chemistry and the microbes, she held. She did not doubt common descent or natural selection, and called herself a Darwinist.
+**Neo-Darwinism** explains evolution by natural selection among random changes in the genes (*mutations*). Selection only sorts what is there, Margulis objected ([1995](#margulis-1995)), and random mutations mostly do harm, so that most of the useful variation must come from elsewhere. Those who describe evolution by the mathematics of genes leave out chemistry and the microbes, she held. She did not doubt common descent or natural selection, and called herself a Darwinist, though not a neo-Darwinist ([1995](#margulis-1995)).
 
-**The five kingdoms** are the highest groups in a scheme of Robert Whittaker's: bacteria, protoctists (mostly single cells with a nucleus), animals, fungi and plants. Margulis revised it in [1971](#margulis-1971) and defended it in later books. She did not accept the three *domains* of [Carl Woese](/positioning/persons/w/woese/), and kept the archaea among the bacteria.
+**The five kingdoms** are the highest groups in a scheme of [Robert Whittaker](#whittaker-1969)'s (1969): bacteria, protoctists (mostly single cells with a nucleus), animals, fungi and plants. Margulis revised it in [1971](#margulis-1971) and defended it in later books. She did not accept the three *domains* of [Carl Woese](/positioning/persons/w/woese/), and kept the *archaea*, microbes in which Woese had found a line of life of their own, among the bacteria.
 
 ---
 
@@ -50,9 +48,9 @@ summary: "Lynn Margulis was an American biologist who argued that the cells of p
 
 ## Criticism
 
-**The Earth cannot have evolved by selection.** Selection needs many things that vary and leave offspring, and there is only one Earth, objected [Richard Dawkins](/positioning/persons/d/dawkins/) in [*The Extended Phenotype*](#dawkins-1982) (1982). Why, [Ford Doolittle](#doolittle-1981) had asked in 1981, should organisms that help to keep the Earth fit leave more offspring than others ([Boyle](#boyle-2025))?
+**The Darwinian objection to Gaia.** Selection needs many things that vary and leave offspring, and there is only one Earth, objected [Richard Dawkins](/positioning/persons/d/dawkins/) in [*The Extended Phenotype*](#dawkins-1982) (1982). Why, [Ford Doolittle](#doolittle-1981) had asked in 1981, should organisms that help to keep the Earth fit leave more offspring than others ([Boyle](#boyle-2025))? The reply is told under [Lovelock](/positioning/persons/l/lovelock/).
 
-**Endosymbiosis does not overturn neo-Darwinism.** It fits well enough with Darwin's ideas and with the genetics of populations, objected [Maureen O'Malley](#omalley-2015) (2015).
+**Endosymbiosis and evolutionary theory.** Endosymbiosis is no reason to give up neo-Darwinism, since it fits well enough with Darwin's ideas and with the genetics of populations, objected [Maureen O'Malley](#omalley-2015) (2015).
 
 ---
 
@@ -65,13 +63,14 @@ summary: "Lynn Margulis was an American biologist who argued that the cells of p
 - <span id="gray-2017"></span>**Gray, Michael W.** (2017). [Lynn Margulis and the endosymbiont hypothesis: 50 years later](https://doi.org/10.1091/mbc.e16-07-0509). *Molecular Biology of the Cell* 28(10): 1285–1287.
 - <span id="lovelock-1974"></span>**[Lovelock, James E.](/positioning/persons/l/lovelock/)** and Lynn Margulis (1974). [Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis](https://doi.org/10.3402/tellusa.v26i1-2.9731). *Tellus* 26(1–2): 2–10.
 - <span id="margulis-1971"></span>**Margulis, Lynn** (1971). [Whittaker's five kingdoms of organisms: minor revisions suggested by considerations of the origin of mitosis](https://doi.org/10.1111/j.1558-5646.1971.tb01876.x). *Evolution* 25(1): 242–245.
-- <span id="margulis-1986"></span>**Margulis, Lynn** and [Dorion Sagan](https://en.wikipedia.org/wiki/Dorion_Sagan) (1986). *Microcosmos: Four Billion Years of Microbial Evolution*. New York: Summit Books.
+- <span id="margulis-1986"></span>**Margulis, Lynn** and [Dorion Sagan](https://en.wikipedia.org/wiki/Dorion_Sagan) (1986). *Microcosmos: Four Billion Years of Evolution from Our Microbial Ancestors*. New York: Summit Books.
 - <span id="margulis-1995"></span>**Margulis, Lynn** (1995). [Gaia is a tough bitch](https://www.edge.org/conversation/lynn_margulis-chapter-7-gaia-is-a-tough-bitch). In John Brockman, *The Third Culture*. New York: Simon & Schuster.
 - <span id="margulis-1998"></span>**Margulis, Lynn** (1998). *Symbiotic Planet*. New York: Basic Books.
 - <span id="margulis-2002"></span>**Margulis, Lynn** and [Dorion Sagan](https://en.wikipedia.org/wiki/Dorion_Sagan) (2002). *Acquiring Genomes: A Theory of the Origins of Species*. New York: Basic Books.
 - <span id="martin-2015"></span>**[Martin, William F.](https://en.wikipedia.org/wiki/William_F._Martin)**, Sriram Garg and Verena Zimorski (2015). [Endosymbiotic theories for eukaryote origin](https://doi.org/10.1098/rstb.2014.0330). *Philosophical Transactions of the Royal Society B* 370(1678).
 - <span id="omalley-2015"></span>**O'Malley, Maureen A.** (2015). [Endosymbiosis and its implications for evolutionary theory](https://doi.org/10.1073/pnas.1421389112). *PNAS* 112(33): 10270–10277.
 - <span id="sagan-1967"></span>**Sagan, Lynn** [Lynn Margulis] (1967). [On the origin of mitosing cells](https://doi.org/10.1016/0022-5193%2867%2990079-3). *Journal of Theoretical Biology* 14(3): 225–274.
+- <span id="whittaker-1969"></span>**[Whittaker, Robert H.](https://en.wikipedia.org/wiki/Robert_Whittaker)** (1969). [New concepts of kingdoms of organisms](https://doi.org/10.1126/science.163.3863.150). *Science* 163(3863): 150–160.
 
 ---
 

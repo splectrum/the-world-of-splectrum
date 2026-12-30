@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Thomas Malthus (1766–1834)"
 description: "Thomas Robert Malthus, economist: the principle of population, preventive and positive checks, moral restraint, rent, gluts and effective demand."
 summary: "Thomas Robert Malthus was an English economist and clergyman who argued that population, if nothing holds it back, grows faster than its food."
@@ -26,13 +26,13 @@ summary: "Thomas Robert Malthus was an English economist and clergyman who argue
 
 **Oscillation.** Numbers and food do not stay in balance, Malthus held, but swing about it ([1798](#malthus-1798)). When there are too many people, wages fall and couples wait. Labour is then cheap, and so farmers break new ground, until there is food enough and people marry again.
 
-**The Malthusian trap** is a later name for an economy in which better techniques give more people and not richer ones. The world was like this until about 1800, argues [Gregory Clark](#clark-g-2007) (2007). [Quamrul Ashraf and Oded Galor](#ashraf-2011) (2011) compared many countries for the years 1 to 1500 and find support for it: better land and techniques went with more people, and not with a higher standard of living.
+**The Malthusian trap** is a later name for an economy in which better techniques give more people and not richer ones. The world was like this until about 1800, argues [Gregory Clark](#clark-g-2007) (2007). [Quamrul Ashraf and Oded Galor](#ashraf-2011) (2011) compared many countries for the years 1 to 1500 and found support for it: better land and techniques went with more people, and not with a higher standard of living.
 
 ---
 
 ## Society and poverty
 
-**Against the perfectibility of society.** Want and inequality cannot be done away with for good, Malthus argued against William Godwin and Condorcet, who trusted reason to do it ([1798](#malthus-1798)). Even if everyone were equal and shared, he held, the population would double within a generation, and scarcity would bring property and inequality back.
+**The perfectibility of society.** Want and inequality cannot be done away with for good, Malthus argued against William Godwin and Condorcet, who trusted reason to do it ([1798](#malthus-1798)). Even if everyone were equal and shared, he held, the population would double within a generation, and scarcity would bring property and inequality back.
 
 **Theodicy** is an answer to why a good God allows evil. Malthus's was that want wakes the mind: without it, he argued in [1798](#malthus-1798), people would never have begun to think. He left the two chapters on this out of later editions.
 
@@ -46,7 +46,7 @@ summary: "Thomas Robert Malthus was an English economist and clergyman who argue
 
 **Rent** is for Malthus what remains to the owner of the land when all the costs of growing have been paid, the usual profit included ([1815a](#malthus-1815)). As people multiply, he argued, poorer fields have to be ploughed, which yield less for the same work (*diminishing returns*). Grain must then fetch a price that pays for the poorest field. On good land it costs less to grow, and the difference goes to the owner. David Ricardo, Edward West and Robert Torrens published the same theory in that year.
 
-**The Corn Laws** limited the import of grain. In [1815b](#malthus-1815b) Malthus argued for some restriction, so that Britain would in an average year be nearly independent of foreign grain. He called this a special case, and free trade remained for him the general rule.
+**The Corn Laws** limited the import of grain. Malthus argued for some restriction, so that Britain would in an average year be nearly independent of foreign grain ([1815b](#malthus-1815b)). He called this a special case, and free trade remained for him the general rule.
 
 **A general glut** is a state in which more of everything is produced than people will buy. Jean-Baptiste Say, James Mill and Ricardo held that there can be no such thing, since whoever makes something wants something else for it (later called *Say's law*). Malthus denied this in his [*Principles of Political Economy*](#malthus-1820) (1820). If people who have money save it instead of spending it, he argued, more is produced and less is bought. Prices then fall below cost, and people who want to work find none.
 
@@ -56,15 +56,15 @@ summary: "Thomas Robert Malthus was an English economist and clergyman who argue
 
 ## Influence
 
-**Natural selection** is [Charles Darwin](/positioning/persons/d/darwin/)'s theory that, of the many living things that are born, those with a helpful difference are more likely to survive and leave young. Reading the *Essay* in 1838 helped him to it. If more are born than can live, there must be a *struggle for existence*, a phrase that stands in Malthus too. This struggle, Darwin wrote, is "the doctrine of Malthus applied with manifold force to the whole animal and vegetable kingdoms" ([1859](#darwin-1859)), since there no food can be added and no marriage put off. For Malthus the pressure keeps numbers level. For Darwin it also decides which forms survive. [Alfred Russel Wallace](/positioning/persons/w/wallace/), who came to the same theory by himself, named the book as a source as well.
+**The struggle for existence.** Reading the *Essay* in 1838 helped [Charles Darwin](/positioning/persons/d/darwin/) to his theory of *natural selection*. If more are born than can live, there must be a struggle for existence, a phrase that stands in Malthus too. This struggle, Darwin wrote, is "the doctrine of Malthus applied with manifold force to the whole animal and vegetable kingdoms" ([1859](#darwin-1859)), since there no food can be added and no marriage put off. For Malthus the pressure keeps numbers level. For Darwin it also decides which forms survive. [Alfred Russel Wallace](/positioning/persons/w/wallace/), who came to the same theory by himself, named the book as a source as well.
 
 ---
 
 ## Criticism
 
-**Food multiplies too.** Corn is alive as well, and a grain of it multiplies far faster than people do, objected [William Hazlitt](#hazlitt-1825) (1825). What is short, he held, is land. As long as there is land the two can grow together, and where there is none left neither can.
+**Land and food.** Corn is alive as well, and a grain of it multiplies far faster than people do, objected [William Hazlitt](#hazlitt-1825) (1825). What is short, he held, is land. As long as there is land the two can grow together, and where there is none left neither can.
 
-**No general glut.** If goods find no buyers, people have made the wrong things, and demand is not lacking, [Ricardo](#ricardo-1887) wrote to Malthus in 1820.
+**Ricardo on gluts.** If goods find no buyers, people have made the wrong things, and demand is not lacking, [Ricardo](#ricardo-1887) wrote to Malthus in 1820.
 
 ---
 

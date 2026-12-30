@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "John McCarthy (1927–2011)"
 description: "John McCarthy, computer scientist: the name artificial intelligence, Lisp, time-sharing, logic-based AI, the frame problem and circumscription."
 summary: "John McCarthy was an American computer scientist who gave artificial intelligence its name, and held that a thinking machine should reason in logic from what everyone knows."
@@ -12,17 +12,15 @@ summary: "John McCarthy was an American computer scientist who gave artificial i
 
 {% include person-summary.html %}
 
-[McCarthy](https://amturing.acm.org/award_winners/mccarthy_1118322.cfm) was born in Boston in 1927, took a doctorate at Princeton in 1951, began an artificial intelligence project at MIT with Marvin Minsky in 1958, and was professor at Stanford from 1962, where he founded its AI laboratory. With Claude Shannon he edited [*Automata Studies*](#shannon-1956) (1956). McCarthy received the Turing Award in 1971 and died in 2011.
+[McCarthy](https://amturing.acm.org/award_winners/mccarthy_1118322.cfm) was born in Boston in 1927, and took a doctorate at Princeton in 1951. He began an artificial intelligence project at MIT with Marvin Minsky in 1958, and was professor at Stanford from 1962, where he founded its AI laboratory. With Claude Shannon he edited [*Automata Studies*](#shannon-1956) (1956). McCarthy received the Turing Award in 1971 and died in 2011.
 
 ---
 
 ## Artificial intelligence
 
-**The name *artificial intelligence*** stands in the title of a proposal of 1955, by McCarthy, Minsky, Nathaniel Rochester and [Claude Shannon](/positioning/persons/s/shannon/), for a summer's study at Dartmouth. The proposal's guess was that every feature of intelligence can be described so exactly that a machine can imitate it ([proposal](#mccarthy-1955)). He chose the name partly to keep clear of [*cybernetics*](/positioning/persons/w/wiener/) ([1989](#mccarthy-1989)).
+**The name *artificial intelligence*** stands in the title of a proposal of 1955, by McCarthy, Minsky, Nathaniel Rochester and [Claude Shannon](/positioning/persons/s/shannon/), for a summer's study at Dartmouth. The proposal's guess was that every feature of intelligence can be described so exactly that a machine can imitate it ([proposal](#mccarthy-1955)). He chose the name partly to keep clear of the *cybernetics* of [Norbert Wiener](/positioning/persons/w/wiener/) ([1989](#mccarthy-1989)).
 
-**Logic-based AI.** The way to a thinking machine, he argued, is to write down in logic what everyone knows and let the machine reason from it. He held to this consistently ([Richmond Thomason](#thomason-2024)).
-
-**The Advice Taker** is a proposed program that is told facts in sentences and draws conclusions from them, so that it improves without being rewritten ([1959](#mccarthy-1959)).
+**Logic-based AI.** The way to a thinking machine, he argued, is to write down in logic what everyone knows and let the machine reason from it. His first proposal of this kind was the *Advice Taker* ([1959](#mccarthy-1959)). It would be told facts in sentences and draw conclusions from them, and so it could learn something new without being rewritten. McCarthy held to this way consistently ([Richmond Thomason](#thomason-2024)).
 
 **Machines with beliefs.** One may say that a machine, even a thermostat, has beliefs, he held, if this tells of the machine what it would tell of a person ([1979](#mccarthy-1979)). Against [Searle](/positioning/persons/s/searle/)'s Chinese Room he answered that it confuses the man who follows the rules with the process those rules carry out ([note](#mccarthy-chinese)).
 
@@ -40,13 +38,11 @@ summary: "John McCarthy was an American computer scientist who gave artificial i
 
 ## Programming
 
-**Lisp** is a language for working with symbols and lists, not only numbers. A function may call itself (*recursion*), and a program is written as a list, like the data, so that programs can handle programs. One function in his paper, *eval*, can carry out any Lisp program; Steve Russell saw that it could serve to run Lisp, and wrote it in machine code by hand ([1960](#mccarthy-1960); [history](#mccarthy-1978)).
+**Lisp** is a [formal language](/positioning/subjects/l/language/formal-languages/) for working with symbols and lists, not only numbers. A function may call itself (*recursion*), and a program is written as a list, like the data, so that programs can handle programs. One function in his paper, *eval*, can carry out any Lisp program; Steve Russell saw that it could serve to run Lisp, and wrote it in machine code by hand ([1960](#mccarthy-1960); [history](#mccarthy-1978)).
 
-**Conditional expressions**, "if this, then that, otherwise the other" as something with a value, were, by his own account, his invention ([1978](#mccarthy-1978)).
+**Conditional expressions and garbage collection.** Two things in it have since passed into many languages. In a *conditional expression*, "if this, then that, otherwise the other" is something that has a value and can stand inside a larger formula. This was, by his own account, his invention ([1978](#mccarthy-1978)). In *garbage collection* the system itself finds the memory that a program no longer uses and frees it ([1960](#mccarthy-1960)).
 
-**Garbage collection**: in Lisp the system itself finds the memory a program no longer uses and frees it ([1960](#mccarthy-1960)).
-
-**Time-sharing** lets many people use one computer at once, each as if in sole control of it; he pressed for it from 1957 ([reminiscences](#mccarthy-1983)).
+**Time-sharing** lets many people use one computer at once, each as if in sole control of it. Before, one handed in a program and came back later for the result, and a small mistake could cost a day. McCarthy pressed for time-sharing from 1957 ([reminiscences](#mccarthy-1983)).
 
 **Proving programs right.** He wanted a mathematics of computing, and with James Painter proved a small *compiler* correct. A compiler translates a program into the machine's own code; theirs did so for sums ([1967](#mccarthy-1967)).
 
@@ -54,9 +50,9 @@ summary: "John McCarthy was an American computer scientist who gave artificial i
 
 ## Criticism
 
-**The facts cannot be sorted.** No program could divide all facts into those that matter to a problem and those that do not, [Yehoshua Bar-Hillel](#mccarthy-1959) objected. McCarthy agreed that real problems need a far more complex model, but held that the difficulties of principle show already in small ones.
+**Bar-Hillel on relevance.** No program could divide all facts into those that matter to a problem and those that do not, [Yehoshua Bar-Hillel](#mccarthy-1959) objected. McCarthy agreed that real problems need a far more complex model, but held that the difficulties of principle show already in small ones.
 
-**Programs leave out how people think.** Digital programs leave out basic ways in which people handle information, [Hubert Dreyfus](#dreyfus-1965) argued. Reviewing a later book of Dreyfus's, McCarthy [replied](#mccarthy-1996) that Dreyfus did not even claim to have read much of the recent work.
+**Dreyfus on digital programs.** Digital programs leave out basic ways in which people handle information, [Hubert Dreyfus](#dreyfus-1965) argued. For McCarthy this did not follow. Logic had long lacked a way to reason from what is only usually so, and such a way had since been found, he answered in [1996](#mccarthy-1996). Nobody can conclude from slow progress that a problem will never be solved, he added.
 
 ---
 

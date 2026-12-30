@@ -193,3 +193,20 @@ Paths under `docs/positioning/`; persons by name.
 | Maturana against Luhmann | Luhmann, Maturana |
 | Two meanings of uniformity | Lyell, Gould |
 | The mark of the cognitive | Lyon, `subjects/b/basal-cognition` |
+| Neutral theory (Hubbell) | MacArthur, Gause |
+| Null models | MacArthur, Hutchinson |
+| Mach's principle; Einstein on Mach | Mach, Einstein |
+| MacIntyre's reading of *Either/Or* | MacIntyre, Kierkegaard |
+| The struggle for existence | Malthus, Darwin |
+| Endosymbiosis, symbiogenesis | Margulis, `subjects/d/darwinism/common-descent`, `subjects/d/darwinism/after-the-synthesis`, `subjects/m/mutualism/biology` |
+| Historical materialism, revolution, class struggle | Marx, `subjects/p/philosophy-of-history/the-speculative-tradition` |
+| Political and human emancipation | Marx, `subjects/p/political-philosophy/power-critique-and-the-radical-traditions` |
+| The primacy of the economy | Marx, Castoriadis |
+| Closure, structural coupling, Bitbol and Luisi | Maturana, `subjects/a/autopoiesis` |
+| Maxwell's demon, the experiment itself | Maxwell, `subjects/t/thermodynamics/information-and-computation` |
+| The Maxwell distribution, the column of air | Maxwell, Boltzmann, Loschmidt |
+| The evolutionarily stable strategy | Maynard Smith, Price |
+| The major transitions | Maynard Smith, `subjects/d/darwinism/after-the-synthesis` |
+| Fact-free science; parasites in the hypercycle | Maynard Smith, Kauffman, Eigen |
+| Darwin's five theories | Mayr, `subjects/e/evolution/biology` |
+| The biological species concept | Mayr, Dobzhansky, `subjects/d/darwinism/integration-with-genetics` |

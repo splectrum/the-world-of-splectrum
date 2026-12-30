@@ -3,7 +3,7 @@ layout: default
 title: "John Maynard Smith (1920–2004)"
 description: "John Maynard Smith, evolutionary biologist: evolutionary game theory, the ESS, Hawk–Dove, the twofold cost of sex, major transitions and honest signals."
 summary: "John Maynard Smith was a British biologist who made game theory a tool for the study of evolution, and asked how life became more complex."
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > Maynard Smith
@@ -12,17 +12,17 @@ lastmod: 2026-12-24
 
 {% include person-summary.html %}
 
-[Maynard Smith](https://en.wikipedia.org/wiki/John_Maynard_Smith) was born in London in 1920. He took a degree in engineering at Cambridge in 1941 and worked on aircraft. In 1947 he turned to zoology and studied under [J. B. S. Haldane](/positioning/persons/h/haldane/) at University College London, where he then taught. In 1965 he became the first dean of biology at the new University of Sussex. He shared the Crafoord Prize in 1999 with [Ernst Mayr](/positioning/persons/m/mayr/) and [George C. Williams](/positioning/persons/w/williams/), and received the Kyoto Prize in 2001. He died in 2004.
+[Maynard Smith](https://en.wikipedia.org/wiki/John_Maynard_Smith) was born in London in 1920. He took a degree in engineering at Cambridge in 1941 and worked on aircraft. In 1947 he turned to zoology and studied under [J. B. S. Haldane](/positioning/persons/h/haldane/) at University College London, where he then taught. In 1965 he became the first dean of biology at the new University of Sussex. He shared the Crafoord Prize in 1999 with [Ernst Mayr](/positioning/persons/m/mayr/) and [George C. Williams](/positioning/persons/w/williams/). He died in 2004.
 
 ---
 
 ## Games and strategies
 
-**Evolutionary game theory** studies ways of behaving as strategies in a game, with the number of offspring as the gain. How well a strategy does depends on what the others do. [Richard Lewontin](#lewontin-1961) had been the first to apply game theory explicitly to [evolution](/positioning/subjects/d/darwinism/), in 1961 ([J. McKenzie Alexander](#alexander-2021)). Maynard Smith made it a tool for studying how animals behave, and his book [*Evolution and the Theory of Games*](#maynard-smith-1982) (1982) brought the work together.
+**Evolutionary game theory** studies ways of behaving as strategies in a game, with the number of offspring as the gain. How well a strategy does depends on what the others do. [Richard Lewontin](#lewontin-1961) had been the first to apply game theory explicitly to evolution, in 1961 ([J. McKenzie Alexander](#alexander-2021)). Maynard Smith made it a tool for studying how animals behave, and his book [*Evolution and the Theory of Games*](#maynard-smith-1982) (1982) brought the work together.
 
-**The evolutionarily stable strategy** (ESS) is a strategy that, if nearly all follow it, no rare other strategy can spread. The idea came from [George R. Price](/positioning/persons/p/price/). Maynard Smith first wrote about it in an essay in [*On Evolution*](#maynard-smith-1972) (1972), and the two set it out in ["The logic of animal conflict"](#maynard-smith-1973) (1973). [William D. Hamilton](#hamilton-1967)'s *unbeatable strategy* of 1967 came close to it.
+**The evolutionarily stable strategy** (ESS) is a strategy that holds its ground: if nearly all follow it, no other can spread from small beginnings. The idea came from [George R. Price](/positioning/persons/p/price/). Maynard Smith first wrote about it in an essay in [*On Evolution*](#maynard-smith-1972) (1972), and the two set it out in ["The logic of animal conflict"](#maynard-smith-1973) (1973). [William D. Hamilton](#hamilton-1967)'s *unbeatable strategy* of 1967 is a related idea.
 
-**The Hawk–Dove game** is his best-known example ([1982](#maynard-smith-1982)). A *Hawk* fights until it wins or is hurt, and a *Dove* only threatens and gives way. If an injury costs more than the prize is worth, neither can take over, and a mixture of both is stable. So animals may fight with restraint, although none of them acts for the good of the species.
+**The Hawk–Dove game** is his best-known example ([1973](#maynard-smith-1973); [1982](#maynard-smith-1982)). A *Hawk* fights until it wins or is hurt, and a *Dove* only threatens and gives way. If an injury costs more than the prize is worth, neither can take over, and a mixture of both is stable. So animals may fight with restraint, although none of them acts for the good of the species.
 
 ---
 
@@ -62,7 +62,7 @@ lastmod: 2026-12-24
 
 ## Criticism
 
-**Group selection has more room than he allowed.** It works under wider conditions, object [David Sloan Wilson](/positioning/persons/w/wilson-ds/), Michael Wade and others ([Lloyd](#lloyd-2024)).
+**The conditions for group selection.** It works more widely than Maynard Smith thought, and experiments in breeding have shown this, object [David Sloan Wilson](/positioning/persons/w/wilson-ds/), Michael Wade and others ([Lloyd](#lloyd-2024)).
 
 ---
 

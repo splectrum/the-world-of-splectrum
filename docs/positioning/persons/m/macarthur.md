@@ -1,9 +1,9 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-30
 title: "Robert MacArthur (1930–1972)"
 description: "Robert MacArthur, ecologist: niche partitioning, limiting similarity and species packing, island biogeography, r/K selection and the critics."
-summary: "Robert MacArthur was an ecologist who looked for simple mathematical rules behind the question which species live where, and how many can live together."
+summary: "Robert MacArthur was a Canadian-American ecologist who looked for simple mathematical rules behind the question which species live where, and how many can live together."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Persons](/positioning/persons/) > MacArthur
@@ -18,15 +18,15 @@ summary: "Robert MacArthur was an ecologist who looked for simple mathematical r
 
 ## How species live together
 
-**Niche partitioning** means that species which seem to need the same things divide them up ([1958](#macarthur-1958)). By the principle of *competitive exclusion*, linked to the name of [Georgy Gause](/positioning/persons/g/gause/), two species with the same *niche*, the same place in nature, cannot live side by side for long ([Garrett Hardin](#hardin-1960), 1960). But in the spruce woods of Maine there are five small warblers that all eat insects. MacArthur observed that they look for them in different parts of the same trees. One keeps mostly to the outer twigs near the top, another feeds further in, around the middle. The division is not sharp, and how far it reaches is doubted. Where warblers were later studied in their winter quarters in Jamaica, what the species eat overlapped strongly ([Thomas Sherry and Cody Kent](#sherry-2022), 2022).
+**Niche partitioning** means that species which seem to need the same things divide them up ([1958](#macarthur-1958)). By the principle of *competitive exclusion*, linked to the name of [Georgy Gause](/positioning/persons/g/gause/), two species with the same *niche*, the same place in nature, cannot live side by side for long ([Garrett Hardin](#hardin-1960), 1960). But in the spruce woods of Maine there are five small warblers that all eat insects. MacArthur observed that they look for them in different parts of the same trees. One keeps mostly to the outer twigs near the top, another feeds further in, around the middle. The division is not sharp. Where warblers were later studied in their winter quarters in Jamaica, what the species eat overlapped strongly ([Thomas Sherry and Cody Kent](#sherry-2022), 2022).
 
-**Limiting similarity** is the limit to how much alike species may be and still live together. MacArthur and Richard Levins calculated how far apart two must stand for a third to find room between them, in [1967b](#macarthur-1967b). Later work found no absolute limit, since it depends on the model ([Peter Abrams and Claus Rueffler](#abrams-2009), 2009).
+**Limiting similarity** is the limit to how much alike species may be and still live together. MacArthur and Richard Levins calculated how far apart two must stand for a third to find room between them ([1967b](#macarthur-1967b)). Later work found no absolute limit, since it depends on the model ([Peter Abrams and Claus Rueffler](#abrams-2009), 2009).
 
 **Species packing** is the question of how many species find room along a range of resources ([1970](#macarthur-1970)), for example along seeds from small to large. It depends on how varied the resources are and on how much of them each species uses. With this MacArthur took up Hutchinson's question why there are so many kinds of animals ([1959](#hutchinson-1959)), and joined Hutchinson's idea of the niche with competitive exclusion ([Nicholas Gotelli and Gary Graves](#gotelli-1996), 1996).
 
 **Diversity and structure.** Woods with leaves at many heights have many kinds of birds. MacArthur and his brother John found this by measuring how thick the leaves were at each height, in thirteen places from Panama to Maine ([1961](#macarthur-1961)).
 
-**The broken-stick model** says that species divide food and space at random, like a stick that is broken into as many pieces as there are species ([1957](#macarthur-1957)). It was meant to explain why in most places a few species are common and many are rare. Later evidence spoke both for and against it, and MacArthur himself gave it up ([Gotelli and Graves](#gotelli-1996)).
+**The broken-stick model** says that species divide food and space at random, like a stick that is broken into as many pieces as there are species ([1957](#macarthur-1957)). It was meant to explain why in most places a few species are common and many are rare. MacArthur himself later gave it up ([Gotelli and Graves](#gotelli-1996)).
 
 ---
 
@@ -42,15 +42,15 @@ summary: "Robert MacArthur was an ecologist who looked for simple mathematical r
 
 ## Life history
 
-**r/K selection** is the idea that selection favours different ways of life in empty and in crowded places. Where there is room, those do best who have many young quickly (*r*). Where it is crowded, those do best who can live on little (*K*). The letters come from the equation for the growth of a population. The idea stands in the book of 1967, and [Eric Pianka](#pianka-1970) (1970) made a list of traits from it, small and short-lived animals against large and long-lived ones. By the early 1980s it was no longer in use. Today one asks instead at what age animals are most likely to die, but crowding and scarce food are still part of the theory ([David Reznick and others](#reznick-2002), 2002).
+**r/K selection** is the idea that selection favours different ways of life in empty and in crowded places. Where there is room, those do best who have many young quickly (*r*). Where it is crowded, those do best who can live on little (*K*). The letters come from the equation for the growth of a population. The idea stands in [the book of 1967](#macarthur-1967a), and [Eric Pianka](#pianka-1970) (1970) made a list of traits from it, small and short-lived animals against large and long-lived ones. By the early 1980s it was no longer in use. Today one asks instead at what age animals are most likely to die, but crowding and scarce food are still part of the theory ([David Reznick and others](#reznick-2002), 2002).
 
 ---
 
 ## Criticism
 
-**Null models** show what a pattern would look like without the supposed cause. A pattern speaks for competition only if it would look different without it. MacArthur seldom asked what it would then look like, write [Gotelli and Graves](#gotelli-1996). [Edward Connor and Simberloff](#connor-1979) (1979) raised this against Jared Diamond, who had looked in the same way for rules by which birds share out islands. Some of the rules say nothing, they argued, and the others give no more than one gets by scattering the species over the islands at random.
+**Null models** show what a pattern would look like without the supposed cause. A pattern speaks for competition only if it would look different without it. MacArthur seldom asked what it would then look like, write [Gotelli and Graves](#gotelli-1996). [Edward Connor and Simberloff](#connor-1979) (1979) raised this against Jared Diamond's rules for how birds share out islands. Scattering the species over the islands at random, they argued, gives much the same picture.
 
-**Neutral theory** supposes that the differences between species do not matter for how common they are. [Stephen Hubbell](#hubbell-2001) (2001) calculated what happens if all trees of a forest have the same chances. Chance deaths, seeds from elsewhere and now and then a new species already give a few common species and many rare ones. Whether this is a rival theory or only a standard of comparison is disputed ([Alkistis Elliott-Graves](#elliott-graves-2024)).
+**Neutral theory** supposes that the differences between species do not matter for how common they are. [Stephen Hubbell](#hubbell-2001) (2001) calculated what happens if all trees of a forest have the same chances. Chance deaths, seeds from elsewhere and now and then a new species already give a few common species and many rare ones. It can be taken as a rival to MacArthur's view or, like a null model, as a standard to compare with ([Alkistis Elliott-Graves](#elliott-graves-2024)).
 
 ---
 
