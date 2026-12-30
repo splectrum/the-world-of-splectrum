@@ -12,7 +12,7 @@ summary: "Erwin Schrödinger was an Austrian physicist who gave quantum mechanic
 
 {% include person-summary.html %}
 
-[Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) was born in Vienna in 1887 and took his doctorate there in 1910. He taught in Zurich from 1921, and in 1927 followed [Max Planck](/positioning/persons/p/planck/) in Berlin. He left Germany in 1933, when the Nazis came to power, and in the same year shared the Nobel Prize with [Paul Dirac](/positioning/persons/d/dirac/). From 1936 he taught in Graz, until he had to flee in 1938. He then worked at the Institute for Advanced Studies in Dublin, and returned to Vienna in 1956. He died there in 1961.
+[Schrödinger](https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger) was born in Vienna in 1887 and took his doctorate there in 1910. He taught in Zurich from 1921, and in 1927 succeeded [Max Planck](/positioning/persons/p/planck/) in Berlin. He left Germany in 1933, when the Nazis came to power, and in the same year shared the Nobel Prize with [Paul Dirac](/positioning/persons/d/dirac/). From 1936 he taught in Graz, until he had to flee in 1938. He then worked at the Institute for Advanced Studies in Dublin, and returned to Vienna in 1956. He died there in 1961.
 
 ---
 
@@ -36,21 +36,21 @@ summary: "Erwin Schrödinger was an Austrian physicist who gave quantum mechanic
 
 ***What Is Life?*** is a small book of [1944](#schrodinger-1944), from lectures given in Dublin. How can what goes on inside a living being be accounted for by physics and chemistry? That they cannot do so yet, Schrödinger answered, is no reason to doubt that they can. The book led several physicists to biology, among them [Francis Crick](/positioning/persons/c/crick/).
 
-**The aperiodic crystal.** Schrödinger supposed that the hereditary material is a large molecule whose parts do not simply repeat. A common crystal is like wallpaper, with the same pattern again and again; this one is like a tapestry by Raphael. In the order of its parts lies, for him, a *code-script*, which holds the plan of the living being. After finding the structure of DNA with James Watson, Crick wrote to Schrödinger that the book had influenced them both ([Rob Phillips](#phillips-2021)).
+**The aperiodic crystal.** Schrödinger supposed that the hereditary material is a large molecule whose parts do not simply repeat. In this he built on Max Delbrück's physical model of the gene. A common crystal is like wallpaper, with the same pattern again and again; this one is like a tapestry by Raphael. In the order of its parts lies, for him, a *code-script*, which holds the plan of the living being. After finding the structure of DNA with James Watson, Crick wrote to Schrödinger that the book had influenced them both ([Rob Phillips](#phillips-2021)).
 
-**Negative entropy** is Schrödinger's name for the order that a living being draws from its surroundings. Things left to themselves fall into disorder, and *entropy*, for him, measures this. Matter is alive when it goes on "doing something" for longer than lifeless matter would, he held, and it can do so because it takes up order: "What an organism feeds upon is negative entropy." In a later note he added that among physicists he would have spoken of *free energy*. Other accounts that start from energy are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
+**Negative entropy** is Schrödinger's name for the order that a living being draws from its surroundings. Things left to themselves fall into disorder, and *entropy*, for him, measures this. Matter is alive when it goes on "doing something" for longer than lifeless matter would, he held, and it can do so because it takes up order: "What an organism feeds upon is negative entropy" ([1944](#schrodinger-1944)). In a later note he added that among physicists he would have spoken of *free energy*. Other accounts that start from energy are told under [life and energy](/positioning/subjects/l/life/life-and-energy/).
 
 ---
 
 ## Mind
 
-**Objectivation.** To understand nature, Schrödinger held, we leave ourselves, who want to understand it, out of the picture. We mostly do this without noticing. It makes the picture simpler, but the one who knows is then no longer in it ([*Mind and Matter*](#schrodinger-1958), 1958, quoted by [Tam Hunt](#hunt-2020)).
+**Objectivation.** To understand nature, Schrödinger held, we leave ourselves, who want to understand it, out of the picture. We mostly do this without noticing. It makes the picture simpler, but the one who knows is then no longer in it ([*Mind and Matter*](#schrodinger-1958), 1958, as reported by [Tam Hunt](#hunt-2020)).
 
 ---
 
 ## Criticism
 
-**Most of what is new in *What Is Life?* is not true**, objected the biochemist Max Perutz, and what is true is not new. Schrödinger had also largely ignored chemistry, which for Perutz resolves the seeming contradiction between life and the laws of physics. The chemist Linus Pauling called what the book says on thermodynamics vague. Both are quoted by [Phillips](#phillips-2021) (2021), who defends the book: most of what it asks is still to be done.
+**The book and its critics.** Most of what is new in *What Is Life?* is not true, objected the biochemist Max Perutz, and what is true is not new. Schrödinger had also largely ignored chemistry, which for Perutz resolves the seeming contradiction between life and the laws of physics. The chemist Linus Pauling called what the book says on thermodynamics vague. Both are quoted by [Phillips](#phillips-2021) (2021), who defends the book: most of what it asks is still to be done.
 
 ---
 
@@ -68,7 +68,3 @@ summary: "Erwin Schrödinger was an Austrian physicist who gave quantum mechanic
 - <span id="schrodinger-1935b"></span>**Schrödinger, Erwin** (1935b). [Discussion of probability relations between separated systems](https://doi.org/10.1017/S0305004100013554). *Mathematical Proceedings of the Cambridge Philosophical Society* 31(4): 555–563.
 - <span id="schrodinger-1944"></span>**Schrödinger, Erwin** (1944). *What Is Life? The Physical Aspect of the Living Cell* ([excerpt](https://assets.cambridge.org/97805214/27081/excerpt/9780521427081_excerpt.pdf)). Cambridge: Cambridge University Press.
 - <span id="schrodinger-1958"></span>**Schrödinger, Erwin** (1958). *Mind and Matter*. Cambridge: Cambridge University Press.
-
----
-
-See also: [Relational quantum mechanics](/positioning/subjects/r/relational-quantum-mechanics/)

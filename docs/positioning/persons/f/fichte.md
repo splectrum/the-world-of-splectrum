@@ -62,7 +62,7 @@ summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's phi
 
 ## Reception
 
-**German idealism.** With [Friedrich Schelling](/positioning/persons/s/schelling/) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Andrew Bowie](#bowie-2025)). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed.
+**German idealism.** With [Friedrich Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Andrew Bowie](#bowie-2025)). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed.
 
 **Kant's declaration.** Kant disowned the *Wissenschaftslehre* in 1799, as an attempt to draw knowledge of objects from logic alone ([*Internet Encyclopedia of Philosophy*](#iep-fichte)).
 

@@ -12,17 +12,15 @@ summary: "Max Scheler was a German philosopher who studied feeling and value, an
 
 {% include person-summary.html %}
 
-[Scheler](https://en.wikipedia.org/wiki/Max_Scheler) was born in Munich in 1874. He studied in Munich, Berlin and Jena, took his doctorate in 1897, and around 1901 met [Husserl](/positioning/persons/h/husserl/), though he was never his student. He taught in Jena and Munich, lost the right to teach in 1910 and lived by writing, and became professor in Cologne in 1919. In 1915 he defended the German war, from 1916 he worked for peace in Europe, and in the 1920s he spoke against fascism ([Wolfhart Henckmann](#henckmann-2005); [Zachary Davis and Anthony Steinbock](#davis-2024)). He died in Frankfurt in 1928.
+[Scheler](https://en.wikipedia.org/wiki/Max_Scheler) was born in Munich in 1874. He studied in Munich, Berlin and Jena, took his doctorate in 1897, and around 1901 met [Husserl](/positioning/persons/h/husserl/), though he was never his student. He worked in [phenomenology](/positioning/subjects/p/phenomenology/), the study of experience as it is lived. He taught in Jena and Munich, lost the right to teach in 1910 and lived by writing, and became professor in Cologne in 1919 ([Wolfhart Henckmann](#henckmann-2005)). He died in Frankfurt in 1928.
 
 ---
 
 ## Value
 
-**Material ethics of value.** Scheler's ethics is *material* in the sense that it has content: it rests on values. [Kant](/positioning/persons/k/kant/) held that a moral law must be free of all content. Scheler agreed that ethics does not rest on consequences or happiness, but held that we grasp values themselves by feeling, as we see colours ([1913–16](#scheler-1913); [Zachary Davis and Anthony Steinbock](#davis-2024)).
+**Material ethics of value.** Scheler's ethics is *material* in the sense that it has content: it rests on values. [Kant](/positioning/persons/k/kant/) held that a moral law must be free of all content. Scheler agreed that ethics does not rest on consequences or happiness, but held that we grasp values themselves by feeling, as we see colours ([1913–16](#scheler-1913); [Zachary Davis and Anthony Steinbock](#davis-2024)). There is also an *order of values*, he held: whatever the culture, some are higher than others. From below they are the pleasant; the vital; the spiritual (beauty, justice, knowledge); and the holy ([1913–16](#scheler-1913)).
 
-**The order of values.** Some values are higher than others, whatever the culture, he held. From below they are the pleasant; the vital; the spiritual (beauty, justice, knowledge); and the holy ([1913–16](#scheler-1913)).
-
-**The person** is not a thing but the unity of all that someone does, thinks and loves. So a person cannot be known as an object, only by taking part, above all in love ([Davis and Steinbock](#davis-2024)).
+**The person** is for Scheler not a thing but the unity of all that someone does, thinks and loves. So a person cannot be known as an object, only by taking part, above all in love ([Davis and Steinbock](#davis-2024)).
 
 **Ressentiment** is the lasting bitterness of someone who envies or wants revenge but feels too weak to act. Such a person, Scheler held, comes to call bad what they cannot have ([1915](#scheler-1915)). [Nietzsche](/positioning/persons/n/nietzsche/) had explained Christian love in this way ([1887](#nietzsche-1887)). Scheler answered that the core of Christian ethics did not grow from it, but the core of modern middle-class morality did.
 
@@ -30,29 +28,21 @@ summary: "Max Scheler was a German philosopher who studied feeling and value, an
 
 ## Others
 
-**Kinds of shared feeling.** Scheler told apart feeling together, *sympathy* and being infected by a mood ([1913](#scheler-1913b)). Two parents who grieve for their child feel together; a person who feels sorry for a friend has sympathy; one who catches the mood in a bar is infected. A torturer too grasps what the other feels, so grasping it is not yet sympathy. Ethics, he held, cannot rest on shared feeling alone.
+**Kinds of shared feeling.** Scheler distinguished three things: *feeling together*, *sympathy*, and being *infected* by a mood ([1913](#scheler-1913b)). Two parents who grieve for their child feel together; a person who feels sorry for a friend has sympathy; one who catches the mood in a bar is infected. A torturer too grasps what the other feels, so grasping it is not yet sympathy. Ethics, he held, cannot rest on shared feeling alone.
 
-**Seeing other minds.** We do not infer another's joy from our own case, Scheler held against the *argument from analogy*. We see it in the laugh, and shame in the blush, since the body is a field of expression ([1913](#scheler-1913b); [Anita Avramides](#avramides-2023)). [Zahavi](/positioning/persons/z/zahavi/) follows him in this. [Stein](/positioning/persons/s/stein/) too denies that we infer it, but sets empathy apart from perception.
+**Seeing other minds.** We do not infer another's joy from our own case, Scheler held against the *argument from analogy*. We see it in the laugh, and shame in the blush, since the body is a field of expression ([1913](#scheler-1913b); [Anita Avramides](#avramides-2023)). [Edith Stein](/positioning/persons/s/stein/) too denies that we infer it, but sets empathy apart from perception.
 
 ---
 
 ## Knowledge and the human being
 
-**Sociology of knowledge** is the study of how knowledge depends on society, and Scheler is one of its founders. Family, politics and economy, he held, decide what becomes real, but not what can be thought. Ideas by themselves have no power and can only steer ([1926](#scheler-1926); [Davis and Steinbock](#davis-2024)). What became of the study is told under [social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
+**Sociology of knowledge** is the study of how knowledge depends on society, and Scheler is one of its founders. Family, politics and economy, he held, decide what becomes real, but not what can be thought. Ideas by themselves have no power and can only steer ([1926](#scheler-1926); [Davis and Steinbock](#davis-2024)). [Peter Berger](/positioning/persons/b/berger/) and [Thomas Luckmann](/positioning/persons/l/luckmann/) objected that he looked only at worked-out ideas, and left everyday knowledge aside ([1966](#berger-1966)). What became of the study is told under [social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
 
 **Philosophical anthropology** asks what sets the human being apart. An animal, Scheler held, is bound to its surroundings and drives. The human being can step back, see things as they are and say no: it is *world-open* ([*The Human Place in the Cosmos*](#scheler-1928), 1928).
 
-**Spirit and drive.** What lets us step back Scheler called *spirit*. It has no force of its own, he held, and takes its energy from drives that are held back ([1928](#scheler-1928)).
+**Spirit and drive.** What lets us step back Scheler called *spirit*. It has no force of its own, he held, and takes its energy from drives that are held back ([1928](#scheler-1928)). How spirit and life can then work together, if life is blind to values and spirit is powerless, stays an open question for [Davis and Steinbock](#davis-2024).
 
-**Religion.** He treated religious experience as an experience of its own kind ([*On the Eternal in Man*](#scheler-1921), 1921).
-
----
-
-## Criticism
-
-**It is unclear how spirit and drive work together**, if life is blind to values and spirit is powerless, object [Davis and Steinbock](#davis-2024).
-
-**Ideas alone are not what a society knows.** [Peter Berger](/positioning/persons/b/berger/) and [Thomas Luckmann](/positioning/persons/l/luckmann/) objected that this sociology of knowledge looked only at worked-out ideas, and left everyday knowledge aside ([1966](#berger-1966)).
+**Religion.** Scheler treated religious experience as an experience of its own kind ([*On the Eternal in Man*](#scheler-1921), 1921). In it something shows itself as holy, the highest of the values above. So religion, he held, cannot be derived from thinking about the world or from morals.
 
 ---
 
@@ -69,7 +59,3 @@ summary: "Max Scheler was a German philosopher who studied feeling and value, an
 - <span id="scheler-1921"></span>**Scheler, Max** (1921). [*Vom Ewigen im Menschen*](https://archive.org/details/vomewigenimmensc00sche), vol. 1: *Religiöse Erneuerung*. Leipzig: Der Neue Geist.
 - <span id="scheler-1926"></span>**Scheler, Max** (1926). *Die Wissensformen und die Gesellschaft*. Leipzig: Der Neue Geist. Reissued [Bern: Francke, 1960](https://archive.org/details/diewissensformen0000maxs). As reported in Davis and Steinbock (2024).
 - <span id="scheler-1928"></span>**Scheler, Max** (1928). [*Die Stellung des Menschen im Kosmos*](https://archive.org/details/die-stellung-des-menschen-im-kosmos). Darmstadt: Otto Reichl. Translation: *Man's Place in Nature*, tr. Hans Meyerhoff. Boston: Beacon Press, 1961; *The Human Place in the Cosmos*, tr. Manfred S. Frings. Evanston: Northwestern University Press, 2009.
-
----
-
-See also: [Phenomenology](/positioning/subjects/p/phenomenology/)

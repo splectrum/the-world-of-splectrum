@@ -284,3 +284,18 @@ Paths under `docs/positioning/`; persons by name.
 | Unities | Russell, Bradley |
 | Descriptions, with Strawson and Donnellan | Russell, `subjects/l/language/philosophy-of-language/how-words-mean` |
 | The residue called philosophy | Russell, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |
+| The encumbered self, with Kymlicka and Rawls in reply | Sandel, `subjects/p/political-philosophy/liberty-and-the-self` |
+| The world built on language habits | Sapir, `subjects/l/language/language-and-thought` |
+| Objections to Sartre | Sartre, Merleau-Ponty, Marcuse, Heidegger, Lévi-Strauss |
+| Beauty and political freedom | Schiller, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Tree, organism, wave model, institution | Schleicher, `subjects/e/evolution/language-change` |
+| The circle, the strict practice, better than the author, Gadamer and Forster | Schleiermacher, `subjects/h/hermeneutics/the-general-turn` |
+| Two ways of translating | Schleiermacher, `subjects/t/translation-theory/the-foreign-and-the-home` |
+| Shapshay on contemplation and the will | Schopenhauer, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Negative entropy | Schrödinger, `subjects/l/life/life-and-energy` |
+| Economic evolution without Darwin | Schumpeter, `subjects/e/evolution/economic-change` |
+| Habermas on the life-world as culture | Schutz, Habermas |
+| The exchange of 1997 | Searle, Chalmers |
+| Two senses of emergence | Searle, `subjects/e/emergence/the-types` |
+| The branches, the sign of three parts, coextension | Sebeok, `subjects/b/biosemiotics` |
+| Barbieri on cells that interpret | Sebeok, Hoffmeyer, `subjects/b/biosemiotics` |

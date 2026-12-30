@@ -18,11 +18,11 @@ summary: "August Schleicher was a German linguist who drew a family tree of lang
 
 ## Family and parent
 
-**The family tree** shows related languages as descending from one parent by splitting, as branches grow from a stem. He drew the Indo-European languages as such a tree in [1853](#schleicher-1853) and is commonly regarded as the first to draw one for languages.
+**The family tree** shows related languages as descending from one parent by splitting, as branches grow from a stem. Schleicher drew the Indo-European languages as such a tree in [1853](#schleicher-1853). It shows at a glance which of them parted early and which stayed together longer.
 
-**Reconstruction** is working back from known languages to the lost one they come from. Others had compared Sanskrit, Greek, Latin and the rest; he worked back to their parent, *Indo-European*, and then derived each from it step by step ([*Compendium*](#schleicher-1861), 1861–62; [Schmidt](#schmidt-1890)). He even [wrote a short fable](#schleicher-1868) in it.
+**Reconstruction** is working back from known languages to the lost one they come from. Others had compared Sanskrit, Greek, Latin and the rest; he worked back to their parent, *Indo-European*, and then derived each from it step by step ([*Compendium*](#schleicher-1861), 1861–62; [Schmidt](#schmidt-1890)). In the parent language, as he had worked it out, he even [wrote a short fable](#schleicher-1868).
 
-**Sound laws.** Sounds, he claimed, change by strict laws without exception ([1861](#schleicher-1861)). Beside them he saw a force that disturbs them, *analogy*, one form imitating another ([Schmidt](#schmidt-1890)). The *neogrammarians* of the next generation later made exceptionless laws their programme ([language change](/positioning/subjects/e/evolution/language-change/)).
+**Sound laws.** Sounds, he held, change by strict laws without exception ([1861](#schleicher-1861)). Beside them he saw a force that disturbs them, *analogy*, one form imitating another ([Schmidt](#schmidt-1890)). The *neogrammarians* of the next generation later made exceptionless laws their programme ([language change](/positioning/subjects/e/evolution/language-change/)).
 
 ---
 
@@ -30,23 +30,19 @@ summary: "August Schleicher was a German linguist who drew a family tree of lang
 
 **Organisms.** "Languages are organisms of nature", he wrote, never directed by the human will: they rose, grew old and died out by definite laws ([1863](#schleicher-1863)). So linguistics is for him a natural science.
 
-**Growth, then decline.** The forms of a language, he held, are built up before history; once a people has a history, its language wears down. He took the scheme from [Hegel](/positioning/persons/h/hegel/) ([1850](#schleicher-1850); [Schmidt](#schmidt-1890)).
+**Growth, then decline.** The forms of a language, he held, are built up before history; once a people has a history, its language wears down. He took the scheme from [Hegel](/positioning/persons/h/hegel/) ([1850](#schleicher-1850); [Schmidt](#schmidt-1890)). His student [Johannes Schmidt](#schmidt-1890) objected that growth and decay are two sides of one process that goes on at all times.
 
-**Three types.** Languages are for him *isolating*, with bare words, *agglutinating*, with parts strung together, or *inflecting*, with words that change form. In early times a language can pass from one to the next, as Indo-European did. He took the three from Wilhelm von Humboldt ([Schmidt](#schmidt-1890)).
+**Three types.** Languages are for him *isolating*, with bare words, *agglutinating*, with parts strung together, or *inflecting*, with words that change form. In early times a language can pass from one to the next, as Indo-European did. He took the three from [Wilhelm von Humboldt](/positioning/persons/h/humboldt/) ([Schmidt](#schmidt-1890)).
 
-**Darwin and linguistics.** [Darwin](/positioning/persons/d/darwin/)'s account holds for languages too, he wrote to the zoologist Ernst Haeckel: they descend from one another, compete and die out. Their descent, he added, is known from written records, whereas Darwin's diagram is only a scheme ([1863](#schleicher-1863)). Darwin too drew the comparison, and named Schleicher on the origin of language ([1871](#darwin-1871)).
-
-**Language makes man.** Humans became human, he argued, in acquiring language, so human groups should be classed by language and not by skull ([1865](#schleicher-1865)).
+**Darwin and linguistics.** [Darwin](/positioning/persons/d/darwin/)'s account holds for languages too, Schleicher wrote to the zoologist Ernst Haeckel: they descend from one another, compete and die out. Their descent, he added, is known from written records, whereas Darwin's diagram is only a scheme ([1863](#schleicher-1863)). Darwin too drew the comparison, and named Schleicher on the origin of language ([1871](#darwin-1871)). Humans became human in acquiring language, Schleicher argued in a later paper, so human groups should be classed by language and not by skull ([1865](#schleicher-1865)).
 
 ---
 
 ## Criticism
 
-**Changes spread like waves** from dialect to dialect, across any branching, [Schmidt](#schmidt-1872) argued in his *wave model*.
+**The wave model.** Changes spread from dialect to dialect like waves, across any branching, argued [Schmidt](#schmidt-1872). So neighbouring languages can share something that no common ancestor had.
 
-**Languages are institutions**, made and changed by their speakers, [William Dwight Whitney](#whitney-1871) held. [Saussure](#saussure-1916) later looked back on the time when language was taken for "a fourth natural kingdom".
-
-**Growth and decay go together.** They are two sides of one process that goes on at all times, Schmidt objected; the parent language too had sound changes, which the scheme left no room for ([1890](#schmidt-1890)).
+**Language as an institution.** Languages are not organisms but institutions, made and changed by their speakers, held [William Dwight Whitney](#whitney-1871). For [Saussure](#saussure-1916) too the time was past when one could take language for "a fourth natural kingdom".
 
 ---
 

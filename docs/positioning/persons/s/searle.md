@@ -26,7 +26,7 @@ summary: "John Searle was an American philosopher who asked how speaking is a wa
 
 **Direction of fit.** An assertion is meant to match the world. An order or a promise is meant to have the world match it. Searle illustrates this with an example of [Anscombe](#anscombe-1957)'s (1957). A shopper buys what is on a list, and a detective who follows writes down what the shopper buys. The two lists may be the same word for word, but if one of them is wrong, the fault is in the shopping in the first case and in the list in the second.
 
-**Ought from is.** By an old rule of philosophy no statement of what ought to be follows from statements of fact (the *is–ought gap*). Searle argues that promising is a counterexample. That Jones promised to pay Smith five dollars is a fact, and from it follows that he is under an obligation, and so that he ought to pay ([1964](#searle-1964)).
+**Ought from is.** By a rule that goes back to [David Hume](/positioning/persons/h/hume/) no statement of what ought to be follows from statements of fact (the *is–ought gap*). Searle argues that promising is a counterexample. That Jones promised to pay Smith five dollars is a fact, and from it follows that he is under an obligation, and so that he ought to pay ([1964](#searle-1964)).
 
 **Against the indeterminacy of translation.** [W. V. O. Quine](/positioning/persons/q/quine/) held that different translations of a language can all fit what its speakers do, with nothing to decide between them. Searle objects that speakers know what they mean ([1987](#searle-1987)).
 
@@ -40,9 +40,9 @@ summary: "John Searle was an American philosopher who asked how speaking is a wa
 
 **The systems reply.** One reply is that not the man but the whole of man, rules and paper understands Chinese. Searle answers that the man could learn the rules by heart. He would then be the whole system, and would still understand nothing ([1980](#searle-1980)). [Daniel Dennett](/positioning/persons/d/dennett/) defended the reply: what is true of a whole need not be true of any of its parts ([1982](#dennett-1982)).
 
-**Biological naturalism.** Consciousness is caused by processes in the brain and is itself a higher-level feature of the brain ([*The Rediscovery of the Mind*](#searle-1992), 1992). It is a biological phenomenon like digestion. The common mistake of materialists and dualists is to think that the mental and the physical exclude each other ([2007](#searle-2007)).
+**Biological naturalism.** Consciousness, for Searle, is caused by processes in the brain and is itself a higher-level feature of the brain ([*The Rediscovery of the Mind*](#searle-1992), 1992). It is a biological phenomenon like digestion. The common mistake of materialists and dualists, he holds, is to think that the mental and the physical exclude each other ([2007](#searle-2007)).
 
-**The subjectivity of consciousness.** Mountains and molecules exist whether or not anyone experiences them, while a pain exists only for someone who has it. Consciousness is *ontologically subjective* in this sense. A science of it can be objective all the same. But it cannot be reduced to something else, as solidity can, because here "the existence of the appearance *is* the reality in question" ([1995b](#searle-1995b); [2007](#searle-2007)).
+**The subjectivity of consciousness.** Mountains and molecules exist whether or not anyone experiences them, while a pain exists only for someone who has it. In this sense consciousness is for Searle *ontologically subjective*. A science of it can be objective all the same, he holds. But consciousness cannot be reduced to something else, as solidity can, because here "the existence of the appearance *is* the reality in question" ([1995b](#searle-1995b); [2007](#searle-2007)).
 
 **Two senses of emergence.** A feature such as liquidity is not found in the single parts but is explained by how they act on each other. In this sense consciousness is emergent as well. That a feature could have powers which cannot be explained in this way Searle rejects ([1992](#searle-1992); [Vintiadis](#vintiadis-iep)). The senses of the word are compared under [the types of emergence](/positioning/subjects/e/emergence/the-types/).
 
@@ -54,19 +54,17 @@ summary: "John Searle was an American philosopher who asked how speaking is a wa
 
 **Status functions.** Some things have a function only because people together accept that they have it. A piece of paper serves as money, though nothing in the paper makes it money. The form of such facts is: X counts as Y in context C ([*The Construction of Social Reality*](#searle-1995), 1995a). This is the form of a constitutive rule. A status function brings rights and duties with it, its *deontic powers* ([Epstein](#epstein-2024)). When the acceptance goes, the fact goes too.
 
-**Institutional and brute facts.** That something is a border or a president is an *institutional* fact and depends on acceptance. That there is snow near the top of Mount Everest is a *brute* fact and does not. Institutional facts always rest in the end on brute ones ([1995a](#searle-1995)).
+**Institutional and brute facts.** That something is a border or a president is an *institutional* fact and depends on acceptance. That there is snow near the top of Mount Everest is a *brute* fact and does not. Institutional facts always rest in the end on brute ones ([1995a](#searle-1995)). Later Searle held that all institutional reality is made and kept up by representations that have the form of a declaration ([*Making the Social World*](#searle-2010), 2010). How the theory stands beside others is told under [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
 
 **Collective intentionality.** People can intend something together. For Searle such a "we intend" is basic and not a sum of what each intends for himself, though it exists only in the heads of single persons ([1990](#searle-1990)).
-
-**Declarations.** Later he held that all institutional reality is made and kept up by representations that have the form of a declaration ([*Making the Social World*](#searle-2010), 2010). How the theory stands beside others is told under [the social construction of reality](/positioning/subjects/s/social-construction-of-reality/).
 
 ---
 
 ## Criticism
 
-**Syntax might be enough.** [Paul and Patricia Churchland](#churchland-1990) (1990) agree that the room does not understand, but not that syntax can never be enough. They compare Searle with someone who waves a magnet in a dark room, sees no light, and concludes that light is not electromagnetic waves. Whether the Chinese Room argument is sound is still disputed ([Cole](#cole-2024)).
+**The luminous room.** [Paul and Patricia Churchland](#churchland-1990) (1990) agree that the room does not understand, but not that syntax can never be enough. They compare Searle with someone who waves a magnet in a dark room, sees no light, and concludes that light is not electromagnetic waves. More replies are collected by [Cole](#cole-2024) (2024).
 
-**Causing is not explaining.** For [David Chalmers](/positioning/persons/c/chalmers/) "the brain causes consciousness" only states the problem: why does it? Searle answered that Chalmers's argument assumes what it is meant to prove, that consciousness is not a physical feature ([1997](#chalmers-1997b)).
+**Causing and explaining.** For [David Chalmers](/positioning/persons/c/chalmers/) "the brain causes consciousness" only states the problem: why does it? Searle answered that Chalmers's argument assumes what it is meant to prove, that consciousness is not a physical feature ([1997](#chalmers-1997b)).
 
 **The "we" in a single head.** If a single mind can have a "we intend" by itself, Searle cannot account for the relation between those whom it joins, object Anthonie Meijers, Hans Bernhard Schmid and others ([Schweikard and Schmid](#schweikard-2020)).
 
@@ -86,7 +84,7 @@ summary: "John Searle was an American philosopher who asked how speaking is a wa
 - <span id="green-2020"></span>**[Green, Mitchell](https://en.wikipedia.org/wiki/Mitchell_Green)** (2020). [Speech acts](https://plato.stanford.edu/entries/speech-acts/). *Stanford Encyclopedia of Philosophy* (first published 3 July 2007; substantive revision 24 September 2020).
 - <span id="guala-2016"></span>**Guala, Francesco** (2016). [*Understanding Institutions: The Science and Philosophy of Living Together*](https://doi.org/10.1515/9781400880911). Princeton: Princeton University Press.
 - <span id="ogrady-2025"></span>**O'Grady, Jane** (2025). [John Searle obituary](https://www.theguardian.com/world/2025/oct/05/john-searle-obituary). *The Guardian*, 5 October 2025.
-- <span id="rawls-1955"></span>**Rawls, John** (1955). [Two concepts of rules](https://doi.org/10.2307/2182230). *Philosophical Review* 64(1): 3–32.
+- <span id="rawls-1955"></span>**[Rawls, John](/positioning/persons/r/rawls/)** (1955). [Two concepts of rules](https://doi.org/10.2307/2182230). *Philosophical Review* 64(1): 3–32.
 - <span id="schweikard-2020"></span>**Schweikard, David P.** and Hans Bernhard Schmid (2020). [Collective intentionality](https://plato.stanford.edu/entries/collective-intentionality/). *Stanford Encyclopedia of Philosophy* (first published 13 June 2013; substantive revision 9 December 2020).
 - <span id="searle-1964"></span>**Searle, John R.** (1964). [How to derive "ought" from "is"](https://doi.org/10.2307/2183201). *The Philosophical Review* 73(1): 43–58.
 - <span id="searle-1969"></span>**Searle, John R.** (1969). [*Speech Acts: An Essay in the Philosophy of Language*](https://doi.org/10.1017/CBO9781139173438). Cambridge: Cambridge University Press.

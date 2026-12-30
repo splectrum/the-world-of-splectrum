@@ -18,7 +18,7 @@ summary: "Robert Sapolsky is an American neuroscientist and primatologist who st
 
 ## Explaining behaviour
 
-**Explanation at every level.** To explain an act, Sapolsky argues, one has to go back from it step by step ([*Behave*](#sapolsky-2017), 2017). One asks what happened in the brain a second before, which hormones were in the blood hours before, what the childhood was like, what culture the ancestors handed on, and what evolution had made of the species. No single science has the key, he holds, neither genetics nor the study of the brain or of hormones (conversation with [Sean Carroll](#carroll-2021), 2021). His lecture course brings the sciences together too: the first half goes through them one by one, and the second uses them to explain one kind of behaviour after another.
+**Explanation at every level.** To explain an act, Sapolsky argues, one has to go back from it step by step ([*Behave*](#sapolsky-2017), 2017). One asks what happened in the brain a second before, which hormones were in the blood hours before, what the childhood was like, what culture the ancestors handed on, and what evolution had made of the species. No single science has the key, he holds, neither genetics nor the study of the brain or of hormones (conversation with [Sean Carroll](#carroll-2021), 2021).
 
 ---
 
@@ -42,7 +42,7 @@ summary: "Robert Sapolsky is an American neuroscientist and primatologist who st
 
 ---
 
-## No free will
+## Free will
 
 **Hard incompatibilism** is the view that nobody has the free will which blame and praise would need. Sapolsky takes it in [*Determined*](#sapolsky-2023) (2023). Behaviour comes from biology and surroundings, he argues, and over these nobody had control. So nobody, he concludes, deserves to be hated for what they did, or has a reason to be proud of it.
 

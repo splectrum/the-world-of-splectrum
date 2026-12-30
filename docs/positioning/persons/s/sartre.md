@@ -20,11 +20,11 @@ summary: "Jean-Paul Sartre was a French philosopher and writer who made existent
 
 **Intentionality.** Consciousness is always consciousness *of* something. Sartre took this from [Edmund Husserl](/positioning/persons/h/husserl/) and gave it a realist turn: consciousness has no inside in which it keeps pictures of things, but is directed at the things themselves ([Reynolds and Renaudie](#reynolds-2026)).
 
-**The transcendence of the ego.** Consciousness has no owner within it. When I run after a tram, there is only the tram to be caught. The *I* appears when I reflect on this afterwards, and is something in the world, as the selves of others are ([1936](#sartre-1936)). In this Sartre departs from Husserl.
+**The transcendence of the ego.** Consciousness, for Sartre, has no owner within it. When I run after a tram, there is only the tram to be caught. The *I* appears when I reflect on this afterwards, and is something in the world, as the selves of others are ([1936](#sartre-1936)). In this Sartre departs from Husserl.
 
 **Being-in-itself and being-for-itself.** A thing is simply what it is: it is *in itself*. Consciousness is *for itself*. It is no thing, always at a distance from what it is and on the way to what it is not yet ([*Being and Nothingness*](#sartre-1943), 1943).
 
-**Nothingness.** Nothing fixes what consciousness is. It can say no to what is given, and in this lies its freedom ([*Being and Nothingness*](#sartre-1943)). The *not* comes into the world through beings who expect something. If I have an appointment with Pierre in a café and he is not there, his absence belongs to the whole room, while the absence of others whom nobody expected does not.
+**Nothingness.** Nothing fixes what consciousness is, Sartre holds. It can say no to what is given, and in this lies its freedom ([*Being and Nothingness*](#sartre-1943)). The *not* comes into the world through beings who expect something. If I have an appointment with Pierre in a café and he is not there, his absence belongs to the whole room, while the absence of others whom nobody expected does not.
 
 ---
 
@@ -32,31 +32,31 @@ summary: "Jean-Paul Sartre was a French philosopher and writer who made existent
 
 **Existence precedes essence.** Nothing settles in advance what a human being is. We exist first, and become what we make of ourselves. Whoever makes a paper-knife knows beforehand what it is for. For human beings there is no such plan, since for Sartre there is no God who made one ([lecture of 1945](#sartre-1946)). The sentence became the formula of *existentialism*, a name that comes from Gabriel Marcel ([Aho](#aho-2026)).
 
-**Radical freedom.** We are "condemned" to be free, since even not choosing is a choice. This does not mean that we can obtain what we want. We are always in a *situation*, with a body, a past and a place in society, but no situation decides by itself what we shall make of it. No rule decides it for us either. When a student asked whether he should stay with his mother or go and fight, Sartre could only answer that he was free and must choose ([lecture of 1945](#sartre-1946)).
+**Radical freedom.** For Sartre we are "condemned" to be free, since even not choosing is a choice. This does not mean that we can obtain what we want. We are always in a *situation*, with a body, a past and a place in society, but no situation decides by itself what we shall make of it. No rule decides it for us either. When a student asked whether he should stay with his mother or go and fight, Sartre could only answer that he was free and must choose ([lecture of 1945](#sartre-1946)).
 
 **Bad faith.** Everyone has something that is simply given (*facticity*) and can go beyond it (*transcendence*). Whoever hides one of the two from himself is in *bad faith*, like the waiter who plays at being a waiter as though he were one in the way a thing is a thing. For [Sigmund Freud](/positioning/persons/f/freud/) something in us keeps the truth from us without our knowing. Sartre objects that this *censor* would have to know what it keeps back, so that the riddle of lying to oneself returns ([*Being and Nothingness*](#sartre-1943)).
 
-**Existential psychoanalysis.** A life is to be understood from the *fundamental project* that a person has chosen, and not from drives or an unconscious ([*Being and Nothingness*](#sartre-1943)).
+**The fundamental project** is what a person has chosen to be in life as a whole. For Sartre a life is to be understood from this, and not from drives or an unconscious. The search for it he calls *existential psychoanalysis* ([*Being and Nothingness*](#sartre-1943)).
 
 ---
 
 ## Others
 
-**The look** (*being-for-others*). We do not infer that there are others. We meet them when they look at us. If I am watching through a keyhole and hear steps behind me, I am suddenly ashamed. I have become somebody who is seen, and what I am for the other is not in my hands. This is Sartre's answer to *solipsism*, from which, he holds, Husserl did not escape ([*Being and Nothingness*](#sartre-1943)).
+**The look** (*being-for-others*). We do not infer that there are others, Sartre argues. We meet them when they look at us. If I am watching through a keyhole and hear steps behind me, I am suddenly ashamed. I have become somebody who is seen, and what I am for the other is not in my hands. This is Sartre's answer to *solipsism*, the view that I can be sure only of my own mind. Husserl, he holds, did not escape from it ([*Being and Nothingness*](#sartre-1943)).
 
 **Conflict.** The other makes me an object. I can try to make the other an object in turn, or give myself up to being one. In 1943 conflict is therefore the basis of our relations with others ([*Being and Nothingness*](#sartre-1943)). The play [*No Exit*](#sartre-1944) (1944) has the line "Hell is other people". In the lecture of 1945 Sartre says that I also need others to know anything about myself ([1946](#sartre-1946)).
 
-**Commitment** (*engagement*). In choosing for myself I also say how I think people should live, and am responsible for that. A writer cannot be neutral either, since to say something is to act in the world ([1947](#sartre-1947); [Heter](#heter-iep)). Philosophy too is practical, and its method is "a social and political weapon" ([1957](#sartre-1957)). *Being and Nothingness* left ethics for later. [Beauvoir](/positioning/persons/b/beauvoir/) wrote one, as told on her page.
+**Commitment** (*engagement*). In choosing for myself I also say how I think people should live, and am responsible for that. A writer cannot be neutral either, since to say something is to act in the world ([1947](#sartre-1947); [Heter](#heter-iep)). Philosophy too is practical, and its method is "a social and political weapon" ([1957](#sartre-1957)).
 
 ---
 
 ## Society and history
 
+**Marxism and existentialism.** By 1957 Sartre had come to see Marxism as the philosophy of his time. Existentialism was for him a corrective at its margin, since a person cannot be explained by class alone ([1957](#sartre-1957)). With the two together he set out to explain how people make history and are made by it.
+
 **Seriality and the group.** In much of social life people are side by side without being connected. Sartre calls this *seriality*. So it is in a queue for a bus, where nothing connects people but the bus. In moments of common danger, as in Paris in 1789, a series can become a *group in fusion*, in which each acts as though the others were himself. If it is to last, it becomes an institution ([*Critique of Dialectical Reason*](#sartre-1960), 1960).
 
 **The practico-inert.** What people have made, from machines to institutions, turns back on them and limits what they can do. Here Sartre stresses how far conditions restrict freedom. [Heter](#heter-iep) sees in this a change of mind, others a continuation ([Reynolds and Renaudie](#reynolds-2026)).
-
-**Marxism.** Sartre came to see Marxism as the philosophy of his time, and existentialism as a corrective at its margin, since a person cannot be explained by class alone ([1957](#sartre-1957)).
 
 ---
 
@@ -68,7 +68,7 @@ summary: "Jean-Paul Sartre was a French philosopher and writer who made existent
 
 **Humanism.** [Martin Heidegger](/positioning/persons/h/heidegger/) ([1947](#heidegger-1947)) replied that to put existence before essence only turns an old metaphysical sentence round, and leaves aside the more basic question of what it means to be.
 
-**Structure and history.** [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/) ([1962](#levi-strauss-1962)) attacked the *Critique* for treating history as a privileged kind of knowledge, and Western history as the measure for all peoples. The dispute is also told under [structuralism](/positioning/subjects/s/structuralism/).
+**Structure and history.** [Claude Lévi-Strauss](/positioning/persons/l/levi-strauss/) ([1962](#levi-strauss-1962)) attacked the *Critique* for treating history as a privileged kind of knowledge, and Western history as the measure for all peoples. The dispute is told under [structuralism](/positioning/subjects/s/structuralism/).
 
 ---
 

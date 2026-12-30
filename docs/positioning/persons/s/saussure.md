@@ -30,11 +30,11 @@ summary: "Ferdinand de Saussure was a Swiss linguist who made language as a syst
 
 ## Value and difference
 
-**Language as a system.** A language does not supply names for ideas that exist without it. Thought before language is a shapeless mass, and so is sound; language divides both at once, and the units arise from that division. Joining the two "produces a form, not a substance" (p. 113): what matters is how its elements are related, not what they are made of.
+**Language as a system.** A language does not supply names for ideas that exist without it. Thought before language, says the *Course*, is a shapeless mass, and so is sound; language divides both at once, and the units arise from that division. Joining the two "produces a form, not a substance" (p. 113): what matters is how its elements are related, not what they are made of.
 
 **Value (*valeur*).** What a word is worth depends on the other words around it in the same language. French *mouton* and English *sheep* can mean the same in use, yet they differ in value, because English has *mutton* beside *sheep* for the meat on the table. In the same way a chess piece has its value from its position among the other pieces.
 
-**Difference.** A sound or a concept is what it is by not being the others. This is the best-known statement of the *Course*: "in language there are only differences *without positive terms*" (p. 120). It holds for the two sides of the sign taken separately; the whole sign, sound and concept together, is something positive.
+**Difference.** A sound or a concept is what it is by not being the others. The *Course* says: "in language there are only differences *without positive terms*" (p. 120). It holds for the two sides of the sign taken separately; the whole sign, sound and concept together, is something positive.
 
 **Syntagms and associations.** Words are related in two ways: to those that stand before and after them in the sentence (*syntagms*), and to those they call to mind because they have something in common with them (*associations*, which later linguists call paradigmatic relations).
 
@@ -48,7 +48,7 @@ summary: "Ferdinand de Saussure was a Swiss linguist who made language as a syst
 
 **Speech and writing.** Language and writing are two separate systems of signs, and the *Course* holds that writing exists only to represent speech. Linguistics therefore studies the spoken forms alone. This ranking became the starting point of Derrida's criticism, below.
 
-**The missing sounds of Indo-European.** At 21 Saussure had already reasoned from system to element. His [*Mémoire*](#saussure-1879) (1879) on the vowels of Indo-European posited sounds in the parent language that no language then known had kept, because the system required them. In 1927 Jerzy Kuryłowicz found them confirmed in Hittite ([Béguelin](#beguelin-2013)).
+**The missing sounds of Indo-European.** At 21 Saussure had already reasoned from system to element. His [*Mémoire*](#saussure-1879) (1879) on the vowels of Indo-European posited sounds, later called *laryngeals*, in the parent language that no language then known had kept, because the system required them. In 1927 Jerzy Kuryłowicz found them confirmed in Hittite ([Béguelin](#beguelin-2013)).
 
 ---
 

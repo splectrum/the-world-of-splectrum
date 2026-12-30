@@ -34,9 +34,9 @@ summary: "Joseph Schumpeter was an Austrian-American economist for whom capitali
 
 ## Evolution and cycles
 
-**Economic evolution** is Schumpeter's name for the changes that innovation brings about, together with all their effects ([1939](#schumpeter-1939)). He did not like the word much, but found that no other came nearer to his meaning. He did not mean [Darwin](/positioning/persons/d/darwin/)'s theory. Whether there is a struggle for existence in business has to be shown from economic facts, he held, and biology is of no help ([1954](#schumpeter-1954)). [Richard Nelson](/positioning/persons/n/nelson/) and Sidney Winter took up his picture of competition through innovation in their evolutionary economics ([1982](#nelson-1982)), which they said could as well be called *neo-Schumpeterian*. The wider story is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
+**Economic evolution** is Schumpeter's name for the changes that innovation brings about, together with all their effects ([1939](#schumpeter-1939)). He did not like the word much, but found that no other came nearer to his meaning. He did not mean [Darwin](/positioning/persons/d/darwin/)'s theory. Whether there is a struggle for existence in business has to be shown from economic facts, he held, and biology is of no help ([1954](#schumpeter-1954)). So he was an evolutionary economist but not a Darwinian one, concludes [Geoffrey Hodgson](#hodgson-1997) (1997). [Richard Nelson](/positioning/persons/n/nelson/) and Sidney Winter took up his picture of competition through innovation in their evolutionary economics ([1982](#nelson-1982)), which they said could as well be called *neo-Schumpeterian*. The wider story is told under [economic change](/positioning/subjects/e/evolution/economic-change/).
 
-**Business cycles** are the rise and fall of the economy, and Schumpeter explains them by innovation. When one has succeeded others follow, and so innovations come in clusters. A railway is built through new country. Every place there now has a different value, nobody can calculate as before, and everything has to settle again. He distinguished three lengths, named after those who had described them: *Kitchin* cycles of about forty months, *Juglar* cycles of nine or ten years, and *Kondratieff* waves of nearly sixty. That there are just three is only a convenient way of describing, he wrote. Simon Kuznets, among others, doubted the long waves ([Jan Fagerberg](#fagerberg-2003), 2003).
+**Business cycles** are the rise and fall of the economy, and Schumpeter explains them by innovation. When one innovation has succeeded others follow, and so innovations come in clusters. A railway is built through new country. Every place there now has a different value, nobody can calculate as before, and everything has to settle again ([1939](#schumpeter-1939)). He distinguished three lengths, named after those who had described them: *Kitchin* cycles of about forty months, *Juglar* cycles of nine or ten years, and *Kondratieff* waves of nearly sixty. That there are just three is only a convenient way of describing, he wrote. Simon Kuznets, among others, doubted the long waves ([Jan Fagerberg](#fagerberg-2003), 2003).
 
 ---
 
@@ -44,13 +44,11 @@ summary: "Joseph Schumpeter was an Austrian-American economist for whom capitali
 
 **The end of capitalism** will come for Schumpeter from its success and not from its failure ([1942](#schumpeter-1942)). Innovation becomes the daily work of trained specialists, and the entrepreneur is no longer needed. And capitalism has taught people to ask for reasons everywhere, first of kings and popes and in the end of the owners of factories. "Can capitalism survive? No. I do not think it can." He meant this not as a prophecy, but as the direction in which things were moving.
 
-**Democracy as a method** means that democracy is a way of reaching decisions, and not an end in itself. A majority may also want to burn witches, and that would not make it right. Nor is there, he argues, a will of the people that politicians merely carry out. For the most part, says Schumpeter, this will is made, as advertising makes a wish. Democracy is therefore for him a *competition for political leadership*: voters do not decide the questions, but choose who will. This is now called the *elite theory of democracy*.
+**Democracy as a method** means that democracy is a way of reaching decisions, and not an end in itself ([1942](#schumpeter-1942)). A majority may also want to burn witches, and that would not make it right. Nor is there, he argues, a will of the people that politicians merely carry out. For the most part, says Schumpeter, this will is made, as advertising makes a wish. Democracy is therefore for him a *competition for political leadership*: voters do not decide the questions, but choose who will. This is now called the *elite theory of democracy*.
 
 ---
 
 ## Criticism
-
-**Not a Darwinian.** Schumpeter may rightly be called an evolutionary economist, holds [Geoffrey Hodgson](#hodgson-1997) (1997), but there are no good grounds for calling his approach Darwinian, as others had done.
 
 **An equal say.** Many defend democracy because whoever has to obey laws should have an equal say in them. For them it is not enough to choose who decides, as in Schumpeter's account ([Tom Christiano and Sameer Bajaj](#christiano-2024)).
 
@@ -61,7 +59,7 @@ summary: "Joseph Schumpeter was an Austrian-American economist for whom capitali
 - <span id="christiano-2024"></span>**Christiano, Tom** and Sameer Bajaj (2024). [Democracy](https://plato.stanford.edu/entries/democracy/). *Stanford Encyclopedia of Philosophy* (first published 27 July 2006; substantive revision 18 June 2024).
 - <span id="fagerberg-2003"></span>**Fagerberg, Jan** (2003). [Schumpeter and the revival of evolutionary economics: an appraisal of the literature](https://doi.org/10.1007/s00191-003-0144-1). *Journal of Evolutionary Economics* 13(2): 125–159. Open copy: [working paper, University of Oslo](https://www.sv.uio.no/tik/forskning/forskergrupper/innovasjonsgruppen/InnoWP/archive/wpno001-2003.pdf).
 - <span id="hodgson-1997"></span>**[Hodgson, Geoffrey M.](https://en.wikipedia.org/wiki/Geoffrey_Hodgson)** (1997). [The evolutionary and non-Darwinian economics of Joseph Schumpeter](https://doi.org/10.1007/s001910050038). *Journal of Evolutionary Economics* 7(2): 131–145.
-- <span id="nelson-1982"></span>**Nelson, Richard R.** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
+- <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
 - <span id="nobel-2025"></span>**Royal Swedish Academy of Sciences** (2025). [The Prize in Economic Sciences 2025: press release](https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/). NobelPrize.org.
 - <span id="schumpeter-1911"></span>**Schumpeter, Joseph A.** (1911). *Theorie der wirtschaftlichen Entwicklung*. Duncker & Humblot. English: *The Theory of Economic Development*. Cambridge, Mass.: Harvard University Press, 1934.
 - <span id="schumpeter-1939"></span>**Schumpeter, Joseph A.** (1939). *Business Cycles: A Theoretical, Historical, and Statistical Analysis of the Capitalist Process*, 2 vols. New York: McGraw-Hill.
@@ -71,4 +69,4 @@ summary: "Joseph Schumpeter was an Austrian-American economist for whom capitali
 
 ---
 
-See also: [Political philosophy](/positioning/subjects/p/political-philosophy/)
+See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/)

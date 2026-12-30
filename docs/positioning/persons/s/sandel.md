@@ -12,7 +12,7 @@ summary: "Michael Sandel is an American political philosopher who argues that pu
 
 {% include person-summary.html %}
 
-[Sandel](https://www.fpa.es/en/princess-of-asturias-awards/laureates/2018-michael-j-sandel/) was born in Minnesota in 1953. He went to Oxford to study economics and turned there to philosophy, which he learned from [Charles Taylor](/positioning/persons/t/taylor/), Ronald Dworkin and Alan Montefiore. Since 1980 he has taught at Harvard, where more than 15,000 students have taken his course *Justice*. A book with [the same title](#sandel-2009) appeared in 2009.
+[Sandel](https://www.fpa.es/en/princess-of-asturias-awards/laureates/2018-michael-j-sandel/) was born in Minnesota in 1953. He went to Oxford to study economics and turned there to philosophy, which he learned from [Charles Taylor](/positioning/persons/t/taylor/). Since 1980 he has taught at Harvard, where more than 15,000 students have taken his course *Justice*. A book with [the same title](#sandel-2009) appeared in 2009.
 
 ---
 
@@ -32,29 +32,25 @@ summary: "Michael Sandel is an American political philosopher who argues that pu
 
 ## Citizens
 
-**Civic republicanism** is the view that to be free is to share in governing oneself with others. In [*Democracy's Discontent*](#sandel-1996) (1996) Sandel sets it against what he calls the *procedural republic*, which only secures rights and fair procedures. Self-government, he argues, needs virtues that a society has to cultivate. An economy, too, should therefore be judged by the kind of citizens it brings forth, and not only by wealth and fairness. Thomas Jefferson had opposed large factories for this reason.
-
-**The common good** is for Sandel what citizens have to deliberate about together. It is more than the sum of what each prefers.
+**Civic republicanism** is the view that to be free is to share in governing oneself with others. In [*Democracy's Discontent*](#sandel-1996) (1996) Sandel sets it against what he calls the *procedural republic*, which only secures rights and fair procedures. Self-government, he argues, needs virtues that a society has to cultivate. Citizens have to deliberate about the *common good*, which is more than the sum of what each prefers. An economy, too, should therefore be judged by the kind of citizens it brings forth, and not only by wealth and fairness. Thomas Jefferson had opposed large factories for this reason.
 
 ---
 
 ## Markets and merit
 
-**The moral limits of markets.** There are two objections to buying and selling everything, Sandel holds ([1998b](#sandel-1998b); [*What Money Can't Buy*](#sandel-2012), 2012). The first is about *fairness*: the poor who sell a kidney do not choose freely. Under fair conditions this objection falls away. The second is about *corruption*: some goods are degraded when they are sold, whoever sells them. It would stand even if everybody were well off.
+**The moral limits of markets.** There are two objections to buying and selling everything, Sandel holds ([1998b](#sandel-1998b); [*What Money Can't Buy*](#sandel-2012), 2012). The first is about *fairness*: the poor who sell a kidney do not choose freely. Under fair conditions this objection falls away. The second is about *corruption*: some goods are degraded when they are sold, whoever sells them. It would stand even if everybody were well off. Money can change the thing that is paid for, he adds. Some kindergartens in Israel introduced a fine for parents who came late, and more parents came late. What had been an obligation to the teachers was now a service with a price ([Reith Lectures](#sandel-2009b), 2009).
 
-**Money is not neutral.** It can change the thing that is paid for, Sandel holds. Some kindergartens in Israel introduced a fine for parents who came late, and more parents came late. What had been an obligation to the teachers was now a service with a price ([Reith Lectures](#sandel-2009b), 2009).
-
-**Meritocracy** is rule and reward by *merit*, by talent and effort. In [*The Tyranny of Merit*](#sandel-2020) (2020) Sandel does not object to choosing the best surgeon. He objects to the belief that the successful deserve what they earn. Even with perfectly equal chances it would make the winners proud and forgetful of their luck, and teach the others that they have only themselves to blame. This, he says, wears away the common good ([2021](#sandel-2021)). He suggests that universities [draw lots](#sandel-2021) among all applicants who are qualified.
+**Meritocracy** is rule and reward by *merit*, by talent and effort. In [*The Tyranny of Merit*](#sandel-2020) (2020) Sandel does not object to choosing the best surgeon. He objects to the belief that the successful deserve what they earn. Even with perfectly equal chances this belief would make the winners proud and forgetful of their luck, and teach the others that they have only themselves to blame. This, he says, wears away the common good ([2021](#sandel-2021)). He suggests that universities [draw lots](#sandel-2021) among all applicants who are qualified.
 
 ---
 
 ## Criticism
 
-**Ties can be questioned.** Liberals need not deny that we find ourselves with ties and aims, answered [Will Kymlicka](#kymlicka-1989) (1989). They need only hold that none of these is beyond question ([Bell](#bell-2024)).
+**Revisable ends.** Liberals need not deny that we find ourselves with ties and aims, answered [Will Kymlicka](#kymlicka-1989) (1989). They need only hold that none of these is beyond question ([Bell](#bell-2024)).
 
-**A political conception.** In [*Political Liberalism*](#rawls-1993) (1993) Rawls offers justice as a political conception for citizens who disagree about the good, and not as a theory of the self. Sandel replied to it in a [review](#sandel-1994) of 1994.
+**A political conception.** In [*Political Liberalism*](#rawls-1993) (1993) Rawls offers justice as a political conception for citizens who disagree about the good, and not as a theory of the self. Sandel answered in a [review](#sandel-1994) that some questions cannot be settled while the moral ones behind them are set aside. Whether abortion should be allowed, for example, depends for him on what one thinks of the unborn child.
 
-**What a sale expresses.** Some object to a sale because of what it says about the thing that is sold. What a sale expresses differs from culture to culture, answer [Jason Brennan and Peter Jaworski](#brennan-2015) (2015). So that a sale seems disrespectful to us does not yet show that it is wrong.
+**What a sale expresses.** That some goods are degraded when they are sold is an objection to what the sale says about them. What a sale expresses differs from culture to culture, answer [Jason Brennan and Peter Jaworski](#brennan-2015) (2015). So that a sale seems disrespectful to us does not yet show that it is wrong.
 
 **Pride or power.** *The Tyranny of Merit* blames proud graduates too much, and the owners of firms too little, objects [Elizabeth Anderson](#anderson-2021) (2021). For her it is not enough that the educated respect workers. Workers need power against their employers.
 
