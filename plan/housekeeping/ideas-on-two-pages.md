@@ -143,3 +143,12 @@ Paths under `docs/positioning/`; persons by name.
 | *Evolution and Ethics* | Huxley, Spencer, `subjects/d/darwinism/social-darwinism` |
 | The Wallace Line | Huxley, Wallace |
 | Speech community | Hymes, Gumperz |
+| Three kinds of translation; what a language must say | Jakobson, `subjects/t/translation-theory/equivalence-and-purpose` |
+| "Les Chats" | Jakobson, Lévi-Strauss |
+| The will to believe, with Clifford | James, `subjects/p/pragmatism` |
+| Truth and usefulness, with Russell's objection | James, Russell, `subjects/p/pragmatism` |
+| Pure experience, with the room | James, `subjects/m/metaphysics/where-the-stances-combine` |
+| Vicious intellectualism, with the rider | James, Bradley |
+| The mind does not only copy | James, Spencer |
+| The diary sentence on free will | James, Renouvier |
+| A machine serves a purpose but has none | Jonas, Wiener |
