@@ -40,7 +40,7 @@ summary: "Thomas Hunt Morgan was an American geneticist who, with his students, 
 
 **Mutation** is for Morgan a new character that appears suddenly and is inherited. He had begun to breed flies partly in order to test the theory of [Hugo de Vries](/positioning/persons/d/de-vries/), by which new species arise in one leap. He found only changes in single characters.
 
-**Natural selection**, for the later Morgan, spreads those mutations that are useful, but does not determine which come next ([1916](#morgan-1916)). In [1903](#morgan-1903) he had still denied that it explains new species. How the theories of Mendel and Darwin were joined is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Natural selection**, for the later Morgan, spreads those mutations that are useful, but does not determine which come next ([1916](#morgan-1916)). In [1903](#morgan-1903) he had still denied that it explains new species. How the theories of Mendel and Darwin were joined is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **Development** raises a question that heredity leaves open: if every cell of the body has all the genes, why do the cells differ? Morgan asks it ([1934b](#morgan-1934b), and [*Embryology and Genetics*](#morgan-1934), 1934). Perhaps not all genes work at the same time, he suggests, and different parts of the egg act differently on them. The first of these thoughts is now called *differential gene expression*.
 

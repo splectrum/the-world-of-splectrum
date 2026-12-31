@@ -48,7 +48,7 @@ summary: "Edward O. Wilson was an American biologist who studied ants, argued th
 
 ## Criticism
 
-**Biological determinism.** Sociobiology takes behaviour to be fixed by genes, and so the existing order to be given by nature, objected [a group of scientists, teachers, doctors and students](#allen-1975) (1975), among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/). Wilson answered that he had said the opposite: what is so does not show what ought to be ([1975b](#wilson-1975b)). [Philip Kitcher](/positioning/persons/k/kitcher/) ([1985](#kitcher-1985)) found it unfair to say that Wilson held everything to be fixed by the genes, but judged that the bold claims about people are not supported. More is told under [after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**Biological determinism.** Sociobiology takes behaviour to be fixed by genes, and so the existing order to be given by nature, objected [a group of scientists, teachers, doctors and students](#allen-1975) (1975), among them [Stephen Jay Gould](/positioning/persons/g/gould/) and [Richard Lewontin](/positioning/persons/l/lewontin/). Wilson answered that he had said the opposite: what is so does not show what ought to be ([1975b](#wilson-1975b)). [Philip Kitcher](/positioning/persons/k/kitcher/) ([1985](#kitcher-1985)) found it unfair to say that Wilson held everything to be fixed by the genes, but judged that the bold claims about people are not supported. More is told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 ---
 
@@ -77,4 +77,4 @@ summary: "Edward O. Wilson was an American biologist who studied ants, argued th
 
 ---
 
-See also: [Darwinism](/positioning/subjects/d/darwinism/) · [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism](/positioning/subjects/d/darwinism/) · [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

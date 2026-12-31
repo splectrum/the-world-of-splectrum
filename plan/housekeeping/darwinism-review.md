@@ -1,6 +1,6 @@
 # Darwinism: review before the rework
 
-Reviewer report of 2026-12-25 on three pages under `docs/positioning/subjects/d/darwinism/`: `index.md`, `the-mechanism.md`, `common-descent.md`. Not yet applied. Checked against the site only; *needs a source* goes to the researcher. Finding numbers (N39 and so on) are those of the site review, part 2d-1, in git at fb0186bb. The later rework of *After the Synthesis* may have settled a point: look first.
+Reviewer report of 2026-12-25 on three pages under `docs/positioning/subjects/d/darwinism/`: `index.md`, `the-mechanism.md`, `common-descent.md`. Carried out in the quality review of 2026-12-31 (letter D), so this file can go once Jules agrees. Checked against the site only; *needs a source* goes to the researcher. Finding numbers (N39 and so on) are those of the site review, part 2d-1, in git at fb0186bb. The later rework of *After the Synthesis* may have settled a point: look first.
 
 **Verdicts**
 

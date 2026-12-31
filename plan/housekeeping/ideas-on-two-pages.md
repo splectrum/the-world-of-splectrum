@@ -417,3 +417,23 @@ Paths under `docs/positioning/`; persons by name.
 | The frame problem | McCarthy, Dennett, `subjects/c/cognition/cognitive-science` |
 | Bitbol and Luisi, Villalobos and Ward | `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology` |
 | Recollection, white paper, the marble with veins | Plato, Locke, Leibniz, `subjects/n/nativism`, `subjects/c/cognition/philosophy/core` |
+| Dual inheritance, memes, cultural attraction | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/cultural-evolution`, Dawkins, Sperber |
+| Universal Darwinism, Lewontin's conditions, Witt | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution`, Lewontin |
+| Routines as genes; Fracchia and Lewontin on history | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution`, `subjects/p/philosophy-of-history/deep-time-and-evolution`, Nelson |
+| Cheater detection; modules of the mind | Cosmides, `subjects/d/darwinism/cultural-extensions` |
+| Epigenetic inheritance | `subjects/d/darwinism/after-the-synthesis`, `subjects/e/evolution/lamarck` |
+| Punctuated equilibrium | Gould, Eldredge, `subjects/d/darwinism/after-the-synthesis` |
+| Hamilton's rule; group selection; evolutionarily stable strategies | Hamilton, Wynne-Edwards, Williams, D. S. Wilson, Maynard Smith, `subjects/d/darwinism/after-the-synthesis` |
+| Neutral theory | Kimura, Ohta, `subjects/d/darwinism/after-the-synthesis` |
+| Runaway selection; parental investment | Fisher, Trivers, `subjects/d/darwinism/the-mechanism` |
+| Mendelians and biometricians; genetic drift and the landscape | W. Bateson, Pearson, Mendel, Wright, `subjects/d/darwinism/integration-with-genetics` |
+| Three domains, gene transfer, endosymbiosis | Woese, Doolittle, Margulis, `subjects/d/darwinism/common-descent` |
+| The name social Darwinism; survival of the fittest | Hofstadter, Spencer, Wallace, `subjects/d/darwinism/social-darwinism` |
+| Usage-based learning, statistical learning, core knowledge | `subjects/d/developmental-psychology`, `subjects/n/nativism` |
+| Zone of proximal development, scaffolding | Vygotsky, `subjects/d/developmental-psychology`, `subjects/c/constructivism` |
+| Stages, object permanence, conservation | Piaget, `subjects/d/developmental-psychology` |
+| Attachment; Gilligan and care | Bowlby, `subjects/d/developmental-psychology`, `subjects/e/ethics` |
+| Structure and centre, iterability, différance, justice, the dispute with Searle | Derrida, `subjects/d/deconstruction`, `subjects/s/structuralism` |
+| Heteroglossia, polyphony, chronotope, carnival, surplus of seeing | Bakhtin, `subjects/d/dialogism` |
+| Multiaccentuality, inner speech, the two schools | Voloshinov, `subjects/d/dialogism` |
+| Frege's microscope; Leibniz's signs; the score; the suburbs of language | Frege, Leibniz, Goodman, Wittgenstein, `subjects/d/domain-specific-languages/the-pattern-beyond-software` |

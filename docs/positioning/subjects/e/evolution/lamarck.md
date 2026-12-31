@@ -35,7 +35,7 @@ The claim's twentieth century had two cases remembered for more than their scien
 
 ## Epigenetics
 
-The word returned to biology with epigenetic inheritance, the passing on of states of gene expression, through DNA methylation and other marks, without change to the DNA sequence. [Eva Jablonka and Marion Lamb](#jablonka-1995)'s *Epigenetic Inheritance and Evolution: The Lamarckian Dimension* (1995) and *[Evolution in Four Dimensions](#jablonka-2005)* (2005) take the label on deliberately, with genetic, epigenetic, behavioural and symbolic inheritance as four systems. Whether such marks persist long enough to matter for evolution, or are reset each generation, is argued under [After the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+The word returned to biology with epigenetic inheritance, the passing on of states of gene expression, through DNA methylation and other marks, without change to the DNA sequence. [Eva Jablonka and Marion Lamb](#jablonka-1995)'s *Epigenetic Inheritance and Evolution: The Lamarckian Dimension* (1995) and *[Evolution in Four Dimensions](#jablonka-2005)* (2005) take the label on deliberately, with genetic, epigenetic, behavioural and symbolic inheritance as four systems. Whether such marks persist long enough to matter for evolution, or are reset each generation, is argued under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 ## The word in other homes
 

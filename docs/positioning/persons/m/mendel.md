@@ -42,13 +42,13 @@ The names of the laws are later than Mendel ([Monaghan and Corcos](#monaghan-198
 
 **An exception: hawkweeds.** In these the hybrids gave young all like themselves, the opposite of the peas. Mendel took both for cases of some higher law ([letters to Nägeli](#mendel-1950)). Later it was found that hawkweeds can make seed without pollen, and that such young are copies of the plant they come from.
 
-**The recognition of 1900.** The paper went to more than a hundred libraries and societies, and little came of it until the botanists de Vries, Carl Correns and Erich Tschermak brought it to notice. How Mendel's laws were joined with Darwin's theory is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**The recognition of 1900.** The paper went to more than a hundred libraries and societies, and little came of it until the botanists de Vries, Carl Correns and Erich Tschermak brought it to notice. How Mendel's laws were joined with Darwin's theory is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 
 ## Criticism
 
-**Two kinds or many shades.** The zoologist [W. F. R. Weldon](#weldon-1902) (1902) found every shade from green to yellow in one variety that seedsmen sold, and doubted that Mendel's two kinds are always clearly apart. He also objected that Mendel leaves out all ancestors but the parents. [William Bateson](/positioning/persons/b/bateson-w/) replied that there may be steps between the seeds, while the germ cells carry one or the other. The debate between Mendel's followers and the *biometricians*, who studied heredity by measuring and by statistics, is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Two kinds or many shades.** The zoologist [W. F. R. Weldon](#weldon-1902) (1902) found every shade from green to yellow in one variety that seedsmen sold, and doubted that Mendel's two kinds are always clearly apart. He also objected that Mendel leaves out all ancestors but the parents. [William Bateson](/positioning/persons/b/bateson-w/) replied that there may be steps between the seeds, while the germ cells carry one or the other. The debate between Mendel's followers and the *biometricians*, who studied heredity by measuring and by statistics, is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **Mendel's numbers.** By [Fisher](#fisher-1936)'s calculation (1936) Mendel's counts lie nearer to the rule than chance would lead one to expect. [Noel Ellis and others](#ellis-2019) (2019) find nothing remarkable in them, and [Gregory Radick](#radick-2015) (2015) grants that they are improbably good but sees no evidence of fraud.
 

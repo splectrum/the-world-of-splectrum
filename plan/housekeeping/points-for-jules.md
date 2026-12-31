@@ -93,7 +93,6 @@ Wording on Jules's own pages (posts, seed, rings, reality, language, vocabulary)
 - James stands with the tough-minded; he offered pragmatism as a mediator between the two.
 
 **Dialogism, pragmatism, deconstruction, cybernetics**
-- *Heteroglossia* is used for two voices in one utterance; the usual term for that is double-voiced discourse.
 - Dewey: in *Art as Experience* (1934) the word is interaction; transaction came later. "Widens the aesthetic to all experience": he ties it to complete experience.
 
 **Ethics**
@@ -182,7 +181,7 @@ Wording on Jules's own pages (posts, seed, rings, reality, language, vocabulary)
 
 ## Choices on subject pages
 
-- **Titles.** *The mechanism* hides natural and sexual selection. *Beyond the Western frame* and *Identity and significance* were kept. Changed, yours to change back: *How far cognition reaches* (was *Cognition as a property of life*), *Cognition in philosophy* (was *Cognition in core philosophy*), *Cognition in the brain* (was *Process models of the brain*), *Notation beyond software*, *The philosophical debate on emergence*, *Reading on emergence*, *Emergence and mechanism*.
+- **Titles.** *Beyond the Western frame* and *Identity and significance* were kept. Changed, yours to change back: *Darwinism: natural and sexual selection* (was *The mechanism*), *Darwinism and genetics* (was *The integration with genetics*), *How far cognition reaches* (was *Cognition as a property of life*), *Cognition in philosophy* (was *Cognition in core philosophy*), *Cognition in the brain* (was *Process models of the brain*), *Domain-specific notation beyond software*, *The philosophical debate on emergence*, *Reading on emergence*, *Emergence and mechanism*.
 - **Deconstruction**: one sentence on the Cambridge protest of 1992, or leave it out?
 - **Psychoanalysis**: keep it as a subject page?
 - **Legal pluralism**: a page, a part of *The one and the many*, or not at all?

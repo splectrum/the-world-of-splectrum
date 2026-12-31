@@ -48,7 +48,7 @@ summary: "Motoo Kimura was a Japanese geneticist who held that most changes in t
 
 **The episodic clock.** The molecular clock does not run evenly, objected [John Gillespie](#gillespie-1984) (1984), and he saw selection at work in this. When surroundings change, several changes are selected in quick succession, and then little happens for a long time. Kimura [answered](#kimura-1991) that selection is brought in here at will to fit the figures, and that the neutral theory is simpler and can be tested.
 
-**Evidence from whole genomes.** Whole genomes can now be compared, and [Andrew Kern and Matthew Hahn](#kern-2018) (2018) find selection at work everywhere in them. The neutral theory has to be given up as a general account, they conclude. The reply is told under [after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**Evidence from whole genomes.** Whole genomes can now be compared, and [Andrew Kern and Matthew Hahn](#kern-2018) (2018) find selection at work everywhere in them. The neutral theory has to be given up as a general account, they conclude. The reply is told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 ---
 

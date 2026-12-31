@@ -7,7 +7,7 @@ Beside this file:
 - `pages-to-rework.md`: the pages, with their faults, heaviest first.
 - `ideas-on-two-pages.md`: ideas that two or more pages tell at the same length, with a proposal for the page that carries them; filled during the quality review, done later.
 - `points-for-jules.md`: wording on Jules's own pages, choices, and sources to ask for.
-- `darwinism-review.md`: the review of three Darwinism pages, ready to be applied.
+- `darwinism-review.md`: the review of three Darwinism pages; carried out on 2026-12-31, can go once Jules agrees.
 - `notes/`: the checked facts for pages that are still on the list. A note goes when its page is done.
 - `tools/`: scripts and the briefs for the agents.
 
@@ -15,10 +15,9 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A, B and C are done, and D is next, on Jules's word (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
+The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to D are done, and E is next, on Jules's word (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
 
-1. **23 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score, but the Darwinism review found one that does: *The mechanism*. Suggested batches:
-   - Darwinism: *The mechanism*, *Common descent*, *Integration with genetics*, the landing. The review is ready for all but *Integration with genetics*.
+1. **19 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score. The quality review takes them in the order of the letters. Suggested batches:
    - Philosophy of history: *Critiques of progress*, *Historical time*.
    - Evolution: *Cosmic evolution*, *The criterion*, *Mineral evolution*, *Cultural evolution*, *The word*.
    - Kafka, Git, URI, XPath: eleven pages. All stay, since engineering leans on them. For Kafka and Git a light repair was proposed and not yet agreed. Check against the current versions: Kafka's queues and follower reads, Git 3.0 (SHA-256, reftable), the sale of Confluent to IBM, the adoption figures. With them a reference check of the four older Avro pages.
@@ -34,7 +33,7 @@ The quality review runs through the person pages letter by letter; all letters a
 - `subjects/e/evolution/biology`: Van Valen "defined" evolution in 1973; there it is put as a plausible argument, the flat definition is in "Energy and evolution" (1976).
 - `subjects/index`: "each looks at one subject across all the fields that use it" does not fit every meta subject.
 - `subjects/u/uri/index`: the description is 164 characters, the limit is 160.
-- `subjects/d/darwinism/the-mechanism` and `subjects/k/kafka/distribution-and-durability` have no opening paragraph above the first heading (they are on the list of pages).
+- `subjects/k/kafka/distribution-and-durability` has no opening paragraph above the first heading (it is on the list of pages).
 - The seed vocabulary entry on Merleau-Ponty and the ring *Epistemology* ("not in correspondence to a ready-made reality alone", said of Peirce and Rorty together): look once whether link and wording still fit.
 - The post of 2026-04-11 uses David Wheeler's first assembler and does not link his page.
 

@@ -48,7 +48,7 @@ summary: "Richard Lewontin was an American geneticist who measured how much livi
 
 ## Human beings
 
-**Biological determinism** is the claim that genes explain behaviour and social position. Lewontin opposed it in a letter that he signed with others against the *sociobiology* of [Edward O. Wilson](/positioning/persons/w/wilson/) ([1975](#allen-1975)), and in [*Not in Our Genes*](#lewontin-1984) (1984, with Steven Rose and Leon Kamin). He did not deny that human behaviour has genetic components, but he held that such theories justify things as they are. The dispute is told under [after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**Biological determinism** is the claim that genes explain behaviour and social position. Lewontin opposed it in a letter that he signed with others against the *sociobiology* of [Edward O. Wilson](/positioning/persons/w/wilson/) ([1975](#allen-1975)), and in [*Not in Our Genes*](#lewontin-1984) (1984, with Steven Rose and Leon Kamin). He did not deny that human behaviour has genetic components, but he held that such theories justify things as they are. The dispute is told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 **The apportionment of human diversity.** About 85 per cent of human genetic variety is found within any one people, 8 per cent between peoples of the same race, and 6 per cent between races ([1972](#lewontin-1972)). Lewontin concluded that the division into races has almost no meaning in genetics. Later counts with far more genes gave much the same figures ([Novembre](#novembre-2022)).
 

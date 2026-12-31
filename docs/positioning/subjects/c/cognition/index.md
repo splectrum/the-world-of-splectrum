@@ -37,7 +37,7 @@ What does it take to know something, and who or what can do it? *Cognition* is t
 
 **[Language and thought](/positioning/subjects/l/language/language-and-thought/)**: do people who speak different languages think differently? How far the words one has steer what one notices and remembers has been tested with colours, directions and time.
 
-**[Evolutionary psychology](/positioning/subjects/d/darwinism/cultural-extensions/#evolutionary-psychology)**: is the mind made of many special abilities that were once useful to our ancestors? So hold [Leda Cosmides](/positioning/persons/c/cosmides/) and [John Tooby](/positioning/persons/t/tooby/), and others object.
+**[Evolutionary psychology](/positioning/subjects/d/darwinism/cultural-extensions/#the-mind-as-a-product-of-selection)**: is the mind made of many special abilities that were once useful to our ancestors? So hold [Leda Cosmides](/positioning/persons/c/cosmides/) and [John Tooby](/positioning/persons/t/tooby/), and others object.
 
 **[How far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/)**: where does cognition begin and end? With animals (*Umwelt*, *Morgan's canon*), with cells (*sense-making*), or not even there (the *cognitive light cone*, the *Markov blanket*)? What living things without nerves can do is told under [basal cognition](/positioning/subjects/b/basal-cognition/), how a cell makes itself under [autopoiesis](/positioning/subjects/a/autopoiesis/), the signs that cells exchange under [biosemiotics](/positioning/subjects/b/biosemiotics/), and what animals signal to one another under [animal communication](/positioning/subjects/l/language/biology/animal-communication/). What life itself is, is asked under [life](/positioning/subjects/l/life/).
 

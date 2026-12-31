@@ -18,7 +18,7 @@ summary: "Sewall Wright was an American geneticist who helped to found the mathe
 
 ## Genes in populations
 
-**Population genetics** is the mathematical study of how the frequencies of genes change in populations. [Fisher](/positioning/persons/f/fisher/), [Haldane](/positioning/persons/h/haldane/) and Wright founded it in the 1920s and 1930s ([Samir Okasha](#okasha-2022)). Wright's main paper is "Evolution in Mendelian populations" ([1931](#wright-1931)). The wider history is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Population genetics** is the mathematical study of how the frequencies of genes change in populations. [Fisher](/positioning/persons/f/fisher/), [Haldane](/positioning/persons/h/haldane/) and Wright founded it in the 1920s and 1930s ([Samir Okasha](#okasha-2022)). Wright's main paper is "Evolution in Mendelian populations" ([1931](#wright-1931)). The wider history is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **Genetic drift** is the change of a gene's frequency by chance. It happens in every generation, most strongly in small populations, and over many generations it can bring about large changes ([Roberta Millstein](#millstein-2016)). Wright gave it an essential part in evolution. He calculated how frequencies spread out under selection, mutation, migration and chance ([1931](#wright-1931)).
 

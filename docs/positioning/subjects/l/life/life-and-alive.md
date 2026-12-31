@@ -25,7 +25,7 @@ A shell on the beach is not alive, and neither is the oxygen in the air. Yet bot
 
 **Organism and environment.** An earthworm lives in tunnels that it has dug. An environment is not there first, waiting to be filled, held [Richard Lewontin](/positioning/persons/l/lewontin/) ([2000](#lewontin-2000)): the organism settles by what it does which things around it matter, and changes them. Organism and environment make each other.
 
-**Niche construction.** A beaver's dam makes the pond in which its young will live. In this way living things also change the selection that acts on them and their descendants, hold [John Odling-Smee, Kevin Laland and Marcus Feldman](#odling-smee-2003) (2003). What is left behind they call an *ecological inheritance*. Whether this is a cause of evolution of its own is disputed, as told under [after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/#surroundings-and-inheritance).
+**Niche construction.** A beaver's dam makes the pond in which its young will live. In this way living things also change the selection that acts on them and their descendants, hold [John Odling-Smee, Kevin Laland and Marcus Feldman](#odling-smee-2003) (2003). What is left behind they call an *ecological inheritance*. Whether this is a cause of evolution of its own is disputed, as told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/#surroundings-and-inheritance).
 
 **The extended phenotype.** For [Richard Dawkins](/positioning/persons/d/dawkins/) ([1982](#dawkins-1982)) the dam is an effect of the beaver's genes as much as its tail is. What genes bring about does not stop at the skin.
 
