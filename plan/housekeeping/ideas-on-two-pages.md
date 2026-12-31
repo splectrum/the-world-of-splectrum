@@ -508,3 +508,11 @@ Paths under `docs/positioning/`; persons by name.
 | The standing of science among the forms | `subjects/s/symbolic-forms`, `persons/c/cassirer` |
 | Generalisation in the theory of rasa | `subjects/r/rasa`, `persons/a/abhinavagupta` |
 | The semiosphere | `subjects/s/semiotics`, `subjects/b/biosemiotics` |
+| Bender and Koller's octopus | `subjects/t/translation-theory/machine-translation`, `subjects/c/ct/category-theory-of-language` |
+| Dissipative structures; Bénard cells | `subjects/t/thermodynamics/away-from-equilibrium`, `persons/p/prigogine`, `subjects/p/phase-transitions`, `subjects/l/life/life-and-energy` |
+| The principle of charity | `subjects/t/translation-theory/the-original-and-the-untranslatable`, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| Schleiermacher, Goethe and Humboldt on translating | `subjects/t/translation-theory/the-foreign-and-the-home`, their person pages |
+| Clausius, Boltzmann and Gibbs entropy | `subjects/t/thermodynamics/what-entropy-is`, `subjects/t/thermodynamics/the-laws-and-the-reduction`, `subjects/e/entropy` |
+| Entropy relative to a coupling | `subjects/t/thermodynamics/what-entropy-is`, `persons/r/rovelli` |
+| Three kinds of translation; "I hired a worker" | `subjects/t/translation-theory/equivalence-and-purpose`, `persons/j/jakobson` |
+| Maxwell's demon | `subjects/t/thermodynamics/information-and-computation`, `persons/m/maxwell` |

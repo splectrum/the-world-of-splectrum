@@ -32,7 +32,7 @@ summary: "Friedrich Schleiermacher was a German theologian and philosopher who w
 
 ## Translation
 
-**Two ways of translating.** The translator either leaves the author in peace and moves the reader towards the author, or leaves the reader in peace and moves the author towards the reader. To mix the two gives a most unreliable result, Schleiermacher held ([1813](#schleiermacher-1813)). He chose the first. The translation, he held, should bend its own language, so that the reader feels what is foreign, and the language is enriched by it ([Forster](#forster-2022)). The question is told further under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
+**Two ways of translating.** The translator either leaves the author in peace and moves the reader towards the author, or leaves the reader in peace and moves the author towards the reader. To mix the two gives a most unreliable result, Schleiermacher held ([1813](#schleiermacher-1813)). He chose the first. The translation, he held, should bend its own language, so that the reader feels what is foreign, and the language is enriched by it ([Forster](#forster-2022)). The question is told further under [word, sense and the foreign](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
 
 ---
 

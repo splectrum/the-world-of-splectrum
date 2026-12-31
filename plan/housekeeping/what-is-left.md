@@ -15,13 +15,13 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to S are done (Life at rest), and the rest follows (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
+The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to T are done (Life at rest), and the rest follows (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
 
 1. **6 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score. The quality review takes them in the order of the letters. Suggested batches:
    - Philosophy of history: *Critiques of progress*, *Historical time*.
    - URI, XPath. Both stay, since engineering leans on them. With them a reference check of the four older Avro pages.
 2. **74 person pages and 3 subject pages that lost something** (`pages-to-rework.md`). Beauvoir, Latour, Humboldt, Ghiselin and Di Paolo come first.
-3. **Pages with much quotation.** More than fifteen per cent of the text is quotation on some subject pages of the letters T to Z. Most were never screened for this.
+3. **Pages with much quotation.** More than fifteen per cent of the text is quotation on some subject pages of the letters U to Z. Most were never screened for this.
 
 ## 2. Small slips
 

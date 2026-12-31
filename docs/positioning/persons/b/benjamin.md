@@ -24,7 +24,7 @@ summary: "Walter Benjamin was a German critic and philosopher who wrote on art i
 
 **Pure language** is what all languages mean together and none of them can say alone ([1923](#benjamin-1923)). Two languages mean bread by different words and in different ways, and in this they complete each other. A translation lets one glimpse where all of them are heading.
 
-**Literal translation** follows from this. A translation should fit the original as one shard of a broken vessel fits another: not resemble its sense, but take on its way of meaning, as literally as possible ([1923](#benjamin-1923)). More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**Literal translation** follows from this. A translation should fit the original as one shard of a broken vessel fits another: not resemble its sense, but take on its way of meaning, as literally as possible ([1923](#benjamin-1923)). More is told under [indeterminacy and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 
@@ -64,7 +64,7 @@ summary: "Walter Benjamin was a German critic and philosopher who wrote on art i
 
 **Adorno on autonomous art.** Art that serves only itself need not be reactionary, objected [Theodor Adorno](#adorno-1936) in a letter of 1936. Benjamin, he wrote, had too casually carried the magic of the aura over to it, and flatly called it counter-revolutionary.
 
-**De Man on pure language.** There never was a whole vessel, objected [Paul de Man](/positioning/persons/d/de-man/) ([1985](#de-man-1985)). For de Man pure language exists only as a break that runs through all languages. More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**De Man on pure language.** There never was a whole vessel, objected [Paul de Man](/positioning/persons/d/de-man/) ([1985](#de-man-1985)). For de Man pure language exists only as a break that runs through all languages. More is told under [indeterminacy and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 **Derrida on divine violence.** A violence that stands above all law could be used to justify political violence, even the Holocaust, feared [Jacques Derrida](/positioning/persons/d/derrida/) ([1990](#derrida-1990)). He gives no evidence for this, Irving Wohlfarth answered (quoted by [Osborne and Charles](#osborne-2025)).
 

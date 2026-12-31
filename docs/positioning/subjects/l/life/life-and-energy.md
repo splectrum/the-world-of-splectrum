@@ -25,7 +25,7 @@ To stay alive, a living thing has to take in matter and energy and give them off
 
 ## Order without life
 
-**Dissipative structures.** Living things are not alone in keeping their order by a supply from outside. A crystal is ordered too, but once formed it needs nothing more. When a liquid is heated from below, a rolling pattern can appear in it, which lasts only as long as the heat flows through. [Ilya Prigogine](/positioning/persons/p/prigogine/) called such order a *dissipative structure*, and saw it in living beings too ([1977](#prigogine-1977)). The physics is told under [away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/).
+**Dissipative structures.** Living things are not alone in keeping their order by a supply from outside. A crystal is ordered too, but once formed it needs nothing more. When a liquid is heated from below, a rolling pattern can appear in it, which lasts only as long as the heat flows through. [Ilya Prigogine](/positioning/persons/p/prigogine/) called such order a *dissipative structure*, and saw it in living beings too ([1977](#prigogine-1977)). The physics is told under [non-equilibrium thermodynamics](/positioning/subjects/t/thermodynamics/away-from-equilibrium/).
 
 **The flame** comes closer still to a living thing. It takes in matter and gives off energy. It grows, and it even reproduces, by its sparks, as [Norman Horowitz](#horowitz-1966) (1966) pointed out. "Life processes energy, but so does fire", writes [Carlos Mariscal](#mariscal-2026) (2026). And yet a flame is not counted among living things.
 

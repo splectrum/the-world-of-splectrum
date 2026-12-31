@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Thermodynamics"
-description: "Thermodynamics, the physics of heat, work and entropy: its laws, statistical mechanics, and pages on entropy, information, quantum systems and black holes."
+description: "Thermodynamics, the physics of heat, work and entropy: its laws and uses, what entropy is, change, information, quantum systems and black holes."
 index_name: "Thermodynamics"
 field: "physics"
 summary: "Thermodynamics is the physics of heat, work and *entropy*."
@@ -14,29 +14,55 @@ summary: "Thermodynamics is the physics of heat, work and *entropy*."
 
 {% include subject-summary.html %}
 
-Thermodynamics began in 1824 with Sadi Carnot's question of how much work a heat engine can give. Rudolf Clausius and Lord Kelvin stated its first two laws around 1850: that energy is conserved and, as it is now put, that the entropy of an isolated system does not decrease. *Statistical mechanics*, chiefly the work of [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and [Josiah Willard Gibbs](/positioning/persons/g/gibbs/), explains them by the motions of very many molecules, and how far that explanation reaches is disputed.
+A cup of coffee left on the table cools, and never warms up again by itself. How much work can be got from heat, and why does heat go only one way? With such questions thermodynamics began. Sadi Carnot asked the first in 1824, and around 1850 Rudolf Clausius and Lord Kelvin stated the two main laws. Energy is neither made nor lost. And there is a quantity, *entropy*, which does not fall in anything that is shut off from the rest of the world.
 
-When the two laws were stated it was not yet settled that matter is made of atoms, and they outlived the discovery that it is, though the second then turned out to hold only on the average. [Albert Einstein](#einstein-1919) (1919) called thermodynamics a *principle theory*: it does not build its objects up from a supposed structure but asks what must hold everywhere, starting from the fact that "perpetual motion never occurs in ordinary experience". A *constructive* theory begins from the parts, as the kinetic theory of gases does with its molecules. The laws are used for steam engines, living cells, computers and black holes.
+When these laws were stated it was not yet settled that matter is made of atoms. *Statistical mechanics*, chiefly the work of [Ludwig Boltzmann](/positioning/persons/b/boltzmann/) and [Josiah Willard Gibbs](/positioning/persons/g/gibbs/), later explained them by the motion of very many molecules. The laws are used for steam engines, living cells, computers and black holes.
 
-What the theory is about is described in more than one way. In textbooks it is mostly about *equilibrium*, the state that a system left to itself settles into, and about the few quantities, such as pressure, volume and temperature, that describe it. The second law is also often said to give time its direction. For [Max Planck](/positioning/persons/p/planck/) it states that processes in nature cannot be undone; [Jos Uffink](#uffink-2001) (2001) argues that it "has nothing to do with the arrow of time", and that Clausius, Kelvin and later authors did not all state the same law. For [David Wallace](#wallace-2014) (2014) thermodynamics says which changes can be brought about with given means.
+---
 
-**[The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)**: the four laws and the different statements of the second; Boltzmann, Gibbs and statistical mechanics; why heat flows one way though the laws of motion allow both; and whether thermodynamics can be reduced to mechanics.
+## The laws and their uses
 
-**[What entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/)**: whether entropy belongs to the system, as Sheldon Goldstein and others argue, or measures what is not known about it, as Edwin Jaynes held, with two recent proposals by Carlo Rovelli and David Wallace.
+**[Thermodynamics at work](/positioning/subjects/t/thermodynamics/the-working-subject/).** What can be had from heat, and which changes can go by themselves? Heat and work, Carnot's limit, heat pumps, free energy, the phase rule, and the energy of living cells.
 
-**[Away from equilibrium](/positioning/subjects/t/thermodynamics/away-from-equilibrium/)**: *non-equilibrium thermodynamics*, from Lars Onsager's relations and Ilya Prigogine's *dissipative structures* to the results of Christopher Jarzynski and Gavin Crooks for very small systems.
+**[The laws and their reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).** What do the laws say, and do they follow from the motion of the molecules? The four laws, statistical mechanics, the direction of time and the past hypothesis, and whether anything is left when the explanation is given.
 
-**[Information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/)**: Maxwell's demon, Leó Szilárd's engine, Rolf Landauer's principle that erasing a bit costs heat, and the dispute over what the principle shows.
+**[Entropy in thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).** Does entropy belong to a thing, or to what we know of it, or to what we can do with it? Three definitions of it, the Gibbs paradox, negative temperatures.
 
-**[The quantum regime](/positioning/subjects/t/thermodynamics/the-quantum-regime/)**: the second law for single quantum systems, how an isolated quantum system comes to equilibrium, and what *work* means there.
+**[Non-equilibrium thermodynamics](/positioning/subjects/t/thermodynamics/away-from-equilibrium/).** What holds while something is still changing, or is kept going by a steady supply? Patterns in a heated pan, and laws for single small things.
 
-**[Black holes](/positioning/subjects/t/thermodynamics/black-holes/)**: the entropy that Jacob Bekenstein ascribed to them, the radiation predicted by Stephen Hawking, and whether black holes are thermodynamic objects or only resemble them.
+---
 
-**[The working subject](/positioning/subjects/t/thermodynamics/the-working-subject/)**: thermodynamics as chemists, engineers and biologists use it: the *free energies* of Gibbs and Helmholtz, engine cycles, and the energy of living cells.
+## Special fields
 
-**[Entropy](/positioning/subjects/e/entropy/)**: the word and its other homes, among them Claude Shannon's theory of communication.
+**[Information](/positioning/subjects/t/thermodynamics/information-and-computation/).** Could a being that sees single molecules break the second law? Maxwell's demon, the cost of erasing a bit, and what a computer must give off.
 
-**[Phase transitions](/positioning/subjects/p/phase-transitions/)**: how water freezes and iron becomes magnetic, and why different materials behave alike at a critical point.
+**[Quantum systems](/positioning/subjects/t/thermodynamics/the-quantum-regime/).** What becomes of heat and work in single atoms? Many second laws, how a closed system settles, quantum engines, and what work is.
+
+**[Black holes](/positioning/subjects/t/thermodynamics/black-holes/).** Do they have a temperature and an entropy, and what becomes of what falls in? Hawking radiation, the holographic principle, the information paradox.
+
+---
+
+## What kind of theory is it?
+
+**A theory of principle.** Some theories build things up from parts, as the theory of gases does from molecules. Others start from what holds everywhere, and ask what must then be the case. For [Albert Einstein](#einstein-1919) (1919) thermodynamics is of the second kind. It starts from the fact that "perpetual motion never occurs in ordinary experience".
+
+**A theory of equilibrium.** In textbooks it is mostly about the state into which a thing settles when it is left alone, and the few quantities that describe this state, such as pressure and temperature.
+
+**A theory of time's direction.** For [Max Planck](/positioning/persons/p/planck/) the second law says that processes in nature cannot be undone. It has "nothing to do with the arrow of time", argues [Jos Uffink](#uffink-2001) (2001).
+
+**A theory of control.** It says which changes can be brought about with given means, holds [David Wallace](/positioning/persons/w/wallace-d/) ([2014](#wallace-2014)).
+
+---
+
+## Told elsewhere
+
+**[Entropy](/positioning/subjects/e/entropy/).** The word and its other homes, among them the theory of communication, ecology and economics.
+
+**[Phase transitions](/positioning/subjects/p/phase-transitions/).** How water freezes and iron becomes magnetic.
+
+**[Life and energy](/positioning/subjects/l/life/life-and-energy/).** What living things do with energy, and whether this says what life is.
+
+---
 
 ## References
 

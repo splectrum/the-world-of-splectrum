@@ -36,7 +36,7 @@ summary: "Wilhelm von Humboldt was a German scholar and statesman who held that 
 
 **Inflection** is a change in the form of a word that shows its tense, say, or its part in the sentence, as in *sing* and *sang* or *he* and *him*. Humboldt ranked the languages that rely on it highest, Sanskrit above all, since only they, in his view, keep the principle of language pure. Chinese, which does without it, stood for him at the other end. But to grade the languages between them by this alone would, he added, be one-sided ([1836](#humboldt-1836)).
 
-**Translation** should be faithful, Humboldt held, and will then have "a certain colour of foreignness" ([1816](#humboldt-1816)). More is told under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
+**Translation** should be faithful, Humboldt held, and will then have "a certain colour of foreignness" ([1816](#humboldt-1816)). More is told under [word, sense and the foreign](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
 
 ---
 

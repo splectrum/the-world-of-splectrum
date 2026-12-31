@@ -49,7 +49,7 @@ The name *philosophy of language* often means one tradition, the *analytic* one,
 
 **Communicative action.** Whoever says something seriously claims that it is true, that it is right to say it, and that it is honestly meant. The other can ask for reasons. On this [Jürgen Habermas](/positioning/persons/h/habermas/) built his theory of society.
 
-**[Translation theory](/positioning/subjects/t/translation-theory/)** asks whether a poem or a law can be the same in another language.
+**[Translation theory](/positioning/subjects/t/translation-theory/)** asks whether a poem or a holy text can be the same in another language.
 
 **The whole sentence.** For [Bhartṛhari](/positioning/persons/b/bhartrhari/), in India about the fifth century, a sentence is understood at one stroke, and its words are only cut out of it afterwards.
 

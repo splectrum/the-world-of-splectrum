@@ -55,7 +55,7 @@ Can such a change also run backwards? A film of two billiard balls that collide 
 
 **Irreversible laws.** For [Ilya Prigogine](/positioning/persons/p/prigogine/) ([1980](#prigogine-1980)) the basic laws themselves have a direction, and physics must be recast to show it. [Jean Bricmont](#bricmont-1996) (1996) objects that Boltzmann's explanation is enough. [Robert Bishop](#bishop-2004) (2004) finds that Bricmont overlooks the later mathematics of Prigogine's school, but that this has not explained the direction either.
 
-**Black holes.** What falls into a black hole seems to be lost when the hole evaporates. [Stephen Hawking](#hawking-1976) concluded in 1976 that then the past can no longer be recovered from the present, and gave this up in 2004 ([2005](#hawking-2005)). [William Unruh and Robert Wald](#unruh-2017) (2017) hold that he had been right at first. More is told under [black holes](/positioning/subjects/t/thermodynamics/black-holes/).
+**Black holes.** What falls into a black hole seems to be lost when the hole evaporates. [Stephen Hawking](#hawking-1976) concluded in 1976 that then the past can no longer be recovered from the present, and gave this up in 2004 ([2005](#hawking-2005)). [William Unruh and Robert Wald](#unruh-2017) (2017) hold that he had been right at first. More is told under [black hole thermodynamics](/positioning/subjects/t/thermodynamics/black-holes/).
 
 ---
 

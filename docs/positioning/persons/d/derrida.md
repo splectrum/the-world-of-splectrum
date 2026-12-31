@@ -38,7 +38,7 @@ summary: "Jacques Derrida was a French philosopher whose way of reading, deconst
 
 **Metaphor.** Philosophy would like to define metaphor from outside, but it does so with words that are themselves metaphors ([1971](#derrida-1971); [Driscoll](#driscoll-2020)). Even its driest concepts, on this view, carry an old picture within them. What [Paul Ricoeur](/positioning/persons/r/ricoeur/) answered is told on his page.
 
-**Translation.** Translation is always necessary and never completed. Derrida reads this, with [Walter Benjamin](/positioning/persons/b/benjamin/), in the name *Babel*, a proper name that has to be translated and cannot be ([1985](#derrida-1985); [Putt](#putt-2015)). The original itself is for him in debt: it calls for translation, and lives on only by changing ([Rafael Silva](#silva-2016), 2016). More is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**Translation.** Translation is always necessary and never completed. Derrida reads this, with [Walter Benjamin](/positioning/persons/b/benjamin/), in the name *Babel*, a proper name that has to be translated and cannot be ([1985](#derrida-1985); [Putt](#putt-2015)). The original itself is for him in debt: it calls for translation, and lives on only by changing ([Rafael Silva](#silva-2016), 2016). More is told under [indeterminacy and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 
