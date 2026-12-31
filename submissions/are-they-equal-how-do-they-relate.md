@@ -1,6 +1,6 @@
 # "Are they equal?" is at heart "how do these relate?" — capture
 
-Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking on understanding between persons (living copies of a language, the round robin, the nucleus in common) and on studying what does not share our language, with three possible posts. Extended the same day with the electron, the relative zombie, diverging paths and the assembly theory dispute.
+Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking on understanding between persons (living copies of a language, the round robin, the nucleus in common) and on studying what does not share our language, with three possible posts. Extended the same day with the electron, the relative zombie, diverging paths, the assembly theory dispute, selections as building blocks, and soft and hard emergence.
 
 **Marks:**
 - **[A]** Jules's position, verbatim or near-verbatim.
@@ -121,12 +121,94 @@ Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking o
 
 [S] What stays standing: the objections on what the theory explains (Jaeger: it shows that there was a bias, not what selected), and that its authors claimed novelty themselves. Generality has a price too: a picture that fits everything has to show where it stops.
 
-## 10. Three possible posts
+## 10. "Is selected", and selections that lean on each other
+
+[S] Jaeger's objection, spelled out: an object that takes many steps to build and exists in many copies points to something having favoured it. That is all "selection" means in the theory. It shows that there was a bias and how much, not what selected (his example: the many elaborate schnitzel hammers of Austria). It is a different question from whether the measure is new.
+
+[A] They are talking a bit past each other, and Jaeger misses the point. The measure is very, very crude (one, two, many), but there is a very important point in the fact that something "is selected": selections end up as building block of a follow-on "is selected". That is what makes it a one-way street.
+
+[A] That it is locally a one-way street doesn't mean that the street can't loop back or join another street further on. (Read so from the wording in the discussion.)
+
+[A] The core idea: the recursive nature of "is selected", creating layers that lock into each other. Because no other meaning is brought in, it can be applied to inorganic chemistry, organic chemistry, life, language.
+
+[S] Once something is built on, what is built on it holds it in place. It may have caught on for any reason; it stays because the next things need it. The later selects the earlier, in hindsight.
+
+[S] Jaeger's objection turned around: not saying *what* selected is why the idea travels. Name the selector and it becomes a theory of one field (fitness, usefulness, being understood).
+
+[S] Locking works both ways: the lower carries the upper, the upper holds the lower in place. The genetic code as the case, Crick's "frozen accident" [U].
+
+[S] Jaeger himself sees in the theory a tool for noticing that a new level of order has come about and acts on what is below it, which is near this point. "Passes over it" may be fairer than "misses it".
+
+[S] Link to the round robin: what is distilled becomes shared tooling, and the next conversation builds with it. The common ancestor is a block that more than one branch built on.
+
+[S] To look up in the 2023 paper (Sharma and others): how much of the recursion and the one-way street is stated there, before it is called Jules's own reading [U].
+
+## 11. Stop the "is" thinking
+
+[A] Stop the "is" thinking. (Said when a yes/no test, "does something build on it, a layer or not?", had been put at the end of the idea, with snowflakes as what nothing builds on.)
+
+[S] The snowflake by its relations: flakes settle into snowpack, snowpack presses into ice, ice carves a valley, meltwater feeds a river, people settle along it. The question is how things hold each other, how firmly, and how far that reaches.
+
+[S] "Selected" loosens as well: something gets leaned on, and by that becomes easier to lean on again. Layers show where the leaning has grown dense, seen from where we stand and at the pace we look.
+
+[S] The picture stays honest by saying in what way something is like something else, and where the likeness gets thin; it needs no border. Compression and assembly likewise: describing briefly and building from what is there resemble each other in places and drift apart in others.
+
+[S] The same loosening applies to earlier parts of this note that ask for a boundary (does something new begin where failing becomes possible; what the picture does not fit).
+
+## 12. How many molecules make water?
+
+[A] The crude measure in assembly theory is the same as trying to answer how many H2O molecules before it becomes water.
+
+[S] The answer shifts with the relation: freezing into a proper crystal seems to need a few hundred molecules, a handful already cling together somewhat like the liquid [U]; flowing, wetting a hand, carrying a boat each come in along their own stretch. "Water" gathers those relations under one name, and part of them run to us.
+
+[S] The threshold of about fifteen steps [U] as a hint about where to look; read as the place where life begins, it becomes the count of molecules that makes water.
+
+[S] Holding without rigidity: the bonds in water break and form again all the time [U], and the water stays. Language is closer to that than to the frozen genetic code. Some layers hold by being rigid, others by being constantly renewed, with much in between.
+
+[S] A possible opening for the post: everyone feels at once that this question asks past the thing.
+
+## 13. Soft emergence
+
+[A] It is a kind of soft emergence: what is there to be uncovered given a set of "is-selected". Although it can be deduced in hindsight, it is not foreseen.
+
+[S] Why the two differ: the deduction uses words that arrived along with the walking. Someone with only the single molecule lacks not just the answer but a way to put the question.
+
+[S] Hindsight draws one line through what were many openings, and makes the path look as if it had to come. The same set held other paths, with other hindsights just as convincing.
+
+[S] Relation to Bedau's weak emergence: he shares "not foreseen" (one has to go through all the steps), but in his example, the Game of Life, the rules stay put. Here the set grows with each uncovering, and the means of expression with it; close to Kauffman's adjacent possible. Readers may hear "weak" in "soft", so a text says how the two relate.
+
+[S] A possible ending: we too stand somewhere in the middle of such a set, able to tell how we got here, not what it will turn out to have been the building block for.
+
+## 14. Hard emergence
+
+[A] Hard emergence: the "is-selected" with missing hindsight, missing relational layers of "turtles all the way down".
+
+[A] If we can't relate to it, it isn't part of our reality. Hard emergence is nothing more than something brought in with relations that are "unsatisfactory" compared to how we mostly relate to things.
+
+[S] The second statement refines the first: no gap with something hidden behind it. Whatever we call hard we already relate to; what bothers us is how, compared with what we are used to.
+
+[S] Hard and soft move with the language. Silver chloride looked hard to Broad in 1925 and softened once quantum mechanics supplied relations in between.
+
+[S] Layers can be not yet expressed, or lost: Cairns-Smith's stone arch, impossible to build until one thinks of the scaffolding taken away [U]. The beginnings of life and of language may be like that, hard for good without anything mysterious.
+
+[S] No first turtle waits to be found: every hindsight goes back some way and thins out. "Explained" says that we are content to stop here.
+
+[S] Two ways of softening: the relations grow, or we get used to a new way of relating. Newton's gravity across empty space was unacceptable to Leibniz and others; for two centuries no link was supplied, and it became the model of an explanation [U]. "Unsatisfactory" depends on who relates.
+
+[S] Experience: we relate to nothing more closely; we live in it and share it in a smile or a wince. It feels unsatisfactory when asked to relate the way tables and molecules do. The hard problem sits in that comparison. (Chalmers would not agree.)
+
+[S] The dissatisfaction does something: it keeps us looking for other ways to relate, and a good deal of uncovering starts there.
+
+[S] Back to the opening question: "are they equal?" asks for the most satisfying relation, the one that lets us stop; "how do these relate?" can live with a relation that still itches.
+
+## 15. Three possible posts
 
 [S] Proposed, not yet decided by Jules:
 
 1. **How we come to understand each other.** The question, the living copies and the deposit, the round robin, the nucleus it starts from.
 2. **How we understand what doesn't share our language.** Basal cognition as the field, semantic information as the worked case, the relative zombie, the line from person to cell to electron.
-3. **"Nothing new".** The assembly theory dispute, reformulation, diverging paths from a common ancestor.
+3. **"Nothing new".** The water question as a way in, the assembly theory dispute and reformulation, selections that lean on selections, diverging paths from a common ancestor, and what they leave to be uncovered. Claude suggests writing this one first: it starts from a real argument and needs no category theory.
+
+Hard and soft emergence may close the third post or be a piece of its own.
 
 **Open:** the split and the order; how much category theory is named and explained, and how much only felt through an everyday conversation.
