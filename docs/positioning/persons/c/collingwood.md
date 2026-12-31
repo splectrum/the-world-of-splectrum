@@ -20,7 +20,7 @@ summary: "R. G. Collingwood was an English philosopher and archaeologist for who
 
 **Re-enactment** is Collingwood's name for what historians do: they think again what somebody thought in the past ([*The Idea of History*](#collingwood-1946), 1946). An event in history has an outside, the movements of bodies, and an inside, the thoughts of those who acted. To understand why Caesar crossed the Rubicon, one must think through what he thought. "All history is the history of thought" ([1946](#collingwood-1946), quoted by [Jouni-Matti Kuukkanen](#kuukkanen-2026)). What geologists tell of the Earth is for him therefore not history.
 
-**Rational explanation.** An action is explained when one sees the thought that makes sense of it. A general law, as in the sciences of nature, is not needed. Later philosophers used this against the view that history too explains by laws ([Giuseppina D'Oro and James Connelly](#doro-2026)). More is told under [the critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/).
+**Rational explanation.** An action is explained when one sees the thought that makes sense of it. A general law, as in the sciences of nature, is not needed. Later philosophers used this against the view that history too explains by laws ([Giuseppina D'Oro and James Connelly](#doro-2026)). More is told under [critical philosophy of history](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/).
 
 **The criticism of Spengler.** [Oswald Spengler](/positioning/persons/s/spengler/) cut history into cultures that are closed in themselves, Collingwood objected in [1927](#collingwood-1927), and so could not say what one age takes over from another.
 

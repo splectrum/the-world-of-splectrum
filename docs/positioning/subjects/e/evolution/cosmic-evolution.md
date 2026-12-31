@@ -29,7 +29,7 @@ First there was hot gas, then galaxies and stars, then planets, and on one of th
 
 **Thresholds.** [David Christian](#christian-2004) (2004) brought this story into the teaching of history. In the form now taught it has eight *thresholds*: the Big Bang, stars, the elements, the Earth, life, human beings, farming and the modern world. At each something more complex appears, but only where conditions are just right, neither too much of anything nor too little (*Goldilocks conditions*).
 
-**The objection of history.** If one formula holds for stars and for farmers, people become mere carriers of energy, objects [Ian Hesketh](#hesketh-2021) (2021). Farming then looks as if it had to come. It came slowly, he answers, often by force, and many resisted. Whether this is still history is asked under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/#big-history).
+**The objection of history.** If one formula holds for stars and for farmers, people become mere carriers of energy, objects [Ian Hesketh](#hesketh-2021) (2021). Farming then looks as if it had to come. It came slowly, he answers, often by force, and many resisted. Whether this is still history is asked under [deep history and social evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/#where-history-begins).
 
 ---
 

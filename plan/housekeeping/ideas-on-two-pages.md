@@ -493,3 +493,7 @@ Paths under `docs/positioning/`; persons by name.
 | Whoever argues against philosophy is doing some | `subjects/m/metaphilosophy/reason-and-faith`, `the-end-of-philosophy`, `philosophy-and-the-sciences` |
 | The investigation of things | `subjects/m/metaphilosophy/knowledge-of-the-whole`, `natural-philosophy` |
 | Naturalised epistemology | Quine, `subjects/e/epistemology`, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |
+| Statistical learning (Saffran, Tomasello) | `subjects/n/nativism`, `subjects/d/developmental-psychology` |
+| Scientific pluralism | `subjects/p/philosophy-of-science`, `subjects/p/pluralism/the-dimensions` |
+| Tylor, Morgan and Boas on stages of society | `subjects/e/evolution/the-stage-schemes`, `subjects/p/philosophy-of-history/deep-time-and-evolution` |
+| Peoples treated as belonging to another time | `subjects/p/philosophy-of-history/critiques-of-progress`, `historical-time` |

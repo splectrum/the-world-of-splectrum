@@ -39,7 +39,7 @@ Rome rose and fell, and so did Babylon and the cities of the Maya. If one lays s
 
 **The choice of examples.** A rule that holds for all civilisations has to be read off all of them. But Toynbee chooses the cases that fit, and in each the facts that fit, objected [Pieter Geyl](#geyl-1955) (1955).
 
-**The metaphor of growth.** That a civilisation is young or old is a figure of speech, held Robert Nisbet. Once one speaks so, it seems to follow that it must decline. His argument is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/#is-it-an-improvement), and older accounts of cycles and ages, such as those of Ibn Khaldun and Vico, under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+**The metaphor of growth.** That a civilisation is young or old is a figure of speech, held Robert Nisbet. Once one speaks so, it seems to follow that it must decline. His argument is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/#is-it-an-improvement), and older accounts of cycles and ages, such as those of Ibn Khaldun and Vico, under [speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 ---
 

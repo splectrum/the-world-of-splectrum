@@ -68,7 +68,7 @@ In George Berkeley *idealism* means that there are only minds and what they perc
 
 **Spirit.** *Geist*, mind or spirit, is for Hegel not only what goes on in one head. It is also what people share in language, law and custom, and it knows itself in art, religion and philosophy. Art was once where people looked for the highest truth, and is so no longer (*end of art*), as told under [aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
-**History.** World history is for Hegel the way in which people come to know that they are free. Great individuals follow their own passions, and something comes of it that they did not intend. This he called the *cunning of reason*; more under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+**History.** World history is for Hegel the way in which people come to know that they are free. Great individuals follow their own passions, and something comes of it that they did not intend. This he called the *cunning of reason*; more under [speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 ---
 

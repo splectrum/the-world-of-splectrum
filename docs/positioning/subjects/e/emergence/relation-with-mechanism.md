@@ -23,7 +23,7 @@ If one can say how a thing comes about, is it still emergent? Some say no: a thi
 
 The early emergentists said that the new appears, and hardly how ([Tom De Wolf and Tom Holvoet](#de-wolf-2005), 2005). Since then ways have been found in which order can come about without a special force.
 
-**Broken symmetry.** Water looks the same in every direction, and ice does not, though the laws for its molecules prefer no direction. When it freezes, one of many equal possibilities is taken ([Philip W. Anderson](/positioning/persons/a/anderson/), [1972](#anderson-1972)); more under [phase transitions](/positioning/subjects/p/phase-transitions/#symmetry-breaking-and-protectorates).
+**Broken symmetry.** Water looks the same in every direction, and ice does not, though the laws for its molecules prefer no direction. When it freezes, one of many equal possibilities is taken ([Philip W. Anderson](/positioning/persons/a/anderson/), [1972](#anderson-1972)); more under [phase transitions](/positioning/subjects/p/phase-transitions/#order-and-symmetry).
 
 **Dissipative structures.** Some order lasts only as long as heat or matter flows through, as in the [cells of a heated liquid](/positioning/subjects/e/emergence/the-paradigm-cases/#patterns). Away from equilibrium, held [Ilya Prigogine](/positioning/persons/p/prigogine/) ([1978](#prigogine-1978)), matter can order itself. [Anderson and Daniel Stein](#anderson-1987) (1987) doubt that there is a theory for such cases as there is for crystals.
 
@@ -47,7 +47,7 @@ The early emergentists said that the new appears, and hardly how ([Tom De Wolf a
 
 **The thermodynamic limit.** To calculate how water freezes, physicists take the number of molecules to be infinite. Only then is the change quite sudden. No glass of water has infinitely many molecules, so does the theory of the parts really give the freezing? For [Robert Batterman](#batterman-2002) (2002) something comes in here that no account of a finite number of parts contains.
 
-**New and derived.** Nearly the same behaviour shows itself long before infinity, replies [Jeremy Butterfield](#butterfield-2011) (2011). On his account what is derived from the parts can still be new, and can stay the same when the details change. So emergence and reduction can go together, he concludes. The dispute is told further under [phase transitions](/positioning/subjects/p/phase-transitions/#the-infinite-limit).
+**New and derived.** Nearly the same behaviour shows itself long before infinity, replies [Jeremy Butterfield](#butterfield-2011) (2011). On his account what is derived from the parts can still be new, and can stay the same when the details change. So emergence and reduction can go together, he concludes. The dispute is told further under [phase transitions](/positioning/subjects/p/phase-transitions/#does-a-transition-need-infinitely-many-parts).
 
 **Multiple realisability.** If something can be made of quite different parts, it cannot be reduced to any one kind of them. This is the best-known argument against reduction outside physics, told under [the philosophical debate](/positioning/subjects/e/emergence/the-principals/#decline-and-return).
 

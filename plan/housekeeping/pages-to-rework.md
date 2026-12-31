@@ -10,8 +10,6 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 
 | Score | Page | Main faults |
 |---|---|---|
-| 48 | p/philosophy-of-history/critiques-of-progress | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
-| 48 | p/philosophy-of-history/historical-time | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
 | 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
 | 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
 | 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |

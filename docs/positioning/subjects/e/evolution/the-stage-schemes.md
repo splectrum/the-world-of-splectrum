@@ -15,7 +15,7 @@ Do all societies travel the same road, some further ahead than others? Adam Smit
 
 ## One road for all
 
-**The law of three stages.** For [Auguste Comte](#comte-1830) (1830) human thought goes through three stages. It explains things first by gods (*theological*), then by abstract forces (*metaphysical*), and at last only by the laws one observes (*positive*). Society goes with it. How Marx ordered history by ways of producing is told under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+**The law of three stages.** For [Auguste Comte](#comte-1830) (1830) human thought goes through three stages. It explains things first by gods (*theological*), then by abstract forces (*metaphysical*), and at last only by the laws one observes (*positive*). Society goes with it. How Marx ordered history by ways of producing is told under [speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 **Militant and industrial societies.** [Herbert Spencer](/positioning/persons/s/spencer/) saw societies grow from the uniform to the varied, as living things do. *Militant* ones, held together by command, give way to *industrial* ones, held together by contract ([1882](#spencer-1882)).
 
@@ -27,7 +27,7 @@ Do all societies travel the same road, some further ahead than others? Adam Smit
 
 ## Against the single road
 
-**Historical particularism.** Scholars compared living peoples and set them in a row (*comparative method*). But the same custom can have quite different origins, objected [Franz Boas](/positioning/persons/b/boas/) ([1896](#boas-1896)). Among the Navajo clans arose when separate groups joined, and on the North Pacific coast when villages split. So clans do not show at which stage a people stands. One has to study the history of each people. What this meant for the question where history begins is told under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+**Historical particularism.** Scholars compared living peoples and set them in a row (*comparative method*). But the same custom can have quite different origins, objected [Franz Boas](/positioning/persons/b/boas/) ([1896](#boas-1896)). Among the Navajo clans arose when separate groups joined, and on the North Pacific coast when villages split. So clans do not show at which stage a people stands. One has to study the history of each people. What this meant for the question where history begins is told under [deep history and social evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
 
 ---
 

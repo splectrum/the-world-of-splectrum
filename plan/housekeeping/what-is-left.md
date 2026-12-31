@@ -15,7 +15,7 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to M are done (Life at rest), and the rest follows (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
+The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to P (as far as *Philosophy of science*) are done (Life at rest), and the rest follows (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
 
 1. **6 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score. The quality review takes them in the order of the letters. Suggested batches:
    - Philosophy of history: *Critiques of progress*, *Historical time*.

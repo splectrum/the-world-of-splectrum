@@ -42,7 +42,7 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 **Time and narrative.** The time of the calendar goes on without us, and the time we live through has a past and hopes. [Augustine](/positioning/persons/a/augustine/), in the eleventh book of his *Confessions*, had found this lived time in the soul. For Ricoeur neither of the two can be derived from the other, but a story joins them. Time becomes human time when it is told.
 
-**The debt to the past.** Those who write history also tell stories, but they are not as free as a novelist. For Ricoeur we are heirs of the past, and owe it a debt ([Gagnebin](#gagnebin-2018)), as told under [the critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/). In [*Memory, History, Forgetting*](#ricoeur-2000) (2000a) Ricoeur asks how memory can be abused, what history adds to it, and how there can be forgiveness.
+**The debt to the past.** Those who write history also tell stories, but they are not as free as a novelist. For Ricoeur we are heirs of the past, and owe it a debt ([Gagnebin](#gagnebin-2018)), as told under [critical philosophy of history](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/). In [*Memory, History, Forgetting*](#ricoeur-2000) (2000a) Ricoeur asks how memory can be abused, what history adds to it, and how there can be forgiveness.
 
 ---
 

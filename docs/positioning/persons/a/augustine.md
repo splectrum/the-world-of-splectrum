@@ -68,4 +68,4 @@ summary: "Augustine of Hippo was a North African bishop and philosopher who brou
 
 ---
 
-See also: [Philosophy of history: the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/)
+See also: [Speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/)

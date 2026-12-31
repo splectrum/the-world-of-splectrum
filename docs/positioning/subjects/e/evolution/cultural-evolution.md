@@ -51,7 +51,7 @@ In Fiji people ask those who grow the best yams, and they ask them about other t
 
 ## Is it Darwinian evolution?
 
-For [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) it is so in part only, since people mix what they learn from many ([the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/#do-the-conditions-suffice)). For [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999) to speak of evolution instead of history gains nothing, and hides that some people can force their ways on others. This is told with the replies under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/#cultural-evolution-and-its-critics).
+For [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) it is so in part only, since people mix what they learn from many ([the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/#do-the-conditions-suffice)). For [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999) to speak of evolution instead of history gains nothing, and hides that some people can force their ways on others. This is told with the replies under [deep history and social evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/#do-societies-evolve).
 
 ---
 

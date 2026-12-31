@@ -60,7 +60,7 @@ summary: "Immanuel Kant was a German philosopher who asked what makes knowledge 
 
 **Enlightenment** is for Kant the way out of an immaturity for which people are themselves to blame. Its motto is *sapere aude*, have the courage to use your own understanding ([1784a](#kant-1784a)).
 
-**Unsocial sociability.** People need each other and resist each other, and by this very conflict nature drives them towards a lawful order, Kant argued ([1784b](#kant-1784b)). A perfect order he did not expect, since nothing entirely straight can be made of the *crooked timber* of which human beings are made. More is told under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+**Unsocial sociability.** People need each other and resist each other, and by this very conflict nature drives them towards a lawful order, Kant argued ([1784b](#kant-1784b)). A perfect order he did not expect, since nothing entirely straight can be made of the *crooked timber* of which human beings are made. More is told under [speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 **Perpetual peace** needs three things, Kant proposed in [1795](#kant-1795): states in which those who make the laws are not those who carry them out (*republics*), a federation of free states, and the right of every stranger to be received without hostility (*cosmopolitan right*).
 

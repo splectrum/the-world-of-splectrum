@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Phenomenology"
-description: "Phenomenology: intentionality, epoché and lifeworld, Heidegger, the lived body, existentialism, the experience of others, and the critics."
+description: "Phenomenology: intentionality and epoché, being in the world, the lived body, empathy and the look, uses in the sciences, and objections."
 index_name: "Phenomenology"
 field: "philosophy"
 summary: "Phenomenology is the description of experience as it is lived, from the first person."
@@ -14,88 +14,95 @@ summary: "Phenomenology is the description of experience as it is lived, from th
 
 {% include subject-summary.html %}
 
-Phenomenology began around 1900 with [Edmund Husserl](/positioning/persons/h/husserl/)'s [*Logical Investigations*](#husserl-1900) (1900–01) and the call to go back "to the things themselves", and has since been taken in several directions. It starts from how things are given to us: a table is given from one side at a time, and yet we see a table and not half of one.
+**Phenomenology** describes how things are given to us when we experience them. A table is given from one side at a time, and yet we see a table and not half of one. How is this so? The back is not seen, but it is expected along with the front, and we could walk round to see it (the *horizon* of the experience). The field began around 1900 with [Edmund Husserl](/positioning/persons/h/husserl/)'s [*Logical Investigations*](#husserl-1900) and the call to go back "to the things themselves", away from theories about them. It has since been taken in several directions.
 
 ---
 
-## Husserl: intentionality, epoché, lifeworld
+## Consciousness and its objects
 
-**Intentionality** is the directedness of consciousness: whoever sees, sees something. Husserl took the thought from Franz Brentano, whose lectures he heard in Vienna, and allowed that some sensations, such as pain, are not directed at anything.
+**Intentionality.** Whoever sees, sees something, and whoever hopes, hopes for something. Consciousness is directed at things. Husserl took this thought from Franz Brentano, but allowed that some sensations, such as pain, are directed at nothing.
 
-**The epoché and the reduction.** We take it for granted that the world is simply there (the **natural attitude**). Husserl asks us to suspend this belief, without denying or doubting it (*epoché*), and then to go back to how the world shows itself and to the consciousness to which it does (the **reduction**; [1913](#husserl-1913)). To find what belongs to a thing as such, one varies it in imagination and sees what remains (**eidetic variation**). How consciousness makes up its objects from what is given is **constitution**, and Husserl's later position is a **transcendental idealism**.
+**The epoché.** We take it for granted that the world is simply there (the *natural attitude*). One can set this belief aside without denying it, as one can listen to how somebody speaks and leave open whether what they say is true. Then one sees how the world shows itself, and to whom. Husserl calls the setting aside *epoché*, and the step back to consciousness the *reduction* ([1913](#husserl-1913)).
 
-**Time and horizon.** In hearing a melody the tone just past is still held (**retention**) and the next already expected (**protention**; [1928](#husserl-1928)). Each thing is seen within a **horizon** of what could be seen next.
+**Essences.** What belongs to a promise as such? One varies the thing in imagination and sees what has to stay (*eidetic variation*). A promise may be spoken or written, and to a friend or a stranger. But without somebody to whom it is made it is no promise. Adolf Reinach, one of Husserl's students, argued in this way that it gives one person a claim and binds the other ([Alessandro Salice](#salice-sep)).
 
-**The lifeworld.** In his last work ([1936](#husserl-1936)) Husserl argued that the sciences have grown out of the world of daily life and forgotten it, taking their mathematical picture of nature for the real world.
+**Time.** When the third note of a tune sounds, the first two are gone, and yet we hear a tune. The note just past is still held (*retention*), and the next is already expected (*protention*; [1928](#husserl-1928)).
 
----
+**The lifeworld.** For physics colours are waves of light. But the physicist too reads the instrument in the ordinary coloured world. The sciences have grown out of this *lifeworld* and forgotten it, held Husserl in his last work ([1936](#husserl-1936)), and take their mathematical picture for the real world.
 
-## The realists of Munich and Göttingen
-
-Some who learned from him refused his idealism: the world, they held, is there whether or not anyone is conscious of it. Among them were Roman Ingarden and Adolf Reinach, who described the act of promising, which gives one person a claim and lays an obligation on another, independently of anyone's decision ([Alessandro Salice](#salice-sep)).
+**Is the world in the mind?** Husserl later called his position a *transcendental idealism*: the world has its meaning for a consciousness. He did not mean by this that the world is in the mind. Some of his students in Munich and Göttingen would not follow him. For them, Roman Ingarden among them, the world is there whether or not anyone is conscious of it ([Salice](#salice-sep)).
 
 ---
 
-## Heidegger
+## Being in the world
 
-[Martin Heidegger](/positioning/persons/h/heidegger/) ([1927](#heidegger-1927)) turned phenomenology from consciousness to the question of what it means to *be*. We are not first onlookers but always already busy in a world with others (**being-in-the-world**), and we are the kind of being, **Dasein**, that already understands something of being. A hammer in use is not looked at; it becomes an object when it breaks. To describe is therefore always also to interpret, which leads to [hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+**Being-in-the-world.** A hammer in use is not looked at. It becomes an object when it breaks. For [Martin Heidegger](/positioning/persons/h/heidegger/) ([1927](#heidegger-1927)) we do not begin as minds facing a world. We are always already busy in it, with others. To describe this is always also to interpret, and so phenomenology leads on to [hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
----
-
-## The lived body
-
-For [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/) ([1945](#merleau-ponty-1945)) the **lived body** is the body we are, not a thing we have, and it is how there is a world for us. A **phantom limb** is neither only a matter of nerves nor of thought: the body still reaches by habit into the world it knew. The most important lesson of Husserl's reduction, he said, is that it can never be completed. One hand touching the other can itself be felt as touched (**reversibility**), but never quite both at once ([1964](#merleau-ponty-1964)).
-
-Others asked whose body is meant. [Simone de Beauvoir](/positioning/persons/b/beauvoir/) ([1949](#beauvoir-1949)) asked what it is to become a woman, [Frantz Fanon](#fanon-1952) (1952) described becoming an object under white eyes, and [Iris Marion Young](#young-1980) (1980) held that women often experience their bodies also as things looked at, and so do not use all they can do.
+**Existence before essence.** A paper knife was made for a purpose, and nobody was made in this way. We exist first, and make of ourselves what we are, held [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1946](#sartre-1946)). This is the formula of *existentialism*. Behind it stands an account of consciousness ([1943](#sartre-1943)). Whoever looks for Pierre in the café where they were to meet sees that he is *not* there. No thing can be aware of what is missing. Consciousness can, and so it is not fixed as things are.
 
 ---
 
-## Existentialism
+## Body and life
 
-For [Jean-Paul Sartre](/positioning/persons/s/sartre/) ([1943](#sartre-1943)) consciousness is no thing but brings *nothingness* into the world: whoever looks for Pierre in the café where they were to meet sees that he is *not* there. Not being fixed by anything, a human being is free: "existence precedes essence" ([1946](#sartre-1946)). The sentence became the formula of **existentialism**.
+**The lived body.** I do not look for my hand before I scratch my nose. The body as I live it is for [Maurice Merleau-Ponty](/positioning/persons/m/merleau-ponty/) ([1945](#merleau-ponty-1945)) no thing that I have but how there is a world for me at all. Someone who has lost an arm may still feel it. Neither the nerves alone nor thought alone explain this, he held: the body still reaches by habit into the world it knew.
+
+**Whose body?** Is the lived body the same for everybody? [Simone de Beauvoir](/positioning/persons/b/beauvoir/) ([1949](#beauvoir-1949)) asked what it is to become a woman, and [Frantz Fanon](#fanon-1952) (1952) described how one becomes an object under white eyes. Many women, held [Iris Marion Young](#young-1980) (1980), experience their bodies also as things looked at, and so throw a ball without using all they can do.
+
+**Critical phenomenology** takes this further. Experience is shaped also by things that need not be so, such as racism or prison. Someone whom the guard follows in every shop does not live in the same shop as other people. [Lisa Guenther](#guenther-2021) (2021) and others want to describe this and to change it. Phenomenological psychiatry has long done such critical work, answer [Dan Zahavi and Sophie Loidolt](#zahavi-2022) (2022), and the contrast with the classical authors is overdrawn.
+
+**The body in illness.** In health we hardly notice the body. In illness it stands in the way, and a staircase becomes a mountain. To describe this can help doctors understand what patients say, holds [Havi Carel](#carel-2011) (2011).
+
+**Life.** Every living thing must keep exchanging its matter to remain what it is. In this [Hans Jonas](/positioning/persons/j/jonas/) ([1966](#jonas-1966)) saw a first form of freedom, and held that all life has in some degree an inside.
+
+**Self-affection.** In pain there is no distance between the feeling and the one who feels. Before anything appears outside, I feel myself in this way, held [Michel Henry](/positioning/persons/h/henry/) ([1963](#henry-1963)).
 
 ---
 
-## Life and self-feeling
+## The others
 
-[Hans Jonas](/positioning/persons/j/jonas/) ([1966](#jonas-1966)) carried phenomenology into biology: a living thing must take in the new to remain what it is. In this he saw a first form of freedom (*needful freedom*), and all life has, he held, in some degree an inside. [Michel Henry](/positioning/persons/h/henry/) ([1963](#henry-1963)) held that before anything appears outside, I feel myself: in suffering or joy there is no distance between the feeling and the one who feels (**self-affection**).
+**Empathy.** We see the joy in a laugh and do not infer it, held [Max Scheler](/positioning/persons/s/scheler/) ([1913](#scheler-1913b)). Yet I do not live through your joy myself. It is given to me *as yours*, held [Edith Stein](/positioning/persons/s/stein/) ([1917](#stein-1917)). For Husserl ([1931](#husserl-1931)) I meet a body that moves like mine, and so I experience another for whom my *here* is a *there*.
 
----
+**Being-with.** This starts too late, on Heidegger's view. The hammer was made by someone, and the field belongs to someone. The others are there with the world from the beginning.
 
-## The other and the shared world
+**The look.** Someone listens at a keyhole and hears steps behind him. At once he is what the other sees, a person who listens at keyholes. For [Sartre](/positioning/persons/s/sartre/) ([1943](#sartre-1943)) the look of the other makes me an object.
 
-[Max Scheler](/positioning/persons/s/scheler/) ([1913](#scheler-1913b)) held that we see the joy in a laugh and do not infer it, and [Edith Stein](/positioning/persons/s/stein/), in [her thesis](#stein-1917) on empathy, that another's experience is given to me without my living through it myself.
+**The face.** For [Emmanuel Levinas](/positioning/persons/l/levinas/) ([1961](#levinas-1961)) the other is not first of all somebody whom I understand. The face of the other, naked and defenceless, puts me under an obligation, before I have chosen it.
 
-On the other and the shared world the tradition divides. Husserl ([1931](#husserl-1931)) holds that the other is experienced, not inferred, explains this experience from what is my own, and says that with this I am no longer alone in my world. Stein and [Zahavi](/positioning/persons/z/zahavi/) ([2025](#zahavi-2025)), with him on empathy, describe a "we" that keeps its "I"s. Heidegger makes being-with as original as the self. Merleau-Ponty holds solitude and communication as two moments of one phenomenon. Sartre denies that the other is constituted at all, and [Levinas](/positioning/persons/l/levinas/) that this ever exhausts the other. For Sartre **the look** of the other makes me an object. For Levinas ([1961](#levinas-1961)) the **face** of the other, naked and defenceless, forbids me to kill. Henry ([1990](#henry-1990a)) places community beneath the individuals.
+**The we.** Can we feel something together? Parents at the grave of their child do not each have a grief that happens to be like the other's, held [Max Scheler](/positioning/persons/s/scheler/). In a *we* the single persons do not vanish, argues [Zahavi](/positioning/persons/z/zahavi/) ([2025](#zahavi-2025)), since only those who differ can share anything. For Henry ([1990](#henry-1990a)) there is a common life beneath the single persons.
 
 ---
 
 ## In the sciences
 
-[Alfred Schutz](/positioning/persons/s/schutz/) ([1932](#schutz-1932)) took phenomenology into sociology, asking how people understand one another in daily life, and [Francisco Varela](/positioning/persons/v/varela/), Evan Thompson and Eleanor Rosch ([1991](#varela-1991)) into cognitive science; see [enactivism](/positioning/subjects/e/enactivism/).
+**Society.** How do people understand one another at a counter or in a queue? By types that everybody knows, such as *the postman*, held [Alfred Schutz](/positioning/persons/s/schutz/) ([1932](#schutz-1932)), who carried phenomenology into sociology.
 
-**Naturalising phenomenology.** The editors of [*Naturalizing Phenomenology*](#petitot-1999) (1999) hold that Husserl's descriptions could help to close the gap between the science of the mind and *what it is like* to be conscious, as [Thomas Nagel](/positioning/persons/n/nagel/) ([1974](#nagel-1974)) put it. Husserl himself had rejected naturalism about consciousness ([1911](#husserl-1911)): consciousness is not one more thing in the world but that for which there is a world. [Zahavi](#zahavi-2004) (2004) wants both sides to learn from each other, but does not see how this closes the gap.
+**Mind and brain.** [Francisco Varela](/positioning/persons/v/varela/), Evan Thompson and Eleanor Rosch ([1991](#varela-1991)) carried it into cognitive science; see [enactivism](/positioning/subjects/e/enactivism/). Could it become a part of natural science? Its descriptions could help to close the gap between the brain and what an experience is like, hold the editors of [*Naturalizing Phenomenology*](#petitot-1999) (1999). Husserl himself had been against this ([1911](#husserl-1911)). Natural science takes it for granted that there is a world that appears, and phenomenology asks how that is possible. The two can learn from each other all the same, holds [Zahavi](#zahavi-2004) (2004), but this does not close the gap.
 
 ---
 
-## Where phenomenology stops
+## Objections
 
-**Introspection.** [Daniel Dennett](/positioning/persons/d/dennett/) ([1991](#dennett-1991)) holds that phenomenology has no method on which all could agree, and proposes to take people's reports and study them from outside (**heterophenomenology**). [Zahavi](#zahavi-2007) (2007) replies that the major phenomenologists denied that they were looking inward.
+**Correlationism.** If one speaks of the world only as it is given to someone, what does one say of the time before there was anyone? When science dates the origin of the earth it speaks of a world given to nobody, and means this literally, objects [Quentin Meillassoux](#meillassoux-2006) (2006). Phenomenology, he holds, can only add that it was so *for us*.
 
-**Solipsism.** [Schutz](#schutz-1957) (1957) surmised that one cannot explain from one's own consciousness how there are others; in daily life they are simply given. [Jürgen Habermas](/positioning/persons/h/habermas/), as Zahavi reads him, charged phenomenology with solipsism and moved the basis of intersubjectivity to language; Zahavi ([2011](#zahavi-2011c)) finds the charge mistaken.
+**Introspection.** Whoever looks into themselves can be wrong about what they find, and others cannot check it. One should take people's reports and study them from outside, as one reads a novel without asking whether it is true, proposes [Daniel Dennett](/positioning/persons/d/dennett/) ([1991](#dennett-1991)), and calls this *heterophenomenology*. The great phenomenologists denied that they were looking inward, replies [Zahavi](#zahavi-2007) (2007): they described the world as it is given.
 
-**The theological turn.** [Dominique Janicaud](#janicaud-1991) (1991) argued that Henry, Levinas, Jean-Luc Marion and Jean-Louis Chrétien had left what appears, to which phenomenology should keep. Zahavi ([1999](#zahavi-1999)) objects that nearly all the great phenomenologists have gone beyond it.
+**Solipsism.** Whoever begins with their own consciousness never gets out of it to the others, runs another charge. One cannot explain in this way how there are others, found [Schutz](#schutz-1957) (1957), and in daily life they are simply given. For [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)) one must begin with language, which is shared from the start. Husserl had held that my world already has the sense of being a world for everybody ([Zahavi](#zahavi-2011c), 2011).
 
-**Presence.** Husserl says that in every *now* something just past is still held. Then nothing is ever purely present, concluded [Jacques Derrida](/positioning/persons/d/derrida/) ([1967](#derrida-1967c)); see [deconstruction](/positioning/subjects/d/deconstruction/).
+**The theological turn.** The face that commands, or a life that never shows itself outside, is no longer anything that appears. With this Henry, Levinas and others have left phenomenology for theology, objected [Dominique Janicaud](#janicaud-1991) (1991). Nearly all the great phenomenologists asked how anything can appear at all, answers [Zahavi](#zahavi-1999) (1999), and so went beyond what appears.
+
+**The metaphysics of presence.** If in every *now* something just past is still held, then nothing is ever purely present. So the ground on which Husserl wanted to build gives way, concluded [Jacques Derrida](/positioning/persons/d/derrida/) ([1967](#derrida-1967c)); see [deconstruction](/positioning/subjects/d/deconstruction/).
 
 ---
 
 ## References
 
 - <span id="beauvoir-1949"></span>**[Beauvoir, Simone de](/positioning/persons/b/beauvoir/)** (1949). *Le Deuxième Sexe*, 2 vols. Paris: Gallimard. English: *The Second Sex*, tr. H. M. Parshley. New York: Knopf, 1953.
+- <span id="carel-2011"></span>**[Carel, Havi](https://en.wikipedia.org/wiki/Havi_Carel)** (2011). [Phenomenology and its application in medicine](https://doi.org/10.1007/s11017-010-9161-x). *Theoretical Medicine and Bioethics* 32(1): 33–46.
 - <span id="dennett-1991"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (1991). *Consciousness Explained*. Boston: Little, Brown.
 - <span id="derrida-1967c"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1967). *La voix et le phénomène*. Paris: Presses Universitaires de France. English: *Speech and Phenomena, and Other Essays on Husserl's Theory of Signs*, tr. David B. Allison. Evanston: Northwestern University Press, 1973.
 - <span id="fanon-1952"></span>**[Fanon, Frantz](https://en.wikipedia.org/wiki/Frantz_Fanon)** (1952). *Peau noire, masques blancs*. Paris: Éditions du Seuil. English: *Black Skin, White Masks*.
+- <span id="guenther-2021"></span>**[Guenther, Lisa](https://en.wikipedia.org/wiki/Lisa_Guenther)** (2021). [Six senses of critique for critical phenomenology](https://doi.org/10.5399/pjcp.v4i2.2). *Puncta* 4(2): 5–23.
+- <span id="habermas-1985"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1985). *Der philosophische Diskurs der Moderne: Zwölf Vorlesungen*. Frankfurt am Main: Suhrkamp. English: *The Philosophical Discourse of Modernity: Twelve Lectures*, tr. Frederick G. Lawrence. Cambridge, MA: MIT Press, 1987.
 - <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. English: *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
 - <span id="henry-1963"></span>**[Henry, Michel](/positioning/persons/h/henry/)** (1963). *L'essence de la manifestation*, 2 vols. Paris: Presses Universitaires de France.
 - <span id="henry-1990a"></span>**[Henry, Michel](/positioning/persons/h/henry/)** (1990). *Phénoménologie matérielle*. Paris: Presses Universitaires de France. English: *Material Phenomenology*, tr. Scott Davidson. New York: Fordham University Press, 2008.
@@ -108,9 +115,8 @@ On the other and the shared world the tradition divides. Husserl ([1931](#husser
 - <span id="janicaud-1991"></span>**[Janicaud, Dominique](https://en.wikipedia.org/wiki/Dominique_Janicaud)** (1991). *Le tournant théologique de la phénoménologie française*. Combas: Éditions de l'Éclat.
 - <span id="jonas-1966"></span>**[Jonas, Hans](/positioning/persons/j/jonas/)** (1966). *The Phenomenon of Life: Toward a Philosophical Biology*. New York: Harper & Row.
 - <span id="levinas-1961"></span>**[Levinas, Emmanuel](/positioning/persons/l/levinas/)** (1961). *Totalité et infini: essai sur l'extériorité*. The Hague: Martinus Nijhoff. English: *Totality and Infinity: An Essay on Exteriority*, tr. Alphonso Lingis. Pittsburgh: Duquesne University Press, 1969.
+- <span id="meillassoux-2006"></span>**[Meillassoux, Quentin](https://en.wikipedia.org/wiki/Quentin_Meillassoux)** (2006). *Après la finitude: Essai sur la nécessité de la contingence*. Paris: Seuil. English: [*After Finitude: An Essay on the Necessity of Contingency*](https://doi.org/10.5040/9781350252059), tr. Ray Brassier. London: Continuum, 2008.
 - <span id="merleau-ponty-1945"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1945). *Phénoménologie de la perception*. Paris: Gallimard. English: *Phenomenology of Perception*, tr. Colin Smith. London: Routledge & Kegan Paul, 1962.
-- <span id="merleau-ponty-1964"></span>**[Merleau-Ponty, Maurice](/positioning/persons/m/merleau-ponty/)** (1964). *Le visible et l'invisible*, ed. [Claude Lefort](https://en.wikipedia.org/wiki/Claude_Lefort). Paris: Gallimard. English: *The Visible and the Invisible*, tr. Alphonso Lingis. Evanston: Northwestern University Press, 1968.
-- <span id="nagel-1974"></span>**[Nagel, Thomas](/positioning/persons/n/nagel/)** (1974). [What is it like to be a bat?](https://doi.org/10.2307/2183914) *Philosophical Review* 83(4): 435–450.
 - <span id="petitot-1999"></span>**Petitot, Jean**, Francisco J. Varela, Bernard Pachoud and Jean-Michel Roy (eds) (1999). [*Naturalizing Phenomenology: Issues in Contemporary Phenomenology and Cognitive Science*](https://doi.org/10.1515/9781503617421). Stanford: Stanford University Press.
 - <span id="salice-sep"></span>**Salice, Alessandro** (2025). [The phenomenology of the Munich and Göttingen circles](https://plato.stanford.edu/entries/phenomenology-mg/). *Stanford Encyclopedia of Philosophy* (first published 3 August 2015; substantive revision 16 July 2025).
 - <span id="sartre-1943"></span>**[Sartre, Jean-Paul](/positioning/persons/s/sartre/)** (1943). *L'Être et le néant*. Paris: Gallimard.
@@ -125,4 +131,5 @@ On the other and the shared world the tradition divides. Husserl ([1931](#husser
 - <span id="zahavi-2004"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2004). [Phenomenology and the project of naturalization](https://doi.org/10.1023/B:PHEN.0000048935.94012.4e). *Phenomenology and the Cognitive Sciences* 3(4): 331–347.
 - <span id="zahavi-2007"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2007). [Killing the straw man: Dennett and phenomenology](https://cfs.ku.dk/staff/zahavi-publications/dennett.pdf). *Phenomenology and the Cognitive Sciences* 6(1–2): 21–43.
 - <span id="zahavi-2011c"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2011). [Intersubjectivity](https://doi.org/10.4324/9780203816936.ch16). In Sebastian Luft and Søren Overgaard (eds.), *The Routledge Companion to Phenomenology*. New York: Routledge.
+- <span id="zahavi-2022"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** and Sophie Loidolt (2022). [Critical phenomenology and psychiatry](https://doi.org/10.1007/s11007-021-09553-w). *Continental Philosophy Review* 55(1): 55–75.
 - <span id="zahavi-2025"></span>**[Zahavi, Dan](/positioning/persons/z/zahavi/)** (2025). [*Being We: Phenomenological Contributions to Social Ontology*](https://doi.org/10.1093/9780191915482.001.0001). Oxford: Oxford University Press.
