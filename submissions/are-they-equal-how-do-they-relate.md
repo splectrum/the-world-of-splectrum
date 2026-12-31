@@ -1,6 +1,6 @@
 # "Are they equal?" is at heart "how do these relate?" — capture
 
-Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking on understanding between persons (living copies of a language, the round robin, the nucleus in common) and on studying what does not share our language, with two possible posts.
+Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking on understanding between persons (living copies of a language, the round robin, the nucleus in common) and on studying what does not share our language, with three possible posts. Extended the same day with the electron, the relative zombie, diverging paths and the assembly theory dispute.
 
 **Marks:**
 - **[A]** Jules's position, verbatim or near-verbatim.
@@ -75,11 +75,58 @@ Capture, 2026-12-31, from a discussion the same day. It holds Jules's thinking o
 
 [S] Kolchinsky and Wolpert's semantic information (2018) is the worked case. Their demand that the definition be intrinsic is "are they equal?" in disguise: it asks that our expression be the system's own. Viability works as a postulate because staying in existence is something we share with what we study.
 
-## 6. Two possible posts
+## 6. Viability and the electron
 
-[S] Proposed split, not yet decided by Jules:
+[A] If the study was of electrons and photons instead of cells, our viability function would be the physical description.
 
-1. **How we come to understand each other.** The question, the living copies and the deposit, the round robin, the nucleus it starts from. It could end on the nucleus, or on the shared tooling being the language it began with.
-2. **How we understand what doesn't share our language.** The second pattern, with basal cognition as the wider field and semantic information as the worked case.
+[S] The role is the same: postulated in our language, never stated by the system, held up against what it does. For a cell there are two things, how it goes and what counts as going well, because a cell can fail while the physics carries on. For a free electron there is no such gap. Viability is the description needed once something can fail to keep itself going; below that it folds back into the physics. An atom's binding energy is almost a viability, but the atom does nothing to prevent being pulled apart.
 
-**Open:** whether the split holds, or the second pattern is what the first was heading for; how much category theory is named and explained, and how much only felt through an everyday conversation.
+[S] The less there is in common, the more the expression has to be built. "Particle" and "wave" come from the world of our bodies, and neither fits completely.
+
+**Open:** does something new begin where failing becomes possible, or is it one gradient?
+
+## 7. The relative zombie
+
+[A] When we study other parts of reality we bring them into our own reality through the language expression we use, and judge how well the two are related. We can never be in the shoes of something else, only create a language expression as if we were.
+
+[A] The philosophical zombie is correct as long as the expression is tied to the current language context and not made absolute. The zombie is a mental instance of a language expression (shared tooling) about a perceived reality from an external (to us) reference point. That is the essence of what we aim to do when studying, understanding, reality around us from a displaced point of observation, of being.
+
+[S] "Identical" then means: nothing we can currently ask in this language tells the two apart. What the zombie lacks is no hidden essence, only what the language can't express. When it fails a test, the language has to grow.
+
+[S] Three layers: the perceived reality; the expression of it, the static copy; the zombie, that expression brought to life in someone's head. So each of us has one, closely related, never equal.
+
+[S] Chalmers's zombie is absolute (physically identical, without experience) and serves an argument about consciousness. A text has to say that it takes the figure and drops the absolute.
+
+[S] We have zombies of each other as well. Harmless while the other can answer back; it goes wrong when the zombie is taken for the person.
+
+## 8. Absolute relative to our means of expression; diverging paths
+
+[A] We can't know of anything absolute absolute; we only know of absolute relative to our means of expression. That is centred around the common point of observation of our shared tools of expression.
+
+[A] Assembly theory is inspiring here: our means of expression have walked a path of increasing complexity, disjoint of other potential paths that may have branched off in a common ancestor position.
+
+[S] What we have in common with something is the stretch of path walked together before the branches parted: long between two people, early only with a cell, hardly a path with an electron. The path we walked is our point of observation.
+
+[S] Cautions: the first statement is itself made from our common point. "Diverged" is safer than "disjoint": branches share a beginning and can meet again. The assembly index counts the shortest path that could build an object, not the history that did. Applying the picture to means of expression is Jules's extension, not the theory's claim.
+
+## 9. Assembly theory and "nothing new"
+
+[A] A good post might take the dispute that assembly theory "is nothing new" as its starting point, and make the journey of separate paths of complexity that branched off at a common ancestor node. The dispute itself misses the point: most of what we do is reformulation. The generality of what it expresses is very inspiring.
+
+[S] The dispute is "are they equal?" in the flesh: is the assembly index equal to compression of the Lempel–Ziv kind? One side says yes (Zenil and colleagues), the other no (Kempes, Walker, Cronin and others). "How do they relate?" has an answer: one comes from messages and describing, the other from molecules and making, and they meet in building by reuse of what is already there. The dispute is itself a case of two paths that parted and meet again.
+
+[S] The dispute is about the index, a measure. The inspiration is the picture: building on what is there, each step depending on the last. The first may be a special case of something known without touching the second.
+
+[S] Reformulation is not automatically worth something; the test is which paths it opens. Matrix and wave mechanics as the example: equivalent, and yet leading thought in different directions [U].
+
+[S] What stays standing: the objections on what the theory explains (Jaeger: it shows that there was a bias, not what selected), and that its authors claimed novelty themselves. Generality has a price too: a picture that fits everything has to show where it stops.
+
+## 10. Three possible posts
+
+[S] Proposed, not yet decided by Jules:
+
+1. **How we come to understand each other.** The question, the living copies and the deposit, the round robin, the nucleus it starts from.
+2. **How we understand what doesn't share our language.** Basal cognition as the field, semantic information as the worked case, the relative zombie, the line from person to cell to electron.
+3. **"Nothing new".** The assembly theory dispute, reformulation, diverging paths from a common ancestor.
+
+**Open:** the split and the order; how much category theory is named and explained, and how much only felt through an everyday conversation.
