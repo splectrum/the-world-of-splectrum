@@ -14,7 +14,7 @@ summary: "Epistemology, the theory of knowledge, asks what knowledge is, how one
 
 {% include subject-summary.html %}
 
-Whether we know anything at all, and where the chain of reasons ends, are old questions of epistemology. Since Edmund Gettier's counterexamples of 1963 no definition of knowledge has been widely accepted. The **naturalistic turn** holds that the theory of knowledge should draw on the sciences that study how people in fact come to their beliefs. Social and feminist epistemology turn to what knowers owe to one another and to their place in society. Most of the work told here is from the second half of the twentieth century and later; where knowledge comes from, reason (*rationalism*) or experience (*empiricism*), is told under [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/).
+Whether we know anything at all, and where the chain of reasons ends, are old questions of epistemology. Since Edmund Gettier's counterexamples of 1963 no definition of knowledge has been widely accepted. The **naturalistic turn** holds that the theory of knowledge should draw on the sciences that study how people in fact come to their beliefs. Social and feminist epistemology turn to what knowers owe to one another and to their place in society. Most of the work told here is from the second half of the twentieth century and later; where knowledge comes from, reason (*rationalism*) or experience (*empiricism*), is told under [cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/).
 
 ---
 

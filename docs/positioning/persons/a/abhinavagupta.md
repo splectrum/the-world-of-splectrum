@@ -54,4 +54,4 @@ summary: "Abhinavagupta was a philosopher of Kashmir, of about the year 1000, fo
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

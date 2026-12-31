@@ -40,14 +40,11 @@ Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* t
 
 | Mean | Page | Main faults |
 |---|---|---|
-| 3.43 | c/cognition/neuroscience/index | Stub landing, one bullet, no introduction, linked from nowhere. Fill or fold into the cognition landing (folding removes the page: Jules's word). |
-| 3.57 | c/cognition/philosophy/index | Stub landing, two bullets, linked from nowhere, repeats the cognition landing. Fill or fold, as above. |
 | 3.57 | l/language/linguistics/functional-and-cognitive-linguistics | Ideas listed, not explained; first section is Croft and Cruse quoted; six names without a work. |
 | 3.86 | l/language/philosophy-of-language/how-words-mean | 34% quotation; ideas told through encyclopedia entries; headers hide externalism and speech acts. Frege, Austin, Davidson and Grice tell it better: move the telling here first. |
 | 4.00 | l/language/formal-languages/mathematics-as-language | 41% quotation; each position in an encyclopedia's words. |
 | 4.00 | l/language/formal-languages/natural-and-formal-languages | 37% quotation; tells Frege's microscope in full, then points to Frege for it. |
 | 4.00 | l/language/information/signals-and-codes | 33% quotation, "in the words of the entry" throughout; self-narration. |
-| 4.00 | c/ct/category-theory-of-language | 55 quoted passages, 30% of the words; paper titles and venues in the text. Plain wording largely on the person pages. |
 | 4.43 | p/pluralism/index | Introduction never says what pluralism is; entries narrate the pieces instead of naming ideas. |
 
 ## Subject pages that lost something in their rework (3)

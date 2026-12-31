@@ -90,4 +90,4 @@ summary: "Edmund Husserl was a German philosopher, born in Moravia, who founded 
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)

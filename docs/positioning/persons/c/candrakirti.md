@@ -62,4 +62,4 @@ Almost nothing is known of [Candrakīrti](https://plato.stanford.edu/entries/mad
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

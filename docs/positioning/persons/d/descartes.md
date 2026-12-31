@@ -99,4 +99,4 @@ summary: "René Descartes was a French philosopher and mathematician who looked 
 
 ---
 
-See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [The constructive branch](/positioning/subjects/m/metaphysics/the-constructive-branch/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

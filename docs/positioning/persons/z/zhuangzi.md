@@ -63,4 +63,4 @@ summary: "Zhuangzi was a Chinese thinker of the fourth century BCE, after whom o
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

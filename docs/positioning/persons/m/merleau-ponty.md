@@ -86,4 +86,4 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)

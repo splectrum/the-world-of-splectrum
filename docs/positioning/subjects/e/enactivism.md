@@ -108,4 +108,4 @@ The form of enactivism that ties mind to life is often called *autopoietic enact
 
 ---
 
-See also: [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)
+See also: [How far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/) · [Basal cognition](/positioning/subjects/b/basal-cognition/)

@@ -65,4 +65,4 @@ A **category mistake** is to speak of a thing as if it belonged to another kind 
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

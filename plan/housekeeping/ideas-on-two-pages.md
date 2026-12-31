@@ -391,3 +391,29 @@ Paths under `docs/positioning/`; persons by name.
 | Learning first between people; help and scaffolding | Vygotsky, `subjects/c/constructivism` |
 | Solipsism and the theory applied to itself | Von Glasersfeld, `subjects/c/constructivism` |
 | Cosmos, the proposal, the idiot, tolerance, reciprocal capture | Stengers, `subjects/c/cosmopolitics` |
+| The logarithm from probabilities to distances | Vlassopoulos, `subjects/c/ct/enriched-category-theory` |
+| The structuralist hypothesis, Sahlgren, Bender and Koller | Gastaldi, Bradley, `subjects/s/structuralism`, `subjects/c/ct/category-theory-of-language` |
+| Category theory as language, field and foundation; structuralism | Eilenberg, Lawvere, `subjects/c/ct`, `subjects/l/language/formal-languages/mathematics-as-language` |
+| Natural transformation, universal property of the product | Eilenberg, Mac Lane, `subjects/c/ct/what-is-category-theory` |
+| Adjoint functors, with multiplying by three | Lawvere, `subjects/c/ct/what-is-category-theory` |
+| Magnitude of texts; effective number of species | Bradley, `subjects/c/ct/probability-and-entropy`, `subjects/e/entropy` |
+| Equality and Buzzard | Grothendieck, `subjects/c/ct/what-is-category-theory` |
+| Self-organized criticality, sand and rice | Bak, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Self-organisation against emergence | `subjects/e/emergence/under-other-names`, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Effective complexity, schema, frozen accidents | Gell-Mann, `subjects/c/complex-adaptive-systems` |
+| The adjacent possible | Kauffman, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Increasing returns, El Farol, the artificial stock market | Arthur, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Segregation; tit for tat | Schelling, Axelrod, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Scale-free networks | Barabási, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Resilience and the adaptive cycle | Holling, `subjects/c/complex-adaptive-systems` |
+| Artificial life, open-ended evolution | Langton, Bedau, `subjects/c/complex-adaptive-systems/methods-and-uses`, `subjects/l/life/life-as-organisation` |
+| More is different | Anderson, `subjects/p/phase-transitions`, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Neuronal group selection | Edelman, `subjects/c/cognition/neuroscience/process-models` |
+| Global workspace, access and experience | Baars, `subjects/c/cognition/neuroscience/process-models` |
+| The dark room | Friston, `subjects/c/cognition/neuroscience/process-models` |
+| The Chinese room; the Turing test | Searle, Turing, `subjects/c/cognition` |
+| Otto's notebook | Clark, `subjects/c/cognition/cognitive-science` |
+| Functionalism | Putnam, Fodor, `subjects/b/behaviourism`, `subjects/c/cognition/cognitive-science` |
+| The frame problem | McCarthy, Dennett, `subjects/c/cognition/cognitive-science` |
+| Bitbol and Luisi, Villalobos and Ward | `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology` |
+| Recollection, white paper, the marble with veins | Plato, Locke, Leibniz, `subjects/n/nativism`, `subjects/c/cognition/philosophy/core` |

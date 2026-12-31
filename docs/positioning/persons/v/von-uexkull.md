@@ -69,4 +69,4 @@ summary: "Jakob von Uexküll was a Baltic German biologist who described how eve
 
 ---
 
-See also: [Semiotics](/positioning/subjects/s/semiotics/) · [Cognition and biology](/positioning/subjects/c/cognition/philosophy/biology/)
+See also: [Semiotics](/positioning/subjects/s/semiotics/) · [How far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/)

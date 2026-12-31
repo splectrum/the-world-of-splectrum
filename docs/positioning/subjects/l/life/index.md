@@ -26,7 +26,7 @@ What life is, is asked mostly by the sciences, together with the philosophy of b
 - **[Life as organisation](/positioning/subjects/l/life/life-as-organisation/)**: a living thing makes the parts of which it is made. Kant's *organised beings*, *vitalism*, *autopoiesis*, Rosen's closed circle, and whether life could be made of something else.
 - **[Life and evolution](/positioning/subjects/l/life/life-and-evolution/)**: life as what evolves. The population and the single being, mules and viruses, whether evolution goes on without end, and whether life has to be made of chemistry.
 
-Whether to live is already to know is told under [cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/).
+Whether to live is already to know is told under [how far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/).
 
 ## Life and the world
 

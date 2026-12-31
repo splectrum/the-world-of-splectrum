@@ -96,4 +96,4 @@ summary: "Henri Bergson was a French philosopher of time as we live it, which fl
 
 ---
 
-See also: [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

@@ -9,7 +9,7 @@ description: "Cognition as the process that generates a subject's experiencing o
 
 # Cognition and Core Philosophy
 
-In the SPLectrum seed, P2 holds that language is the medium through which a subject experiences reality — and cognition is the process that generates that experiencing. The process runs within the medium, working with meaning and generating meaning, and above all disclosing reality to the subject. That reality is always subjective: it is shaped by the specific implementation of the cognition process, and by the cognitive capabilities that come with it. The field it resonates with — the approaches in core philosophy that hold cognising as running within experience — is mapped at [cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/). This piece reads the resonance points.
+In the SPLectrum seed, P2 holds that language is the medium through which a subject experiences reality — and cognition is the process that generates that experiencing. The process runs within the medium, working with meaning and generating meaning, and above all disclosing reality to the subject. That reality is always subjective: it is shaped by the specific implementation of the cognition process, and by the cognitive capabilities that come with it. The field it resonates with — the approaches in core philosophy that hold cognising as running within experience — is mapped at [cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/). This piece reads the resonance points.
 
 ## No second process
 
@@ -29,7 +29,7 @@ The fourth resonance touches the subjectivity of the disclosed reality. [Von Uex
 
 ## The process past the human case
 
-The fifth resonance is reach. [Whitehead](/positioning/persons/w/whitehead/) generalised furthest in the Western canon: every actual entity takes up its world, experience-like process all the way down, the human case a highly elaborated one. The Santiago theory of [Maturana](/positioning/persons/m/maturana/) and [Varela](/positioning/persons/v/varela/) states it biologically: living as a process is a process of cognition ([cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/)). The seed's definition carries the same reach — acquiring knowledge and understanding through experience names a process, not a species; it runs wherever history enters response.
+The fifth resonance is reach. [Whitehead](/positioning/persons/w/whitehead/) generalised furthest in the Western canon: every actual entity takes up its world, experience-like process all the way down, the human case a highly elaborated one. The Santiago theory of [Maturana](/positioning/persons/m/maturana/) and [Varela](/positioning/persons/v/varela/) states it biologically: living as a process is a process of cognition ([how far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/)). The seed's definition carries the same reach — acquiring knowledge and understanding through experience names a process, not a species; it runs wherever history enters response.
 
 ---
 

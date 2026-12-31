@@ -103,4 +103,4 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 ---
 
-See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)
+See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)

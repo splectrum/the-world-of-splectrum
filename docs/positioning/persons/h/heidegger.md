@@ -97,4 +97,4 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

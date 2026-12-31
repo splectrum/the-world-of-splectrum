@@ -89,4 +89,4 @@ summary: "William James was an American psychologist and philosopher who describ
 
 ---
 
-See also: [Changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)
+See also: [Changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)
