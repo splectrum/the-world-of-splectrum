@@ -77,7 +77,7 @@ The old theories speak of free and equal men who meet and make a contract. Femin
 
 **Without rulers.** In the matter of boots I ask the bootmaker, wrote [Mikhail Bakunin](#bakunin-1882) (1882). I listen to those who know, and nobody may force their advice on me. *Anarchists* hold that people can live and work together in this way. That nobody owes obedience to a state is a weaker claim, told under [philosophical anarchism](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/#why-obey).
 
-**Free agreement.** A train goes from Madrid to St Petersburg, and no government stands over all the railways: the companies have simply agreed. [Kropotkin](/positioning/persons/k/kropotkin/) ([1892](#kropotkin-1892)) saw in this how much people can do without being ruled, and found *mutual aid* everywhere in nature and history ([1902](#kropotkin-1902)). 
+**Free agreement.** A train goes from Madrid to St Petersburg, and no government stands over all the railways: the companies have simply agreed. [Kropotkin](/positioning/persons/k/kropotkin/) ([1892](#kropotkin-1892)) saw in this how much people can do without being ruled, and found *mutual aid* everywhere in nature and history ([1902](#kropotkin-1902)).
 
 **Possession.** For [Proudhon](/positioning/persons/p/proudhon/) ([1840](#proudhon-1840)) one may have a house or a field as long as one uses it, but not own it and live from the rent. More is told under [mutualism](/positioning/subjects/m/mutualism/social-and-economic-thought/).
 

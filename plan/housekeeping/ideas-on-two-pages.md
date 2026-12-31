@@ -500,3 +500,11 @@ Paths under `docs/positioning/`; persons by name.
 | Conceptual relativity (the three marbles) | `subjects/p/pluralism/the-disputes`, `subjects/m/metaphysics/the-deflationary-branch`, `persons/p/putnam`, `persons/d/davidson` |
 | James's squirrel | `subjects/p/pragmatism`, `subjects/m/metaphysics/the-deflationary-branch` |
 | The stars and the Big Dipper | `subjects/p/pluralism/the-disputes`, `persons/g/goodman` |
+| Saussure on sign, arbitrariness and value | `subjects/s/semiotics`, `subjects/s/structuralism`, `persons/s/saussure` |
+| Barthes's magazine cover | `subjects/s/semiotics`, `persons/b/barthes` |
+| Derrida's lecture at Baltimore | `subjects/s/structuralism`, `subjects/d/deconstruction`, `persons/d/derrida` |
+| The structuralist hypothesis | `subjects/s/structuralism`, `subjects/c/ct/category-theory-of-language` |
+| The atom of kinship; Leach's objection | `subjects/s/structuralism`, `persons/l/levi-strauss` |
+| The standing of science among the forms | `subjects/s/symbolic-forms`, `persons/c/cassirer` |
+| Generalisation in the theory of rasa | `subjects/r/rasa`, `persons/a/abhinavagupta` |
+| The semiosphere | `subjects/s/semiotics`, `subjects/b/biosemiotics` |

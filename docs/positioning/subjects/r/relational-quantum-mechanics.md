@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Relational quantum mechanics"
-description: "Rovelli's relational quantum mechanics: relative facts, Wigner's friend, stable facts, entanglement, the main objections and the replies."
+description: "Relational quantum mechanics: facts that hold for one thing and not for all, Wigner's friend, why we see the same world, and objections."
 index_name: "Relational quantum mechanics"
 field: "theoretical physics"
 summary: "Relational quantum mechanics is an interpretation of quantum mechanics in which a physical system has its properties only relative to another system, with which it interacts."
@@ -14,73 +14,69 @@ summary: "Relational quantum mechanics is an interpretation of quantum mechanics
 
 {% include subject-summary.html %}
 
-[Carlo Rovelli](/positioning/persons/r/rovelli/) proposed relational quantum mechanics in 1996. No state of a thing, on this interpretation, is the same for all observers. Why different observers still see the same world, and whether the view is consistent, is what its critics and defenders discuss.
-
----
-
-## Relative properties
-
-The speed of a thing is always its speed with respect to something else. [Carlo Rovelli](/positioning/persons/r/rovelli/) ([1996](#rovelli-1996)) holds that in quantum physics all variable properties are like this: a thing has a value only with respect to another system, when the two interact. These are **relative facts**.
-
-Any physical system can be the **observer**: "The observer can be a table lamp" ([1996](#rovelli-1996)). No mind is needed. Rovelli's model is [Einstein](/positioning/persons/e/einstein/), who gave up one assumption, a time that is the same for everyone; the assumption to give up here, Rovelli argues, is a state of a thing that is the same for all observers.
-
-In the 1996 paper Rovelli also hoped to derive the theory from two principles about **information**: that the amount of relevant information about a system is limited, and that new information can always be obtained.
-
----
-
-## Wigner's friend
-
-A physicist in a closed laboratory measures an atom and finds *up*. A colleague outside has not interacted with either. For the one inside there is a definite result; the one outside must by quantum theory describe laboratory and atom as a **superposition**, with both results still open, and could in principle show this by an experiment. The story is known as **Wigner's friend**: [Everett](/positioning/persons/e/everett/) had told a similar one in 1956, and [Eugene Wigner](/positioning/persons/w/wigner/) published his in 1961. Rovelli answers that both are right: "different observers may give different accounts of the same sequence of events" ([1996](#rovelli-1996)).
-
-[Daniela Frauchiger and Renato Renner](#frauchiger-2018) (2018) extended the story and showed that three natural assumptions cannot all hold: that quantum theory applies to everything, that those who use it agree in their predictions, and that a measurement has one outcome.
+How fast is a passenger in a train moving? Not at all for the neighbour in the next seat, and very fast for a cow in the field. Relational quantum mechanics holds that in the quantum world it is like this with every property that can change. A thing has it only in relation to some other thing. [Carlo Rovelli](/positioning/persons/r/rovelli/) proposed this reading of quantum theory in [1996](#rovelli-1996). What the theory predicts stays as it was.
 
 ---
 
 ## The measurement problem
 
-In the textbooks the **quantum state**, or **wave function**, spreads out and then **collapses** when a measurement is made. The theory does not say what counts as a measurement, or why it has one result: this is the **measurement problem**. Some of the main answers are ([Rovelli](#rovelli-2025), 2025):
+**The quantum state** (or *wave function*) sums up what can be expected of a thing. Often it leaves several results open at once (a *superposition*). This does not mean that one of them holds and we do not know which, as with a coin under a cup. Particles sent one by one through two slits build up stripes on a screen that neither slit alone would give.
 
-- **Many worlds**, after [Hugh Everett](/positioning/persons/e/everett/): there is no collapse, and every outcome occurs in some branch.
-- **Bohmian mechanics**, after [David Bohm](/positioning/persons/b/bohm/): particles always have positions, guided by the wave.
-- **Relational**: the state is no thing out there but a tool for predicting; facts occur when systems interact, and between interactions a system's variable properties need have no values.
+**Collapse.** When we measure, we always find one result. In the textbooks the state then *collapses* to that result. But what counts as a measurement, and why is there one result? The theory does not say. This is the *measurement problem*.
 
-[Niels Bohr](/positioning/persons/b/bohr/) too held that properties can be spoken of only together with the instrument; for Rovelli any thing can be the instrument. In **QBism** the state expresses an agent's expectations ([Christopher Fuchs](/positioning/persons/f/fuchs/)); Rovelli needs no agent.
+**Main answers.** There is no collapse, and every result occurs, each in a branch of the world, on the *many-worlds interpretation* after [Hugh Everett](/positioning/persons/e/everett/). Particles always have a place, and a wave guides them, on the view of [David Bohm](/positioning/persons/b/bohm/). On the relational view there is a result, but only for the thing that has interacted with the one measured.
 
 ---
 
-## Stable facts and shared facts
+## Relative facts
 
-**Decoherence.** A thing that touches its surroundings leaves traces in them that nobody can gather up again. Then the differences between observers cannot in practice be shown, and facts are **stable**, though still relative ([Andrea Di Biagio and Rovelli](#di-biagio-2021), 2021). On decoherence see [Zeh](/positioning/persons/z/zeh/) and [Zurek](/positioning/persons/z/zurek/).
+**What an interaction is.** Any influence of one thing on another counts. A grain of dust hit by light will do, and no mind or instrument is needed: "The observer can be a table lamp" ([1996](#rovelli-1996)). When two things meet, each comes to have a property for the other. Between meetings the properties that can change need have no value.
 
-**Comparing notes.** If one physicist reads another's written result, the theory ensures that the reading agrees with what the reader would find by measuring. But [Bas van Fraassen](/positioning/persons/v/van-fraassen/) ([2010](#van-fraassen-2010)) asked what links the other's fact to the reader's, and proposed an added postulate with which the accounts stay consistent.
+**The state as a forecast.** The quantum state is then not a thing out there. It is like a weather forecast, which is useful and about something real, and is no weather itself. It says what one thing can expect of another, given how the two have met before ([Rovelli](#rovelli-2025), 2025).
 
-**Cross-perspective links.** Emily Adlam argued that if I can never learn what you found, no theory can be tested by all of us ([Rovelli](#rovelli-2025), 2025). With Adlam, Rovelli proposed in 2023 that if Alice has measured something and her record has not been destroyed, Bob will find just her result when he reads it ([Adlam and Rovelli](#adlam-2023)). With this, they write, not everything in the theory is relative any more; whether this fits the rest is an open question ([Rovelli](#rovelli-2025), 2025).
+**The analogy with relativity.** Einstein gave up a time that is the same for everyone, and puzzles about light were solved. For Rovelli the assumption to be given up here is a state of a thing that is the same for all observers.
 
----
-
-## Entanglement
-
-Two particles from one source may be **entangled**: the pair has a definite state that cannot be made up from a state of each. [John Bell](/positioning/persons/b/bell/) showed in [1964](#bell-1964) that their results cannot be explained by what each carries with it, unless one acts on the other. [Matteo Smerlak and Rovelli](#smerlak-2007) (2007) answer that there is no one for whom both results are facts until they are brought together in one place, so no action at a distance need be assumed. The price is that both results were not there for everyone all along. [Federico Laudisa](#laudisa-2019) (2019) holds that the view still has to accept something non-local.
+**Information.** In 1996 Rovelli hoped to derive the theory from two principles. What one thing can know of another is limited. And one can always learn something new, by which some of the old no longer holds. From these two alone it has not been derived in full, and he lists later attempts ([2025](#rovelli-2025)).
 
 ---
 
-## Objections and replies
+## Wigner's friend
 
-**What counts as an interaction?** [Ricardo Muciño, Elias Okon and Daniel Sudarsky](#mucino-2022) (2022) object that the theory does not say when a fact arises, which was the problem to be solved; Rovelli answers that they judge it by assumptions it rejects. [Paolo Faglia](#faglia-2025) (2025) presses the point again.
+**The story.** A physicist, the *friend*, measures an atom in a closed laboratory and finds *up*. For Wigner outside nothing has been decided yet. By quantum theory the whole laboratory, with the friend in it, is for him still in a superposition, and in principle an experiment could show it. The story was told by [Eugene Wigner](/positioning/persons/w/wigner/) in 1961, and a similar one by Everett in 1956.
 
-**Is it consistent?** [Jacques Pienaar](#pienaar-2021) (2021) gives five arguments that it is not; [Di Biagio and Rovelli](#di-biagio-2022) (2022) reply that they tell only against one who takes the state for real.
+**The answers.** Mind makes the difference, thought Wigner at the time, and the friend settles it by seeing. There are now two friends in two branches, on Everett's view. The friend and the one outside are both right, holds Rovelli: "different observers may give different accounts of the same sequence of events" ([1996](#rovelli-1996)).
 
-**Does it conflict with quantum theory?** [Jay Lawrence, Marcin Markiewicz and Marek Żukowski](#lawrence-2023) (2023) argue that it does; [Eric Cavalcanti, Di Biagio and Rovelli](#cavalcanti-2023) (2023) answer that the argument combines facts that hold for no single observer, and the critics [stand by](#lawrence-2025) their case (2025).
-
-**The iteration problem.** Is it itself a relative fact that something is a fact for you? [Timotheus Riedel](#riedel-2024) (2024) follows the question, which leads towards a **perspectivalism**, on which facts are more like points of view than like relations.
-
-**What has to be given up.** If observers too obey quantum theory, not all of these can be true: free choice of what to measure, no action at a distance, and facts that are the same for all ([Kok-Wei Bong and others](#bong-2020), 2020). Rovelli gives up the last.
+**No-go theorems.** Suppose that quantum theory holds for friends too. Then not all of the following can be true: that one is free to choose what to measure, that nothing acts at a distance, and that a fact is the same for all ([Kok-Wei Bong and others](#bong-2020), 2020). Of the three the relational view gives up the last. [Daniela Frauchiger and Renato Renner](#frauchiger-2018) (2018) had shown the same of another three: that quantum theory holds for everything, that a measurement has one result, and that I may reason from what somebody else has found. Here too the relational view gives up the last.
 
 ---
 
-## What kind of world?
+## Why do we all see the same world?
 
-For [Laura Candiotto](#candiotto-2017) (2017) the theory supports **ontic structural realism**, on which relations come first. [Mauro Dorato and Matteo Morganti](#dorato-2022) (2022) defend instead a **coherentism** in which nothing is fundamental and things depend on one another. Rovelli has found an affinity with [Nāgārjuna](/positioning/persons/n/nagarjuna/), for whom nothing exists by itself.
+**Stable facts.** If everything is relative, why do we agree that the cup stands on the table? Light and air carry traces of the cup in all directions, and nobody can gather them up again (*decoherence*). So the differences between observers can no longer be shown. Such facts are *stable*, though strictly still relative ([Andrea Di Biagio and Rovelli](#di-biagio-2021), 2021). More on decoherence is told on the pages of [Zeh](/positioning/persons/z/zeh/) and [Zurek](/positioning/persons/z/zurek/).
+
+**Comparing notes.** You have measured something, and I read what you wrote. The theory ensures that what I read fits what I would find by measuring myself. So the accounts do not contradict each other, concluded [Bas van Fraassen](/positioning/persons/v/van-fraassen/) ([2010](#van-fraassen-2010)). But is what I read what *you* found?
+
+**Cross-perspective links.** If I could never learn what you found, no theory could be tested by more than one person. This was Emily Adlam's worry. She and Rovelli added the postulate that I do find just your result, if your record has not been destroyed ([2023](#adlam-2023)). Then something is no longer relative. Whether this fits the rest is an open question ([Rovelli](#rovelli-2025), 2025).
+
+**Entanglement.** Two particles from one source can be linked so that what is measured on the one fits what is measured on the other, however far apart they are. They cannot have carried the results with them from the start, unless something acts at a distance, showed [John Bell](/positioning/persons/b/bell/) ([1964](#bell-1964)). But for whom are both results facts? Only for somebody who brings them together in one place, and there nothing needs to act at a distance ([Matteo Smerlak and Rovelli](#smerlak-2007), 2007). Something in how the two particles are linked still spans the distance, answers [Federico Laudisa](#laudisa-2019) (2019).
+
+---
+
+## Objections
+
+**When does a fact arise?** Any two things act on each other all the time, and the link between them grows little by little. At what moment then is there a fact, and which one? This was the very problem to be solved, object [Ricardo Muciño, Elias Okon and Daniel Sudarsky](#mucino-2022) (2022), and [Paolo Faglia](#faglia-2025) (2025). The theory gives chances for this and no more, is the reply. It takes for granted, and does not explain, that nature goes by separate events ([Rovelli](#rovelli-2025), 2025).
+
+**Is it consistent?** Three linked particles can be measured in several ways. Take the results that hold for the friend, together with those that hold for Wigner. They cannot all agree with what quantum theory predicts, argue [Jay Lawrence, Marcin Markiewicz and Marek Żukowski](#lawrence-2023) (2023). One may not put together facts that hold for different observers, answer [Eric Cavalcanti, Di Biagio and Rovelli](#cavalcanti-2023) (2023), since that is just what the theory denies. The critics stand by their case ([2025](#lawrence-2025)). [Jacques Pienaar](#pienaar-2021) (2021) had also found that the claims of the theory do not fit together. He takes the state for something real, was the reply ([Di Biagio and Rovelli](#di-biagio-2022), 2022).
+
+**Relative to what?** You have found *up*. Is it a fact for everybody that you have found it, or only a fact for some? If the second, one can ask the same again, and so without end. A relation between two things can be described from outside, as a map shows how far apart two towns are. Here there would be no outside left, only the view from each place (*perspectivalism*), holds [Timotheus Riedel](#riedel-2024) (2024).
+
+---
+
+## What kind of world is it?
+
+**Relations first.** If things have their properties only for one another, perhaps relations are more basic than things. For [Laura Candiotto](#candiotto-2017) (2017) the theory speaks for this (*structural realism*). Perhaps nothing is basic, and things hold one another up, as the stones of an arch do, answer [Mauro Dorato and Matteo Morganti](#dorato-2022) (2022; *coherentism*). Rovelli ([2020](#rovelli-2020)) found something close to his own view in [Nāgārjuna](/positioning/persons/n/nagarjuna/), for whom nothing exists by itself. This is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
+
+**Its neighbours.** For [Niels Bohr](/positioning/persons/b/bohr/) too one can speak of a property only together with the instrument that shows it. This is counted as part of the *Copenhagen interpretation*, the reading named most often by physicists in a survey of 2025, though only by 36% ([Gibney](#gibney-2025), 2025). For Rovelli anything can be the instrument. In *QBism* the state is what a person expects, as told on the page of [Christopher Fuchs](/positioning/persons/f/fuchs/). Here no person is needed.
 
 ---
 
@@ -96,6 +92,7 @@ For [Laura Candiotto](#candiotto-2017) (2017) the theory supports **ontic struct
 - <span id="dorato-2022"></span>**Dorato, Mauro** and Matteo Morganti (2022). [What ontology for relational quantum mechanics?](https://doi.org/10.1007/s10701-022-00581-x) *Foundations of Physics* 52(3): 66.
 - <span id="faglia-2025"></span>**Faglia, Paolo** (2025). [Relational quantum mechanics does not resolve the problem of measurement](https://doi.org/10.31389/pop.209). *Philosophy of Physics* 3(1): 13.
 - <span id="frauchiger-2018"></span>**Frauchiger, Daniela** and [Renato Renner](https://en.wikipedia.org/wiki/Renato_Renner) (2018). [Quantum theory cannot consistently describe the use of itself](https://doi.org/10.1038/s41467-018-05739-8). *Nature Communications* 9: 3711.
+- <span id="gibney-2025"></span>**Gibney, Elizabeth** (2025). [Physicists disagree wildly on what quantum mechanics says about reality, *Nature* survey shows](https://doi.org/10.1038/d41586-025-02342-y). *Nature* 643: 1175–1179.
 - <span id="laudisa-2019"></span>**Laudisa, Federico** (2019). [Open problems in relational quantum mechanics](https://doi.org/10.1007/s10838-019-09450-0). *Journal for General Philosophy of Science* 50(2): 215–230.
 - <span id="lawrence-2023"></span>**Lawrence, Jay**, Marcin Markiewicz and Marek Żukowski (2023). [Relative facts of relational quantum mechanics are incompatible with quantum mechanics](https://doi.org/10.22331/q-2023-05-23-1015). *Quantum* 7: 1015.
 - <span id="lawrence-2025"></span>**Lawrence, Jay**, Marcin Markiewicz and Marek Żukowski (2025). [Relational quantum mechanics is still incompatible with quantum mechanics](https://doi.org/10.1007/s13194-025-00639-3). *European Journal for Philosophy of Science* 15(1): 16.
@@ -103,6 +100,7 @@ For [Laura Candiotto](#candiotto-2017) (2017) the theory supports **ontic struct
 - <span id="pienaar-2021"></span>**Pienaar, Jacques** (2021). [A quintet of quandaries: five no-go theorems for relational quantum mechanics](https://doi.org/10.1007/s10701-021-00500-6). *Foundations of Physics* 51(5): 97.
 - <span id="riedel-2024"></span>**Riedel, Timotheus** (2024). [Relational quantum mechanics, quantum relativism, and the iteration of relativity](https://doi.org/10.1016/j.shpsa.2024.02.007). *Studies in History and Philosophy of Science* 104: 109–118.
 - <span id="rovelli-1996"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (1996). [Relational quantum mechanics](https://doi.org/10.1007/BF02302261). *International Journal of Theoretical Physics* 35(8): 1637–1678.
+- <span id="rovelli-2020"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2020). *Helgoland*. Milan: Adelphi. English: *Helgoland: Making Sense of the Quantum Revolution*, tr. Erica Segre and Simon Carnell. New York: Riverhead, 2021.
 - <span id="rovelli-2025"></span>**[Rovelli, Carlo](/positioning/persons/r/rovelli/)** (2025). [Relational quantum mechanics](https://plato.stanford.edu/entries/qm-relational/). *Stanford Encyclopedia of Philosophy* (first published 4 February 2002, with Federico Laudisa; substantive revision 4 February 2025).
 - <span id="smerlak-2007"></span>**Smerlak, Matteo** and [Carlo Rovelli](/positioning/persons/r/rovelli/) (2007). [Relational EPR](https://doi.org/10.1007/s10701-007-9105-0). *Foundations of Physics* 37(3): 427–445.
 - <span id="van-fraassen-2010"></span>**[van Fraassen, Bas C.](/positioning/persons/v/van-fraassen/)** (2010). [Rovelli's world](https://doi.org/10.1007/s10701-009-9326-5). *Foundations of Physics* 40(4): 390–417.
