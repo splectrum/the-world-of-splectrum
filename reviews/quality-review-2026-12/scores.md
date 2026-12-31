@@ -5,7 +5,7 @@ date: 2026-12-27
 
 # All scores, quality review 2026-12
 
-Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 471 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to SH); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 539 fine, 27 targeted, 10 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
+Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 475 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to SK); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 542 fine, 24 targeted, 10 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
 
 | Page | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mean | Verdict | Slice | Main fault |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,10 +20,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/u/uri/the-syntax | 4 | 3 | 2 | 5 | 5 | 5 | 5 | 5 | – | 4.14 | repair | 08 | Note style throughout ("Required; begins with a letter."); no worked example; normalisation and reserved characters missing. |
 | subjects/p/pluralism/index | 2 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | – | 4.43 | repair | 07 | Intro leans on the summary and never says what pluralism is; entries narrate the pieces instead of naming the ideas. |
 | subjects/t/thermodynamics/information-and-computation | 4 | 4 | 3 | 3 | 3 | 4 | 3 | 3 | – | 3.43 | targeted | 08 | Not yet in the reworked voice: page-voice verdicts, a blow-by-blow dispute, anecdote, See also of siblings. |
-| subjects/k/kafka/index | 4 | 5 | 3 | 3 | 3 | 3 | 3 | 3 | – | 3.43 | targeted | 00 | "reshaped how … systems are built"; jargon; unsourced quotation |
-| subjects/k/kafka/streaming-and-ecosystem | 3 | 4 | 3 | 5 | 3 | 4 | 4 | 4 | – | 3.71 | targeted | 15 | Bullet-note form; promotional page voice ("the backbone", "central nervous system"); adoption unsourced. |
 | subjects/l/language/what-makes-a-language | 4 | 5 | 3 | 3 | 4 | 3 | 5 | 4 | – | 3.86 | targeted | 02 | "Feature by feature" sums the page up again; headers "The line" and "One or two features" hide names. |
-| subjects/k/kafka/distribution-and-durability | 4 | 5 | 3 | 5 | 4 | 3 | 4 | 4 | – | 4.00 | targeted | 15 | Retention and consumer groups retold from The log and the record; dense parenthetical prose, terms unexplained. |
 | subjects/x/xpath/index | 3 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.14 | targeted | 15 | Landing in the old form: separate Pages and Persons lists; intro and Origin retell both pieces. |
 | subjects/l/language/linguistics/psycholinguistics | 4 | 3 | 4 | 3 | 5 | 5 | 5 | 4 | – | 4.14 | targeted | 02 | One-sentence introduction; parsing, lexical access and acquisition absent; a quarter of the body is quotation. |
 | subjects/s/structuralism | 4 | 5 | 3 | 3 | 5 | 4 | 5 | 4 | – | 4.14 | targeted | 15 | Two closing sections (Tesnière, distributional methods) out of scale and quotation-heavy; telegraphic lines ("Structural anthropology is Lévi-Strauss's"). |
@@ -229,6 +226,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/j/jakobson | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | 5 | 4.62 | fine | J | The three kinds of translation are also told under equivalence and purpose. Corrected since: two labels, the work of 1932, the Russian example shortened; Bersani's target confirmed. |
 | persons/m/marcuse | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4.62 | fine | M1 | Corrected since: the summary, three ascriptions, alienation explained. |
 | persons/s/skinner | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4.62 | fine | S2 | Chomsky's review also told on Behaviourism. Corrected since: ascriptions, pronouns. |
+| subjects/k/kafka/streaming-and-ecosystem | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4.62 | fine | SK | The title does not cover Connect and the registry |
 | subjects/g/german-idealism | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4.62 | fine | SG | A step missing under Striving and Moore without an entry, both since added |
 | subjects/e/evolution/language-change | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4.62 | fine | SF | The title does not name evolution |
 | subjects/e/emergence/the-overviews | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | SE | A list by its nature; nothing on biology, mind or history |
@@ -310,6 +308,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/w/whitehead | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 4.62 | fine | W1 | Creativity also told on the subject page. Corrected since: objective immortality and Sherburne folded in. |
 | subjects/c/complex-adaptive-systems/methods-and-uses | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | 4.62 | fine | SC | The sections on uses each start afresh |
 | subjects/e/emergence/under-other-names | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | SE | Predecessors without a name (the melody, order before Hayek) |
+| subjects/k/kafka/the-log-and-the-record | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4.62 | fine | SK | An image of the counter that did not fit, since corrected; Retention is a note |
 | subjects/l/life/life-and-energy | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.63 | fine | F | A few loose sentences and labels that were phrases (corrected after the reading); no pointer to energy in cells. |
 | subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | 02 | Participant counts in most findings; several labels describe ("Two traditions") instead of naming. |
 | subjects/t/translation-theory/index | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 05 | Opening starts from Cicero's image and never names translation theory; entries are strings of names. |
@@ -322,7 +321,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/m/metaphysics/the-genealogical-branch | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | – | 4.71 | fine | 12 | Headers name persons, not ideas; "Nietzsche had expected the point" is the page's own judgement. |
 | subjects/p/philosophy-of-history/deep-time-and-evolution | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | – | 4.71 | fine | 12 | Title in title case; Boas and the cultural-evolution models are told again on the evolution pieces. |
 | subjects/s/semiotics | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 14 | Opening leans on the summary; Hjelmslev carries five section numbers; "is disputed" with no side. |
-| subjects/k/kafka/the-log-and-the-record | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4 | – | 4.71 | fine | 15 | Opening does not say what Kafka is; closing sentence on the disputants' companies, in the wrong tense. |
 | subjects/p/philosophy-of-organism | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 15 | Six objection labels are claims ("It is obscure."); "Who took it up" lists names without ideas. |
 | subjects/u/ubuntu | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 15 | Intro gives only the word; Hunhuism entry and "The end of ubuntu" are publication history without arguments. |
 | subjects/p/phase-transitions | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | – | 4.71 | fine | 15 | Intro never names the phase transition or who carries it; Solé entry lacks his person link. |
@@ -451,6 +449,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/l/life/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Cognition pointer is a loose sentence, not an entry. |
 | subjects/l/life/definitions | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Joyce's quotations stand beside the 1994 link, not beside their source. |
 | subjects/l/life/the-life-lived | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Canguilhem linked to Wikipedia in the body, own work absent. |
+| subjects/k/kafka/distribution-and-durability | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SK | Unclean leader election not tied to its text, since corrected |
 | subjects/g/git/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SG | Rebase described wrongly in the entry, since corrected |
 | subjects/g/git/the-object-model | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SG | "Repositories" unexplained, since reworded |
 | subjects/g/git/the-distributed-model | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SG | The cost stood under an example, since moved |
@@ -559,6 +558,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/h/hobbes | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4.88 | fine | H | Two blocks only define. Corrected since: the war of all against all in his own words, materialism. |
 | persons/d/derose | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | fine | D | Three sections of one block each. |
 | persons/b/bak | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4.88 | fine | B1 | Last criticism block strings verdicts together; the critical brain block is loose. |
+| subjects/k/kafka/index | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SK | Clean |
 | subjects/e/evolution/evolutionary-computation | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SF | Clean |
 | subjects/e/evolution/the-word | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SF | Clean |
 | subjects/e/evolution/chemical-evolution | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SF | Clean |
@@ -604,3 +604,4 @@ Since 2026-12-31 (Jules): how well the landing and the pages of a subject hang t
 | subjects/e/evolution | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4.75 | 3.50 targeted | fine | Titles of different kinds; human evolution and the dispute with creationism absent |
 | subjects/g/git | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.75 | 3.38 targeted | fine | *Repository* was defined only on the third page, since put on the landing |
 | subjects/h/hermeneutics | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.75 | 3.88 targeted | fine | One idea of Ricoeur's under two names, since corrected |
+| subjects/k/kafka | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | 3.13 targeted | fine | Clean |

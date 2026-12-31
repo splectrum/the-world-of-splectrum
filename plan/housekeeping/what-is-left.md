@@ -15,11 +15,11 @@ Notes, reports and reviews of finished work are in git at fb0186bb.
 
 ## 1. Pages
 
-The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to H are done, and K is next, on Jules's word (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
+The quality review runs through the person pages letter by letter; all letters are done. The subjects follow from A to Z; A to K are done, and L is next, on Jules's word (`reviews/quality-review-2026-12.md`, `scheduled-tasks.md`).
 
-1. **10 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score. The quality review takes them in the order of the letters. Suggested batches:
+1. **7 subject pages not yet reworked** (`pages-to-rework.md`). None needs a full rewrite by its score. The quality review takes them in the order of the letters. Suggested batches:
    - Philosophy of history: *Critiques of progress*, *Historical time*.
-   - Kafka, URI, XPath. All stay, since engineering leans on them. For Kafka a light repair was proposed and not yet agreed. Check against the current version: Kafka's queues and follower reads, the sale of Confluent to IBM, the adoption figures. With them a reference check of the four older Avro pages.
+   - URI, XPath. Both stay, since engineering leans on them. With them a reference check of the four older Avro pages.
    - The landing of *Music and meaning*.
 2. **74 person pages and 3 subject pages that lost something** (`pages-to-rework.md`). Beauvoir, Latour, Humboldt, Ghiselin and Di Paolo come first.
 3. **Pages with much quotation.** More than fifteen per cent of the text is quotation on 18 subject pages. Heaviest: *Mathematics as language* (41), *Natural and formal languages* (37), *How words mean* (34), *Signals and codes* (33), *Functional and cognitive linguistics* (31), *Psycholinguistics* and *Mineral evolution* (27). Most were never screened for this.
@@ -32,7 +32,6 @@ The quality review runs through the person pages letter by letter; all letters a
 - `subjects/e/evolution/biology`: Van Valen "defined" evolution in 1973; there it is put as a plausible argument, the flat definition is in "Energy and evolution" (1976).
 - `subjects/index`: "each looks at one subject across all the fields that use it" does not fit every meta subject.
 - `subjects/u/uri/index`: the description is 164 characters, the limit is 160.
-- `subjects/k/kafka/distribution-and-durability` has no opening paragraph above the first heading (it is on the list of pages).
 - The seed vocabulary entry on Merleau-Ponty and the ring *Epistemology* ("not in correspondence to a ready-made reality alone", said of Peirce and Rorty together): look once whether link and wording still fit.
 - The post of 2026-04-11 uses David Wheeler's first assembler and does not link his page.
 

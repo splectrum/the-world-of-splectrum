@@ -471,3 +471,6 @@ Paths under `docs/positioning/`; persons by name.
 | Prejudice, effective history, fusion of horizons, application, language | Gadamer, `subjects/h/hermeneutics/the-ontological-turn` |
 | Lived experience and expression, empathy, objective spirit | Dilthey, `subjects/h/hermeneutics/the-general-turn` |
 | The long route, the autonomy of the text | Ricoeur, `subjects/h/hermeneutics/the-ontological-turn` |
+| In-sync replicas, all copies or a majority | Rao, `subjects/k/kafka/distribution-and-durability` |
+| Exactly once, event sourcing | Narkhede, `subjects/k/kafka/the-log-and-the-record` |
+| Stream and batch; keeping data in Kafka | Kreps, `subjects/k/kafka/streaming-and-ecosystem`, `subjects/k/kafka/the-log-and-the-record` |
