@@ -85,4 +85,4 @@ summary: "Charles Sanders Peirce was an American logician and philosopher who fo
 
 ---
 
-See also: [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/)
+See also: [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/)

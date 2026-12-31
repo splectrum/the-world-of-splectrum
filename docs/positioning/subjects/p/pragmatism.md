@@ -60,7 +60,7 @@ For Dewey inquiry turns a **problematic situation** into a settled one ([1938](#
 
 ## Radical empiricism and metaphysics
 
-The pragmatic method is often used to set metaphysical disputes aside ([the deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)). Pragmatism has also had a constructive side: James's **radical empiricism**, on which the relations between things are experienced as directly as the things ([1912](#james-1912)), Dewey's metaphysics of experience ([1925](#dewey-1925)) and Peirce's account of a universe whose laws have themselves evolved. It is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/). Peirce's theory of signs belongs to [semiotics](/positioning/subjects/s/semiotics/).
+The pragmatic method is often used to set metaphysical disputes aside ([the deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)). Pragmatism has also had a constructive side: James's **radical empiricism**, on which the relations between things are experienced as directly as the things ([1912](#james-1912)), Dewey's metaphysics of experience ([1925](#dewey-1925)) and Peirce's account of a universe whose laws have themselves evolved. It is told under [where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/). Peirce's theory of signs belongs to [semiotics](/positioning/subjects/s/semiotics/).
 
 ---
 

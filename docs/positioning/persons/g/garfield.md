@@ -50,7 +50,7 @@ summary: "Jay Garfield is an American philosopher who reads the Buddhist thinker
 
 **Contradictions in Nāgārjuna.** Nāgārjuna does not accept contradictions in the strong sense, in which something and its opposite are asserted together, answers [Tom Tillemans](#tillemans-2009) (2009). At most each side is asserted in its own place. Garfield and his co-authors [reply](#deguchi-2013) that the contradictions follow from what the school teaches. The reading is possible but highly disputed, holds [Charles Goodman](#goodman-2015) (2015), who adds that many of the best Tibetan writers rejected it.
 
-**Argument or cure.** To read Nāgārjuna as a philosopher who proves doctrines is to miss him, objects [C. W. Huntington](#huntington-2007) (2007), since he says himself that he puts forward no thesis. What he wants is that we give up the wish for certainty. Garfield has [replied](#garfield-2008) (2008).
+**Argument or cure.** To read Nāgārjuna as a philosopher who proves doctrines is to miss him, objects [C. W. Huntington](#huntington-2007) (2007), since he says himself that he puts forward no thesis. What he wants is that we give up the wish for certainty. Nāgārjuna and Candrakīrti do argue, and know that they do, [Garfield](#garfield-2008) replied (2008); and even if they did not, we have to when we explain them.
 
 **What is called philosophy.** Philosophy began with [Plato](/positioning/persons/p/plato/) and seeks the truth by argument, objects [Nicholas Tampio](#tampio-2016) (2016) to the article. Whoever gives the name to everything that is wise and good takes from philosophy what is its own.
 

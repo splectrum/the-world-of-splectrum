@@ -75,7 +75,7 @@ Is understanding something that we do with difficult texts, by a method that one
 
 ## Does understanding ever succeed?
 
-**The good will to understand.** Whoever talks with others must want to understand them, said Gadamer in Paris in 1981. [Jacques Derrida](/positioning/persons/d/derrida/) was not convinced that we ever have the experience "of knowing in a dialogue that one has been perfectly understood" ([1984](#derrida-1984), quoted by [George](#george-2025), 2025). Perhaps, he suggested, the wish to find a connection passes over just those places where a text breaks off or says two things at once ([Malpas](#malpas-2026), 2026). [Deconstruction](/positioning/subjects/d/deconstruction/) looks for such places. For Gadamer too no interpretation is the last. But for him this speaks for going on with the conversation.
+**The good will to understand.** Whoever talks with others must want to understand them, said Gadamer in Paris in 1981. [Jacques Derrida](/positioning/persons/d/derrida/) was not convinced that we ever have the experience "of knowing in a dialogue that one has been perfectly understood" ([1984](#derrida-1984), quoted by [George](#george-2025), 2025). Perhaps, he suggested, the wish to find a connection passes over just those places where a text breaks off or says two things at once ([Malpas and Keane](#malpas-2026), 2026). [Deconstruction](/positioning/subjects/d/deconstruction/) looks for such places. For Gadamer too no interpretation is the last. But for him this speaks for going on with the conversation.
 
 ---
 
@@ -106,7 +106,7 @@ If understanding is the way in which we exist, this bears on other fields too: o
 - <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. English: *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
 - <span id="hirsch-1967"></span>**[Hirsch, E. D.](https://en.wikipedia.org/wiki/E._D._Hirsch)** (1967). *Validity in Interpretation*. New Haven: Yale University Press.
 - <span id="lin-iep"></span>**Lin, Szu-Yen** (n.d.). [Art and interpretation](https://iep.utm.edu/artinter/). *Internet Encyclopedia of Philosophy*.
-- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
+- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** and Niall Keane (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
 - <span id="mantzavinos-2016"></span>**Mantzavinos, C.** (2016). [Hermeneutics](https://plato.stanford.edu/archives/fall2020/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (archived edition, fall 2020).
 - <span id="ramberg-2005"></span>**Ramberg, Bjørn** and Kristin Gjesdal (2005). [Hermeneutics](https://plato.stanford.edu/archives/fall2013/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (archived edition, fall 2013).
 - <span id="ricoeur-1965"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.

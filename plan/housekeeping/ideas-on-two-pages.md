@@ -481,3 +481,10 @@ Paths under `docs/positioning/`; persons by name.
 | Object language and metalanguage | Tarski, `subjects/l/language/formal-languages/natural-and-formal-languages` |
 | Redundancy, channel capacity, semantic information | Shannon, Carnap, `subjects/l/language/information/index` |
 | Hanslick's formalism, the unconsummated symbol | Hanslick, Langer, `subjects/l/language/music-and-meaning/formalism-and-expression` |
+| Candrakīrti and Śāntarakṣita on mind-only | `subjects/m/madhyamaka`, `subjects/y/yogacara` |
+| Garfield's answer to Huntington | Garfield, `subjects/m/madhyamaka`, `subjects/m/metaphysics/beyond-the-western-frame` |
+| Strawson on finding a thing again | `subjects/m/metaphysics/the-constructive-branch`, `subjects/m/metaphysics/the-critical-branch`, `subjects/p/process-philosophy` |
+| Epoché, intentionality | Husserl, `subjects/p/phenomenology`, `subjects/m/metaphysics/the-disclosive-branch` |
+| Calcite and left-handed and right-handed molecules | Hazen, `subjects/m/mineral-evolution/index` |
+| Reciprocity and the prisoner's dilemma | Axelrod, Trivers, `subjects/m/mutualism/biology`, `subjects/d/darwinism/after-the-synthesis`, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Works or needs | Kropotkin, Proudhon, `subjects/m/mutualism/social-and-economic-thought` |

@@ -1,43 +1,43 @@
 ---
 layout: default
-title: "The genealogical branch"
-description: "The genealogical branch of metaphysics: Nietzsche on the true world, Foucault's genealogy and Derrida's metaphysics of presence, with the objections."
-lastmod: 2026-12-25
+title: "The Genealogical Branch of Metaphysics"
+description: "The genealogical branch of metaphysics: the true world, power and knowledge, the metaphysics of presence, other uses of genealogy, and objections."
+lastmod: 2026-12-31
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The genealogical branch
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Metaphysics](/positioning/subjects/m/metaphysics/) > The Genealogical Branch of Metaphysics
 
-# The genealogical branch
+# The Genealogical Branch of Metaphysics
 
-The **genealogical branch**, as it is called here, asks where the questions and distinctions of metaphysics come from, and what need they serve. *Genealogy* is Nietzsche's word, which Foucault took over. Derrida called what he did *deconstruction*, and named one of its two styles genealogical ([Lawlor](#lawlor-2021), 2021).
+The **genealogical branch**, as it is called here, asks where the questions and distinctions of metaphysics come from, and what need they serve. That there is a truer world behind this one, or that the soul ranks above the body, has long been taken for granted. Who first thought so, and what for? *Genealogy* is Nietzsche's word, which Foucault took over. Derrida called what he did *deconstruction*, and named one of its two styles genealogical ([Lawlor](#lawlor-2021), 2021).
 
 ---
 
-## Nietzsche
+## Nietzsche: the other world
 
 **The faith in opposites.** Metaphysicians, wrote [Friedrich Nietzsche](/positioning/persons/n/nietzsche/), believe that high things cannot have come from low ones: truth cannot have grown out of error, or unselfishness out of self-interest, and so such things must have an origin of their own in another world ([*Beyond Good and Evil*](#nietzsche-1886), § 2). Against this he had already set a *historical philosophy*, which asks how a thing can grow out of its opposite ([*Human, All Too Human*](#nietzsche-1878), § 1).
 
-**The true world.** [Plato](/positioning/persons/p/plato/), Christianity and [Kant](/positioning/persons/k/kant/) set a *true* world behind the one we see. Nietzsche told how this belief arose and faded in six steps, under the title "How the 'true world' ultimately became a fable" ([1889](#nietzsche-1889)). The wise man of Plato still lives in that world; to the Christian it is promised; for Kant it cannot be proved but still commands; after that it is unknown, then useless, and at last it is given up. With it goes the world of *mere* appearance: this world is the only one. Whoever invents a better world, he held, takes revenge on this life.
+**The true world.** On Nietzsche's reading [Plato](/positioning/persons/p/plato/), Christianity and [Kant](/positioning/persons/k/kant/) each set a *true* world behind the one we see. He told how this belief arose and faded in six steps, under the title "How the 'true world' ultimately became a fable" ([1889](#nietzsche-1889)). The wise man of Plato still lives in that world; to the Christian it is promised; for Kant it cannot be proved but still commands; after that it is unknown, then useless, and at last it is given up. With it goes the world of *mere* appearance: this world is the only one. Whoever invents a better world, he held, takes revenge on this life.
 
 **Being and grammar.** Our sentences, Nietzsche observed, have a subject that does something, and so we look for a doer behind every deed. We take our own *I* for such a doer, and then see things everywhere that last beneath their changes. This is where Nietzsche found the source of the concept of being: "I fear we shall never be rid of God, so long as we still believe in grammar" ([1889](#nietzsche-1889)).
 
-**Genealogy.** *On the Genealogy of Morality* ([1887](#nietzsche-1887)) asks how our moral values grew, in order to ask what they are worth. The *evil* of Christian morality, he argued, was at first the name that the weak, out of *ressentiment*, gave to the strong. Where a thing comes from and what it now serves are not the same, he held, since things are put to new uses again and again.
+**Genealogy.** *On the Genealogy of Morality* ([1887](#nietzsche-1887)) asks how our moral values grew, in order to ask what they are worth. The *evil* of Christian morality, he argued, was at first the name that the weak, out of *ressentiment*, the grudge of those who cannot strike back, gave to the strong. Where a thing comes from and what it now serves are not the same, he held, since things are put to new uses again and again.
 
 ---
 
-## Foucault
+## Foucault: power and knowledge
 
 **Descent without an essence.** [Michel Foucault](/positioning/persons/f/foucault/) took up the word in an essay on Nietzsche ([1971](#foucault-1971)). Whoever follows a thing back does not find its essence at the beginning, Foucault held, but accidents, errors and sudden reversals. A genealogy shows that a way of thinking came about through turns of history and not by necessity ([Gutting and Oksala](#gutting-2026), 2026), so that it could have been otherwise.
 
-**Prisons and sexuality.** Foucault's genealogies take institutions and practices, not being, as their subject: *Discipline and Punish* ([1975](#foucault-1975)) the prison, *The Will to Knowledge* ([1976](#foucault-1976)) sexuality, which he denied to be simply a fact of nature that power represses.
+**Watching and knowing.** We like to think that knowledge begins where power ends. Foucault held that the two grow together. In the prison, the school and the hospital people are watched, compared and examined ([1975](#foucault-1975)). This is how they are ruled, and it is also how one comes to know them as cases: the criminal, the slow pupil, the patient. Knowledge of human beings thus has a history, and power has a part in it.
 
-**Critique.** Late in life he described his work as an inquiry into the limits that are set to us, and into how one might go beyond them ([1984](#foucault-1984)).
+**What seems natural.** Sexuality looks like a fact of nature that society holds down. It was made, Foucault argued, by the very ways in which people were brought to speak about it, in confession and later in medicine ([1976](#foucault-1976)). So a genealogy asks of what seems given: since when, and by what means? Late in life he said that this is done in order to see which limits set to us could be crossed ([1984](#foucault-1984)).
 
 ---
 
-## Derrida
+## Derrida: presence
 
-**The metaphysics of presence.** Philosophy works with pairs, speech and writing, literal and figurative, mind and body, and ranks one above the other. [Jacques Derrida](/positioning/persons/d/derrida/) argued that the higher term is always the one that seems nearer to what is present ([1967](#derrida-1967); [Joll](#joll-iep)). Speech, for instance, counts for more than writing because the speaker is there. That metaphysics understands being as presence he took from [Heidegger](/positioning/persons/h/heidegger/), whose account is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/).
+**The metaphysics of presence.** Philosophy, argued [Jacques Derrida](/positioning/persons/d/derrida/), works with pairs, speech and writing, literal and figurative, mind and body, and ranks one above the other. The higher term is for him always the one that seems nearer to what is present ([1967](#derrida-1967); [Nicholas Joll](#joll-iep)). Speech, for instance, counts for more than writing because the speaker is there. That metaphysics understands being as presence he took from [Heidegger](/positioning/persons/h/heidegger/), whose account is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/).
 
 **Deconstruction** reads a text closely and sets out to show that the higher term depends on the lower. The order is first turned round, and then the opposition itself is changed ([Lawlor](#lawlor-2021), 2021). What makes speech understandable, for example, is on Derrida's argument the difference between signs, and this it shares with writing. His name for the play of such differences, in which nothing is ever simply present, is *différance*. More is told under [deconstruction](/positioning/subjects/d/deconstruction/).
 
@@ -45,21 +45,21 @@ The **genealogical branch**, as it is called here, asks where the questions and 
 
 ---
 
+## Other uses of genealogy
+
+**Vindicatory genealogy.** To know where something comes from need not undermine it. People who live together must be able to rely on what others tell them, and so they come to value truthfulness for itself. [Bernard Williams](/positioning/persons/w/williams-b/) told this story to show why we need it ([2002](#williams-2002)).
+
+**Three ways of inquiry.** [Alasdair MacIntyre](/positioning/persons/m/macintyre/) sees in genealogy one of three rival ways of moral inquiry ([1990](#macintyre-1990)). The second is that of the encyclopaedist, for whom reason is the same for all. In the third, that of [Aquinas](/positioning/persons/a/aquinas/), inquiry belongs to a tradition that goes on correcting itself. This is MacIntyre's own. The genealogist, he objects, wears one mask after another and cannot say who it is that speaks.
+
+---
+
 ## Objections
 
 **Does the origin matter?** To show where a belief comes from does not show that it is false; to think so is called the *genetic fallacy*. Nietzsche says it himself of morality: "A morality could even have grown *out of* an error: but with this knowledge the problem of its worth would not even be touched" ([*The Gay Science*](#nietzsche-1882), § 345, added in 1887). Elsewhere he says of belief in God that once its origin is shown, no disproof is needed ([*The Dawn of Day*](#nietzsche-1881), § 95). For [Amia Srinivasan](#srinivasan-2019) (2019) the question is often less whether a belief is well founded than what it does in the world.
 
-**Does it refute itself?** [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)) charges Nietzsche, Heidegger, Derrida and Foucault with a **performative contradiction**: they attack reason by means that only reason can give. If all knowledge is an effect of power, so is Foucault's, he argues. Nietzsche had expected the point. That his reading of nature too is only an interpretation he would grant: "well, so much the better" ([*Beyond Good and Evil*](#nietzsche-1886), § 22). Foucault refused to be made to choose for or against the Enlightenment ([Freyenhagen](#freyenhagen-2026), 2026).
+**Does it refute itself?** [Jürgen Habermas](/positioning/persons/h/habermas/) ([1985](#habermas-1985)) charges Nietzsche, Heidegger, Derrida and Foucault with a **performative contradiction**: they attack reason by means that only reason can give. If all knowledge is an effect of power, so is Foucault's, he argues. Nietzsche had written that his reading of nature too is only an interpretation: "well, so much the better" ([*Beyond Good and Evil*](#nietzsche-1886), § 22). Foucault refused to be made to choose for or against the Enlightenment ([Freyenhagen](#freyenhagen-2026), 2026).
 
-**By what measure?** Foucault describes power as if it were wrong but does not say by what standard, objected [Nancy Fraser](#fraser-1989) (1981) and [Charles Taylor](#taylor-1984) (1984); [Habermas](#habermas-1985) called this **cryptonormativism**, a standard used in secret. [Fabian Freyenhagen](#freyenhagen-2026) (2026) finds the standard openly stated: Foucault wanted as little domination as possible. For [Colin Koopman](#koopman-2014) (2014) Foucault did not judge the practices, but showed how they had become a problem.
-
----
-
-## Genealogy after Nietzsche
-
-**A genealogy that supports.** A genealogy need not undermine. [Bernard Williams](/positioning/persons/w/williams-b/) told one of truthfulness to show why we need it ([2002](#williams-2002)).
-
-**A rival of tradition.** [Alasdair MacIntyre](/positioning/persons/m/macintyre/) sees in genealogy one of three rival ways of moral inquiry ([1990](#macintyre-1990)). The others are that of the encyclopaedist, for whom reason is the same for all, and that of [Aquinas](/positioning/persons/a/aquinas/), in which inquiry belongs to a tradition; the last is MacIntyre's own.
+**By what measure?** Foucault describes power as if it were wrong but does not say by what standard, objected [Nancy Fraser](#fraser-1989) (1989) and [Charles Taylor](#taylor-1984) (1984); [Habermas](#habermas-1985) called this **cryptonormativism**, a standard used in secret. [Fabian Freyenhagen](#freyenhagen-2026) (2026) finds the standard openly stated: Foucault wanted as little domination as possible. For [Colin Koopman](#koopman-2014) (2014) Foucault did not judge the practices, but showed how they had become a problem.
 
 ---
 

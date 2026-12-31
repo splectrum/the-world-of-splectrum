@@ -58,7 +58,7 @@ summary: "William James was an American psychologist and philosopher who describ
 
 **Radical empiricism** admits only what is experienced, and leaves out nothing that is experienced ([1912](#james-1912)). James's main point is that the relations between things are experienced as directly as the things. So no higher unity is needed to join them.
 
-**Pure experience.** Mind and matter are not two kinds of stuff, James argued in [1904](#james-1904). The same piece of experience is a thing in one context and a thought in another, just as the room in which one sits belongs both to the history of the house and to one's own life. This view is usually counted as *neutral monism*, a later name ([Leopold Stubenberg and Donovan Wishon](#stubenberg-2023)), and [Bertrand Russell](#russell-1921) took up a form of it. More is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
+**Pure experience.** Mind and matter are not two kinds of stuff, James argued in [1904](#james-1904). The same piece of experience is a thing in one context and a thought in another, just as the room in which one sits belongs both to the history of the house and to one's own life. This view is usually counted as *neutral monism*, a later name ([Leopold Stubenberg and Donovan Wishon](#stubenberg-2023)), and [Bertrand Russell](#russell-1921) took up a form of it. More is told under [where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
 ---
 
