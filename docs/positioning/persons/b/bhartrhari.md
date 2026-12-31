@@ -57,4 +57,4 @@ Little is known of [Bhartṛhari](https://en.wikipedia.org/wiki/Bhart%E1%B9%9Bha
 
 ---
 
-See also: [Beyond words](/positioning/subjects/m/metaphilosophy/beyond-words/)
+See also: [Philosophy and what cannot be said](/positioning/subjects/m/metaphilosophy/beyond-words/)

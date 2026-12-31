@@ -5,7 +5,7 @@ date: 2026-12-27
 
 # All scores, quality review 2026-12
 
-Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 507 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to SM); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 555 fine, 16 targeted, 5 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
+Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 519 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to SN); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 560 fine, 11 targeted, 5 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
 
 | Page | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mean | Verdict | Slice | Main fault |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -18,17 +18,12 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/x/xpath/index | 3 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.14 | targeted | 15 | Landing in the old form: separate Pages and Persons lists; intro and Origin retell both pieces. |
 | subjects/s/structuralism | 4 | 5 | 3 | 3 | 5 | 4 | 5 | 4 | – | 4.14 | targeted | 15 | Two closing sections (Tesnière, distributional methods) out of scale and quotation-heavy; telegraphic lines ("Structural anthropology is Lévi-Strauss's"). |
 | subjects/l/life/life-as-organisation | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 3 | 4.25 | targeted | F | Starts anew at Vitalism, Self-making and Closure; three blocks are notes (Organismic biology, Vitalism, The chemoton). |
-| subjects/m/metaphilosophy/a-way-of-life | 4 | 5 | 3 | 4 | 4 | 5 | 5 | 5 | – | 4.29 | targeted | 00 | Labels are images, example first; Hadot and Foucault without a header |
-| subjects/m/metaphilosophy/argument-and-inquiry | 4 | 5 | 3 | 4 | 5 | 5 | 4 | 5 | – | 4.29 | targeted | 03 | Image labels with the story before the idea: "Is it an ox?", "As scholars talk", "Logic or grammar?". |
 | subjects/t/translation-theory/the-foreign-and-the-home | 5 | 5 | 4 | 3 | 5 | 4 | 4 | 5 | – | 4.29 | targeted | 05 | Twenty-two entries walked person by person; detail nothing leans on (Jerome's accusation, Fayun 1143, reprint 1963). |
 | subjects/p/pluralism/the-dimensions | 5 | 5 | 3 | 4 | 5 | 4 | 4 | 5 | – | 4.29 | targeted | 07 | Note style: many ideas get one compressed sentence ("**Vocabularies.** For Rorty (1989) no vocabulary is closer to reality than another."). |
 | subjects/t/thermodynamics/away-from-equilibrium | 5 | 4 | 3 | 5 | 5 | 4 | 4 | 5 | – | 4.29 | targeted | 08 | Six of seven sections open with the example; headers such as "Order that needs a supply" hide the usual name. |
-| subjects/m/metaphilosophy/index | 4 | 3 | 4 | 5 | 5 | 5 | 5 | 4 | – | 4.43 | targeted | 03 | The set has no entry on method today (intuitions, thought experiments, experimental philosophy) or on progress. |
-| subjects/m/metaphilosophy/beyond-words | 5 | 5 | 3 | 4 | 5 | 5 | 4 | 5 | – | 4.43 | targeted | 03 | Three headers are images: "The Way and the net", "Not this, not this", "The ladder". |
 | subjects/t/translation-theory/machine-translation | 5 | 4 | 4 | 3 | 5 | 5 | 5 | 4 | – | 4.43 | targeted | 05 | Chronicle detail: "250 words and six rules", three years of WMT tallies ("17 of 23 pairs"). |
 | subjects/p/political-philosophy/index | 3 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.43 | targeted | 11 | Two sequences: four pieces, then thirteen traditions as a roster of names; socialism is told on no piece. |
 | subjects/p/philosophy-of-science | 5 | 5 | 4 | 4 | 5 | 5 | 3 | 4 | – | 4.43 | targeted | 13 | Views with no work named (Hempel, Lewis, Armstrong, Psillos, Salmon, Bloor); thirteen quotations; a blog linked inline. |
-| subjects/m/metaphilosophy/natural-philosophy | 5 | 5 | 5 | 5 | 5 | 5 | 3 | 5 | – | 4.71 | targeted | 03 | The link on F. W. J. Schelling goes to the page of Thomas Schelling, the economist. |
 | subjects/p/phenomenology | 5 | 5 | 3 | 5 | 5 | 5 | 5 | 5 | – | 4.71 | targeted | 11 | The paragraph on others is a compressed list of positions; "constitution" and "transcendental idealism" named, not explained. |
 | persons/h/hayek | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4.00 | fine | H | Four critics; two stories also told under subjects. Corrected since: unsourced sentences on the sensory order, the book of 1929, a missing blank line. |
 | persons/f/fisher | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4.12 | fine | F | Information and sufficiency are missing; Price's reading is told twice. Corrected since: Cobb on the sex ratio, Mendel's numbers, an unconfirmed figure, a split block. |
@@ -75,7 +70,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/c/cognition/philosophy/biology | 5 | 4 | 4 | 4 | 5 | 4 | 5 | 4 | 4 | 4.38 | fine | SC | Piaget's marble is told on three pages |
 | subjects/m/mutualism/social-and-economic-thought | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 4 | 4 | 4.38 | fine | SM | Two concerns, the theory and the societies |
 | subjects/p/psychoanalysis | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 5 | – | 4.43 | fine | 00 | "this one is mainly about those who came after" |
-| subjects/m/metaphilosophy/knowledge-of-the-whole | 5 | 5 | 4 | 4 | 5 | 4 | 4 | 4 | – | 4.43 | fine | 03 | Objections told as stories ("The bamboo", "The dream"); Zhu Xi and Sellars told again on other pieces. |
 | subjects/t/thermodynamics/the-laws-and-the-reduction | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.43 | fine | 08 | The ergodic approach is missing; naming details ("Sommerfeld credits the name to Ralph Fowler"); Weinberg quoted from a blog. |
 | subjects/r/rasa | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.43 | fine | 15 | Image header "A play as a dish"; two disputes over scholarly detail; "Vedanta" links to Śaṅkara. |
 | subjects/l/life/life-and-alive | 4 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.43 | fine | L | Title names one idea of five; that idea is told twice (assembly theory). |
@@ -93,6 +87,9 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/t/tomasello | 5 | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 5 | 4.50 | fine | T | Corrected since: labels, a pronoun, the reply on universal grammar shortened, Boesch moved. |
 | persons/t/taylor | 5 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4.50 | fine | T | Modern Social Imaginaries (2004) not told. Corrected since: ascriptions, pronouns, positive liberty shortened. |
 | persons/v/von-uexkull | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 4 | 5 | 4.50 | fine | V | Corrected since: Gentili against Schnödl and Sprenger, Lorenz moved, ascriptions. |
+| subjects/m/metaphilosophy/a-way-of-life | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 | 4 | 4.50 | fine | SN | Short notes under Today |
+| subjects/m/metaphilosophy/argument-and-inquiry | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4.50 | fine | SN | The methods of today are those of analytic philosophy |
+| subjects/m/metaphilosophy/natural-philosophy | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 4 | 4.50 | fine | SN | Many quotations |
 | subjects/h/hermeneutics/the-general-turn | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 4 | 4.50 | fine | SH | Empathy paraphrased three times and never named, since corrected |
 | subjects/g/git/ecosystem-and-adoption | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4.50 | fine | SG | The title does not cover the other tools and newer systems |
 | subjects/e/evolution/the-stage-schemes | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 4 | 4.50 | fine | SF | Neo-evolutionism goes author by author |
@@ -161,14 +158,9 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/z/zermelo | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 5 | 4 | 4.50 | fine | Z | Corrected since: the paradox moved and pointed to Tarski, the opening of the recurrence objection. |
 | subjects/d/deconstruction | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4.50 | fine | SD | Claims of Derrida in the page's own voice, since corrected; long |
 | subjects/e/emergence/the-types | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 4 | 4.50 | fine | SE | Two blocks go from paper to paper |
+| subjects/m/metaphilosophy/philosophy-and-the-sciences | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 4 | 4.50 | fine | SN | Longest page of the subject, seven sections |
 | subjects/t/thermodynamics/what-entropy-is | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 00 | "Others hold that this is not needed." names nobody |
 | subjects/p/process-philosophy | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 00 | Headers name eras and people, not ideas |
-| subjects/m/metaphilosophy/changing-the-world | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 03 | Biography in the entries ("He died in prison in August 1945"); Salazar Bondy told again on another piece. |
-| subjects/m/metaphilosophy/making-thought-clear | 5 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | fine | 03 | "Names and order" hides the rectification of names; conceptual analysis and engineering are not named. |
-| subjects/m/metaphilosophy/philosophy-and-the-sciences | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 03 | Timeline in the philosophy of science paragraph; Mayr and Hull named without links; Nishi's date to check. |
-| subjects/m/metaphilosophy/reason-and-faith | 5 | 4 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.57 | fine | 03 | Fideism is not named (Pascal, Kierkegaard); the Hatata authorship is "disputed" with no side argued. |
-| subjects/m/metaphilosophy/the-end-of-philosophy | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4 | – | 4.57 | fine | 03 | "This is an aim." is a reading in page voice; Bhattacharyya told here and on another piece. |
-| subjects/m/metaphilosophy/who-has-philosophy | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 03 | Chronicle of names in places (India: three names in three sentences); several bare reference entries. |
 | subjects/t/translation-theory/the-original-and-the-untranslatable | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 05 | Claim labels ("De Man: there never was a whole"); Jakobson on poetry told again from the equivalence piece. |
 | subjects/p/pluralism/the-disputes | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | – | 4.57 | fine | 07 | Two quotations and Putnam's objection tied to no work; Strauss "saw no difference" with no argument. |
 | subjects/t/thermodynamics/the-working-subject | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | – | 4.57 | fine | 08 | Naming and priority details (Rant, Gouy, Stodola; Helmholtz's name); Prigogine's critics spread over three pages. |
@@ -179,6 +171,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/p/philosophy-of-history/the-speculative-tradition | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 12 | "is disputed" twice with no side named; names link out to SEP beside the entry link. |
 | subjects/s/social-construction-of-reality | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 5 | – | 4.57 | fine | 15 | Gergen's social constructionism and Butler or Haslanger on gender missing; floating attributions (Bourdieu, Giddens, Boghossian). |
 | subjects/l/life/how-life-began | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | fine | L | Oparin, Haldane and Miller appear only as surnames in a pointer. |
+| subjects/m/metaphilosophy/making-thought-clear | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 | 5 | 4.62 | fine | SN | One remark in page voice, since corrected |
 | subjects/h/hermeneutics/index | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.62 | fine | SH | The reply to Stegmüller lacked a step, since added |
 | subjects/c/cognition/index | 4 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.62 | fine | SC | Memory and social cognition rest on two persons each; emotion and concepts are missing |
 | subjects/a/assembly-theory/a-sign-of-life | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4.62 | fine | SA | The agnostic sign is told in the opening and again in its block |
@@ -202,6 +195,10 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/j/jakobson | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | 5 | 4.62 | fine | J | The three kinds of translation are also told under equivalence and purpose. Corrected since: two labels, the work of 1932, the Russian example shortened; Bersani's target confirmed. |
 | persons/m/marcuse | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4.62 | fine | M1 | Corrected since: the summary, three ascriptions, alienation explained. |
 | persons/s/skinner | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4.62 | fine | S2 | Chomsky's review also told on Behaviourism. Corrected since: ascriptions, pronouns. |
+| subjects/m/metaphilosophy/knowledge-of-the-whole | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 4.62 | fine | SN | Objections stand side by side |
+| subjects/m/metaphilosophy/changing-the-world | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4.62 | fine | SN | Two sections go author by author |
+| subjects/m/metaphilosophy/reason-and-faith | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 4.62 | fine | SN | The blocks on Kant and Locke are short notes |
+| subjects/m/metaphilosophy/the-end-of-philosophy | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 4.62 | fine | SN | Can it be finished has many blocks side by side |
 | subjects/l/language/philosophy-of-language/how-words-mean | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4.62 | fine | SL | The title does not name the theory of meaning; about 1,600 words |
 | subjects/l/language/biology/animal-communication | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | SL | Long; several blocks go study by study |
 | subjects/l/language/music-and-meaning/formalism-and-expression | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4.62 | fine | SL | Resemblance goes from name to name |
@@ -303,6 +300,8 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/s/symbolic-forms | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | – | 4.71 | fine | 15 | Opens on an example before naming the subject; "Unlike Cassirer, Goodman has no constituting mind" in page voice. |
 | subjects/l/life/the-course-of-a-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | L | Ages of life never stated as an idea; side detail (vital heat, Soddy). |
 | subjects/l/life/the-end-of-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | L | Four concerns on one page; cryptobiosis not defined. |
+| subjects/m/metaphilosophy/beyond-words | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | fine | SN | A tangled sentence, since corrected |
+| subjects/m/metaphilosophy/who-has-philosophy | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4.75 | fine | SN | Women in the canon stands a little apart |
 | subjects/m/madhyamaka | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4.75 | fine | SM | Two texts used through others have no entry of their own |
 | subjects/l/language/music-and-meaning/index | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | fine | SL | Plato without a reference, since corrected |
 | subjects/e/evolution/economic-change | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 4.75 | fine | SF | A label that was a claim, since changed |
@@ -430,6 +429,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/l/life/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Cognition pointer is a loose sentence, not an entry. |
 | subjects/l/life/definitions | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Joyce's quotations stand beside the 1994 link, not beside their source. |
 | subjects/l/life/the-life-lived | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Canguilhem linked to Wikipedia in the body, own work absent. |
+| subjects/m/metaphilosophy/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SN | The introduction leant on the summary, since corrected |
 | subjects/m/mutualism/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SM | Clean |
 | subjects/l/language/linguistics/index | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SL | The comparison with chess, since corrected |
 | subjects/l/language/biology/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | SL | Origin of language given to the wrong holders, since corrected |
@@ -609,3 +609,4 @@ Since 2026-12-31 (Jules): how well the landing and the pages of a subject hang t
 | subjects/m/metaphysics | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | 3.38 repair | fine | Several pages do not hand on to the next |
 | subjects/m/mineral-evolution | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | 4.50 fine | fine | Clean |
 | subjects/m/mutualism | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | 4.00 targeted | fine | The social page holds the theory and the societies |
+| subjects/m/metaphilosophy | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 4.50 | 3.88 targeted | fine | Pages start afresh; a few ideas are told twice |

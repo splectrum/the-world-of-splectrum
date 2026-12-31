@@ -488,3 +488,8 @@ Paths under `docs/positioning/`; persons by name.
 | Calcite and left-handed and right-handed molecules | Hazen, `subjects/m/mineral-evolution/index` |
 | Reciprocity and the prisoner's dilemma | Axelrod, Trivers, `subjects/m/mutualism/biology`, `subjects/d/darwinism/after-the-synthesis`, `subjects/c/complex-adaptive-systems/methods-and-uses` |
 | Works or needs | Kropotkin, Proudhon, `subjects/m/mutualism/social-and-economic-thought` |
+| Tanabe's objection to Nishida, 1930 | Nishida, `subjects/m/metaphilosophy/beyond-words`, `subjects/m/metaphysics/where-the-stances-combine` |
+| God in natural philosophy | Newton, `subjects/m/metaphilosophy/natural-philosophy` |
+| Whoever argues against philosophy is doing some | `subjects/m/metaphilosophy/reason-and-faith`, `the-end-of-philosophy`, `philosophy-and-the-sciences` |
+| The investigation of things | `subjects/m/metaphilosophy/knowledge-of-the-whole`, `natural-philosophy` |
+| Naturalised epistemology | Quine, `subjects/e/epistemology`, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |
