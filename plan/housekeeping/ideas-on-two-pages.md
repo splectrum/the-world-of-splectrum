@@ -437,3 +437,23 @@ Paths under `docs/positioning/`; persons by name.
 | Heteroglossia, polyphony, chronotope, carnival, surplus of seeing | Bakhtin, `subjects/d/dialogism` |
 | Multiaccentuality, inner speech, the two schools | Voloshinov, `subjects/d/dialogism` |
 | Frege's microscope; Leibniz's signs; the score; the suburbs of language | Frege, Leibniz, Goodman, Wittgenstein, `subjects/d/domain-specific-languages/the-pattern-beyond-software` |
+| Weak and strong emergence | Bedau, Chalmers, Wilson, `subjects/e/emergence/the-sortings` |
+| The exclusion argument and the thirst; downward causation | Kim, Wilson, Bedau, Campbell, `subjects/e/emergence/the-principals`, `subjects/e/emergence/relation-with-mechanism` |
+| Trans-ordinal laws, the archangel; emergent evolution | Broad, Alexander, Morgan, `subjects/e/emergence` |
+| Patterns from rules; boids; dual control | Holland, Langton, Polanyi, `subjects/e/emergence` |
+| The infinite limit, universality, broken symmetry | `subjects/p/phase-transitions`, `subjects/e/emergence` |
+| Multiple realisability | Putnam, Fodor, `subjects/e/emergence/the-principals`, `subjects/c/cognition/cognitive-science` |
+| Spontaneous order; social facts; self-organisation | Hayek, Durkheim, `subjects/c/complex-adaptive-systems`, `subjects/e/emergence/under-other-names` |
+| Autonomy, adaptivity, sense-making, the candle flame | Varela, Di Paolo, `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology`, `subjects/e/enactivism` |
+| Participatory sense-making | Di Paolo, `subjects/e/enactivism` |
+| Enactivism and Gibson; enactivism and free energy | `subjects/e/ecological-psychology`, Friston, `subjects/e/enactivism` |
+| Clausius, Boltzmann and Gibbs entropy; maximum entropy; one idea or several | `subjects/t/thermodynamics/what-entropy-is`, `subjects/e/entropy` |
+| Entropy of a source; diversity; the axioms | Shannon, `subjects/c/ct/probability-and-entropy`, `subjects/e/entropy` |
+| Entropy as disorder | Poincaré, Loschmidt, Hawking, Schrödinger, `subjects/l/life/life-and-energy` use the gloss that `subjects/e/entropy` discusses |
+| Knowledge first; E = K; knowing how | Williamson, Ryle, `subjects/e/epistemology` |
+| The myth of the given; the brain in a vat; hinges | Sellars, Putnam, Wittgenstein, `subjects/e/epistemology` |
+| The problem of induction | Hume, Popper, Goodman, `subjects/e/epistemology` |
+| The trolley problem | Foot, `subjects/e/ethics` |
+| Moral luck; the morality system; attention | Nagel, B. Williams, Murdoch, `subjects/e/ethics` |
+| The Frege–Geach problem; norm expressivism | Blackburn, Gibbard, `subjects/e/ethics` |
+| Evolution and ethics | `subjects/d/darwinism/social-darwinism`, `subjects/e/ethics` |

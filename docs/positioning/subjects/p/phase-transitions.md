@@ -52,7 +52,7 @@ How the order disappears near the critical point is measured by **critical expon
 
 ## Symmetry breaking and protectorates
 
-Water looks the same in every direction, a crystal does not: freezing loses symmetry (**symmetry breaking**), and so does the ordering of an antiferromagnet or a superconductor. For [Philip Anderson](/positioning/persons/a/anderson/) ([1972](#anderson-1972)) broken symmetry shows how something new arises with very many parts, under the same laws. [Robert Laughlin and David Pines](#laughlin-2000) (2000) call a state whose behaviour is settled by such organising principles, whatever its atoms, a **quantum protectorate**: a crystal, whose sound tells little about its atoms, a superconductor, the quantum Hall states. See [emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/).
+Water looks the same in every direction, a crystal does not: freezing loses symmetry (**symmetry breaking**), and so does the ordering of an antiferromagnet or a superconductor. For [Philip Anderson](/positioning/persons/a/anderson/) ([1972](#anderson-1972)) broken symmetry shows how something new arises with very many parts, under the same laws. [Robert Laughlin and David Pines](#laughlin-2000) (2000) call a state whose behaviour is settled by such organising principles, whatever its atoms, a **quantum protectorate**: a crystal, whose sound tells little about its atoms, a superconductor, the quantum Hall states. See [the meanings of emergence](/positioning/subjects/e/emergence/the-types/#in-physics).
 
 ---
 

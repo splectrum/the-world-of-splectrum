@@ -36,7 +36,7 @@ summary: "David Chalmers is an Australian philosopher who asks why the working o
 
 ## Emergence
 
-For Chalmers something is *weakly emergent* if it is unexpected, given the rules on the level below; what is only weakly emergent can still be derived from them, like the patterns in the Game of Life, a simple computer world. Something is *strongly emergent* if it cannot be derived from them even in principle ([2006a](#chalmers-2006)). Strong emergence would call for new basic laws of nature. Chalmers knows one clear case of it, consciousness. Some critics, such as Dennett, deny that consciousness cannot be derived. Others, such as Brian Loar, grant this and deny that new laws follow from it ([2003](#chalmers-2003)). The debate over weak and strong emergence is told under [the sortings of emergence](/positioning/subjects/e/emergence/the-sortings/).
+For Chalmers something is *weakly emergent* if it is unexpected, given the rules on the level below; what is only weakly emergent can still be derived from them, like the patterns in the Game of Life, a simple computer world. Something is *strongly emergent* if it cannot be derived from them even in principle ([2006a](#chalmers-2006)). Strong emergence would call for new basic laws of nature. Chalmers knows one clear case of it, consciousness. Some critics, such as Dennett, deny that consciousness cannot be derived. Others, such as Brian Loar, grant this and deny that new laws follow from it ([2003](#chalmers-2003)). The debate over weak and strong emergence is told under [classifying emergence](/positioning/subjects/e/emergence/the-sortings/).
 
 ---
 

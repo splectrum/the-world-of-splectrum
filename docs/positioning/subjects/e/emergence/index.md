@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Emergence"
-description: "Emergence: when a whole has properties its parts do not have, and what physicists, biologists, social scientists and philosophers mean by it."
+description: "Emergence: when a whole has something its parts do not have, and what philosophers, physicists, biologists and social scientists mean by it."
 index_name: "Emergence"
 field: "meta subject"
 meta_subject: true
-summary: "Emergence is spoken of when a whole depends on its parts and yet has properties of its own."
+summary: "Emergence is spoken of when a whole depends on its parts and yet has properties of its own. This meta subject gathers what the word means in philosophy, physics, the life sciences, the social sciences and machine learning."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > Emergence
@@ -15,18 +15,20 @@ summary: "Emergence is spoken of when a whole depends on its parts and yet has p
 
 {% include subject-summary.html %}
 
-In philosophy, to call something emergent is usually to say two things of it: that it *depends* on something else, and that it is in some way *independent* of it. A tornado depends on its air and dust at every moment, and yet not on these particular grains. How both can be so, and whether emergence is one thing or several, is disputed. [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill) distinguished in 1843 effects that are the sum of what each cause would do alone from effects that are not, and [George Henry Lewes](https://en.wikipedia.org/wiki/George_Henry_Lewes) in 1875 called the second kind *emergent*. Mill, [Samuel Alexander](/positioning/persons/a/alexander-s/), [C. Lloyd Morgan](/positioning/persons/m/morgan-cl/) and [C. D. Broad](/positioning/persons/b/broad/) are now grouped as the *British emergentists*.
+A single molecule of water is not wet, and no ant knows the way to the food. Yet water is wet, and the ants find it. When a whole has something that none of its parts has, one speaks of *emergence*, a word that got this meaning in the nineteenth century. Physicists use the word for crystals and magnets, biologists for life, social scientists for prices and customs, and those who build language models for abilities that a small model lacks.
 
-**[The types of emergence](/positioning/subjects/e/emergence/the-types/)** tells what the word has been taken to mean, field by field, from Mill to the large language models, and from whom each meaning comes.
+The word says mostly two things. The whole *depends* on its parts, for without ants there is no trail. And it is in some way *independent* of them, for the trail stays when these ants are replaced by others. How both can be so is the main question. It is also asked whether emergence is one thing or several, and whether there is any in the strong sense, which nobody could derive even from full knowledge of the parts.
 
-**[The paradigm cases](/positioning/subjects/e/emergence/the-paradigm-cases/)** takes the standard examples one by one, among them a chemical compound, a mind, a game on a board and a flock: what each is cited to show, and who disputes it.
+**[The meanings of emergence](/positioning/subjects/e/emergence/the-types/)**: what the word has been taken to mean, from *resultant* and *emergent* effects in the nineteenth century to philosophy, physics, the study of complex systems, the social sciences and language models.
 
-**[The sortings](/positioning/subjects/e/emergence/the-sortings/)**: how kinds of emergence are divided, weak and strong; in our knowledge or in the things (*epistemological* and *ontological*); at one moment or over time (*synchronic* and *diachronic*); and the objections to each division.
+**[Classifying emergence](/positioning/subjects/e/emergence/the-sortings/)**: weak or strong, a matter of our knowledge or of the things (*epistemological* and *ontological*), at one moment or over time (*synchronic* and *diachronic*); where authors draw these lines, and what is said against each.
 
-**[Emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)**: whether an explained thing is still emergent, how emergence relates to reduction, and whether a whole can act on its own parts (*downward causation*).
+**[The philosophical debate](/positioning/subjects/e/emergence/the-principals/)**: *British emergentism*, its decline and the return of the idea, the *causal exclusion argument*, on which a whole has nothing left to do, and the answers to it.
 
-**[The philosophical debate](/positioning/subjects/e/emergence/the-principals/)**: British emergentism, its decline and return, [Kim](/positioning/persons/k/kim/)'s causal exclusion argument, and the accounts of [Bedau](/positioning/persons/b/bedau/), [Jessica Wilson](/positioning/persons/w/wilson-jm/) and [Chalmers](/positioning/persons/c/chalmers/).
+**[Emergence and mechanism](/positioning/subjects/e/emergence/relation-with-mechanism/)**: whether something is still emergent once it is explained, *reduction*, and whether a whole can act on its own parts (*downward causation*).
 
-**[Under other names](/positioning/subjects/e/emergence/under-other-names/)**: work on sandpiles, cells, societies and prices that is often counted as emergence, and who made the connection.
+**[The paradigm cases](/positioning/subjects/e/emergence/the-paradigm-cases/)**: water, magnets, life, consciousness, the *Game of Life*, flocks and societies; what each is cited to show, and who disputes it.
 
-**[Reading on emergence](/positioning/subjects/e/emergence/the-overviews/)**: encyclopaedia articles, collections, books and studies of single fields.
+**[Under other names](/positioning/subjects/e/emergence/under-other-names/)**: ideas that are often counted as emergence and have a name of their own, among them *holism*, *universality*, *self-organisation*, *autopoiesis*, *social facts* and *spontaneous order*.
+
+**[Reading on emergence](/positioning/subjects/e/emergence/the-overviews/)**: encyclopaedia articles, collections, and books on emergence in general and in single fields.

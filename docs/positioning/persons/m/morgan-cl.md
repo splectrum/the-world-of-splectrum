@@ -69,4 +69,4 @@ summary: "Conwy Lloyd Morgan was an English psychologist who studied the minds o
 
 ---
 
-See also: [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/) · [Emergence: the types](/positioning/subjects/e/emergence/the-types/)
+See also: [Evolution in metaphysics](/positioning/subjects/e/evolution/metaphysics/) · [The meanings of emergence](/positioning/subjects/e/emergence/the-types/)

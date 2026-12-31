@@ -44,7 +44,7 @@ summary: "John Searle was an American philosopher who asked how speaking is a wa
 
 **The subjectivity of consciousness.** Mountains and molecules exist whether or not anyone experiences them, while a pain exists only for someone who has it. In this sense consciousness is for Searle *ontologically subjective*. A science of it can be objective all the same, he holds. But consciousness cannot be reduced to something else, as solidity can, because here "the existence of the appearance *is* the reality in question" ([1995b](#searle-1995b); [2007](#searle-2007)).
 
-**Two senses of emergence.** A feature such as liquidity is not found in the single parts but is explained by how they act on each other. In this sense consciousness is emergent as well. That a feature could have powers which cannot be explained in this way Searle rejects ([1992](#searle-1992); [Vintiadis](#vintiadis-iep)). The senses of the word are compared under [the types of emergence](/positioning/subjects/e/emergence/the-types/).
+**Two senses of emergence.** A feature such as liquidity is not found in the single parts but is explained by how they act on each other. In this sense consciousness is emergent as well. That a feature could have powers which cannot be explained in this way Searle rejects ([1992](#searle-1992); [Vintiadis](#vintiadis-iep)). The senses of the word are compared under [the meanings of emergence](/positioning/subjects/e/emergence/the-types/).
 
 **Intentionality.** Beliefs and desires are about something. Like assertions and orders they have a direction of fit, and conditions under which they are satisfied. Behind them stands the *Background*, abilities that are not themselves beliefs ([*Intentionality*](#searle-1983), 1983).
 
