@@ -5,13 +5,10 @@ date: 2026-12-27
 
 # All scores, quality review 2026-12
 
-Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 560 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to ST); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 572 fine, 2 targeted, 2 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
+Every person and subject page, worst first: verdict, then the number of aspects 1–7 below 5, then the mean of 1–7. Aspects: 1 front matter, opening and form; 2 breadth; 3 clarity; 4 proportion; 5 neutral voice; 6 say it once and scope; 7 references and links; 8 accuracy signals (not in the verdict); 9 flow, added 2026-12-29. **Only 568 pages have a mark for flow**; for all others (–) the verdict and the mean leave it out, so *fine* there says nothing about flow. On six of them only flow was added and the other marks are the earlier ones; *Hutton*, *Category Theory of Probability and Entropy*, *Life and Energy*, *Life and Evolution* and *Ecological Psychology* were scored whole after their rewrite, and *Life as Organisation* and *Enactivism* as they stood (slice F). The persons of letter A were repaired and scored whole on 2026-12-29 (slice A), and so were letters B (slices B1 and B2), C to S (slices C to L, M1, M2, N, O, P1, P2, QR, S1, S2, T, V, W1, W2, Z), the subjects from 2026-12-31 (slices SA to SU); corrections made after those readings are not in the marks. **Kept current** (Jules, 2026-12-28): a page that is reworked and scored again gets a new row in place of the old. Slice L is Life with *Cognition as a property of life*, 2026-12-28; all other rows are of 2026-12-27. Now 576 pages: 575 fine, 1 targeted, 0 repair. Slice 00 is the calibration; the briefing per slice is `slice-NN.md` beside this file, the calibration in `../quality-review-2026-12.md`. Paths under `docs/positioning/`.
 
 | Page | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mean | Verdict | Slice | Main fault |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| subjects/u/uri/index | 2 | 4 | 4 | 3 | 4 | 4 | 4 | 5 | – | 3.57 | repair | 08 | Old landing form: separate Pages and Persons lists, an RFC timeline, description of 164 characters. |
-| subjects/u/uri/the-syntax | 4 | 3 | 2 | 5 | 5 | 5 | 5 | 5 | – | 4.14 | repair | 08 | Note style throughout ("Required; begins with a letter."); no worked example; normalisation and reserved characters missing. |
-| subjects/x/xpath/index | 3 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.14 | targeted | 15 | Landing in the old form: separate Pages and Persons lists; intro and Origin retell both pieces. |
 | subjects/l/life/life-as-organisation | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4 | 3 | 4.25 | targeted | F | Starts anew at Vitalism, Self-making and Closure; three blocks are notes (Organismic biology, Vitalism, The chemoton). |
 | persons/h/hayek | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4.00 | fine | H | Four critics; two stories also told under subjects. Corrected since: unsourced sentences on the sensory order, the book of 1929, a missing blank line. |
 | persons/f/fisher | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4.12 | fine | F | Information and sufficiency are missing; Price's reading is told twice. Corrected since: Cobb on the sex ratio, Mendel's numbers, an unconfirmed figure, a split block. |
@@ -26,7 +23,6 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/r/rorty | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 4 | 4.25 | fine | QR | Third reading (the second: 4.38, targeted, for page numbers without a work). Corrected since: ascriptions, a block folded in. |
 | subjects/b/biosemiotics | 4 | 4 | 4 | 5 | 4 | 5 | 4 | 4 | 4 | 4.25 | fine | SB | Kalevi Kull and the Tartu side are missing; the branches have no reference |
 | subjects/h/hermeneutics/the-ontological-turn | 5 | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4.25 | fine | SH | Two disputed claims stood unascribed, since corrected; two concerns on one long page |
-| subjects/x/xpath/the-model | 4 | 4 | 4 | 5 | 4 | 4 | 5 | 5 | – | 4.29 | fine | 15 | Em-dash bullets and page-voice colour ("the conceptual heart"); JSONPath and versions repeated from the other piece. |
 | persons/s/schleiermacher | 5 | 4 | 4 | 5 | 4 | 4 | 4 | 4 | 5 | 4.38 | fine | S1 | Third reading (the second: 4.50, targeted, on flow). Corrected since: Herder and Ernesti named, ascriptions. |
 | subjects/e/ethics/index | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 3 | 4 | 4.38 | fine | SE | The last two sections read as a list; over 2,500 words |
 | subjects/e/emergence/relation-with-mechanism | 4 | 5 | 5 | 4 | 4 | 4 | 5 | 5 | 4 | 4.38 | fine | SE | Five sections under one title |
@@ -157,6 +153,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/s/semiotics | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 | 4 | 4.50 | fine | SR | Two views with an unclear holder, since corrected |
 | subjects/s/symbolic-forms | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 | 4 | 4.50 | fine | SR | A term of the label was not told, since added |
 | subjects/t/thermodynamics/black-holes | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 4 | 4.50 | fine | ST | The area theorem against evaporation, since corrected |
+| subjects/y/yogacara | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 4 | 4.50 | fine | SU | The body repeated the summary, since corrected |
 | subjects/l/life/how-life-began | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 5 | – | 4.57 | fine | L | Oparin, Haldane and Miller appear only as surnames in a pointer. |
 | subjects/m/metaphilosophy/making-thought-clear | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 | 5 | 4.62 | fine | SN | One remark in page voice, since corrected |
 | subjects/h/hermeneutics/index | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.62 | fine | SH | The reply to Stegmüller lacked a step, since added |
@@ -183,6 +180,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/m/marcuse | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4.62 | fine | M1 | Corrected since: the summary, three ascriptions, alienation explained. |
 | persons/s/skinner | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4.62 | fine | S2 | Chomsky's review also told on Behaviourism. Corrected since: ascriptions, pronouns. |
 | subjects/t/thermodynamics/index | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 5 | 4.62 | fine | ST | What kind of theory it is stands on the landing and in the pieces |
+| subjects/u/uri/identity-and-significance | 4 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4.62 | fine | SU | The opening did not say what URI stands for, since added |
 | subjects/t/thermodynamics/the-working-subject | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 4 | 4.62 | fine | ST | Mach had no work, since added |
 | subjects/r/relational-quantum-mechanics | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | 4 | 4.62 | fine | SR | The friend was not placed in the story, since corrected |
 | subjects/p/philosophy-of-history/critiques-of-progress | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 4 | 4.62 | fine | SO | Pinker and Kant without a work |
@@ -282,10 +280,11 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/p/philosophy-of-history/deep-time-and-evolution | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 | 4.62 | fine | SO | Two concerns on one page |
 | subjects/p/philosophy-of-organism | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4.62 | fine | SO | Many quotations |
 | subjects/p/phase-transitions | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 4.62 | fine | SO | Three labels describe instead of naming |
+| subjects/u/ubuntu | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 4.62 | fine | SU | Three unclear pronouns, since corrected |
 | subjects/l/life/life-and-energy | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.63 | fine | F | A few loose sentences and labels that were phrases (corrected after the reading); no pointer to energy in cells. |
-| subjects/u/ubuntu | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | 15 | Intro gives only the word; Hunhuism entry and "The end of ubuntu" are publication history without arguments. |
 | subjects/l/life/the-course-of-a-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | – | 4.71 | fine | L | Ages of life never stated as an idea; side detail (vital heat, Soddy). |
 | subjects/l/life/the-end-of-life | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | – | 4.71 | fine | L | Four concerns on one page; cryptobiosis not defined. |
+| subjects/u/uri/index | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.75 | fine | SU | The introduction does not say where it comes from |
 | subjects/t/thermodynamics/information-and-computation | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 5 | 4.75 | fine | ST | Shannon was given a debt to Szilard, since corrected |
 | subjects/t/translation-theory/machine-translation | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 5 | 4.75 | fine | ST | The yearly counts are detail |
 | subjects/m/metaphilosophy/beyond-words | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 4.75 | fine | SN | A tangled sentence, since corrected |
@@ -351,6 +350,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/w/wynne-edwards | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 4.75 | fine | W2 | Corrected since: multilevel selection cut to a sentence, a pronoun. |
 | subjects/e/evolution/index | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.75 | fine | SF | Human evolution and the dispute with creationism are nowhere in the set |
 | subjects/t/thermodynamics/the-quantum-regime | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 5 | 5 | 4.75 | fine | ST | Two disputes with no side named |
+| subjects/u/uri/the-syntax | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | SU | A claim on user information was overstated, since corrected |
 | subjects/t/translation-theory/the-original-and-the-untranslatable | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | ST | De Man read as an answer to Derrida, since moved |
 | subjects/r/rasa | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | SR | Two unclear pronouns, since corrected |
 | subjects/p/process-philosophy | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | SP | A header that was an image, since corrected |
@@ -415,12 +415,11 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | subjects/d/domain-specific-languages/making-a-dsl | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 4.75 | fine | SD | The studies are told paper by paper |
 | subjects/m/mineral-evolution/the-ten-stages | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4.75 | fine | SM | Stages 6, 8 and 9 are very short |
 | subjects/p/pragmatism | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4.75 | fine | SP | A date of Russell's, since corrected |
-| subjects/u/uri/identity-and-significance | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 08 | One vague header, "One way of linking"; otherwise clean. |
-| subjects/x/xpath/addressing-and-influence | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | – | 4.86 | fine | 15 | First section retells the step model that The navigation model carries. |
-| subjects/y/yogacara | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | – | 4.86 | fine | 15 | Two authorship disputes with no side named ("Whether there were two Vasubandhus is disputed"). |
+| subjects/x/xpath/addressing-and-influence | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4.75 | fine | SU | Absolute and relative paths did not fit the model page, since corrected |
 | subjects/l/life/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | – | 4.86 | fine | L | Cognition pointer is a loose sentence, not an entry. |
 | subjects/l/life/definitions | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Joyce's quotations stand beside the 1994 link, not beside their source. |
 | subjects/l/life/the-life-lived | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | – | 4.86 | fine | L | Canguilhem linked to Wikipedia in the body, own work absent. |
+| subjects/x/xpath/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | SU | The introduction does not say where it comes from |
 | subjects/t/thermodynamics/what-entropy-is | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 4.88 | fine | ST | One stumbling sentence, since corrected |
 | subjects/t/translation-theory/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | ST | Interpreting stands in the introduction |
 | subjects/p/pluralism/index | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | fine | SP | The introduction says "several" twice |
@@ -555,6 +554,7 @@ Every person and subject page, worst first: verdict, then the number of aspects 
 | persons/d/derose | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | fine | D | Three sections of one block each. |
 | persons/b/bak | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4.88 | fine | B1 | Last criticism block strings verdicts together; the critical brain block is loose. |
 | subjects/m/mineral-evolution/index | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.88 | fine | SM | Several blocks start afresh |
+| subjects/x/xpath/the-model | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SU | None |
 | subjects/p/philosophy-of-history/historical-time | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SO | None |
 | subjects/m/metaphysics/index | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5.00 | fine | SM | Clean |
 | subjects/m/metaphysics/where-the-stances-combine | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5.00 | fine | SM | Four thinkers, one block each |
@@ -615,3 +615,5 @@ Since 2026-12-31 (Jules): how well the landing and the pages of a subject hang t
 | subjects/p/political-philosophy | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.75 | 3.88 targeted | fine | Two titles do not cover all that the pages hold |
 | subjects/t/thermodynamics | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 5 | 4.62 | 3.88 targeted | fine | Boltzmann entropy and macrostate told on two of the pages |
 | subjects/t/translation-theory | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | 4.00 targeted | fine | Only the landing fault; the pages hand over to each other well |
+| subjects/u/uri | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4.75 | 3.38 repair | fine | The syntax page starts anew after the page on what a URI identifies |
+| subjects/x/xpath | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4.88 | 3.13 repair | fine | The word relative was used in two ways, since corrected |

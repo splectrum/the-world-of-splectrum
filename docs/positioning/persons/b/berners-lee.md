@@ -32,7 +32,7 @@ summary: "Tim Berners-Lee is an English computer scientist who invented the Worl
 
 **Lasting addresses.** An address does not change by itself, Berners-Lee argued: people change it. So it should leave out whatever is likely to change, such as the author, the subject or the type of file. "Cool URIs don't change" is the title under which he wrote this ([1998b](#berners-lee-1998b)).
 
-**What an address names.** Does the address of a page about a car name the page or the car? The page, he holds. With a `#` and a name behind it, an address can name anything, a car too ([2002](#berners-lee-2002)). The dispute about this is told under [identity and significance](/positioning/subjects/u/uri/identity-and-significance/).
+**What an address names.** Does the address of a page about a car name the page or the car? The page, he holds. With a `#` and a name behind it, an address can name anything, a car too ([2002](#berners-lee-2002)). The dispute about this is told under [what a URI identifies](/positioning/subjects/u/uri/identity-and-significance/).
 
 ---
 

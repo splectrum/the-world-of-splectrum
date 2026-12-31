@@ -4,25 +4,7 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (6)
-
-Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
-
-| Score | Page | Main faults |
-|---|---|---|
-| 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
-| 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
-| 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
-| 24 | u/uri/the-syntax | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
-
-## Repairs from the quality review of 2026-12-27 (1)
-
-Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
-
-| Mean | Page | Main faults |
-|---|---|---|
-
-## Subject pages that lost something in their rework (3)
+## Subject pages that lost something in their rework (1)
 
 | Score | Page | Lost or thin |
 |---|---|---|

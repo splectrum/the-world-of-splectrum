@@ -42,7 +42,7 @@ summary: "Roy Fielding is an American computer scientist who described the style
 
 **URI** is the general form of web addresses. He wrote the rules for relative addresses ([1995](#fielding-1995)), and with Berners-Lee and [Larry Masinter](/positioning/persons/m/masinter/) the general syntax ([1998](#berners-lee-1998); [2005](#berners-lee-2005)).
 
-**What an address may name.** In 2005 he reported the decision of the World Wide Web Consortium's architecture group: an address that returns a page stands for a document, and one that sends the browser on may stand for anything. This is told under [identity and significance](/positioning/subjects/u/uri/identity-and-significance/) ([2005](#fielding-2005)).
+**What an address may name.** In 2005 he reported the decision of the World Wide Web Consortium's architecture group: an address that returns a page stands for a document, and one that sends the browser on may stand for anything. This is told under [what a URI identifies](/positioning/subjects/u/uri/identity-and-significance/) ([2005](#fielding-2005)).
 
 ---
 

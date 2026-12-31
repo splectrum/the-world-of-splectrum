@@ -516,3 +516,7 @@ Paths under `docs/positioning/`; persons by name.
 | Entropy relative to a coupling | `subjects/t/thermodynamics/what-entropy-is`, `persons/r/rovelli` |
 | Three kinds of translation; "I hired a worker" | `subjects/t/translation-theory/equivalence-and-purpose`, `persons/j/jakobson` |
 | Maxwell's demon | `subjects/t/thermodynamics/information-and-computation`, `persons/m/maxwell` |
+| Candrakīrti and Śāntarakṣita on mind-only | `subjects/y/yogacara`, `subjects/m/madhyamaka`, `persons/c/candrakirti` |
+| Lasting addresses; page or thing; linking without a central store | `subjects/u/uri`, `persons/b/berners-lee`, `persons/f/fielding` |
+| Personhood by degrees | `subjects/u/ubuntu`, `subjects/m/metaphysics/beyond-the-western-frame` |
+| XPointer | `subjects/x/xpath/addressing-and-influence`, `persons/d/derose` |
