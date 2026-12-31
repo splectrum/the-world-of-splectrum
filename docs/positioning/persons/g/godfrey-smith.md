@@ -46,7 +46,7 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 **Sender and receiver.** A signal is made by a sender and acted on by a receiver. He describes such pairs between organisms and within them, and warns against finding them in every interaction. The genome he reads as a memory of the cell, but one without a sender ([2014](#godfrey-smith-2014); [Marc Artiga](#artiga-2024)).
 
-**Two contents of a signal.** With Nicholas Shea and Rosa Cao he keeps apart what a signal tells about how things are (*informational content*) and what has kept the signal in use (*functional content*) ([2018](#shea-2018)). More is told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+**Two contents of a signal.** With Nicholas Shea and Rosa Cao he keeps apart what a signal tells about how things are (*informational content*) and what has kept the signal in use (*functional content*) ([2018](#shea-2018)). More is told under [information in signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
 
 ---
 

@@ -32,7 +32,7 @@ summary: "Richard Dawkins is a British evolutionary biologist who taught a wide 
 
 **The extended phenotype.** What an animal's genes bring about in its body and behaviour is called its *phenotype*. Dawkins argued that these effects do not stop at the skin. A beaver's dam and a bower bird's bower are effects of genes as much as a tail is. The effect may even lie in another animal: when a small bird feeds a young cuckoo, genes of the cuckoo are at work in what the bird does ([*The Extended Phenotype*](#dawkins-1982), 1982; [1982b](#dawkins-1982b); [1995](#dawkins-1995)). Other ways in which living things change their surroundings are told under [life and alive](/positioning/subjects/l/life/life-and-alive/#living-things-and-their-surroundings).
 
-**Signals as manipulation.** With [John Krebs](#dawkins-1978) (1978) he proposed that animals signal not to inform others but to make them do something, to the advantage of the one that signals. Other accounts of signals are told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+**Signals as manipulation.** With [John Krebs](#dawkins-1978) (1978) he proposed that animals signal not to inform others but to make them do something, to the advantage of the one that signals. Other accounts of signals are told under [information in signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
 
 ---
 

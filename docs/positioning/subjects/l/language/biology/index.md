@@ -1,23 +1,31 @@
 ---
 layout: default
-lastmod: 2026-12-21
-title: "Biology"
-description: "Language in biology: the communication of animals, the genetic code and the disputed word, sign processes through all of life, and basal cognition."
+lastmod: 2026-12-31
+title: "Language in Biology"
+description: "Language in biology: the communication of animals, the genetic code, the origin of language, signs in all of life, and life without a brain."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Biology
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > Language in biology
 
-# Biology
+# Language in Biology
 
-Biology uses the word "language" for the communication of animals: [Karl von Frisch](#von-frisch-1973) titled his Nobel lecture "Decoding the Language of the Bee" (1973), and [Sebeok](/positioning/persons/s/sebeok/) named the study of animal signs zoosemiotics. It is used of the genetic code too; whether it applies there is disputed. Beyond the word, biosemiotics reads sign processes through all of life, and basal cognition counts communication among the capacities of organisms without nervous systems.
+[Karl von Frisch](#von-frisch-1973) called his Nobel lecture of 1973 "Decoding the language of the bee". Biologists also say that genes are written in a code, and are copied and translated. Is there language in nature outside ourselves, or do we only speak as if there were? And how did one kind of ape come to have what we call a language?
 
-**[Animal communication](/positioning/subjects/l/language/biology/animal-communication/)** tells of the bee dance and the dispute over its use, the alarm calls of vervet monkeys, birdsong as ordered sound without composed meaning, calls that combine in birds and apes, the apes that were taught signs, and the codas of sperm whales; and of the dispute over whether language differs from all this in kind or in degree.
+---
 
-**The genetic code** has its own technical terms in the field: code, transcription and translation ([Crick](/positioning/persons/c/crick/)); whether "language" applies to it is the disputed word. Its arbitrariness is told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/#the-genetic-code).
+## The main ideas
 
-**[Biosemiotics](/positioning/subjects/b/biosemiotics/)** reads sign processes through all of life.
+**[Animal communication and language](/positioning/subjects/l/language/biology/animal-communication/).** Bees dance, monkeys warn of eagles and of snakes in different ways, birds learn their songs, and whales click in patterns. Apes have been taught signs, and a parrot has counted aloud. Some of this is like language in one respect and some in another. Is the difference one of kind or of degree?
 
-**[Basal cognition](/positioning/subjects/b/basal-cognition/)** counts communication among the capacities it studies in organisms without nervous systems.
+**The genetic code.** Three letters of a gene stand for one building block of a protein. Biologists speak of transcription and translation, and [Francis Crick](/positioning/persons/c/crick/) of a code. For some the likeness to words is real, since other letters could just as well stand for the same block, as another word could for the same thing. For others nothing is said here, since nobody sent a message. Both sides are told under [the genetic code](/positioning/subjects/l/language/information/signals-and-codes/#the-genetic-code).
+
+**The origin of language.** Did the ability to speak arise at one stroke, or bit by bit? The first is held by [Noam Chomsky](/positioning/persons/c/chomsky/), the second by [Steven Pinker](/positioning/persons/p/pinker/) and Paul Bloom, as told under [nativism](/positioning/subjects/n/nativism/). That it grew out of other abilities, such as gestures and shared aims, is told under [Michael Tomasello](/positioning/persons/t/tomasello/), and which of its parts other animals share under [Tecumseh Fitch](/positioning/persons/f/fitch/).
+
+**[Biosemiotics](/positioning/subjects/b/biosemiotics/)** holds that all life lives by signs. A tick that smells an animal and lets itself drop has taken the smell as a sign. The study of signs among animals was named *zoosemiotics* by [Thomas Sebeok](/positioning/persons/s/sebeok/).
+
+**[Basal cognition](/positioning/subjects/b/basal-cognition/)** looks at living things without a brain. Bacteria send out substances by which they can tell how many of them there are, and then act together. This is studied as communication, and not usually as a language.
+
+---
 
 ## References
 

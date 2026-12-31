@@ -474,3 +474,10 @@ Paths under `docs/positioning/`; persons by name.
 | In-sync replicas, all copies or a majority | Rao, `subjects/k/kafka/distribution-and-durability` |
 | Exactly once, event sourcing | Narkhede, `subjects/k/kafka/the-log-and-the-record` |
 | Stream and batch; keeping data in Kafka | Kreps, `subjects/k/kafka/streaming-and-ecosystem`, `subjects/k/kafka/the-log-and-the-record` |
+| Design features, the bee dance | Hockett, `subjects/l/language/what-makes-a-language`, `subjects/l/language/biology/animal-communication` |
+| Compositionality | `subjects/l/language/what-makes-a-language`, `philosophy-of-language/how-words-mean`, `formal-languages/natural-and-formal-languages` |
+| Sapir–Whorf hypothesis, language of thought | Sapir, Whorf, Fodor, `subjects/l/language/language-and-thought` |
+| Sense and reference, descriptions, names, Twin Earth, speech acts, implicature, gavagai | Frege, Russell, Kripke, Putnam, Austin, Searle, Grice, Quine, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| Object language and metalanguage | Tarski, `subjects/l/language/formal-languages/natural-and-formal-languages` |
+| Redundancy, channel capacity, semantic information | Shannon, Carnap, `subjects/l/language/information/index` |
+| Hanslick's formalism, the unconsummated symbol | Hanslick, Langer, `subjects/l/language/music-and-meaning/formalism-and-expression` |

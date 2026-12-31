@@ -4,7 +4,7 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (7)
+## Subject pages not yet reworked (6)
 
 Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
 
@@ -12,23 +12,17 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 |---|---|---|
 | 48 | p/philosophy-of-history/critiques-of-progress | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
 | 48 | p/philosophy-of-history/historical-time | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
-| 42 | l/language/music-and-meaning/index | Opening argues in page voice ("No side has won", "seems unmistakably"); no account reconciles thesis; entries for Schopenhauer and Nietzsche thin; page describes itself. |
 | 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
 | 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
 | 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
 | 24 | u/uri/the-syntax | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
 
-## Repairs from the quality review of 2026-12-27 (9)
+## Repairs from the quality review of 2026-12-27 (1)
 
 Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
 
 | Mean | Page | Main faults |
 |---|---|---|
-| 3.57 | l/language/linguistics/functional-and-cognitive-linguistics | Ideas listed, not explained; first section is Croft and Cruse quoted; six names without a work. |
-| 3.86 | l/language/philosophy-of-language/how-words-mean | 34% quotation; ideas told through encyclopedia entries; headers hide externalism and speech acts. Frege, Austin, Davidson and Grice tell it better: move the telling here first. |
-| 4.00 | l/language/formal-languages/mathematics-as-language | 41% quotation; each position in an encyclopedia's words. |
-| 4.00 | l/language/formal-languages/natural-and-formal-languages | 37% quotation; tells Frege's microscope in full, then points to Frege for it. |
-| 4.00 | l/language/information/signals-and-codes | 33% quotation, "in the words of the entry" throughout; self-narration. |
 | 4.43 | p/pluralism/index | Introduction never says what pluralism is; entries narrate the pieces instead of naming ideas. |
 
 ## Subject pages that lost something in their rework (3)

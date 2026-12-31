@@ -1,56 +1,103 @@
 ---
 layout: default
-lastmod: 2026-12-21
+lastmod: 2026-12-31
 title: "Natural and Formal Languages"
-description: "Natural and formal languages: three views of how they relate, Frege's microscope, Tarski on truth, Montague's single theory, and the grammars needed."
+description: "Natural and formal languages: should an exact language replace ours, vague and ambiguous words, truth, Montague grammar, and programs in English."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > [Formal languages and computing](/positioning/subjects/l/language/formal-languages/) > Natural and formal languages
 
 # Natural and Formal Languages
 
-Logic and linguistics both build formal languages, and each sets them beside the languages people speak. How the two kinds relate is answered in more than one way: a formal language may be taken to show the form beneath a natural one, to replace it, or to model it. Formal language theory asks a narrower question of its own: which class of grammar natural languages fall in.
+A *natural* language grew among the people who speak it. A *formal* language was made, and exact rules say what belongs to it. Should the second kind replace the first where it matters? Is it a tool beside it, or a picture of it? And how much of English can be caught in rules?
 
-## Three views
+---
 
-The *Stanford Encyclopedia*'s [entry on classical logic](#shapiro-2026), "Without attempting to be comprehensive", sketches three answers. On the first, formal languages "accurately exhibit actual features of certain fragments of a natural language": declarative sentences have underlying logical forms, and formulas display them; the entry points to Montague, Davidson and Lycan. On the second, "held at least in part by Gottlob Frege and Wilhelm Leibniz", "because natural languages are fraught with vagueness and ambiguity, they should be replaced by formal languages". The entry adds: "A similar view, held by W. V. O. Quine …, is that a natural language should be regimented, cleaned up for serious scientific and metaphysical work." On the third, "a formal language is a mathematical model of a natural language", as a collection of point masses is a model of a system of physical objects: it displays some features and ignores or simplifies others, "without claiming that the model is accurate in all respects or that the model should replace what it is a model of". The entry names Corcoran, Shapiro and Cook for this view, and leaves the matter there: "There is no need to adjudicate this matter here."
+## Should an exact language replace ours?
 
-## Frege's instrument
+**The ideal of an exact language** is that every mistake should show, as it does in a sum. *No child should work. Every person is a child of someone. Therefore no one should work.* Here the word *child* has changed its meaning on the way ([Sorensen](#sorensen-2022), 2022). [Leibniz](/positioning/persons/l/leibniz/) hoped for a script in which this could not happen.
 
-[Frege](#frege-1879) built the *Begriffsschrift* (1879) because, setting out to build arithmetic from logic alone, he found "ein Hindernis in der Unzulänglichkeit der Sprache", an obstacle in the inadequacy of language. The notation was to test a chain of inference and expose every hidden premise. Its relation to "der Sprache des Lebens", the language of everyday life, he likened to that of the microscope to the eye: the eye wins by its range and adaptability, while the microscope, "gerade solchen Zwecken auf das vollkommenste angepasst", fitted perfectly to just such purposes, is "eben dadurch für alle andern unbrauchbar", for that very reason useless for all others. The same preface offers the notation to philosophy, if philosophy's task is "die Herrschaft des Wortes über den menschlichen Geist zu brechen", to break the dominion of the word over the human mind, and sets it in the line of [Leibniz](/positioning/persons/l/leibniz/)'s idea of a general characteristic, which Frege thought too gigantic ("zu riesenhaft") to get beyond preparations. It is told under [Frege](/positioning/persons/f/frege/).
+**Frege's microscope.** [Gottlob Frege](/positioning/persons/f/frege/) ([1879](#frege-1879)) made such a script for proofs, the *Begriffsschrift*. He compared it with a microscope and ordinary language with the eye. The eye can be used for far more, but the microscope is better where sharp sight is needed. So he would not replace the language of everyday life, though he has been counted among those who would ([Shapiro and Kouri Kissel](#shapiro-2026), 2026). To philosophy too the script could be of use, he hoped, where words lead our thinking astray.
 
-## Tarski's restriction
+**Regimentation** is to rewrite single sentences in a cleaner form when it matters. *Nobody is in the room* sounds as if it spoke of someone called Nobody. Rewritten it says: it is not the case that there is someone in the room. [W. V. O. Quine](/positioning/persons/q/quine/) ([1960](#quine-1960)) wanted the language of science treated in this way.
 
-[Alfred Tarski](#tarski-1935) (1933) set out how truth can be defined for a formalised language. In [Wilfrid Hodges](#hodges-2022)'s account, the definition is given in a second language that contains a copy of the first and can talk about its sentences and their syntax, and Tarski concluded, because of the liar paradox, that it "has to be given in a metalanguage which is essentially stronger than" the language it defines truth for.
+**Logical form.** *Every boy loves a girl* can mean that there is one girl whom all of them love, or that each loves some girl or other. In a formula the two look different. On one view the formula shows a form that the sentence had all along, hidden under its surface. The best-known case is told under [descriptions](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/#words-and-things).
 
-In 1944 [Tarski](#tarski-1944) put the two languages in his own words. The first is the language "talked about"; the second, the one in which we "talk about" the first. He called them "object-language" and "meta-language", terms which "have only a relative sense": a meta-language can become the object language of a further one, and "we arrive at a whole hierarchy of languages", as [Etsuko Oishi](#oishi-2006) quotes the passage. The reason for the split is the liar. A language that contains names of its own expressions and the term "true" for its own sentences he called "semantically closed", in the definition [Bradley Dowden](#dowden-iep) quotes in the *Internet Encyclopedia*, and with the ordinary laws of logic such a language is inconsistent. Everyday language seems at first to be one, "But actually the case is not so simple. Our everyday language is certainly not one with an exactly specified structure." The restriction he had stated earlier in the paper: "The problem of the definition of truth obtains a precise meaning and can be solved in a rigorous way only for those languages whose structure has been exactly specified. For other languages—thus, for all natural, 'spoken' languages—the meaning of the problem is more or less vague, and its solution can have only an approximate character." Both sentences are as [Martin Stokhof](#stokhof-2018) quotes them. The approximation replaces a natural language, or the part of it of interest, by one whose structure is exactly specified and which diverges from it "as little as possible".
+**Formal languages as models.** On another view the formula reveals nothing hidden and replaces nothing. It is a *model*, as a map is of a country: it shows some features and leaves others out ([Shapiro and Kouri Kissel](#shapiro-2026), 2026).
 
-## Montague's single theory
+**Ordinary language philosophy.** Every sentence of our language is in order as it is, wrote the later [Wittgenstein](/positioning/persons/w/wittgenstein/) (*Philosophical Investigations*, [1953](#wittgenstein-1953), §98). *Stand roughly here* does its work, though nobody can say to the centimetre where. And a sentence by itself is neither true nor false, held [P. F. Strawson](#strawson-1950) (1950): only what somebody says with it on some occasion is. This movement is told under [making thought clear](/positioning/subjects/m/metaphilosophy/making-thought-clear/).
 
-[Richard Montague](#montague-1970) held, as the encyclopedia's [entry on Montague semantics](#janssen-2025) quotes him from "Universal Grammar" (1970), that there is no important theoretical difference between natural languages and the artificial languages of logicians, and that the syntax and semantics of both can be comprehended in a single natural and mathematically precise theory. The entry's authors, [Theo Janssen and Thomas Ede Zimmermann](#janssen-2025), note that recalling only the first half of the statement might raise the question whether he did not notice the great differences, "for instance that natural languages develop without an a priori set of rules whereas artificial languages have an explicit syntax and are designed for a special purpose"; the statement as a whole, they hold, makes clear what he meant. Montague, in their account, "held the view that natural language was a formal language very much in the same sense as predicate logic was a formal language", whose study belonged to mathematics rather than psychology. "His approach constituted a revolution: after the Chomskyan revolution that brought mathematical methods into syntax, now such methods were introduced in semantics."
+---
 
-At its centre is the relation between syntax and meaning that the principle of compositionality states, in the formulation the entry calls standard and credits to Barbara Partee (1984: 281): "The meaning of a compound expression is a function of the meanings of its parts and of the way they are syntactically combined." Its standing is disputed: "There is no general agreement among formal semanticists about the role and status of compositionality". How it sits with Frege's context principle is told under [Frege](/positioning/persons/f/frege/).
+## Vague and ambiguous words
 
-## Where natural language sits among the grammars
+**Vagueness.** Take one grain from a heap of sand, and it is still a heap. Take away one after another, and at last a single grain would be a heap. Words such as *heap*, *tall* and *bald* have cases at the edge that no measuring can settle. Perhaps there is a sharp edge after all, and we cannot know where it lies: this is *epistemicism*, held by [Timothy Williamson](/positioning/persons/w/williamson/). For Frege such words had no place in a science. Others answer that vagueness can be useful, because it lets us decide later ([Sorensen](#sorensen-2022), 2022).
 
-[Chomsky](#chomsky-1956) (1956) argued that "English is not a finite-state language": its nested dependencies (*if … then*, *either … or*) have "mirror image properties" that no finite-state process can produce. Phrase structure grammar, he found, succeeds "only when limited to a small subset of simple sentences"; hence transformations. After that, as [Stuart Shieber](#shieber-1985) (1985) tells it, the common view was that context-free grammars were too restrictive for natural languages; work on context-free phrase-structure syntax reopened the question, and [Geoffrey Pullum and Gerald Gazdar](#pullum-1982) (1982), in Shieber's words, "argued compellingly against all previous published arguments" that natural languages are not context-free. Shieber turned to Swiss German, where verbs and their case-marked objects cross ("…mer em Hans es huus hälfed aastriiche", "…we helped Hans paint the house"): "Using data collected from native Swiss-German speakers, we will provide a formal proof of the weak non-context-freeness of Swiss German." "Weak" is Shieber's word for a class taken "as a way of characterizing string sets", as against "structure sets".
+**Ambiguity** is something else: one expression with two meanings. *Old men and women* can mean that all are old or only the men. A formal language has brackets for this: *old (men and women)*, *(old men) and women* ([Sennet](#sennet-2021), 2021). But ambiguity is no fault, hold [Steven Piantadosi, Harry Tily and Edward Gibson](#piantadosi-2012) (2012): where the context makes clear what is meant, short and easy words can serve for more than one meaning.
 
-[Aravind Joshi](#joshi-1985) (1985) held that the power of his tree-adjoining grammars "is only slightly more than that of context-free grammars (CFGs) in what appears to be just the right way". Grammars of this kind are called *mildly context-sensitive*, a term credited to Joshi; the class has no generally accepted formal definition. A review by [Gerhard Jäger and James Rogers](#jager-2012) (2012) recapitulates "the arguments why neither regular nor context-free grammar is sufficiently expressive to capture all phenomena in the natural language syntax", and places the mildly context-sensitive languages "between context-free and context-sensitive languages". The hierarchy itself is told under [formal languages](/positioning/subjects/l/language/formal-languages/).
+---
+
+## Truth in a formal language
+
+**The liar paradox.** "This sentence is false" is true if it is false, and false if it is true. A language that can speak of the truth of its own sentences runs into this.
+
+**Object language and metalanguage.** [Alfred Tarski](/positioning/persons/t/tarski/) ([1935](#tarski-1935), [1944](#tarski-1944)) therefore defined truth for one language, the *object language*, in a second and richer one, the *metalanguage*. "*Schnee ist weiß* is true exactly if snow is white" says in English when a German sentence is true. For this one must know exactly what belongs to the first language. Everyday language has no such exact build, he held, so that for it truth can be defined only roughly, by way of a formal language that comes close to it. How this became a theory of meaning is told under [how words mean](/positioning/subjects/l/language/philosophy-of-language/how-words-mean/#truth-and-composition).
+
+---
+
+## Can English be calculated?
+
+**Montague grammar.** Whoever knows *every*, *dog*, *cat* and *barks* understands *every dog barks*, and also *every cat barks*, which hardly anybody has ever said. [Richard Montague](#montague-1970) (1970) worked out the meaning of English sentences from their parts, as in logic. Between the languages that people speak and those of logicians there is no important theoretical difference, he held ([Janssen and Zimmermann](#janssen-2025), 2025).
+
+**Compositionality** is the principle behind this: the meaning of a whole depends only on the meanings of its parts and on how they are joined. Many who work in this way take it as a rule of method. If a sentence seems to break it, one looks for finer meanings or for another way of joining, until it fits ([Janssen and Zimmermann](#janssen-2025), 2025).
+
+**Two things to compare?** To ask whether formal languages can catch natural ones, one must take a natural language as a finished thing with a build of its own, which only waits to be described. It may be this picture that is wrong, suggests [Martin Stokhof](#stokhof-2018) (2018), and not one of the answers.
+
+---
+
+## How much machinery does a grammar need?
+
+[Formal language theory](/positioning/subjects/l/language/formal-languages/) orders grammars by how much one must remember to follow them. Where in this order do natural languages stand?
+
+**Nested sentences.** In English *if … then* and *either … or* can stand inside one another: *if either Ann or Bob comes, then we can start*. A machine with a fixed memory cannot keep track of all such sentences, argued [Noam Chomsky](/positioning/persons/c/chomsky/) ([1956](#chomsky-1956)). Nobody nests them ten deep. But that is for want of memory, he holds, and not of grammar.
+
+**Crossed dependencies.** Swiss German goes further. In its sentence for *we helped Hans paint the house* the two nouns come first and the two verbs after them, in the same order: *Hans, the house, helped, paint*. Each noun has the form that its own verb asks for, so that the links cross. The next class of grammars, the *context-free*, cannot do this for sentences of any length, showed [Stuart Shieber](#shieber-1985) (1985).
+
+**Mildly context-sensitive grammars** are only a little stronger. With them, held [Aravind Joshi](#joshi-1985) (1985), one can describe what is found in natural languages ([Jäger and Rogers](#jager-2012), 2012).
+
+---
+
+## Programming in plain English
+
+**Exactness.** *Send the customers who complained a letter with their order.* Which order, and what if there are two? That formal signs must be exact is a convenience and no burden, held [Edsger Dijkstra](#dijkstra-1979) (1979), for they rule out nonsense that is hard to avoid in one's native tongue.
+
+**Programs from descriptions.** *Large language models*, programs that have learned from very much text what is likely to come next, can turn a description in English into a program. An early one solved less than a third of its test tasks at the first attempt, and most of them when it could try a hundred times ([Chen and others](#chen-2021), 2021). With a hundred attempts somebody or something must then pick out the right one.
+
+**Understanding.** Whether such models understand what they write is told under [machine translation](/positioning/subjects/t/translation-theory/machine-translation/).
+
+**Programs in the brain.** Is a program read like a text? In the brain it is not, found [Anna Ivanova, Evelina Fedorenko and others](#ivanova-2020) (2020). Reading a program draws on the areas for hard thinking of any kind, and little or not at all on those for language.
+
+---
 
 ## References
 
+- <span id="chen-2021"></span>**Chen, Mark**, and colleagues (2021). [Evaluating large language models trained on code](https://arxiv.org/abs/2107.03374). arXiv:2107.03374.
 - <span id="chomsky-1956"></span>**[Chomsky, Noam](/positioning/persons/c/chomsky/)** (1956). [Three models for the description of language](https://doi.org/10.1109/TIT.1956.1056813). *IRE Transactions on Information Theory* 2(3): 113–124.
-- <span id="dowden-iep"></span>**[Dowden, Bradley](https://en.wikipedia.org/wiki/Bradley_Dowden)** (n.d.). [Liar paradox](https://iep.utm.edu/liar-paradox/). *Internet Encyclopedia of Philosophy*.
+- <span id="dijkstra-1979"></span>**[Dijkstra, Edsger W.](https://en.wikipedia.org/wiki/Edsger_W._Dijkstra)** (1979). [On the foolishness of "natural language programming"](https://doi.org/10.1007/BFb0014656). In *Program Construction*, Lecture Notes in Computer Science 69, 51–53. Berlin: Springer. [Open text (EWD667)](https://www.cs.utexas.edu/~EWD/transcriptions/EWD06xx/EWD667.html).
 - <span id="frege-1879"></span>**[Frege, Gottlob](/positioning/persons/f/frege/)** (1879). [*Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens*](https://archive.org/details/11388662). Halle: Louis Nebert.
-- <span id="hodges-2022"></span>**[Hodges, Wilfrid](https://en.wikipedia.org/wiki/Wilfrid_Hodges)** (2022). [Tarski's truth definitions](https://plato.stanford.edu/entries/tarski-truth/). *Stanford Encyclopedia of Philosophy* (first published 10 November 2001; substantive revision 21 September 2022).
-- <span id="jager-2012"></span>**Jäger, Gerhard** and James Rogers (2012). [Formal language theory: refining the Chomsky hierarchy](https://doi.org/10.1098/rstb.2012.0077). *Philosophical Transactions of the Royal Society B* 367(1598): 1956–1970.
+- <span id="ivanova-2020"></span>**Ivanova, Anna A.**, [Evelina Fedorenko](/positioning/persons/f/fedorenko/) and colleagues (2020). [Comprehension of computer code relies primarily on domain-general executive brain regions](https://doi.org/10.7554/eLife.58906). *eLife* 9: e58906.
 - <span id="janssen-2025"></span>**Janssen, Theo M. V.** and Thomas Ede Zimmermann (2025). [Montague semantics](https://plato.stanford.edu/entries/montague-semantics/). *Stanford Encyclopedia of Philosophy* (first published 7 November 2011; substantive revision 5 February 2025).
 - <span id="joshi-1985"></span>**[Joshi, Aravind K.](https://en.wikipedia.org/wiki/Aravind_Joshi)** (1985). [Tree adjoining grammars: how much context-sensitivity is required to provide reasonable structural descriptions?](https://doi.org/10.1017/CBO9780511597855.007) In David R. Dowty, Lauri Karttunen and Arnold M. Zwicky (eds), *Natural Language Parsing*, 206–250. Cambridge: Cambridge University Press.
+- <span id="jager-2012"></span>**Jäger, Gerhard** and James Rogers (2012). [Formal language theory: refining the Chomsky hierarchy](https://doi.org/10.1098/rstb.2012.0077). *Philosophical Transactions of the Royal Society B* 367(1598): 1956–1970.
 - <span id="montague-1970"></span>**[Montague, Richard](https://en.wikipedia.org/wiki/Richard_Montague)** (1970). [Universal grammar](https://doi.org/10.1111/j.1755-2567.1970.tb00434.x). *Theoria* 36(3): 373–398.
-- <span id="oishi-2006"></span>**Oishi, Etsuko** (2006). [Austin's speech act theory and the speech situation](https://sites.units.it/eserfilo/art106/oishi106.pdf). *Esercizi Filosofici* 1: 1–14.
-- <span id="pullum-1982"></span>**[Pullum, Geoffrey K.](https://en.wikipedia.org/wiki/Geoffrey_K._Pullum)** and [Gerald Gazdar](https://en.wikipedia.org/wiki/Gerald_Gazdar) (1982). [Natural languages and context-free languages](https://doi.org/10.1007/BF00360802). *Linguistics and Philosophy* 4(4): 471–504.
+- <span id="piantadosi-2012"></span>**Piantadosi, Steven T.**, Harry Tily and Edward Gibson (2012). [The communicative function of ambiguity in language](https://doi.org/10.1016/j.cognition.2011.10.004). *Cognition* 122(3): 280–291.
+- <span id="quine-1960"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1960). [*Word and Object*](https://archive.org/details/wordobject0000quin). Cambridge, MA: Technology Press of the Massachusetts Institute of Technology; [new edition](https://doi.org/10.7551/mitpress/9636.001.0001), MIT Press, 2013.
+- <span id="sennet-2021"></span>**Sennet, Adam** (2021). [Ambiguity](https://plato.stanford.edu/entries/ambiguity/). *Stanford Encyclopedia of Philosophy* (first published 16 May 2011; substantive revision 22 May 2021).
 - <span id="shapiro-2026"></span>**[Shapiro, Stewart](https://en.wikipedia.org/wiki/Stewart_Shapiro)** and Teresa Kouri Kissel (2026). [Classical logic](https://plato.stanford.edu/entries/logic-classical/). *Stanford Encyclopedia of Philosophy* (first published 16 September 2000; substantive revision 17 June 2026).
 - <span id="shieber-1985"></span>**Shieber, Stuart M.** (1985). [Evidence against the context-freeness of natural language](https://doi.org/10.1007/BF00630917). *Linguistics and Philosophy* 8(3): 333–343.
+- <span id="sorensen-2022"></span>**Sorensen, Roy** (2022). [Vagueness](https://plato.stanford.edu/entries/vagueness/). *Stanford Encyclopedia of Philosophy* (first published 8 February 1997; substantive revision 16 June 2022).
 - <span id="stokhof-2018"></span>**[Stokhof, Martin](https://en.wikipedia.org/wiki/Martin_Stokhof)** (2018). [Can natural language be captured in a formal system?](https://doi.org/10.1007/978-3-319-77434-3_12) In Sven Ove Hansson and Vincent F. Hendricks (eds.), *Introduction to Formal Philosophy*, 273–288. Cham: Springer.
+- <span id="strawson-1950"></span>**[Strawson, P. F.](https://en.wikipedia.org/wiki/P._F._Strawson)** (1950). [On referring](https://doi.org/10.1093/mind/LIX.235.320). *Mind* 59(235): 320–344.
 - <span id="tarski-1935"></span>**[Tarski, Alfred](/positioning/persons/t/tarski/)** (1935). Der Wahrheitsbegriff in den formalisierten Sprachen. *Studia Philosophica* 1: 261–405 (Polish original 1933). English: "The concept of truth in formalized languages", in *Logic, Semantics, Metamathematics*, 2nd edition, 152–278. Hackett, 1983.
 - <span id="tarski-1944"></span>**[Tarski, Alfred](/positioning/persons/t/tarski/)** (1944). [The semantic conception of truth and the foundations of semantics](https://doi.org/10.2307/2102968). *Philosophy and Phenomenological Research* 4(3): 341–376.
+- <span id="wittgenstein-1953"></span>**[Wittgenstein, Ludwig](/positioning/persons/w/wittgenstein/)** (1953). [*Philosophical Investigations*](https://archive.org/details/philosophicalinv0000ludw), tr. [G. E. M. Anscombe](https://en.wikipedia.org/wiki/G._E._M._Anscombe). New York: Macmillan.

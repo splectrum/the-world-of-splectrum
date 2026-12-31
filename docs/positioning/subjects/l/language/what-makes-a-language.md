@@ -1,67 +1,87 @@
 ---
 layout: default
-lastmod: 2026-12-20
+lastmod: 2026-12-31
 title: "What Makes a Language"
-description: "The features proposed as defining language: Hockett's design features, Martinet's definition, recursion, the line, and sign languages as the test case."
+description: "What makes a language: design features, duality of patterning, recursion and compositionality, one word after another, sign languages, and writing."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Language](/positioning/subjects/l/language/) > What makes a language
 
 # What Makes a Language
 
-When a field asks whether something is a language, it reaches for a list of features or for one or two features taken as decisive. The best-known list is a linguist's, written to compare human language with [animal communication](/positioning/subjects/l/language/biology/animal-communication/); the single features come from linguistics and from the study of the mind. Several have been tested against real cases; sign languages, human languages without sound, are the case followed here.
+Bees dance to show where food is, and a traffic light tells us to stop. Yet we hesitate to call either a language. What is missing? One way to answer is to list the features that human languages have. Another is to look for the one or two features that decide the matter. That words come one after another has also been thought essential. Sign languages, which have no sound, put all these answers to the test, and writing raises the question whether a language is bound to speech at all.
 
-## Hockett's design features
+---
 
-[Charles Hockett](#hockett-1958) first named seven "key properties": "duality, productivity, arbitrariness, interchangeability, specialization, displacement, and cultural transmission", which "do not recur, as a whole set, in any known non-human communicative system, although individually some of them do" (*A Course in Modern Linguistics*, 1958, §64.3). The claim was for the set, not for any one feature. Productivity is that a speaker can say something never said or heard before and be understood; a message is displaced "to the extent that the key features in its antecedents and consequences are removed from the time and place of transmission". Duality is the property that the units that mean are built from units that do not: Morse code has it, its dots and dashes meaning nothing in themselves and building the wholes that mean; the bee dance, which can report a food source never reported before, is productive but "has no duality".
+## A list of features
 
-In ["The Origin of Speech"](#hockett-1960) (1960) the list grew to thirteen design features. It began with the "vocal-auditory channel" and ended with duality of patterning: the meaningful elements of a language "are represented by small arrangements of a relatively very small stock of distinguishable sounds which are in themselves wholly meaningless", and "duality of patterning was the last property to be developed". Hockett noted that some of the features are "not independent" and that the list does "not attempt to include all the features".
+**Design features.** [Charles Hockett](/positioning/persons/h/hockett/) compared how animals and people communicate, and drew up a list of features, seven at first ([1958](#hockett-1958)) and later thirteen ([1960](#hockett-1960)). Single features are found in animals too. Only human language, he held, has them all. Four of them are named most often.
 
-The list became a standard reference and has been criticised. [Sławomir Wacewicz and Przemysław Żywiczyński](#wacewicz-2015) (2015) find it "of very limited use as a theoretical framework for evolutionary linguistics": it treats language "as a product rather than a suite of sensorimotor, cognitive and social abilities", the code itself rather than the abilities of its users. And it was built on speech: [Wendy Sandler and colleagues](#sandler-2011) (2011) note that at least three further features are tied to the vocal-auditory channel, and that the work showing sign languages to be languages had not yet had its impact in 1960.
+- *Arbitrariness*: nothing in the word *whale* is like a whale. The word is short, and the animal is large.
+- *Productivity*: we can say something that nobody has ever said, and be understood.
+- *Displacement*: we can speak of what is not here and now, of yesterday, a far town or a dragon.
+- *Duality of patterning*: sounds that mean nothing make up words that do. *Cat*, *act* and *tack* are the same three sounds in another order.
 
-## One or two features taken as decisive
+**A list of what?** The list describes the signals and not the people who use them, object [Sławomir Wacewicz and Przemysław Żywiczyński](#wacewicz-2015) (2015). Whoever asks how language arose must ask what its users can do. The list was also made with speech in mind: its first feature is the use of voice and ear.
 
-[André Martinet](#martinet-1960) made two features definitional. Language is articulated twice: an experience is analysed into a sequence of units each with a sound and a meaning (*j'ai mal à la tête*, I have a headache: six units, none specific to this pain), and the sound of each unit is analysed in turn into units that only distinguish it from others (*tête* from *bête*, *tante*, *terre*). A few thousand units of the first kind, recombined, do what millions of unarticulated cries could not; the second needs only a few dozen distinct sounds. He reserved the term *langue* for "un instrument de communication doublement articulé et de manifestation vocale", an instrument of communication that is doubly articulated and vocal in its manifestation (*Éléments de linguistique générale*, 1960, §1-14): double articulation and the voice together. The definition, as worded, leaves sign languages outside the term. Double articulation is the property Hockett called duality of patterning; [Hjelmslev](https://en.wikipedia.org/wiki/Louis_Hjelmslev)'s account, on which the content side too is built from units that are not signs, is told under [semiotics](/positioning/subjects/s/semiotics/).
+---
 
-[Marc Hauser, Noam Chomsky and Tecumseh Fitch](#hauser-2002) (2002) put forward a hypothesis about one capacity: that the faculty of language in the narrow sense "only includes recursion and is the only uniquely human component of the faculty of language". The proposal and the replies to it are told under [nativism](/positioning/subjects/n/nativism/).
+## Features taken as decisive
 
-## The line
+**Double articulation.** A language is cut up twice, held [André Martinet](#martinet-1960) (1960). What I feel is cut up into words: none of the words of *I have a headache* was made for this one pain, and each serves in many other sentences. And each word is cut up into sounds, which only serve to tell it from other words, as *head* from *bed*. So a few dozen sounds make thousands of words, and these are enough for whatever we want to say. This is Hockett's duality under another name. For Martinet a language must also be spoken.
 
-That speech comes in a line, one element after another, was [Saussure](#saussure-1916)'s second principle of the sign, on which, he held, "the whole mechanism of language depends"; he grounded it in sound, which has only the dimension of time. Martinet grounded it the same way: the linear form of language derives, in the last analysis, from its vocal character, while a visual system such as road signs is not linear but two-dimensional. For Martinet the difference is whether order carries value: a picture can be taken in in one order or another without the message changing, while in speech the order of the sounds distinguishes words (*mal*, *lame*) and the order of the meaningful units does so only in part. How a sentence's structure becomes an order in speech is told under [structuralism](/positioning/subjects/s/structuralism/#structural-order-and-linear-order).
+**Recursion.** A phrase can hold another of its own kind: *the man*, *the man with the dog*, *the man with the dog with the red collar*. So there is no longest sentence. Perhaps this alone is found in human language and nowhere else, suggested [Marc Hauser, Noam Chomsky and Tecumseh Fitch](#hauser-2002) (2002). A clause can also stand in the middle of another: *the rat that the cat chased got away*. If a third is set inside the second, one soon loses the thread. Such sentences are rare in writing and nearly unknown in speech, found [Fred Karlsson](#karlsson-2007) (2007). That is for want of memory and not of grammar, answers Chomsky, as told under [natural and formal languages](/positioning/subjects/l/language/formal-languages/natural-and-formal-languages/). Whether recursion is what sets human language apart is argued under [nativism](/positioning/subjects/n/nativism/).
 
-[Willem Levelt](#levelt-1981) (1981) moved the line from the channel to the speaker; his later model of speaking is told under [psycholinguistics](/positioning/subjects/l/language/linguistics/psycholinguistics/). "The channel of speech largely prohibits the simultaneous expression of multiple propositions: the speaker has a linearization problem", and the requirement to linearise is "an attentional one". There is "reason to suppose that the linearization requirement is modality-independent, having more to do with our limited abilities in dealing with propositional information than with the technical restrictions of our vocal apparatus": listeners cannot follow two speakers at once, and although American Sign Language shows some simultaneity, "it is ungrammatical in A.S.L. to sign two complete sentence tokens simultaneously". The issue belongs "in the realm of *ratio*, the faculty of thought, not in the realm of *oratio*". He also granted the simultaneity speech itself has, in coarticulation and "more clearly in the parallel expression of segmental and suprasegmental information".
+**Compositionality.** The meaning of a sentence follows from the meanings of its words and the way they are joined: *dog bites man* is not *man bites dog*. Whether calls of animals are ever joined in this way is asked under [animal communication](/positioning/subjects/l/language/biology/animal-communication/).
 
-Face to face, speech is not alone in its line either. [Gabriella Vigliocco, Pamela Perniss and David Vinson](#vigliocco-2014) (2014) write: "speech signals are invariably accompanied by visual information on the face and in manual gestures"; [Judith Holler and Stephen Levinson](#holler-2019) (2019) take face-to-face interaction as the natural setting of language, and name as the first problem for whoever has to understand it the binding of "multiple, temporally offset signals".
+---
+
+## Linearity
+
+However its words are built, a sentence takes time. Is it part of being a language that one thing comes after another?
+
+**One sound after another.** In speech words come one by one, and their order counts. For [Ferdinand de Saussure](/positioning/persons/s/saussure/) ([1916](#saussure-1916)) this was one of the two principles of the linguistic sign. A picture can be looked at from left to right or from right to left. A sentence cannot be heard backwards. Saussure and Martinet explained this by the voice, which can make only one sound at a time.
+
+**One thought after another.** The reason lies in the speaker and not in the voice, held [Willem Levelt](#levelt-1981) (1981). We can attend to one thought at a time, and so whoever has several things to say must put them in an order.
+
+**Face and hands.** Speech is more than a line of words, too. Whoever talks to somebody also moves the hands and the face, and the listener has to put all of this together ([Holler and Levinson](#holler-2019), 2019).
+
+---
 
 ## Sign languages as the test case
 
-[William Stokoe](#stokoe-1960) showed in 1960, as [Sandler and colleagues](#sandler-2011) put it, that American Sign Language has a level of units that mean nothing, handshape, location and movement, which became a primary argument for counting it a language. Sign languages are counted as full languages and have no sound: the first of Hockett's thirteen features and the vocal half of Martinet's definition do not hold of them.
+**Full languages without sound.** Sign languages are not pictures in the air, nor English with the hands. British and American signers do not understand each other, though the hearing people around them share a language. [William Stokoe](#stokoe-1960) (1960) showed that the signs of American Sign Language are built from parts that mean nothing by themselves: the shape of the hand, its place and its movement. Change only the shape, and it is another sign, as *bat* becomes *pat*. Today sign languages are held to be full languages, and so the voice is not needed for one.
 
-They also show simultaneity. The visual-gestural modality "affords its users simultaneous movement of several independent articulators": two hands and non-manual articulators such as the face present "different types of linguistic information simultaneously, from phonological contrasts to inflection, spatial relations, and information structure", while there are places "where sign languages are unexpectedly sequential", syntax and compounding most obviously ([Loos, German and Meier](#loos-2022), 2022). In Nicaraguan Sign Language, a young language, [Ann Senghas and colleagues](#senghas-2004) (2004) found successive cohorts of signers increasingly splitting manner and path of movement into separate signs, which they read as a move "to a more language-like stage characterized by discrete, linear structure" (as [Loos and colleagues](#loos-2022) report it).
+**Several things at once.** Two hands and a face can show several things together: who does it, how, and that it is a question. And yet signers do not sign two whole sentences at once. Here one follows the other, as in speech ([Loos, German and Meier](#loos-2022), 2022).
 
-Al-Sayyid Bedouin Sign Language, a young language in a Bedouin village, "functions as a full language but … a phonological level of structure has not yet emerged", with "early indications of formal regularities" ([Sandler, Aronoff, Meir and Padden](#sandler-2011), 2011). On the research team's reading, the level of meaningless units emerges gradually. [Morten Christiansen and Nick Chater](#christiansen-2016) (2016) derive multilevel structure and duality of patterning from processing itself, the need to chunk input at once, level by level; among the commentaries, [Ansgar Endress and Roni Katzir](#endress-2016) question both the premise and whether the implications drawn from it follow.
+**Signs that resemble.** In sign languages many signs look like what they mean. Spoken languages have more of this than was long thought, as in *splash* or *cuckoo*. So arbitrariness is only part of the matter ([Dingemanse and others](#dingemanse-2015), 2015).
 
-Arbitrariness meets resemblance. Iconicity "is the norm, rather than the exception in sign languages" ([Vigliocco, Perniss and Vinson](#vigliocco-2014), 2014), and in the languages of the world at large the arbitrary relation of a word's form to its meaning "accounts only partly for the attested relations between form and meaning", complemented by iconicity, where "aspects of form resemble aspects of meaning", and by systematicity ([Dingemanse and colleagues](#dingemanse-2015), 2015).
+**Languages just begun.** In a village of the Al-Sayyid Bedouin, where many are deaf, a sign language arose in the last century. It has sentences and serves for everything in life. But its signs are hardly yet built from meaningless parts, found [Wendy Sandler and others](#sandler-2011) (2011). So a language can do without duality, at least for a time. In Nicaragua deaf children came together in schools and made a language of their own. The first of them showed *rolling down* in one movement. Younger ones who came later more and more used one sign for the rolling and another for the way down ([Senghas, Kita and Özyürek](#senghas-2004), 2004). So the splitting into parts that can be joined anew also came with time. What this shows about the mind is told under [nativism](/positioning/subjects/n/nativism/).
 
-## Feature by feature
+**Where signing ends.** Speakers make gestures as they talk, and so do signers. In signing it is hard to say where the sign stops and the gesture begins. So one should compare signing with speech *and* gesture together, argue [Susan Goldin-Meadow and Diane Brentari](#goldin-meadow-2017) (2017).
 
-- **The voice.** The first of Hockett's thirteen features and half of Martinet's definition; sign languages are languages without it.
-- **Duality.** A level of units that mean nothing; one young sign language works as a full language before the level has formed, on its researchers' reading, and one account treats the level as an outcome of processing rather than a design given.
-- **The line.** Grounded in the channel (Saussure, Martinet) or in attention (Levelt); qualified by simultaneity in sign languages and by the face and hands in speech, while sentences still come one at a time.
-- **Recursion.** Proposed as the one uniquely human component; contested.
-- **Arbitrariness.** Holds in part, beside resemblance, which in sign languages is the norm.
+---
 
-Hockett's own claim was for the set, found whole in no other known system. The criticism of the list asks for the abilities of its users rather than the features of a code; Sandler and colleagues count the channel feature and at least three others as tied to speech.
+## Writing
+
+If neither voice nor hand is essential, is writing a language too, or only a record of one?
+
+**A late invention.** Children come to speak without lessons, but they must be taught to write. Writing was invented only a few times, and people had long been speaking by then.
+
+**A picture of speech?** For Saussure writing only stands for speech. That learning to read changes the reader has since been shown: the brain comes to respond to letters, and also to hear speech differently ([Dehaene and others](#dehaene-2015), 2015). How far writing has changed the thinking of whole peoples is told under [Walter Ong](/positioning/persons/o/ong/).
+
+---
 
 ## References
 
-- <span id="christiansen-2016"></span>**[Christiansen, Morten H.](https://en.wikipedia.org/wiki/Morten_H._Christiansen)** and [Nick Chater](https://en.wikipedia.org/wiki/Nick_Chater) (2016). [The Now-or-Never bottleneck: a fundamental constraint on language](https://doi.org/10.1017/S0140525X1500031X). *Behavioral and Brain Sciences* 39: e62.
+- <span id="dehaene-2015"></span>**[Dehaene, Stanislas](https://en.wikipedia.org/wiki/Stanislas_Dehaene)**, Laurent Cohen, José Morais and Régine Kolinsky (2015). [Illiterate to literate: behavioural and cerebral changes induced by reading acquisition](https://doi.org/10.1038/nrn3924). *Nature Reviews Neuroscience* 16(4): 234–244.
 - <span id="dingemanse-2015"></span>**[Dingemanse, Mark](https://en.wikipedia.org/wiki/Mark_Dingemanse)**, and colleagues (2015). [Arbitrariness, iconicity, and systematicity in language](https://doi.org/10.1016/j.tics.2015.07.013). *Trends in Cognitive Sciences* 19(10): 603–615.
-- <span id="endress-2016"></span>**Endress, Ansgar D.** and Roni Katzir (2016). [Linguistics, cognitive psychology, and the Now-or-Never bottleneck](https://doi.org/10.1017/S0140525X15000953). *Behavioral and Brain Sciences* 39: e71.
+- <span id="goldin-meadow-2017"></span>**[Goldin-Meadow, Susan](https://en.wikipedia.org/wiki/Susan_Goldin-Meadow)** and [Diane Brentari](https://en.wikipedia.org/wiki/Diane_Brentari) (2017). [Gesture, sign, and language: the coming of age of sign language and gesture studies](https://doi.org/10.1017/S0140525X15001247). *Behavioral and Brain Sciences* 40: e46.
 - <span id="hauser-2002"></span>**[Hauser, Marc D.](https://en.wikipedia.org/wiki/Marc_Hauser)**, [Noam Chomsky](/positioning/persons/c/chomsky/) and [W. Tecumseh Fitch](/positioning/persons/f/fitch/) (2002). [The faculty of language: what is it, who has it, and how did it evolve?](https://doi.org/10.1126/science.298.5598.1569) *Science* 298(5598): 1569–1579.
 - <span id="hockett-1958"></span>**[Hockett, Charles F.](/positioning/persons/h/hockett/)** (1958). [*A Course in Modern Linguistics*](https://archive.org/details/courseinmodernli0000hock). New York: Macmillan.
 - <span id="hockett-1960"></span>**[Hockett, Charles F.](/positioning/persons/h/hockett/)** (1960). [The origin of speech](https://doi.org/10.1038/scientificamerican0960-88). *Scientific American* 203(3): 88–96.
 - <span id="holler-2019"></span>**Holler, Judith** and [Stephen C. Levinson](https://en.wikipedia.org/wiki/Stephen_Levinson) (2019). [Multimodal language processing in human communication](https://doi.org/10.1016/j.tics.2019.05.006). *Trends in Cognitive Sciences* 23(8): 639–652.
+- <span id="karlsson-2007"></span>**[Karlsson, Fred](https://en.wikipedia.org/wiki/Fred_Karlsson)** (2007). [Constraints on multiple center-embedding of clauses](https://doi.org/10.1017/S0022226707004616). *Journal of Linguistics* 43(2): 365–392.
 - <span id="levelt-1981"></span>**[Levelt, Willem J. M.](https://en.wikipedia.org/wiki/Willem_Levelt)** (1981). [The speaker's linearization problem](https://doi.org/10.1098/rstb.1981.0142). *Philosophical Transactions of the Royal Society of London B* 295(1077): 305–315.
 - <span id="loos-2022"></span>**Loos, Cornelia**, Austin German and Richard P. Meier (2022). [Simultaneous structures in sign languages: acquisition and emergence](https://doi.org/10.3389/fpsyg.2022.992589). *Frontiers in Psychology* 13: 992589.
 - <span id="martinet-1960"></span>**[Martinet, André](https://en.wikipedia.org/wiki/Andr%C3%A9_Martinet)** (1960). [*Éléments de linguistique générale*](https://archive.org/details/elementsdelingui0000andr). Paris: Armand Colin (linked copy: 1967 printing).
@@ -69,5 +89,4 @@ Hockett's own claim was for the set, found whole in no other known system. The c
 - <span id="saussure-1916"></span>**[Saussure, Ferdinand de](/positioning/persons/s/saussure/)** (1916). [*Course in General Linguistics*](https://archive.org/details/courseingenerall00saus), tr. Wade Baskin. New York: Philosophical Library, 1959.
 - <span id="senghas-2004"></span>**[Senghas, Ann](https://en.wikipedia.org/wiki/Ann_Senghas)**, [Sotaro Kita](https://en.wikipedia.org/wiki/Sotaro_Kita) and [Aslı Özyürek](https://en.wikipedia.org/wiki/Asl%C4%B1_%C3%96zy%C3%BCrek) (2004). [Children creating core properties of language: evidence from an emerging sign language in Nicaragua](https://doi.org/10.1126/science.1100199). *Science* 305(5691): 1779–1782.
 - <span id="stokoe-1960"></span>**[Stokoe, William C.](https://en.wikipedia.org/wiki/William_Stokoe)** (1960). [*Sign Language Structure: An Outline of the Visual Communication Systems of the American Deaf*](https://doi.org/10.1093/deafed/eni001). *Studies in Linguistics, Occasional Papers* 8; reprinted in *Journal of Deaf Studies and Deaf Education* 10(1) (2005): 3–37.
-- <span id="vigliocco-2014"></span>**[Vigliocco, Gabriella](https://en.wikipedia.org/wiki/Gabriella_Vigliocco)**, Pamela Perniss and David Vinson (2014). [Language as a multimodal phenomenon: implications for language learning, processing and evolution](https://doi.org/10.1098/rstb.2013.0292). *Philosophical Transactions of the Royal Society B* 369(1651): 20130292.
 - <span id="wacewicz-2015"></span>**Wacewicz, Sławomir** and Przemysław Żywiczyński (2015). [Language evolution: why Hockett's design features are a non-starter](https://doi.org/10.1007/s12304-014-9203-2). *Biosemiotics* 8(1): 29–46.

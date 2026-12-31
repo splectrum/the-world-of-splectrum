@@ -23,7 +23,7 @@ What does it take to know something, and who or what can do it? *Cognition* is t
 
 **[Cognitive science](/positioning/subjects/c/cognition/cognitive-science/)**: what kind of thing is cognition? Computation over symbols, the work of networks (*connectionism*), a *dynamical system*, something done with body and world (*embodied cognition*), prediction, or what every living thing does.
 
-**[Cognition in the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)**: how does a brain sort what it meets, which of its contents become conscious, and does it guess what comes? *Neuronal group selection*, the *global workspace*, *predictive coding* and the *free energy principle*. What the brain expects when it hears music is told under [expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/).
+**[Cognition in the brain](/positioning/subjects/c/cognition/neuroscience/process-models/)**: how does a brain sort what it meets, which of its contents become conscious, and does it guess what comes? *Neuronal group selection*, the *global workspace*, *predictive coding* and the *free energy principle*. What the brain expects when it hears music is told under [musical expectation, prediction and the brain](/positioning/subjects/l/language/music-and-meaning/expectation-prediction-and-the-brain/).
 
 **[Enactivism](/positioning/subjects/e/enactivism/)** and **[ecological psychology](/positioning/subjects/e/ecological-psychology/)**: is cognition in the head at all, or does it go on between a living thing and its world?
 

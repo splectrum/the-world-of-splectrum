@@ -52,7 +52,7 @@ Carnap was a leading member of the movement known as *logical empiricism* or *lo
 
 **Inductive logic.** [*Logical Foundations of Probability*](#carnap-1950b) (1950) separates two things called probability: how often something happens, and how strongly evidence supports a hypothesis. For the second Carnap looked for a logic in which the degree of support can be calculated. Putnam [proved](#putnam-1963b) (1963) a limit to it: whatever computable measure of support is chosen, there is a computable pattern that it will fail to learn.
 
-**Semantic information.** With [Yehoshua Bar-Hillel](#carnap-1952) (1952) he proposed that a sentence tells us more the less likely it is to be true. A contradiction then tells most of all, which they accepted. The measure is told under [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+**Semantic information.** With [Yehoshua Bar-Hillel](#carnap-1952) (1952) he proposed that a sentence tells us more the less likely it is to be true. A contradiction then tells most of all, which they accepted. The measure is told under [information and communication theory](/positioning/subjects/l/language/information/).
 
 ---
 

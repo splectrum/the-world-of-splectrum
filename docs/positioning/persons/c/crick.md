@@ -91,4 +91,4 @@ summary: "Francis Crick was an English biologist who with James Watson found the
 
 ---
 
-See also: [Signals and codes](/positioning/subjects/l/language/information/signals-and-codes/)
+See also: [Information in signals and codes](/positioning/subjects/l/language/information/signals-and-codes/)
