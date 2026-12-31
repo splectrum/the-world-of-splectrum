@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Pragmatism"
-description: "Pragmatism, from Peirce, James and Dewey to Rorty: the pragmatic maxim, fallibilism, truth, democracy, neopragmatism and the critics."
+description: "Pragmatism: the pragmatic maxim, belief and doubt, inquiry, truth and its critics, the will to believe, the social self, and newer pragmatists."
 index_name: "Pragmatism"
 field: "philosophy"
 summary: "Pragmatism is the tradition in philosophy that asks of an idea what practical difference it makes."
@@ -14,69 +14,69 @@ summary: "Pragmatism is the tradition in philosophy that asks of an idea what pr
 
 {% include subject-summary.html %}
 
-Pragmatism began in America in the 1870s. Its founders are [Charles S. Peirce](/positioning/persons/p/peirce/), [William James](/positioning/persons/j/james/) and [John Dewey](/positioning/persons/d/dewey/). The **pragmatic method** is James's name for settling a philosophical dispute by asking what practical difference it would make if one side or the other were right ([1907](#james-1907)).
+A man walks round a tree. On the trunk sits a squirrel, which always keeps the tree between itself and the man. Does he go round the squirrel? It depends on whether *round* means to the north, east, south and west of it, or in front, beside and behind. Say which, and nothing is left to quarrel about. With this story [William James](/positioning/persons/j/james/) ([1907](#james-1907)) explained the **pragmatic method**: ask what practical difference it would make if one side or the other were right. Pragmatism began in America in the 1870s with [Charles S. Peirce](/positioning/persons/p/peirce/) and James, and was carried on by [John Dewey](/positioning/persons/d/dewey/).
 
 ---
 
-## The pragmatic maxim
+## Meaning and inquiry
 
-Peirce's **pragmatic maxim** says what it is for a concept to be clear: "Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object" ([1878](#peirce-1878)). To call a thing hard is to say that many other things cannot scratch it. Is a diamond that is burnt before anyone touches it hard? In 1878 Peirce took this to be a matter of how one likes to speak; later he held that it would have resisted had anyone tried, and that this *would* is real ([1905b](#peirce-1905b)).
+**The pragmatic maxim.** When is a concept clear? When we know what effects we expect of the thing, answered Peirce, and "our conception of these effects is the whole of our conception of the object" ([1878](#peirce-1878)). To call a thing hard is to say that many other things cannot scratch it. Is a diamond hard that burns before anyone has touched it? At first Peirce took this for a matter of how one likes to speak. Later he held that it *would* have resisted, and that this *would* is something real ([1905](#peirce-1905b)). James used the maxim more widely, and asked also what a belief does for the one who holds it. Peirce did not go along with all of this, and renamed his own view *pragmaticism*, a word "ugly enough to be safe from kidnappers" ([1905](#peirce-1905)).
 
-James made the word *pragmatism* known and used it more widely, asking also what effect believing a thing has on the believer. Peirce did not accept all of this, and renamed his own view **pragmaticism**, a word "ugly enough to be safe from kidnappers" ([1905a](#peirce-1905)).
+**Belief and doubt.** To believe that the bridge will hold is to be ready to walk over it. A belief is a habit of acting, held Peirce ([1877](#peirce-1877)), and doubt an unease that we want to end. One cannot doubt everything at will, as Descartes had wanted. We begin with what we believe, and stop only where something makes us doubt ([1868](#peirce-1868)).
 
----
+**Fallibilism.** Any of our beliefs may turn out wrong, held Peirce. This need not lead to despair: a good map is used, and corrected where it proves false. The one who finds out is not a single mind but a *community of inquirers*. Reasoning should be like a cable of many thin fibres, and not like a chain that is no stronger than its weakest link ([1868](#peirce-1868)).
 
-## Inquiry and fallibilism
-
-Against Descartes's doubt of everything, Peirce held that we cannot doubt at will: we begin with what we believe and stop only where something makes us doubt ([1868](#peirce-1868)). Reasoning should be like a cable of many fine, joined fibres rather than a chain no stronger than its weakest link. Any belief may turn out wrong (**fallibilism**), and the one who finds out is not a single mind but a **community of inquirers**.
-
-For Dewey inquiry turns a **problematic situation** into a settled one ([1938](#dewey-1938)). Knowing is not looking on, as in the **spectator theory of knowledge** that he rejected, but taking part ([1929](#dewey-1929)); ideas are tools (**instrumentalism**).
+**Inquiry.** For Dewey thinking begins when something does not go on as it should, and ends when the situation is settled ([1938](#dewey-1938)). A cook who finds the sauce too thin tries something and sees what comes of it. To know is not to look on from outside, as he held most philosophers had thought (the *spectator theory of knowledge*; [1929](#dewey-1929)). Ideas are tools for such work, and so his view is called *instrumentalism*.
 
 ---
 
 ## Truth
 
-- **Agreement in the end.** For Peirce truth is what all who inquire would agree on in the long run; later he called this a hope and not a certainty.
-- **What proves itself.** "Truth *happens* to an idea," James wrote. "It *becomes* true, is *made* true by events" ([1907](#james-1907)): a true idea leads us well and fits what else we believe.
-- **Warranted assertibility.** Dewey preferred to speak of what one may rightly assert, a solution answering its problem as a key answers a lock ([1941](#dewey-1941)).
+**What is it for an idea to be true?** For Peirce ([1878](#peirce-1878)) the truth is what all who inquire would agree on in the end. Later he called this a hope. For James ([1907](#james-1907)) an idea proves true: "Truth *happens* to an idea." A true idea leads us well, and fits what we already believe. Dewey ([1941](#dewey-1941)) would rather speak of *warranted assertibility*, of what we may say after good inquiry, when the answer fits the problem as a key fits a lock.
 
-[John Capps](#capps-2023) compares the three as accounts of what we are doing when we call something true. [Bertrand Russell](/positioning/persons/r/russell/) ([1910](#russell-1910a)) objected that "when we say that a belief is true, the thought we wish to convey is not the same thought as when we say that the belief furthers our purposes" (as quoted by Capps). James, answering an earlier article of Russell's, said that he had been misread ([1909](#james-1909b)): good consequences are not the sign by which we tell that a belief is true but the reason we call beliefs true at all.
+**Is the true the useful?** A man believes that his watch is right when it is slow. He misses his train, and the train is wrecked. His false belief has served him well, objected [G. E. Moore](#moore-1908) (1908), and so to be true and to be useful are two things. When we call a belief true, we do not mean that it helps us, added [Bertrand Russell](/positioning/persons/r/russell/) ([1908](#russell-1908)). James answered that he was misread ([1909](#james-1909b)): a belief must work in the long run and fit all the rest, and nobody can say what truth would be if it made no difference at all.
 
-**The will to believe.** W. K. Clifford held that it is always wrong to believe on insufficient evidence ([1877](#clifford-1877)). James ([1897](#james-1897)) allowed it where evidence cannot decide and the choice is a real one for us (*living*), cannot be avoided (*forced*) and weighs heavily (*momentous*).
+**The will to believe.** It is always wrong to believe without enough evidence, held [W. K. Clifford](#clifford-1877) (1877). James ([1897](#james-1897)) made an exception. Sometimes the evidence cannot decide, the choice matters, and to wait is itself to choose, as with love or faith. Then one may believe. Is this not a licence for wishful thinking, one may ask? Where evidence can decide, he held, it must.
 
 ---
 
-## The social self, values and democracy
+## The self and society
 
-[George Herbert Mead](#mead-1934) held that a self arises by taking the attitude of others, as a child does in play, and at last that of the whole community, the **generalised other** ([Mitchell Aboulafia](#aboulafia-2022)).
+**The social self.** A child who plays shop is by turns the seller and the customer. In this way one learns to see oneself as others do, and at last as the whole community does (the *generalised other*). There is a self only because there were others first, held [George Herbert Mead](#mead-1934) ([Aboulafia](#aboulafia-2022), 2022).
 
-[Alain Locke](https://en.wikipedia.org/wiki/Alain_LeRoy_Locke) held that values come from feeling and that people take their own for everyone's: we should give up their claim to hold absolutely, but not the values, by which we live ([Jacoby Carter](#carter-2022)).
+**Learning by doing.** A child learns to measure by building a shelf that has to fit. Education is for Dewey ([1916](#dewey-1916)) not a preparation for life but a part of it, and a democracy needs people who have learnt to solve problems together.
 
-[Jane Addams](#addams-1902), who lived among poor immigrants in Chicago, described the charity visitor who comes to teach a poor family to work hard and finds that she could cope with their life no better than they do.
+**Can citizens judge?** The world has become too complex for that, argued [Walter Lippmann](#lippmann-1922) (1922, [1925](#lippmann-1925)), and decisions should be left to those who know. Dewey ([1927](#dewey-1927)) replied: "The man who wears the shoe knows best that it pinches", even if the shoemaker knows best how to mend it.
 
-[Walter Lippmann](#lippmann-1922) argued that the world had become too complex for citizens to judge, and that decisions belong with insiders and experts ([1922](#lippmann-1922); [1925](#lippmann-1925)). Dewey ([1927](#dewey-1927)) replied that "the man who wears the shoe knows best that it pinches", though the shoemaker may know best how to mend it. His theory of education, learning by doing things that matter to the learner ([1916](#dewey-1916)), and of art as experience brought to fulfilment ([1934](#dewey-1934)) belong to the same outlook.
+**Social ethics.** What is right for others one learns only by sharing their life, held [Jane Addams](#addams-1902) (1902), who lived among poor immigrants in Chicago. She describes a charity visitor who wants to teach a poor family to work and save. The visitor comes to see that her rules do not fit their life, and that in their place she would do no better.
 
----
-
-## Radical empiricism and metaphysics
-
-The pragmatic method is often used to set metaphysical disputes aside ([the deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)). Pragmatism has also had a constructive side: James's **radical empiricism**, on which the relations between things are experienced as directly as the things ([1912](#james-1912)), Dewey's metaphysics of experience ([1925](#dewey-1925)) and Peirce's account of a universe whose laws have themselves evolved. It is told under [where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/). Peirce's theory of signs belongs to [semiotics](/positioning/subjects/s/semiotics/).
+**Value relativism.** People take their own values for everyone's, held [Alain Locke](https://en.wikipedia.org/wiki/Alain_LeRoy_Locke), since values rest on feeling and feel as if they held for all. We cannot live without them. But we can give up the claim that they hold absolutely, and then different peoples can live together ([Carter](#carter-2022), 2022).
 
 ---
 
-## Later pragmatism and neopragmatism
+## Metaphysics
 
-[C. I. Lewis](#lewis-1923) (1923) held that experience cannot prove our most basic concepts: we choose those that serve us. For his student [W. V. O. Quine](/positioning/persons/q/quine/) ([1951](#quine-1951)) this holds of all our beliefs, which meet experience only as a whole; Quine saw no reason to suppose that inquiry must end in one best system ([1960](#quine-1960); [Legg and Hookway](#legg-2024)).
+The pragmatic method is often used to set disputes of metaphysics aside, as told under [the deflationary branch of metaphysics](/positioning/subjects/m/metaphysics/the-deflationary-branch/). But the pragmatists also had a picture of the world. For James ([1912](#james-1912)) we experience not only things but also how they hang together (*radical empiricism*). For Dewey ([1925](#dewey-1925)) there are only events, and for Peirce even the laws of nature have evolved. How [Peirce](/positioning/persons/p/peirce/) thought of this is told on his page, and more under [where the branches of metaphysics combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/) and [process philosophy](/positioning/subjects/p/process-philosophy/).
 
-[Richard Rorty](/positioning/persons/r/rorty/)'s **neopragmatism** ([1979](#rorty-1979)) rejects the picture of the mind as a mirror of nature (**anti-representationalism**): we cannot step outside our talk to compare it with the world, only give reasons to one another. [Hilary Putnam](/positioning/persons/p/putnam/) ([1981](#putnam-1981)) held that truth is more than what we now agree on, and [Cheryl Misak](#misak-2013) (2013) returns to Peirce, arguing that without objectivity criticism is lost. To such charges Rorty had answered that he offered no theory of truth at all, and so no relativist one ([1991](#rorty-1991)). [Robert Brandom](/positioning/persons/b/brandom/), drawing on [Wilfrid Sellars](/positioning/persons/s/sellars/), explains meaning by the practice of giving and asking for reasons ([1994](#brandom-1994)).
+---
 
-**Experience or language?** Classical and newer pragmatists differ over *experience*: Rorty held that Dewey "should have dropped the term", and Brandom calls it "not one of his words", while others defend it ([Catherine Legg and Christopher Hookway](#legg-2024)).
+## Newer pragmatism
+
+**The pragmatic a priori.** Experience cannot prove our most basic concepts, held [C. I. Lewis](#lewis-1923) (1923). We choose them because they serve us. For [W. V. O. Quine](/positioning/persons/q/quine/) ([1951](#quine-1951)) this holds of all our beliefs together, and when experience goes against them we choose which to give up.
+
+**Neopragmatism.** The mind is no mirror that copies the world, held [Richard Rorty](/positioning/persons/r/rorty/) ([1979](#rorty-1979)). We cannot step outside what we say to compare it with things. We can only give one another reasons, and one should not ask for more.
+
+**Is agreement enough?** If I like coffee and you like tea, we do not argue. When we differ about whether it rained, we do. So we aim at something beyond what each of us now thinks, holds [Huw Price](/positioning/persons/p/price-h/), who calls this aim the "convenient friction" that brings opinions together ([Capps](#capps-2023), 2023). [Putnam](/positioning/persons/p/putnam/) ([1981](#putnam-1981)) and [Cheryl Misak](#misak-2013) (2013) also hold on to a truth that is more than agreement, and Misak goes back to Peirce for it. Critics called Rorty a relativist. He had no theory of truth at all, he answered ([1991](#rorty-1991)), and so no relativist one.
+
+**Giving and asking for reasons.** To say that a cloth is red is to take on a duty: one may be asked how one knows, and one must also grant that it is coloured. What a sentence means lies in what it commits us to, holds [Robert Brandom](/positioning/persons/b/brandom/) ([1994](#brandom-1994)), who builds on [Wilfrid Sellars](/positioning/persons/s/sellars/).
+
+**Experience or language?** The first pragmatists spoke of experience, many newer ones only of language. Dewey should have dropped the word *experience*, held Rorty. Others answer that without it one loses what sets inquiry going: that something in the world does not go as we expected ([Legg and Hookway](#legg-2024), 2024).
 
 ---
 
 ## Is there one pragmatism?
 
-[Arthur Lovejoy](#lovejoy-1908) counted thirteen in 1908, some contradicting others, and no list of theses would be signed by all pragmatists ([Douglas McDermid](#mcdermid-iep)). Putnam finds four in the classical ones: rejection of scepticism, fallibilism, no sharp divide between fact and value, and the primacy of practice ([Legg and Hookway](#legg-2024)). What pragmatists take philosophy to be for is told under [changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/).
+[Arthur Lovejoy](#lovejoy-1908) counted thirteen in 1908, and found that some contradict others. [Putnam](/positioning/persons/p/putnam/) finds four convictions that the first pragmatists shared: one should not doubt without reason; any belief may be wrong; there is no sharp line between facts and values; and practice comes first ([Legg and Hookway](#legg-2024), 2024). What philosophy is for on this view is told under [philosophy as changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/).
 
 ---
 
@@ -92,7 +92,6 @@ The pragmatic method is often used to set metaphysical disputes aside ([the defl
 - <span id="dewey-1925"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1925). [*Experience and Nature*](https://archive.org/details/experiencenature00dewe_0). Chicago: Open Court.
 - <span id="dewey-1927"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1927). [*The Public and Its Problems*](https://www.gutenberg.org/ebooks/71000). New York: Henry Holt.
 - <span id="dewey-1929"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1929). [*The Quest for Certainty: A Study of the Relation of Knowledge and Action*](https://archive.org/details/questforcertaint029410mbp). New York: Minton, Balch.
-- <span id="dewey-1934"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1934). *Art as Experience*. New York: Minton, Balch.
 - <span id="dewey-1938"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1938). *Logic: The Theory of Inquiry*. New York: Henry Holt.
 - <span id="dewey-1941"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1941). [Propositions, warranted assertibility, and truth](https://doi.org/10.2307/2017978). *The Journal of Philosophy* 38(7): 169–186.
 - <span id="james-1897"></span>**[James, William](/positioning/persons/j/james/)** (1897). [*The Will to Believe, and Other Essays in Popular Philosophy*](https://archive.org/details/willtobelieveoth00jame_3). New York: Longmans, Green.
@@ -104,16 +103,16 @@ The pragmatic method is often used to set metaphysical disputes aside ([the defl
 - <span id="lippmann-1922"></span>**[Lippmann, Walter](https://en.wikipedia.org/wiki/Walter_Lippmann)** (1922). *Public Opinion*. New York: Harcourt, Brace.
 - <span id="lippmann-1925"></span>**[Lippmann, Walter](https://en.wikipedia.org/wiki/Walter_Lippmann)** (1925). [*The Phantom Public*](https://archive.org/details/phantompublic0000walt). New York: Harcourt, Brace.
 - <span id="lovejoy-1908"></span>**[Lovejoy, Arthur O.](https://en.wikipedia.org/wiki/Arthur_Oncken_Lovejoy)** (1908). The thirteen pragmatisms, [I](https://doi.org/10.2307/2012277) and [II](https://doi.org/10.2307/2011563). *The Journal of Philosophy, Psychology and Scientific Methods* 5(1): 5–12; 5(2): 29–39.
-- <span id="mcdermid-iep"></span>**McDermid, Douglas** (n.d.). [Pragmatism](https://iep.utm.edu/pragmati/). *Internet Encyclopedia of Philosophy*.
 - <span id="mead-1934"></span>**[Mead, George Herbert](https://en.wikipedia.org/wiki/George_Herbert_Mead)** (1934). [*Mind, Self, and Society: From the Standpoint of a Social Behaviorist*](https://archive.org/details/mindselfandsocie0000geor_p8e8). Chicago: University of Chicago Press.
 - <span id="misak-2013"></span>**[Misak, Cheryl](https://en.wikipedia.org/wiki/Cheryl_Misak)** (2013). *The American Pragmatists*. Oxford: Oxford University Press.
+- <span id="moore-1908"></span>**[Moore, G. E.](https://en.wikipedia.org/wiki/G._E._Moore)** (1908). [Professor James' "Pragmatism"](https://doi.org/10.1093/aristotelian/8.1.33). *Proceedings of the Aristotelian Society* 8: 33–77. Reprinted in [*Philosophical Studies*](https://www.gutenberg.org/ebooks/50141). London: Kegan Paul, Trench, Trubner, 1922.
 - <span id="peirce-1868"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1868). [Some consequences of four incapacities](https://en.wikisource.org/wiki/The_Journal_of_Speculative_Philosophy/Volume_2/Number_3/Some_Consequences_of_Four_Incapacities). *Journal of Speculative Philosophy* 2(3): 140–157.
+- <span id="peirce-1877"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1877). [The fixation of belief](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/November_1877/Illustrations_of_the_Logic_of_Science_I). *Popular Science Monthly* 12: 1–15.
 - <span id="peirce-1878"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1878). [How to make our ideas clear](https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_12/January_1878/Illustrations_of_the_Logic_of_Science_II). *Popular Science Monthly* 12: 286–302.
 - <span id="peirce-1905"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1905a). [What pragmatism is](https://doi.org/10.5840/monist190515230). *The Monist* 15(2): 161–181.
 - <span id="peirce-1905b"></span>**[Peirce, Charles S.](/positioning/persons/p/peirce/)** (1905b). [Issues of pragmaticism](https://doi.org/10.5840/monist19051544). *The Monist* 15(4): 481–499.
 - <span id="putnam-1981"></span>**[Putnam, Hilary](/positioning/persons/p/putnam/)** (1981). [*Reason, Truth and History*](https://doi.org/10.1017/CBO9780511625398). Cambridge: Cambridge University Press.
 - <span id="quine-1951"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1951). [Two dogmas of empiricism](https://doi.org/10.2307/2181906). *Philosophical Review* 60(1): 20–43.
-- <span id="quine-1960"></span>**[Quine, W. V. O.](/positioning/persons/q/quine/)** (1960). [*Word and Object*](https://archive.org/details/wordobject0000quin). Cambridge, MA: Technology Press of the Massachusetts Institute of Technology; [new edition](https://doi.org/10.7551/mitpress/9636.001.0001), MIT Press, 2013.
 - <span id="rorty-1979"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1979). *Philosophy and the Mirror of Nature*. Princeton: Princeton University Press.
 - <span id="rorty-1991"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1991). [*Objectivity, Relativism, and Truth: Philosophical Papers, Volume 1*](https://doi.org/10.1017/CBO9781139173643). Cambridge: Cambridge University Press.
-- <span id="russell-1910a"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1910). [*Philosophical Essays*](https://archive.org/details/philosophicaless00russ). London: Longmans, Green.
+- <span id="russell-1908"></span>**[Russell, Bertrand](/positioning/persons/r/russell/)** (1908). Transatlantic "truth". *The Albany Review*, January 1908. Reprinted as "William James's conception of truth" in [*Philosophical Essays*](https://archive.org/details/philosophicaless00russ), 127–149. London: Longmans, Green, 1910.

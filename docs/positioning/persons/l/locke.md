@@ -50,7 +50,7 @@ summary: "John Locke was an English philosopher who held that all our ideas come
 
 **Natural rights** are those that people have before there is any government, for Locke above all the rights to life, liberty and property. Some readers take the rights as the root of his thought, and others the law of nature, from which the rights then follow ([Tuckness](#tuckness-2020)).
 
-**Consent and the social contract.** Nobody is subject to a government without having consented. By an "original compact" people form one body and accept the decision of the majority ([*Second Treatise*](#locke-1689b) §§95–97). Consent can also be *tacit*, as when someone uses the roads of a country (§119). How this was argued over is told under [authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
+**Consent and the social contract.** Nobody is subject to a government without having consented. By an "original compact" people form one body and accept the decision of the majority ([*Second Treatise*](#locke-1689b) §§95–97). Consent can also be *tacit*, as when someone uses the roads of a country (§119). How this was argued over is told under [political authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
 
 **Property.** The earth was given to all in common. But each person owns their own body and its work, and whoever mixes this work with something makes it theirs, provided that "enough, and as good" is left for others ([*Second Treatise*](#locke-1689b) §27). By this rule the peoples of America owned the deer they hunted but not their land, as James Tully and others have pointed out ([Tuckness](#tuckness-2020)).
 

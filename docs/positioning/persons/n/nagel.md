@@ -46,7 +46,7 @@ summary: "Thomas Nagel is an American philosopher who asks how the view of one p
 
 **The absurd** is for Nagel a clash within ourselves. We take our lives seriously, and can always step back and find that what we take seriously is open to doubt ([1971](#nagel-1971)). How he answers it is told, beside [Albert Camus](https://en.wikipedia.org/wiki/Albert_Camus), under [how to live](/positioning/subjects/l/life/how-to-live/).
 
-**Global justice.** Justice in the full sense holds only among people who live under a common authority that makes laws for all of them, Nagel argued in [2005](#nagel-2005). Between states there are for him only weaker duties. More is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+**Global justice.** Justice in the full sense holds only among people who live under a common authority that makes laws for all of them, Nagel argued in [2005](#nagel-2005). Between states there are for him only weaker duties. More is told under [unity and diversity in political philosophy](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 

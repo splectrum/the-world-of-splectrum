@@ -88,4 +88,4 @@ summary: "Nelson Goodman was an American philosopher who held that there is no s
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [The kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

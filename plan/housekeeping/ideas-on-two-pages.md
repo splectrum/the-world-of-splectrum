@@ -497,3 +497,6 @@ Paths under `docs/positioning/`; persons by name.
 | Scientific pluralism | `subjects/p/philosophy-of-science`, `subjects/p/pluralism/the-dimensions` |
 | Tylor, Morgan and Boas on stages of society | `subjects/e/evolution/the-stage-schemes`, `subjects/p/philosophy-of-history/deep-time-and-evolution` |
 | Peoples treated as belonging to another time | `subjects/p/philosophy-of-history/critiques-of-progress`, `historical-time` |
+| Conceptual relativity (the three marbles) | `subjects/p/pluralism/the-disputes`, `subjects/m/metaphysics/the-deflationary-branch`, `persons/p/putnam`, `persons/d/davidson` |
+| James's squirrel | `subjects/p/pragmatism`, `subjects/m/metaphysics/the-deflationary-branch` |
+| The stars and the Big Dipper | `subjects/p/pluralism/the-disputes`, `persons/g/goodman` |

@@ -58,4 +58,4 @@ summary: "Parmenides was a Greek philosopher who argued in a poem that what is c
 
 ---
 
-See also: [Natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [Natural philosophy](/positioning/subjects/m/metaphilosophy/natural-philosophy/) · [The kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

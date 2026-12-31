@@ -46,7 +46,7 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 **Historicism.** This is his name for the belief that history has laws from which its course can be foretold. It has none, he argued. He found the belief, and with it the defence of the closed society, in [Plato](/positioning/persons/p/plato/), and in modern times in [Hegel](/positioning/persons/h/hegel/) and [Marx](/positioning/persons/m/marx/) ([Gorton](#gorton-iep)). The growth of knowledge shapes history, and we cannot know today what we shall know only tomorrow ([*The Poverty of Historicism*](#popper-1957), 1957). How he and others criticised the idea of progress in history is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
 
-**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)). The replies are told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)). The replies are told under [unity and diversity in political philosophy](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 

@@ -21,7 +21,6 @@ Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* t
 
 | Mean | Page | Main faults |
 |---|---|---|
-| 4.43 | p/pluralism/index | Introduction never says what pluralism is; entries narrate the pieces instead of naming ideas. |
 
 ## Subject pages that lost something in their rework (3)
 

@@ -69,4 +69,4 @@ summary: "Joseph Schumpeter was an Austrian-American economist for whom capitali
 
 ---
 
-See also: [Authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/)
+See also: [Political authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/)
