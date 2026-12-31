@@ -53,7 +53,7 @@ The belief in **progress** holds that humanity as a whole gets better over time.
 
 ## Civilisations
 
-For [Oswald Spengler](/positioning/persons/s/spengler/) ([1918](#spengler-1918)) there is no single history of mankind but eight great cultures, each with its spring and winter; the West is in its winter. [Arnold Toynbee](/positioning/persons/t/toynbee/) ([1934](#toynbee-1934)) denies that decline is fated: a civilisation grows as long as a **creative minority** finds responses to challenges (**challenge and response**). [Pieter Geyl](#geyl-1955) (1955) objected that Toynbee chooses the examples that fit. More is told under [civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/).
+For [Oswald Spengler](/positioning/persons/s/spengler/) ([1918](#spengler-1918)) there is no single history of mankind but eight great cultures, each with its spring and winter; the West is in its winter. [Arnold Toynbee](/positioning/persons/t/toynbee/) ([1934](#toynbee-1934)) denies that decline is fated: a civilisation grows as long as a **creative minority** finds responses to challenges (**challenge and response**). [Pieter Geyl](#geyl-1955) (1955) objected that Toynbee chooses the examples that fit. More is told under [the life course of civilisations](/positioning/subjects/e/evolution/civilisation-as-morphology/).
 
 ---
 

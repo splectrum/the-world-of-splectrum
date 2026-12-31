@@ -40,9 +40,9 @@ summary: "Stephen Jay Gould was an American palaeontologist and essayist who arg
 
 **Contingency.** If the tape of life were run again from an early point, the result would be different, Gould argued. Small events early on change all that follows, and mass extinctions remove whole groups regardless of how well adapted they were. Human beings are therefore no necessary outcome ([*Wonderful Life*](#gould-1989), 1989).
 
-**No trend towards progress.** On Gould's account life began near the lowest possible complexity and could spread in one direction only. That some forms became more complex shows no drive towards complexity, and most life has remained bacterial ([*Full House*](#gould-1996), 1996). The debate is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
+**No trend towards progress.** On Gould's account life began near the lowest possible complexity and could spread in one direction only. That some forms became more complex shows no drive towards complexity, and most life has remained bacterial ([*Full House*](#gould-1996), 1996). The debate is told under [progress and direction in evolution](/positioning/subjects/e/evolution/progress-and-direction/).
 
-**Culture.** Human culture, unlike life, passes on what has been acquired, by teaching and writing. In this sense he called it *Lamarckian* ([1980](#gould-1980)); see [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+**Culture.** Human culture, unlike life, passes on what has been acquired, by teaching and writing. In this sense he called it *Lamarckian* ([1980](#gould-1980)); see [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 ---
 

@@ -457,3 +457,10 @@ Paths under `docs/positioning/`; persons by name.
 | Moral luck; the morality system; attention | Nagel, B. Williams, Murdoch, `subjects/e/ethics` |
 | The Frege–Geach problem; norm expressivism | Blackburn, Gibbard, `subjects/e/ethics` |
 | Evolution and ethics | `subjects/d/darwinism/social-darwinism`, `subjects/e/ethics` |
+| Cumulative culture and the kayak | Henrich, `subjects/d/darwinism/cultural-extensions`, `subjects/p/philosophy-of-history/deep-time-and-evolution`, `subjects/e/evolution/cultural-evolution` |
+| Tylor, Morgan and Boas on stages | Morgan, Boas, `subjects/p/philosophy-of-history/deep-time-and-evolution`, `subjects/e/evolution/the-stage-schemes` |
+| Generalised Darwinism; the continuity hypothesis | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/the-criterion` |
+| Lamarckian firms, with Hodgson and Knudsen's objection | Nelson, `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/lamarck` |
+| Energy rate density, with Solis's objection | Chaisson, `subjects/e/evolution/cosmic-evolution` |
+| Autocatalytic sets and Vasas | Kauffman, `subjects/e/evolution/chemical-evolution` |
+| Tierra, open-ended evolution | `subjects/c/complex-adaptive-systems/methods-and-uses`, `subjects/e/evolution/evolutionary-computation` |

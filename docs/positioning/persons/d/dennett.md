@@ -54,7 +54,7 @@ summary: "Daniel Dennett was an American philosopher who sought to explain mind,
 
 ## Darwin's dangerous idea
 
-**Natural selection as an algorithm.** An algorithm is a process of mindless steps that can be counted on to yield its result. Natural selection is one, Dennett argues, and is not tied to genes ([*Darwin's Dangerous Idea*](#dennett-1995), 1995a). How far the scheme then reaches is asked under [the criterion](/positioning/subjects/e/evolution/the-criterion/).
+**Natural selection as an algorithm.** An algorithm is a process of mindless steps that can be counted on to yield its result. Natural selection is one, Dennett argues, and is not tied to genes ([*Darwin's Dangerous Idea*](#dennett-1995), 1995a). How far the scheme then reaches is asked under [the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/).
 
 **Skyhooks and cranes.** Many people feel that mind and meaning must have come from something higher. An explanation of this kind, which hangs from nothing, Dennett calls a *skyhook*. A *crane* is a natural process that also lifts, but stands on the ground. In his view there are only cranes, and one can be used to put up the next ([1995a](#dennett-1995)).
 

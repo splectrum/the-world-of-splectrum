@@ -55,7 +55,7 @@ A system in which everything acts on everything else can seldom be calculated. H
 
 **The El Farol problem** shows the difficulty in miniature ([1994](#arthur-1994b)). A bar is pleasant if fewer than sixty of a hundred people come. If all expect it to be empty, all go, and if all expect it to be full, nobody goes. So there is no forecast that would be right for all. In Arthur's model each keeps several rules of thumb and uses the one that has lately worked best. On average about sixty come, though nobody has arranged it.
 
-**An artificial stock market** follows the same thought. Traders in a computer learn by a genetic algorithm which rules pay. If they change their rules slowly, prices are those of the textbook. If they change them faster, there are small bubbles and crashes ([Arthur, Holland and others](#arthur-1997), 1997). The older and wider field is told under [evolution and economic change](/positioning/subjects/e/evolution/economic-change/).
+**An artificial stock market** follows the same thought. Traders in a computer learn by a genetic algorithm which rules pay. If they change their rules slowly, prices are those of the textbook. If they change them faster, there are small bubbles and crashes ([Arthur, Holland and others](#arthur-1997), 1997). The older and wider field is told under [evolutionary economics](/positioning/subjects/e/evolution/economic-change/).
 
 ---
 

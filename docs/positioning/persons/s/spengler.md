@@ -54,4 +54,4 @@ summary: "Oswald Spengler was a German philosopher of history for whom world his
 
 ---
 
-See also: [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)
+See also: [The life course of civilisations](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

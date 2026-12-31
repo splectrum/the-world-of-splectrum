@@ -34,7 +34,7 @@ summary: "Joel Mokyr is an American and Israeli economic historian who asks why 
 
 ## Technology and evolution
 
-**Technology as evolution.** Technology can be described as evolving, Mokyr held, but only up to a point. His unit is the *technique*, "a set of instructions on how to do something that involves production" ([2000](#mokyr-2000)). What is known limits which techniques are possible, he argued, much as the genes (*genotype*) limit what the living thing becomes (*phenotype*). But techniques also act back on what is known, and in nature, he held, the living thing does not act back on its genes. He calls this feedback the main [Lamarckian](/positioning/persons/l/lamarck/) trait of technology, since in Lamarck's theory what is acquired in life is passed on. Biology alone, he concluded, is too narrow a model for technology. The wider question is told under [technology](/positioning/subjects/e/evolution/technology/).
+**Technology as evolution.** Technology can be described as evolving, Mokyr held, but only up to a point. His unit is the *technique*, "a set of instructions on how to do something that involves production" ([2000](#mokyr-2000)). What is known limits which techniques are possible, he argued, much as the genes (*genotype*) limit what the living thing becomes (*phenotype*). But techniques also act back on what is known, and in nature, he held, the living thing does not act back on its genes. He calls this feedback the main [Lamarckian](/positioning/persons/l/lamarck/) trait of technology, since in Lamarck's theory what is acquired in life is passed on. Biology alone, he concluded, is too narrow a model for technology. The wider question is told under [the evolution of technology](/positioning/subjects/e/evolution/technology/).
 
 ---
 

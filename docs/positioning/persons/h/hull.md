@@ -44,7 +44,7 @@ summary: "David Hull was an American philosopher of biology who asked what a spe
 
 ## Science as a process
 
-**Science as selection.** In [*Science as a Process*](#hull-1988) (1988) ideas are the replicators, passed on in papers, talks and teaching. Scientists are the interactors. They try the ideas out on the world, and so decide which are passed on. The wider field is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+**Science as selection.** In [*Science as a Process*](#hull-1988) (1988) ideas are the replicators, passed on in papers, talks and teaching. Scientists are the interactors. They try the ideas out on the world, and so decide which are passed on. The wider field is told under [evolutionary epistemology](/positioning/subjects/e/evolution/science-and-knowledge/).
 
 **Credit**, the recognition of one's ideas as one's own, is for Hull, who here builds on the sociologist Robert Merton, a main reason why science works, together with the testing of ideas ([1988](#hull-1988); [Godfrey-Smith](#godfrey-smith-2010)). Scientists want their views to be accepted, and accepted as theirs. To win support for their own work they have to use the work of others, and name it. And the work had better be right, since those who build on it will find out if it is not. So what each does for themselves serves all. This also explains for Hull why science punishes the invention of results harder than the theft of ideas. A theft harms one person, and a false result everyone who uses it.
 

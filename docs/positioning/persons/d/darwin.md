@@ -30,7 +30,7 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 **Selection of families and groups.** Worker ants leave no young, so how can their special features have been selected? Darwin's answer was that selection may act on the family as well as on the individual. [W. D. Hamilton](/positioning/persons/h/hamilton/) worked this out in exact form ([1964](#hamilton-1964)). Of courage in humans Darwin wrote that within a tribe the brave would often die without children, but a tribe with many brave members would win over other tribes, "and this would be natural selection" ([*Descent*](#darwin-1871), vol. 1). It is an early form of the idea of *group selection* ([Okasha](#okasha-2013)).
 
-**Progress.** Darwin believed "in no law of necessary development". Yet he also expected that, since selection works for the good of each being, bodies and minds "will tend to progress towards perfection". Both stand in the *Origin*; the question is taken up under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
+**Progress.** Darwin believed "in no law of necessary development". Yet he also expected that, since selection works for the good of each being, bodies and minds "will tend to progress towards perfection". Both stand in the *Origin*; the question is taken up under [progress and direction in evolution](/positioning/subjects/e/evolution/progress-and-direction/).
 
 ---
 

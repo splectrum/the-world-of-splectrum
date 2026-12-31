@@ -36,7 +36,7 @@ summary: "Alexander Oparin was a Soviet biochemist who argued that life arose fr
 
 ## Science and the state
 
-From 1936 Oparin put the theory in the terms of *dialectical materialism*, the official Soviet philosophy. In 1948 he backed Trofim Lysenko, who rejected genetics, and until 1955 ran biology at the Academy, where genetics was suppressed ([Adams](#adams-1990)). Lysenko's doctrine is told under [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
+From 1936 Oparin put the theory in the terms of *dialectical materialism*, the official Soviet philosophy. In 1948 he backed Trofim Lysenko, who rejected genetics, and until 1955 ran biology at the Academy, where genetics was suppressed ([Adams](#adams-1990)). Lysenko's doctrine is told under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 ---
 

@@ -1,54 +1,62 @@
 ---
 layout: default
-lastmod: 2026-12-24
-title: "The Criterion"
-description: "Biology's criterion for what evolves in the Darwinian sense: Lewontin's three conditions, universal and generalised Darwinism, Godfrey-Smith's populations."
+lastmod: 2026-12-31
+title: "The Conditions for Darwinian Evolution"
+description: "What it takes to evolve in Darwin's sense: variation, success and heredity, replicators and interactors, unclear cases, and generalised Darwinism."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > The criterion
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > The conditions for Darwinian evolution
 
-# The Criterion
+# The Conditions for Darwinian Evolution
 
-When a field asks whether something evolves in the Darwinian sense, it reaches for a criterion that biology wrote for itself and then found it could state without mentioning biology.
+The swiftest wolves catch the most deer and leave the most cubs. For the pack to become swifter, something more is needed: the cubs must take after their parents. This is an example of [Charles Darwin](/positioning/persons/d/darwin/) ([1859](#darwin-1859)), and nothing in the thought is tied to wolves. If one can say in general what it takes, one can ask of languages, firms or molecules whether they evolve in the same way.
 
-## Lewontin's three conditions
+---
 
-[Richard Lewontin](#lewontin-1970)'s "The Units of Selection" (*Annual Review of Ecology and Systematics*, 1970) gave the Darwinian mechanism its most compact statement. Evolution by natural selection occurs in any population where three things hold: individuals vary in their form, physiology and behaviour; different variants have different rates of survival and reproduction in a given environment; and the variation is heritable, so that parents and offspring are correlated in their contribution to future generations. Lewontin drew the consequence that mattered for every field outside biology: any level of organisation that can be grouped into a population of units meeting the three conditions has the potential to evolve by natural selection. Genes, organisms, groups and species are candidates on equal terms, and so is anything else that varies, differs in success and passes the difference on.
+## Three conditions
 
-Before Lewontin, [Donald T. Campbell](#campbell-1960) had made the same generalisation from the other direction. "Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes" (*Psychological Review*, 1960) proposed blind variation with selective retention as the mechanism behind any growth of fit between a system and its environment, from trial-and-error learning to the growth of scientific knowledge: a criterion of the same shape, stated for knowledge rather than organisms.
+**Variation, success and heredity.** Individuals differ. Some differences bring more offspring. And offspring are more like their parents than like others. Where these three hold there is evolution by natural selection, wrote [Richard Lewontin](/positioning/persons/l/lewontin/) ([1970](#lewontin-1970); in this form [1978](#lewontin-1978)). If cubs of swift parents were no swifter than others, every generation would start again where the last one did.
 
-## Universal and generalised Darwinism
+**Units of selection.** The conditions do not say what the individuals are. Genes, cells, animals, groups or species can fulfil them ([1970](#lewontin-1970)). On which of these selection mostly acts is told under [Darwinism](/positioning/subjects/d/darwinism/the-mechanism/#what-is-selected).
 
-[Richard Dawkins](#dawkins-1983) argued in his essay "Universal Darwinism" (1983) that wherever life is found it will have arisen by Darwinian selection, no other mechanism being known that produces adaptive complexity. [Daniel Dennett](#dennett-1995) widened the claim in *Darwin's Dangerous Idea* (1995): natural selection is a substrate-neutral algorithm, which needs variation, heredity and differences in fitness and does not depend on what the varying things are made of, and it is a "universal acid" that, in his words, "eats through just about every traditional concept and leaves in its wake a revolutionized world-view". [David Hull](/positioning/persons/h/hull/) supplied the vocabulary the programme mostly uses, replicators and interactors, and applied it to science itself.
+**Replicators and interactors.** Two things have to be done. Something must be copied, and something must meet the world and do well or badly. What is copied, such as a gene, is a *replicator*, in the word of [Richard Dawkins](/positioning/persons/d/dawkins/) ([1976](#dawkins-1976)). What meets the world as a whole, such as a wolf, is an *interactor*, in that of [David Hull](/positioning/persons/h/hull/) ([1980](#hull-1980)). What happens to the wolf decides which genes are copied.
 
-In economics the same move is called generalised Darwinism. [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2010)'s *Darwin's Conjecture* (2010) holds that the core principles of variation, inheritance and selection apply to social and economic evolution as a general framework, whatever the underlying mechanisms, and claims the framework for business practice, law, technology, language, custom and science. The standing objection is Ulrich Witt's continuity hypothesis: economic evolution is continuous with biological evolution, shaped and constrained by its outcomes, rather than an analogue of it, so the abstract principles are the wrong level of description. The two contest the field.
+---
 
-## Godfrey-Smith's Darwinian populations
+## Do the conditions suffice?
 
-[Peter Godfrey-Smith](#godfrey-smith-2009)'s *Darwinian Populations and Natural Selection* (2009) turns the recipe into a space. A Darwinian population is any collection of particular things with the capacity to undergo evolution by natural selection, and a Darwinian individual is any member of one. Populations differ in degree along several parameters, three of which carry most of the weight: the fidelity of heredity, H, how closely offspring resemble parents; the continuity or smoothness of the fitness landscape, C, whether small changes in character make small changes in fitness; and S, how far differences in reproductive success depend on the intrinsic character of the individuals rather than on their position or surroundings. A fourth, V, is the abundance of variation. Paradigm populations sit high on all of these; marginal ones sit low on one or more, and "does it evolve?" gets a graded answer rather than a yes or a no.
+**Exceptions to the rule.** A short list of conditions will always fail somewhere, argued [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) ([2007](#godfrey-smith-2007)). If animals of middle size always do best, all three conditions hold, and yet the average stays where it is. If two kinds have equally many young, but one has them earlier in life, that one takes over, though neither has more offspring. The conditions are a useful approximation, he concludes, and no strict law.
 
-Godfrey-Smith uses the space to place cases the field argues about. Cultural evolution he sets toward the marginal side, and memes lower still, on the ground that where people combine and rework what they learn from many sources inheritance fades, and that the asymmetric power relations of human societies make reproductive success depend on position rather than intrinsic character, which is low S. His conclusion is that "Darwinism is not likely to unify and transform the social sciences." The book also argues that the replicator, the unit universal Darwinism had built on, is not what selection requires: what it requires is reproduction with heredity, and copying is only one way of getting that.
+**Reproduction without copying.** Are replicators needed? Suppose small parents have three young and large ones four, and the young take after their parents only a little. Nobody is copied, and still the average size grows. What is needed is that things reproduce and that some likeness is passed on, holds [Godfrey-Smith](#godfrey-smith-2009) (2009).
 
-## What the criterion does not measure
+**Darwinian populations.** Whether a population evolves in Darwin's sense is then a matter of degree. For Godfrey-Smith oaks and human beings are clear cases. A herd of buffalo that grows and splits is an unclear one: is it herds that reproduce here, or only buffalo? What counts is how faithfully likeness is passed on, whether small differences have small effects, and whether success depends on what an individual is or only on where it stands. By these measures he puts culture at the margin, since people mix what they learn from many. If all this is a matter of degree, one need not give up replicators either, objects [Daniel Dennett](/positioning/persons/d/dennett/) ([2011](#dennett-2011)). Copying too comes in degrees, from exact to rough.
 
-The criterion is biology's instrument for grading one sense of the word, descent with modification. It has nothing to say about the other sense, in which a single thing or system changes with no population, no heredity and no selection: the evolution of a star, of the Earth's minerals, or of a physical state under a law of motion. That sense is older than the criterion, and those uses are not attempts to meet it; [Hazen](#hazen-2008) and his co-authors say so of mineral evolution in their own words, minerals do not mutate or compete, and "quartz does not out-compete olivine".
+---
 
-Some fields have placed their own process against the criterion themselves. [Nelson](#nelson-1982) and [Winter](#nelson-1982) call their evolutionary economics "unabashedly Lamarckian", since routines change under deliberate search and pass on what they acquire. [Brian Arthur](#arthur-2019) says outright that the base mechanism of technological evolution "is not Darwinian" but combinatorial. [William Croft](#croft-2000)'s theory of language change is built to carry the full apparatus: the lingueme, a linguistic unit in an utterance, is the replicator, replication happens in the production of utterances, and the speaker is the interactor. Roger Lass holds that languages are not biological systems in any deep sense. More is told under [economic change](/positioning/subjects/e/evolution/economic-change/), [the evolution of technology](/positioning/subjects/e/evolution/technology/) and [language change](/positioning/subjects/e/evolution/language-change/).
+## Darwinism for everything?
+
+**Universal Darwinism.** Wherever in the universe there is life, it will have come about by selection, held Dawkins ([1983](#dawkins-1983)), since nothing else we know of explains how living things fit their surroundings. For Dennett ([1995](#dennett-1995)) selection is an *algorithm*. It is a series of simple steps that leads to the same result whatever carries it out.
+
+**Generalised Darwinism** takes the same step for society. Wherever things vary, last and are passed on, one needs some account of variation, inheritance and selection. This holds for firms and laws as well, argue [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2006b) (2006). It is only a frame, they add, and each science has to fill it in.
+
+**An empty frame?** Then the frame is "an abstract hull", object [Georgy Levit, Uwe Hossfeld and Ulrich Witt](#levit-2011) (2011). That economies evolve as species do would first have to be shown. Whoever begins with it will find it everywhere. For [Witt](#witt-2003) (2003) the economy does not repeat biological evolution. It goes on from it, by other means and within its bounds (*continuity hypothesis*).
+
+**Other cases.** How far the conditions hold is asked field by field under [cultural evolution](/positioning/subjects/e/evolution/cultural-evolution/), [language change](/positioning/subjects/e/evolution/language-change/), [evolutionary economics](/positioning/subjects/e/evolution/economic-change/), [technology](/positioning/subjects/e/evolution/technology/) and [knowledge](/positioning/subjects/e/evolution/science-and-knowledge/). Stars and minerals have no offspring, and so cannot meet the conditions. A wider sense of selection, proposed for them too, is told under [mineral evolution](/positioning/subjects/e/evolution/mineral-evolution/#a-law-for-everything-that-becomes-more-complex) and [cosmic evolution](/positioning/subjects/e/evolution/cosmic-evolution/).
+
+---
 
 ## References
 
-- <span id="arthur-2009"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)** (2009). *The Nature of Technology: What It Is and How It Evolves*. New York: Free Press.
-- <span id="arthur-2019"></span>**[Arthur, W. Brian](/positioning/persons/a/arthur/)** (2019). [Combinatorial evolution: a theory of evolution for technology](https://stias.ac.za/2019/06/combinatorial-evolution-a-theory-of-evolution-for-technology). Seminar report, Stellenbosch Institute for Advanced Study.
-- <span id="campbell-1960"></span>**[Campbell, Donald T.](/positioning/persons/c/campbell/)** (1960). [Blind variation and selective retention in creative thought as in other knowledge processes](https://doi.org/10.1037/h0040373). *Psychological Review* 67(6): 380–400.
-- <span id="croft-2000"></span>**[Croft, William](https://en.wikipedia.org/wiki/William_Croft_%28linguist%29)** (2000). *Explaining Language Change: An Evolutionary Approach*. Harlow: Longman.
+- <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
+- <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
 - <span id="dawkins-1983"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1983). Universal Darwinism. In D. S. Bendall (ed.), *Evolution from Molecules to Men*. Cambridge: Cambridge University Press.
 - <span id="dennett-1995"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (1995). *Darwin's Dangerous Idea: Evolution and the Meanings of Life*. New York: Simon & Schuster.
+- <span id="dennett-2011"></span>**[Dennett, Daniel C.](/positioning/persons/d/dennett/)** (2011). [Homunculi rule](https://doi.org/10.1007/s10539-010-9242-2). *Biology & Philosophy* 26(4): 475–488.
+- <span id="godfrey-smith-2007"></span>**[Godfrey-Smith, Peter](/positioning/persons/g/godfrey-smith/)** (2007). [Conditions for evolution by natural selection](https://doi.org/10.5840/jphil2007104103). *The Journal of Philosophy* 104(10): 489–516.
 - <span id="godfrey-smith-2009"></span>**[Godfrey-Smith, Peter](/positioning/persons/g/godfrey-smith/)** (2009). [*Darwinian Populations and Natural Selection*](https://doi.org/10.1093/acprof:osobl/9780199552047.001.0001). Oxford: Oxford University Press.
-- <span id="hazen-2008"></span>**[Hazen, Robert M.](/positioning/persons/h/hazen/)**, Dominic Papineau, Wouter Bleeker, Robert T. Downs, John M. Ferry, Timothy J. McCoy, Dimitri A. Sverjensky and Hexiong Yang (2008). [Mineral evolution](https://doi.org/10.2138/am.2008.2955). *American Mineralogist* 93(11–12): 1693–1720.
-- <span id="hodgson-2010"></span>**[Hodgson, Geoffrey M.](https://en.wikipedia.org/wiki/Geoffrey_Hodgson)** and Thorbjørn Knudsen (2010). [*Darwin's Conjecture: The Search for General Principles of Social and Economic Evolution*](https://doi.org/10.7208/chicago/9780226346922.001.0001). Chicago: University of Chicago Press.
+- <span id="hodgson-2006b"></span>**[Hodgson, Geoffrey M.](https://en.wikipedia.org/wiki/Geoffrey_Hodgson)** and Thorbjørn Knudsen (2006). [Why we need a generalized Darwinism, and why generalized Darwinism is not enough](https://doi.org/10.1016/j.jebo.2005.01.004). *Journal of Economic Behavior & Organization* 61(1): 1–19.
+- <span id="hull-1980"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1980). [Individuality and selection](https://doi.org/10.1146/annurev.es.11.110180.001523). *Annual Review of Ecology and Systematics* 11: 311–332.
+- <span id="levit-2011"></span>**Levit, Georgy S.**, Uwe Hossfeld and [Ulrich Witt](https://en.wikipedia.org/wiki/Ulrich_Witt) (2011). [Can Darwinism be "generalized" and of what use would this be?](https://doi.org/10.1007/s00191-011-0235-3) *Journal of Evolutionary Economics* 21(4): 545–562.
 - <span id="lewontin-1970"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** (1970). [The units of selection](https://doi.org/10.1146/annurev.es.01.110170.000245). *Annual Review of Ecology and Systematics* 1: 1–18.
-- <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
-
----
-
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [Darwinism](/positioning/subjects/d/darwinism/)
+- <span id="lewontin-1978"></span>**[Lewontin, Richard C.](/positioning/persons/l/lewontin/)** (1978). [Adaptation](https://doi.org/10.1038/scientificamerican0978-212). *Scientific American* 239(3): 212–230.
+- <span id="witt-2003"></span>**[Witt, Ulrich](https://en.wikipedia.org/wiki/Ulrich_Witt)** (2003). [*The Evolving Economy*](https://doi.org/10.4337/9781035304646). Cheltenham: Edward Elgar.

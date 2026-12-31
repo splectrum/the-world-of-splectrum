@@ -20,7 +20,7 @@ summary: "Donald T. Campbell was an American psychologist who held that all know
 
 **Blind variation and selective retention.** Whatever comes to fit its surroundings does so in three steps, Campbell held: something varies, something selects, and something keeps what was selected ([1960](#campbell-1960); [1974a](#campbell-1974a)). *Blind* does not mean random. It means that one cannot know beforehand which attempt will succeed. In 1960 he applied this to creative thought: ideas are tried in the mind, and some are kept and others dropped ([1960](#campbell-1960)).
 
-**Evolutionary epistemology** is the study of knowledge as a product of this process, a name he gave it ([1974a](#campbell-1974a)). [Popper](/positioning/persons/p/popper/)'s conjectures and refutations are, for Campbell, the same process in science. Knowledge, on this view, begins long before human beings. For [Paul Thagard](#thagard-1980) (1980) the likeness is only on the surface where theories are concerned. More is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+**Evolutionary epistemology** is the study of knowledge as a product of this process, a name he gave it ([1974a](#campbell-1974a)). [Popper](/positioning/persons/p/popper/)'s conjectures and refutations are, for Campbell, the same process in science. Knowledge, on this view, begins long before human beings. For [Paul Thagard](#thagard-1980) (1980) the likeness is only on the surface where theories are concerned. More is told under [evolutionary epistemology](/positioning/subjects/e/evolution/science-and-knowledge/).
 
 **Vicarious selectors** stand in for trial and error in the world. An animal that sees a wall need not run into it. Such short cuts were themselves selected earlier, and work by trial again at their own level. He counted ten levels, from groping about to science ([1974a](#campbell-1974a); [Werner Callebaut](#callebaut-2008)).
 
@@ -71,4 +71,4 @@ summary: "Donald T. Campbell was an American psychologist who held that all know
 
 ---
 
-See also: [The criterion](/positioning/subjects/e/evolution/the-criterion/)
+See also: [The conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/)

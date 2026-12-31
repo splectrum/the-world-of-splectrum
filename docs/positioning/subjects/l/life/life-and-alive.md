@@ -53,7 +53,7 @@ A shell on the beach is not alive, and neither is the oxygen in the air. Yet bot
 
 **The noosphere.** Through farming, metals and new compounds people change the chemistry of the earth's whole surface, Vernadsky held ([1924](#vernadsky-1924)). The *noosphere*, a word he had from [Édouard Le Roy](https://en.wikipedia.org/wiki/%C3%89douard_Le_Roy), is for him the stage at which human thought and work become the largest geological force ([1944](#vernadsky-1944)).
 
-**Technology and life.** For Walker ([2023](#walker-2023)) technology is not set against life: it "is life". Artificial intelligence too comes from the same line of descent, though she does not call it alive. How others see technology as a whole, as a seventh kingdom of life or as a *technosphere*, is told under [evolution: technology](/positioning/subjects/e/evolution/technology/).
+**Technology and life.** For Walker ([2023](#walker-2023)) technology is not set against life: it "is life". Artificial intelligence too comes from the same line of descent, though she does not call it alive. How others see technology as a whole, as a seventh kingdom of life or as a *technosphere*, is told under [the evolution of technology](/positioning/subjects/e/evolution/technology/).
 
 ---
 

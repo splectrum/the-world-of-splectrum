@@ -1,12 +1,12 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-31
 title: "Cultural Evolution"
-description: "Cultural evolution: dual inheritance and transmission biases, why memetics faltered, Sperber's cultural attraction, and cultural group selection's critics."
+description: "Cultural evolution: how customs and skills are passed on, whom people copy, family trees of culture, and selection among groups, with the objections."
 index_name: "Cultural evolution"
 field: "anthropology, evolutionary biology"
 home: "/positioning/subjects/e/evolution/"
-summary: "The study of cultural evolution asks how what people learn from one another changes as it is passed on."
+summary: "Cultural evolution is the change of customs, skills and beliefs as people learn them from one another. It is studied by the means with which biologists study populations."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > Cultural evolution
@@ -15,42 +15,56 @@ summary: "The study of cultural evolution asks how what people learn from one an
 
 {% include subject-summary.html %}
 
-"Cultural evolution" names two different things. In nineteenth-century anthropology it meant the passage of societies through stages, the unfolding sense; since the 1980s it has meant, for most of the people who use it, the change of culturally transmitted traits in populations, the descent sense. The field that uses it in the second way agrees that culture evolves and disagrees, in the words of the *Stanford Encyclopedia of Philosophy*'s entry by [Tim Lewens and Andrew Buskell](#lewens-2023), about "precisely how theories of cultural evolution should be fashioned, and how they should be related to more traditional understandings of organic evolution."
+In Fiji people ask those who grow the best yams, and they ask them about other things too. So some ways of doing things spread and others are forgotten, and in time a people lives differently, though nobody decided it. Such change is called *cultural evolution*, and so is the field that studies it. In the nineteenth century the same words had meant something else, the passage of all societies through [fixed stages](/positioning/subjects/e/evolution/the-stage-schemes/).
 
-## Dual inheritance
+---
 
-The programme began with population models. [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981)'s *Cultural Transmission and Evolution* (1981) treated cultural traits as passed from parents, from other members of the parents' generation and from peers, with each route changing a trait's frequency in its own way. [Robert Boyd](#boyd-1985) and [Peter Richerson](#boyd-1985)'s *Culture and the Evolutionary Process* (1985) added the forces that make cultural change differ from genetic change: learners adopt a variant for its content, copy the most common behaviour (conformist bias), or copy the successful, and individuals modify what they have learned before passing it on, so that what is acquired in a lifetime is inherited, the feature traced under [Lamarck](/positioning/subjects/e/evolution/lamarck/). The result is dual inheritance: genes and culture as two systems of inheritance that interact. The programme's main lines, its textbook cases and [Joseph Henrich](/positioning/persons/h/henrich/)'s account of cumulative culture are set out under [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
+## How culture is passed on
 
-## Memetics
+**Ways of learning.** Genes come from two parents. A song or a skill can come from parents (*vertical* transmission), from other elders (*oblique*) or from friends (*horizontal*), and it makes a difference which. What children learn from their parents changes slowly, and what friends learn from each other can change in a few weeks. [Luigi Luca Cavalli-Sforza and Marcus Feldman](#cavalli-sforza-1981) (1981) put this into mathematics.
 
-[Richard Dawkins](#dawkins-1976)'s meme (1976) proposed the other route: a cultural replicator, copied from brain to brain as a gene is copied from body to body, with culture explained from the meme's point of view. The idea drew wide attention and a journal, but did not establish itself as a research programme. [Bruce Edmonds](#edmonds-2005) (2005) argued that it had failed because the gene–meme analogy added no explanatory or predictive power beyond what was available without it. The dual-inheritance theorists kept the population thinking and, in [Henrich, Boyd and Richerson](#henrich-2008)'s "Five Misunderstandings about Cultural Evolution" (*Human Nature*, 2008), rejected the claim that cumulative, adaptive cultural evolution needs replicators at all.
+**Whom to copy?** It is easier to see who does well than why. So people copy the successful in many things at once, as in Fiji (*prestige bias*; [Joseph Henrich and James Broesch](#henrich-2011), 2011). Or they do what most do (*conformist bias*; [Robert Boyd and Peter Richerson](#boyd-1985), 1985), and this keeps a group alike inside and different from its neighbours.
 
-## Cultural attraction
+**Guided variation.** People also improve on what they have learned before they pass it on. Genes do not do this. For Boyd and Richerson culture is therefore a second system of inheritance with ways of its own (*dual inheritance*). How genes and culture act on each other is told under [cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
 
-[Dan Sperber](#sperber-1996)'s *Explaining Culture* (1996) argued that ideas are rarely copied; they are reconstructed in each mind from partial evidence, and reconstruction transforms them. What keeps culture stable despite this is that transformations are not random: they tend toward certain forms, attractors, set by human psychology and the environment. On this account much of the stability that selection is invoked to explain comes from the bias of transformation itself. [Nicolas Claidière, Thom Scott-Phillips and Sperber](#claidiere-2014) posed the question directly in "How Darwinian Is Cultural Evolution?" (2014), answering that selection is not an alternative to attraction but a special case of it.
+**Copied or rebuilt?** Few people retell a story word for word. Each mind builds anew what it hears, and most build it in much the same way. For [Nicolas Claidière, Thom Scott-Phillips and Dan Sperber](#claidiere-2014) (2014) this is why culture lasts (*cultural attraction*), and less because it is copied well. Selection is then only a special case. The opposite picture, of ideas that are copied like genes (*memes*), is told with the dispute under [cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
 
-## Cultural group selection
+---
 
-The most ambitious use of the apparatus is at the level of groups. Boyd, Richerson and Henrich have argued that because conformist transmission keeps groups culturally distinct, groups can compete, and those whose norms produce more cooperation grow, spread or are copied, so that selection among groups explains the scale of human cooperation between non-relatives. [Richerson and colleagues](#richerson-2016) set out the evidence in *Behavioral and Brain Sciences* (2016), under the title "Cultural Group Selection Plays an Essential Role in Explaining Human Cooperation". [Peter Turchin](#turchin-2016b)'s *Ultrasociety* carried the argument to the scale of states and empires, with warfare between societies as the selective force. The critics come from several directions. [Steven Pinker](#pinker-2012)'s "The False Allure of Group Selection" (2012) argued that the idea is used loosely, and that where it is made precise it either reduces to ordinary individual-level processes or fails to hold; philosophers including Kim Sterelny and Jonathan Birch have pressed on how the mechanism is to be specified and tested.
+## What culture builds up
 
-## Placement
+**Cumulative culture.** No one could invent a kayak alone. It holds the improvements of many generations, and can be lost when a group becomes small or is cut off. Whether the size of a group decides this is disputed, as told on the page of [Joseph Henrich](/positioning/persons/h/henrich/).
 
-In the space [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) built for grading Darwinian populations, culture sits toward the marginal side: where people combine and rework what they learn from many sources inheritance fades, and in human societies success often depends on position rather than on the intrinsic character of a variant. The grading itself is on [the criterion](/positioning/subjects/e/evolution/the-criterion/) page. The objection that the whole framework misdescribes culture, from Joseph Fracchia and [Richard Lewontin](/positioning/persons/l/lewontin/), is set out with the replies to it in [Deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/).
+**Family trees of culture.** *Little Red Riding Hood* is told in many countries, each time a little differently. [Jamshid Tehrani](#tehrani-2013) (2013) compared fifty-eight versions by the methods used for species. They fall into two families, and East Asian tales mix the two. Against such trees [Stephen Jay Gould](/positioning/persons/g/gould/) had objected that branches of life stay apart once they have split, while those of culture grow together again. But bacteria and hybrids mix as well, is the reply ([Tim Lewens and Andrew Buskell](#lewens-2023), 2023).
+
+---
+
+## Selection among groups
+
+**Cultural group selection.** Why do people help strangers, and even die for them? Groups differ much more in their customs than in their genes. Those whose customs make people work together grow, win wars, are imitated or draw others in. In this way helping can spread, hold [Peter Richerson and others](#richerson-2016) (2016). For [Peter Turchin](/positioning/persons/t/turchin/) ([2016](#turchin-2016b)) war between societies was the main force, and from it the great empires arose.
+
+**A loose metaphor?** A fast herd of deer may be no more than a herd of fast deer. In the same way a strong group may only be a group of strong people, objects [Steven Pinker](/positioning/persons/p/pinker/) ([2012](#pinker-2012)). And cultures do not have offspring as living things do. They compete as makes of telephone compete. Selection needs only differences that are passed on, by genes or otherwise, answered Peter Richerson, as told on [his page](/positioning/persons/r/richerson/).
+
+**Early cooperation.** The first hunters and gatherers worked together because each gained by it, argues [Kim Sterelny](#sterelny-2016) (2016). Conflict between groups may have become important only in the last ten thousand years or so.
+
+---
+
+## Is it Darwinian evolution?
+
+For [Peter Godfrey-Smith](/positioning/persons/g/godfrey-smith/) it is so in part only, since people mix what they learn from many ([the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/#do-the-conditions-suffice)). For [Joseph Fracchia and Richard Lewontin](#fracchia-1999) (1999) to speak of evolution instead of history gains nothing, and hides that some people can force their ways on others. This is told with the replies under [deep time and evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/#cultural-evolution-and-its-critics).
+
+---
 
 ## References
 
 - <span id="boyd-1985"></span>**[Boyd, Robert](/positioning/persons/b/boyd/)** and [Peter J. Richerson](/positioning/persons/r/richerson/) (1985). *Culture and the Evolutionary Process*. Chicago: University of Chicago Press.
 - <span id="cavalli-sforza-1981"></span>**[Cavalli-Sforza, Luigi Luca](https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza)** and [Marcus W. Feldman](https://en.wikipedia.org/wiki/Marcus_Feldman) (1981). [*Cultural Transmission and Evolution: A Quantitative Approach*](https://doi.org/10.1515/9780691209357). Princeton: Princeton University Press.
 - <span id="claidiere-2014"></span>**Claidière, Nicolas**, Thomas C. Scott-Phillips and [Dan Sperber](/positioning/persons/s/sperber/) (2014). [How Darwinian is cultural evolution?](https://doi.org/10.1098/rstb.2013.0368) *Philosophical Transactions of the Royal Society B* 369(1642): 20130368.
-- <span id="dawkins-1976"></span>**[Dawkins, Richard](/positioning/persons/d/dawkins/)** (1976). *The Selfish Gene*. Oxford: Oxford University Press.
-- <span id="edmonds-2005"></span>**Edmonds, Bruce** (2005). [The revealed poverty of the gene-meme analogy – why memetics per se has failed to produce substantive results](http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html). *Journal of Memetics – Evolutionary Models of Information Transmission* 9.
-- <span id="henrich-2008"></span>**[Henrich, Joseph](/positioning/persons/h/henrich/)**, [Robert Boyd](/positioning/persons/b/boyd/) and [Peter J. Richerson](/positioning/persons/r/richerson/) (2008). [Five misunderstandings about cultural evolution](https://doi.org/10.1007/s12110-008-9037-1). *Human Nature* 19(2): 119–137.
+- <span id="fracchia-1999"></span>**Fracchia, Joseph** and [Richard C. Lewontin](/positioning/persons/l/lewontin/) (1999). [Does culture evolve?](https://doi.org/10.1111/0018-2656.00104) *History and Theory* 38(4): 52–78.
+- <span id="henrich-2011"></span>**[Henrich, Joseph](/positioning/persons/h/henrich/)** and James Broesch (2011). [On the nature of cultural transmission networks: evidence from Fijian villages for adaptive learning biases](https://doi.org/10.1098/rstb.2010.0323). *Philosophical Transactions of the Royal Society B* 366(1567): 1139–1148.
 - <span id="lewens-2023"></span>**Lewens, Tim** and Andrew Buskell (2023). [Cultural evolution](https://plato.stanford.edu/entries/evolution-cultural/). *Stanford Encyclopedia of Philosophy* (first published 23 December 2007; substantive revision 22 May 2023).
 - <span id="pinker-2012"></span>**[Pinker, Steven](/positioning/persons/p/pinker/)** (2012). [The false allure of group selection](https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection). *Edge*, 18 June 2012.
 - <span id="richerson-2016"></span>**[Richerson, Peter J.](/positioning/persons/r/richerson/)**, and colleagues (2016). [Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence](https://doi.org/10.1017/s0140525x1400106x). *Behavioral and Brain Sciences* 39: e30.
-- <span id="sperber-1996"></span>**[Sperber, Dan](/positioning/persons/s/sperber/)** (1996). *Explaining Culture: A Naturalistic Approach*. Oxford: Blackwell.
+- <span id="sterelny-2016"></span>**Sterelny, Kim** (2016). [Cooperation, culture, and conflict](https://doi.org/10.1093/bjps/axu024). *The British Journal for the Philosophy of Science* 67(1): 31–58.
+- <span id="tehrani-2013"></span>**Tehrani, Jamshid J.** (2013). [The phylogeny of Little Red Riding Hood](https://doi.org/10.1371/journal.pone.0078871). *PLoS ONE* 8(11): e78871.
 - <span id="turchin-2016b"></span>**[Turchin, Peter](/positioning/persons/t/turchin/)** (2016). *Ultrasociety: How 10,000 Years of War Made Humans the Greatest Cooperators on Earth*. Chaplin, CT: Beresta Books.
-
----
-
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing)

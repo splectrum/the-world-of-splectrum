@@ -1,52 +1,65 @@
 ---
 layout: default
-lastmod: 2026-12-24
-title: "Science and Knowledge"
-description: "Evolutionary epistemology: Popper's selection of hypotheses, Campbell's blind variation and selective retention, Toulmin, Kuhn, and Hull on science."
+lastmod: 2026-12-31
+title: "Evolutionary Epistemology"
+description: "Evolutionary epistemology: minds shaped by evolution, knowledge as variation and selection, growth without a goal, and whether the trials are blind."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > Science and knowledge
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > Evolutionary epistemology
 
-# Science and Knowledge
+# Evolutionary Epistemology
 
-Philosophers of science have used "evolution" for the growth of knowledge in two ways: for the evolution of the capacities that let organisms know anything at all, and for the development of theories and concepts as a process of variation and selection in its own right. The second is the subject here, and its authors carry very different amounts of the Darwinian apparatus.
+A mouse in a maze tries one way after another and keeps the one that leads to the food. A scientist tries one hypothesis after another and keeps the one that stands the test. Is it the same process? *Evolutionary epistemology* says so. Under this name two questions are asked: how evolution has shaped our minds, so that they can know anything, and whether knowledge itself grows as species do, by variation and selection. The one can be true and the other false, note [Michael Bradie and William Harms](#bradie-2020) (2020).
 
-## Popper's natural selection of hypotheses
+---
 
-[Karl Popper](#popper-1972)'s *Objective Knowledge: An Evolutionary Approach* (1972) described the growth of knowledge as "the result of a process closely resembling what Darwin called 'natural selection'; that is, the natural selection of hypotheses". Conjectures are the variants and criticism and testing the selection; "from the amoeba to Einstein, the growth of knowledge is always the same", with the difference that the amoeba perishes with its mistaken theory while a scientist can discard the theory and survive. In "[Natural Selection and the Emergence of Mind](#popper-1978)" (1978) he put it in one line: "Let our conjectures, our theories, die in our stead!"
+## Minds shaped by evolution
 
-## Campbell's blind variation and selective retention
+**What the species has learned.** We see things in space and time, and one after the other as cause and effect. For [Immanuel Kant](/positioning/persons/k/kant/) this comes before all experience. Before that of each of us, yes, answered [Konrad Lorenz](#lorenz-1941) (1941), but our ancestors acquired it. A horse is born with hooves, and these fit the ground because its ancestors ran on it. In the same way our forms of thought fit the world.
 
-[Donald T. Campbell](#campbell-1960) had stated the scheme in general form in 1960: any process that produces fit between a system and its environment needs a source of variation, a consistent selection and a means of retaining what is selected, and the variation must be blind in the sense of not being produced with foreknowledge of what will succeed. His [essay](#campbell-1974) for the volume on Popper in the Library of Living Philosophers (1974) named the programme evolutionary epistemology and set out a nested hierarchy of knowledge processes, from trial-and-error locomotion through habit, instinct, thought, imitation and language to science, each level a shortcut that selects vicariously on behalf of the level below. Popper's method was the top of the hierarchy.
+**Useful or true?** Selection rewards what we do, and not what we believe. Someone who takes every tree for a witch, and acts as others do, gets on just as well. If our minds came about only by evolution, we have no reason to trust them, argues [Alvin Plantinga](#plantinga-1993) (1993). But selection can only choose among the minds that turn up, answer [Branden Fitelson and Elliott Sober](#fitelson-1998) (1998), and nothing shows that such strange ones did.
 
-## Toulmin's populations of concepts
+---
 
-[Stephen Toulmin](#toulmin-1972)'s *Human Understanding* (1972) treated a scientific discipline as a population of concepts that changes over time as variants are proposed and some are taken up, in an "intellectual ecology" that sets what counts as success. The unit was the concept rather than the theory, and the standards of rationality were themselves local to the discipline and subject to the same change.
+## Knowledge as variation and selection
 
-## Kuhn's closing analogy
+**Blind variation and selective retention.** Whoever does not know the answer yet can only try. So all gain in knowledge needs three things: something that varies, something that selects, and something that keeps what was selected, argued [Donald T. Campbell](/positioning/persons/c/campbell/) ([1960](#campbell-1960)). A blind man feels his way with a stick, and is spared running into the wall. Eyes, thinking and science are such sticks too, each a shorter way that saves a more costly trial ([1974](#campbell-1974)).
 
-[Thomas Kuhn](#kuhn-1962) ended *The Structure of Scientific Revolutions* (1962) with [Darwin](/positioning/persons/d/darwin/). The resolution of revolutions is "the selection by conflict within the scientific community of the fittest way to practice future science", and scientific development "has been a process of evolution from primitive beginnings", but nothing "makes it a process of evolution toward anything". The analogy was meant to answer the charge that a science without a goal of truth could not progress: Darwin had shown how directed-looking change could come about with no goal set in advance. Kuhn warned that the analogy can be pushed too far, but he held to it and developed it in his later work, where the fields of science branch as species do.
+**Conjectures and refutations.** For [Karl Popper](/positioning/persons/p/popper/) ([1972](#popper-1972)) theories are guesses, and criticism weeds them out. An animal dies with its mistake. We can let our theories "die in our stead" ([1978](#popper-1978)).
 
-## Hull's selection process
+**Populations of concepts.** What evolves in science? For [Stephen Toulmin](#toulmin-1972) (1972) it is concepts. Each field holds a stock of them that changes bit by bit, as new ones are proposed and a few taken up. What counts as a good reason changes with them.
 
-[David Hull](#hull-1988)'s *Science as a Process* (1988) carried the fullest apparatus into the case. Using the distinction between replicators, which pass on their structure, and interactors, whose interaction with the environment makes replication differential, he argued that scientific ideas are replicated through publication and teaching and that scientists are the interactors, competing for credit in a system that rewards the use of one's ideas by others. New ideas, he held, grow in small groups of researchers. His evidence was a participant-observer's history of the cladistics dispute in systematics.
+**Scientists as interactors.** Ideas are copied when others use and teach them, but it is the scientists who meet the world and do well or badly, holds [David Hull](/positioning/persons/h/hull/) ([1988](#hull-1988)). In his terms ideas are the *replicators* and scientists the *interactors* ([the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/)). They want their work to be used and named. So science checks itself, though each looks to his own credit: one cannot build on a false result.
 
-## Two programmes
+---
 
-The literature distinguishes the evolution of cognitive mechanisms, the account of how the capacities for perceiving and reasoning were shaped by natural selection, from an evolutionary account of theories, in [Michael Bradie](#bradie-1986)'s terms, and holds that the two can succeed or fail independently. The first reaches back to [Konrad Lorenz](https://en.wikipedia.org/wiki/Konrad_Lorenz)'s reading of [Kant](/positioning/persons/k/kant/)'s a priori as what the species learned a posteriori; the second is the line of Popper, Campbell, Toulmin and Hull. Its standing objection is to the blindness of the variation. [Paul Thagard](#thagard-1980)'s "Against Evolutionary Epistemology" (1980) argued that scientists generate hypotheses by reasoning aimed at the problem, so that variation in science is guided rather than blind, and that selection among theories works by criteria of evaluation that have no counterpart in natural selection. [Campbell](#campbell-1974) had already held, with the vicarious selectors of 1974, that guidance is itself the product of earlier selection; Dean Keith Simonton, defending the model since, has treated blindness as a matter of degree rather than an all-or-nothing condition.
+## Growth without a goal
+
+Species have become better fitted, and nobody had set a goal. In the same way science can get better at solving problems without coming nearer to a final truth, held [Thomas Kuhn](/positioning/persons/k/kuhn/) ([1962](#kuhn-1962)). It goes forward from where it began, and not towards anything. He himself warned against taking the comparison too far. In later work ([2000](#kuhn-2000)) he added that sciences also branch as species do, into fields that no longer quite understand each other.
+
+---
+
+## Are the trials blind?
+
+**The objection from guidance.** Mutations do not know what is needed. Scientists do: they think about the problem and try what looks promising, objects [Paul Thagard](#thagard-1980) (1980). So the likeness is superficial, he concludes. The same difference is discussed for culture under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/#is-culture-lamarckian).
+
+**Guidance has to be learned.** What makes a guess look promising was itself once found by trial, had been Campbell's answer ([1974](#campbell-1974)). Beyond what one knows already, every step is a step in the dark. For [Dean Keith Simonton](#simonton-2011) (2011) blindness is a matter of degree: an idea is the more blind, the less one could tell beforehand whether it would work.
+
+---
 
 ## References
 
-- <span id="bradie-1986"></span>**Bradie, Michael** (1986). [Assessing evolutionary epistemology](https://doi.org/10.1007/BF00140962). *Biology and Philosophy* 1(4): 401–459.
+- <span id="bradie-2020"></span>**Bradie, Michael** and William Harms (2020). [Evolutionary epistemology](https://plato.stanford.edu/entries/epistemology-evolutionary/). *Stanford Encyclopedia of Philosophy* (first published 11 January 2001; substantive revision 21 January 2020).
 - <span id="campbell-1960"></span>**[Campbell, Donald T.](/positioning/persons/c/campbell/)** (1960). [Blind variation and selective retention in creative thought as in other knowledge processes](https://doi.org/10.1037/h0040373). *Psychological Review* 67(6): 380–400.
 - <span id="campbell-1974"></span>**[Campbell, Donald T.](/positioning/persons/c/campbell/)** (1974). Evolutionary epistemology. In Paul Arthur Schilpp (ed.), *The Philosophy of Karl Popper*, vol. 1, 413–463. La Salle, IL: Open Court.
+- <span id="fitelson-1998"></span>**Fitelson, Branden** and [Elliott Sober](/positioning/persons/s/sober/) (1998). [Plantinga's probability arguments against evolutionary naturalism](https://doi.org/10.1111/1468-0114.00053). *Pacific Philosophical Quarterly* 79(2): 115–129.
 - <span id="hull-1988"></span>**[Hull, David L.](/positioning/persons/h/hull/)** (1988). [*Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science*](https://doi.org/10.7208/chicago/9780226360492.001.0001). Chicago: University of Chicago Press.
 - <span id="kuhn-1962"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (1962). *The Structure of Scientific Revolutions*. Chicago: University of Chicago Press.
+- <span id="kuhn-2000"></span>**[Kuhn, Thomas S.](/positioning/persons/k/kuhn/)** (2000). *The Road Since Structure: Philosophical Essays, 1970–1993, with an Autobiographical Interview*, ed. James Conant and John Haugeland. Chicago: University of Chicago Press.
+- <span id="lorenz-1941"></span>**[Lorenz, Konrad](https://en.wikipedia.org/wiki/Konrad_Lorenz)** (1941). Kants Lehre vom Apriorischen im Lichte gegenwärtiger Biologie. *Blätter für Deutsche Philosophie* 15: 94–125.
+- <span id="plantinga-1993"></span>**[Plantinga, Alvin](https://en.wikipedia.org/wiki/Alvin_Plantinga)** (1993). [*Warrant and Proper Function*](https://doi.org/10.1093/0195078640.001.0001). New York: Oxford University Press.
 - <span id="popper-1972"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1972). *Objective Knowledge: An Evolutionary Approach*. Oxford: Clarendon Press.
 - <span id="popper-1978"></span>**[Popper, Karl](/positioning/persons/p/popper/)** (1978). [Natural selection and the emergence of mind](https://doi.org/10.1111/j.1746-8361.1978.tb01321.x). *Dialectica* 32(3–4): 339–355.
+- <span id="simonton-2011"></span>**[Simonton, Dean Keith](https://en.wikipedia.org/wiki/Dean_Simonton)** (2011). [Creativity and discovery as blind variation: Campbell's (1960) BVSR model after the half-century mark](https://doi.org/10.1037/a0022912). *Review of General Psychology* 15(2): 158–174.
 - <span id="thagard-1980"></span>**[Thagard, Paul](https://en.wikipedia.org/wiki/Paul_Thagard)** (1980). [Against evolutionary epistemology](https://doi.org/10.1086/psaprocbienmeetp.1980.1.192564). *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association* 1980, vol. 1: 186–196.
 - <span id="toulmin-1972"></span>**[Toulmin, Stephen](https://en.wikipedia.org/wiki/Stephen_Toulmin)** (1972). *Human Understanding*. Oxford: Clarendon Press.
-
----
-
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/) · [Philosophy of science](/positioning/subjects/p/philosophy-of-science/) · [Cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/)

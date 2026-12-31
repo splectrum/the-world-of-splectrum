@@ -70,4 +70,4 @@ summary: "James Hutton was a Scottish natural philosopher, often called a founde
 
 ---
 
-See also: [Progress and Direction](/positioning/subjects/e/evolution/progress-and-direction/)
+See also: [Progress and direction in evolution](/positioning/subjects/e/evolution/progress-and-direction/)

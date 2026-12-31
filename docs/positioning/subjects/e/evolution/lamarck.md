@@ -1,67 +1,80 @@
 ---
 layout: default
-lastmod: 2026-12-24
-title: "Lamarck and the Inheritance of Acquired Characters"
-description: "Lamarck and the inheritance of acquired characters: Weismann's barrier, the neo-Lamarckians, Lysenko, epigenetics, and the word Lamarckian beyond biology."
+lastmod: 2026-12-31
+title: "The Inheritance of Acquired Characters"
+description: "The inheritance of acquired characters: Lamarck's idea, Weismann's barrier, the Baldwin effect, epigenetics, CRISPR, and whether culture is Lamarckian."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > Lamarck
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Evolution](/positioning/subjects/e/evolution/) > The inheritance of acquired characters
 
-# Lamarck and the Inheritance of Acquired Characters
+# The Inheritance of Acquired Characters
 
-When a field that uses "evolution" in the descent sense finds that what it passes on was not produced blindly, the word it reaches for is "Lamarckian". The word names one idea, the inheritance of characters acquired in a lifetime, and one of the oldest disputes in the theory of descent.
+A smith gets strong arms from the work. Will the smith's children be born with stronger arms? For a very long time nearly everyone thought so. Today the idea bears the name of [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/), though it is much older. Biology gave it up for living beings, with some exceptions that are still being argued about. For what people learn and teach it seems to hold as a matter of course.
 
-## Lamarck's theory and the name
+---
 
-[Jean-Baptiste Lamarck](#lamarck-1809)'s *Philosophie zoologique* (1809) held that species are transformed by a tendency to build more complex bodies and, turning them aside from it, by the inheritance of acquired characters: changed circumstances change needs, needs change habits, habits strengthen or weaken organs, and what is gained or lost is preserved in the offspring. The inheritance of acquired characters was not his idea. It had been assumed for some two thousand years before him, and what attached his name to it was the use he made of it. The earliest known use of the noun "evolution" for species in English, in [Lyell](#lyell-1830)'s *Principles of Geology* (1832), is a hostile summary of Lamarck (see [The word](/positioning/subjects/e/evolution/the-word/)).
+## The idea
 
-## Darwin's own use
+**Use and disuse.** What an animal uses grows, and what it does not use withers. For [Lamarck](#lamarck-1809) (1809) the young inherit such changes. When the surroundings change, an animal has new needs, forms new habits, and in time its kind has a new shape. Besides this he assumed that life by itself tends to become more complex.
 
-The inheritance of acquired characters was not what divided Lamarck from [Darwin](/positioning/persons/d/darwin/). The *[Origin](#darwin-1859)* (1859) lists "use and disuse, combined with natural selection" among its laws of variation, and gives the inherited effects of habit a subordinate place beside natural selection. *[The Variation of Animals and Plants under Domestication](#darwin-1868)* (1868) supplied a mechanism in pangenesis: the cells of the body throw off particles, gemmules, which collect in the reproductive organs and carry the body's modifications to the next generation. What Darwin rejected in Lamarck was the tendency to progression and the part he read as animals' willing, not the heritable effects of use. [Spencer](/positioning/persons/s/spencer/) held the inheritance of acquired characters more strongly still, and defended it against Weismann.
+**Darwin's own view.** [Charles Darwin](/positioning/persons/d/darwin/) also believed that the effects of use are inherited, and gave them a place beside natural selection ([1859](#darwin-1859)). Later he even proposed how: all parts of the body send small particles to the organs of reproduction (*pangenesis*, [1868](#darwin-1868)). What he rejected in Lamarck was the inner tendency to rise.
 
-## Weismann's barrier
+---
 
-[August Weismann](https://en.wikipedia.org/wiki/August_Weismann) made the question sharp. His germ-plasm theory, set out through the 1880s and in *[Das Keimplasma](#weismann-1892)* (1892), separated the hereditary material of the germ cells from the body that carries it: the body is built from the germ plasm, and nothing that happens to the body passes back. His experiment of cutting the tails of mice over five generations produced no offspring with shortened tails (1889).
+## The barrier
 
-The exchange that followed set the terms for a generation. Spencer and Weismann argued it out in 1893, and neither moved. George Romanes named the Weismannian position neo-Darwinism; Alpheus Packard named its opponents neo-Lamarckians. In the United States the palaeontologists [Edward Drinker Cope](https://en.wikipedia.org/wiki/Edward_Drinker_Cope) and [Alpheus Hyatt](https://en.wikipedia.org/wiki/Alpheus_Hyatt) read directed trends in the fossil record as the work of use and effort, and through the decades that [Julian Huxley](#huxley-1942) later called the "eclipse of Darwinism" the inheritance of acquired characters was a leading alternative to selection. The integration of Mendelian genetics and the [Modern Synthesis](/positioning/subjects/d/darwinism/integration-with-genetics/) left it without a place: the gene was the unit of heredity, and genes did not record what the body had done.
+**Weismann's barrier.** The cells from which offspring come (the *germ line*) are set apart from the rest of the body, argued [August Weismann](#weismann-1892) (1892). The body is built from them, and nothing that happens to it goes back. He cut off the tails of mice for five generations. Of 901 young not one was born with a shorter tail ([1889](#weismann-1889b)). Genetics later agreed: a gene can change, but nothing that the body does is written back into it.
 
-## Absorbing the appearance
+**Is selection enough?** A giraffe with a longer neck also needs stronger legs, bones and muscles, all at once. Chance would hardly bring them together, argued [Herbert Spencer](/positioning/persons/s/spencer/) ([1893](#spencer-1893)), and so the effects of use must be inherited too. But worker ants have forms and skills of their own and leave no offspring, answered [Weismann](#weismann-1893) (1893). They cannot have passed on anything they gained by use, and only selection among their parents can have made them what they are.
 
-Part of the Darwinian answer was to explain Lamarckian-looking results without Lamarckian inheritance. In 1896 [James Mark Baldwin](#baldwin-1896), and in the same year [Lloyd Morgan](/positioning/persons/m/morgan-cl/) ([1896](#morgan-1896b)) and Henry Fairfield Osborn, proposed that behaviour learned in a lifetime can steer selection, so that inborn variations which reproduce the learned adaptation are favoured and the adaptation becomes hereditary without anything acquired being inherited. [George Gaylord Simpson](#simpson-1953b) named it the Baldwin effect in 1953, the same year [C. H. Waddington](#waddington-1953) reported genetic assimilation: a response induced by heat shock in fruit flies appeared, after selection, without the shock.
+**Neo-Lamarckism.** Around 1900 many biologists nevertheless preferred acquired characters to selection. Fossils seemed to show lines that went steadily in one direction, as if by habit and effort, or by an [inner drive](/positioning/subjects/e/evolution/progress-and-direction/#a-law-of-progress). Such claims lost ground when selection was joined with [genetics](/positioning/subjects/d/darwinism/integration-with-genetics/). In the Soviet Union the idea returned. [Trofim Lysenko](https://en.wikipedia.org/wiki/Trofim_Lysenko) taught that crops pass on what a treatment has made of them. In 1948 this was made official doctrine, and genetics was suppressed.
 
-## Kammerer and Lysenko
+---
 
-The claim's twentieth century had two cases remembered for more than their science. [Paul Kammerer](https://en.wikipedia.org/wiki/Paul_Kammerer)'s report that midwife toads acquired and passed on nuptial pads collapsed in 1926, when the pads on the surviving specimen proved to be India ink. In the Soviet Union [Trofim Lysenko](https://en.wikipedia.org/wiki/Trofim_Lysenko)'s Michurinist biology, teaching that plants inherit characters acquired under changed conditions, was declared official doctrine in 1948, and genetics was suppressed until the mid-1960s.
+## Inheritance that only looks acquired
 
-## Epigenetics
+**The Baldwin effect.** How can a habit become inborn if nothing acquired is inherited? Animals that can learn a useful habit survive in new surroundings. That gives time for inborn variants to turn up that do the same without learning, and these are then selected. In the end the habit is inherited, though nothing learned was ever passed on. [James Mark Baldwin](#baldwin-1896), [C. Lloyd Morgan](#morgan-1896b) and others proposed this in 1896 ([Ehud Lamm](#lamm-2026), 2026).
 
-The word returned to biology with epigenetic inheritance, the passing on of states of gene expression, through DNA methylation and other marks, without change to the DNA sequence. [Eva Jablonka and Marion Lamb](#jablonka-1995)'s *Epigenetic Inheritance and Evolution: The Lamarckian Dimension* (1995) and *[Evolution in Four Dimensions](#jablonka-2005)* (2005) take the label on deliberately, with genetic, epigenetic, behavioural and symbolic inheritance as four systems. Whether such marks persist long enough to matter for evolution, or are reset each generation, is argued under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**Genetic assimilation.** [C. H. Waddington](#waddington-1953) (1953) warmed the pupae of flies. In some the wings then lacked a small vein, and he bred from these. After some generations such wings appeared without any warming. On his explanation the flies had differed from the start in how readily they responded, and he had selected those that did so most. So what first appears only as a response can become inborn, by selection alone.
 
-## The word in other homes
+---
 
-Outside biology "Lamarckian" is usually a placement a field makes of itself. [Stephen Jay Gould](#gould-1980), in "Shades of Lamarck" (1979, collected in *The Panda's Thumb*, 1980), put it directly: "Human cultural evolution, in strong opposition to our biological history, is Lamarckian in character. What we learn in one generation, we transmit directly by teaching and writing." [Richard Nelson](#nelson-1982) and [Sidney Winter](#nelson-1982)'s *An Evolutionary Theory of Economic Change* (1982) casts routines in the role of genes and states that "our theory is unabashedly Lamarckian: it contemplates both the 'inheritance' of acquired characteristics and the timely appearance of variation under the stimulus of adversity." [John Ziman](#ziman-2000)'s *Technological Innovation as an Evolutionary Process* (2000) asks whether design makes invention Lamarckian rather than Darwinian, with Jablonka contributing the biological models, and [Joel Mokyr](#mokyr-2000)'s chapter there finds the biological paradigm too limiting for technology because "in nature there is no feedback from the manifest entity to the underlying structure."
+## Acquired after all?
 
-Whether *Lamarckian* is the right word for such theories is disputed; see [cultural extensions of Darwinism](/positioning/subjects/d/darwinism/cultural-extensions/).
+**Epigenetic inheritance.** Genes can be switched off by chemical marks, and such marks are sometimes inherited. There is a form of toadflax, known since Linnaeus, whose flowers are the same on all sides. Its gene for the shape of the flower is unaltered, but switched off, and the offspring inherit this ([Pilar Cubas and others](#cubas-1999), 1999). For [Eva Jablonka and Marion Lamb](#jablonka-1995) (1995) inheritance of this kind gives heredity a *Lamarckian dimension*. In mammals most marks are wiped out in egg and sperm. In human beings such inheritance can hardly be told apart from that of genes, of surroundings and of habits, objects [Bernhard Horsthemke](#horsthemke-2018) (2018). What it means for the theory is told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+
+**CRISPR.** A bacterium can build a piece of a virus that attacks it into its own genes. It and its descendants are then immune. Here something met with in life is inherited, and is of use. This is truly Lamarckian, hold [Eugene Koonin and Yuri Wolf](#koonin-2009b) (2009). But in some forms the pieces are taken up at random, and those bacteria survive that happened to have a useful one. This is selection as Darwin meant it, they later grant ([2016](#koonin-2016)), and they see a range from the one to the other.
+
+---
+
+## Is culture Lamarckian?
+
+**Culture.** "What we learn in one generation, we transmit directly by teaching and writing", wrote [Stephen Jay Gould](/positioning/persons/g/gould/) ([1980](#gould-1980)). So for him human culture is Lamarckian, in contrast to our biology.
+
+**Firms.** A firm that is in trouble looks for better ways of doing things and keeps those it finds. For [Richard Nelson and Sidney Winter](#nelson-1982) (1982) their theory of the economy is therefore "unabashedly Lamarckian"; it is told under [evolutionary economics](/positioning/subjects/e/evolution/economic-change/).
+
+**Infection and inheritance.** A dog that catches fleas from another has not inherited them. In the same way someone who picks up an idea has not inherited an acquired character, object [Geoffrey Hodgson and Thorbjørn Knudsen](#hodgson-2006) (2006). If ideas or routines are what is copied, they take the place of the genes. Then a changed idea is a changed gene, and Lamarck does not come into it.
+
+---
 
 ## References
 
 - <span id="baldwin-1896"></span>**[Baldwin, J. Mark](https://en.wikipedia.org/wiki/James_Mark_Baldwin)** (1896). [A new factor in evolution](https://doi.org/10.1086/276408). *The American Naturalist* 30(354): 441–451; [continued](https://doi.org/10.1086/276428), 30(355): 536–553.
+- <span id="cubas-1999"></span>**Cubas, Pilar**, Coral Vincent and [Enrico Coen](https://en.wikipedia.org/wiki/Enrico_Coen) (1999). [An epigenetic mutation responsible for natural variation in floral symmetry](https://doi.org/10.1038/43657). *Nature* 401(6749): 157–161.
 - <span id="darwin-1859"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1859). [*On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life*](https://darwin-online.org.uk/content/frameset?itemID=F373&viewtype=text&pageseq=1). London: John Murray.
 - <span id="darwin-1868"></span>**[Darwin, Charles](/positioning/persons/d/darwin/)** (1868). *The Variation of Animals and Plants under Domestication*, 2 vols ([vol. 1](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.1.html), [vol. 2](https://darwin-online.org.uk/converted/published/1868_Variation_F877/1868_Variation_F877.2.html)). London: John Murray.
 - <span id="gould-1980"></span>**[Gould, Stephen Jay](/positioning/persons/g/gould/)** (1980). *The Panda's Thumb: More Reflections in Natural History*. New York: W. W. Norton.
-- <span id="huxley-1942"></span>**[Huxley, Julian S.](/positioning/persons/h/huxley-j/)** (1942). *Evolution: The Modern Synthesis*. London: George Allen & Unwin.
+- <span id="hodgson-2006"></span>**[Hodgson, Geoffrey M.](https://en.wikipedia.org/wiki/Geoffrey_Hodgson)** and Thorbjørn Knudsen (2006). [Dismantling Lamarckism: why descriptions of socio-economic evolution as Lamarckian are misleading](https://doi.org/10.1007/s00191-006-0019-3). *Journal of Evolutionary Economics* 16(4): 343–366.
+- <span id="horsthemke-2018"></span>**Horsthemke, Bernhard** (2018). [A critical view on transgenerational epigenetic inheritance in humans](https://doi.org/10.1038/s41467-018-05445-5). *Nature Communications* 9: 2973.
 - <span id="jablonka-1995"></span>**[Jablonka, Eva](https://en.wikipedia.org/wiki/Eva_Jablonka)** and Marion J. Lamb (1995). [*Epigenetic Inheritance and Evolution: The Lamarckian Dimension*](https://doi.org/10.1093/oso/9780198540625.001.0001). Oxford: Oxford University Press.
-- <span id="jablonka-2005"></span>**[Jablonka, Eva](https://en.wikipedia.org/wiki/Eva_Jablonka)** and Marion J. Lamb (2005). *Evolution in Four Dimensions: Genetic, Epigenetic, Behavioral, and Symbolic Variation in the History of Life*. Cambridge, MA: MIT Press.
+- <span id="koonin-2009b"></span>**[Koonin, Eugene V.](https://en.wikipedia.org/wiki/Eugene_Koonin)** and Yuri I. Wolf (2009). [Is evolution Darwinian or/and Lamarckian?](https://doi.org/10.1186/1745-6150-4-42) *Biology Direct* 4: 42.
+- <span id="koonin-2016"></span>**Koonin, Eugene V.** and Yuri I. Wolf (2016). [Just how Lamarckian is CRISPR-Cas immunity: the continuum of evolvability mechanisms](https://doi.org/10.1186/s13062-016-0111-z). *Biology Direct* 11: 9.
 - <span id="lamarck-1809"></span>**[Lamarck, Jean-Baptiste](/positioning/persons/l/lamarck/)** (1809). *Philosophie zoologique, ou Exposition des considérations relatives à l'histoire naturelle des animaux*, 2 vols ([vol. 1](https://archive.org/details/b2203948x_0001), [vol. 2](https://archive.org/details/b2203948x_0002)). Paris: Dentu and the author.
-- <span id="lyell-1830"></span>**[Lyell, Charles](/positioning/persons/l/lyell/)** (1830–33). *Principles of Geology, Being an Attempt to Explain the Former Changes of the Earth's Surface, by Reference to Causes Now in Operation*, 3 vols ([vol. 1](https://archive.org/details/b29328123_0001), [vol. 2](https://archive.org/details/b29328123_0002), [vol. 3](https://archive.org/details/b29328123_0003)). London: John Murray.
-- <span id="mokyr-2000"></span>**[Mokyr, Joel](/positioning/persons/m/mokyr/)** (2000). Evolutionary phenomena in technological change. In [John Ziman](https://en.wikipedia.org/wiki/John_Ziman) (ed.), *Technological Innovation as an Evolutionary Process*. Cambridge: Cambridge University Press.
+- <span id="lamm-2026"></span>**Lamm, Ehud** (2026). [Inheritance systems](https://plato.stanford.edu/entries/inheritance-systems/). *Stanford Encyclopedia of Philosophy* (first published 4 January 2012; substantive revision 26 April 2026).
 - <span id="morgan-1896b"></span>**[Morgan, C. Lloyd](/positioning/persons/m/morgan-cl/)** (1896). [On modification and variation](https://doi.org/10.1126/science.4.99.733). *Science* 4(99): 733–740.
 - <span id="nelson-1982"></span>**[Nelson, Richard R.](/positioning/persons/n/nelson/)** and [Sidney G. Winter](https://en.wikipedia.org/wiki/Sidney_G._Winter) (1982). *An Evolutionary Theory of Economic Change*. Cambridge, MA: Belknap Press of Harvard University Press.
-- <span id="simpson-1953b"></span>**[Simpson, George Gaylord](/positioning/persons/s/simpson/)** (1953). [The Baldwin effect](https://doi.org/10.1111/j.1558-5646.1953.tb00069.x). *Evolution* 7(2): 110–117.
+- <span id="spencer-1893"></span>**[Spencer, Herbert](/positioning/persons/s/spencer/)** (1893). [*The Inadequacy of "Natural Selection"*](https://archive.org/details/b28110043). London: Williams and Norgate. Reprinted from *The Contemporary Review*.
 - <span id="waddington-1953"></span>**[Waddington, C. H.](https://en.wikipedia.org/wiki/C._H._Waddington)** (1953). [Genetic assimilation of an acquired character](https://doi.org/10.1111/j.1558-5646.1953.tb00070.x). *Evolution* 7(2): 118–126.
+- <span id="weismann-1889b"></span>**[Weismann, August](https://en.wikipedia.org/wiki/August_Weismann)** (1889). The supposed transmission of mutilations (lecture of 1888). In [*Essays upon Heredity and Kindred Biological Problems*](https://archive.org/details/essaysuponheredi189101weis), ed. Edward B. Poulton, Selmar Schönland and Arthur E. Shipley. Oxford: Clarendon Press (linked: the printing of 1891).
 - <span id="weismann-1892"></span>**[Weismann, August](https://en.wikipedia.org/wiki/August_Weismann)** (1892). [*Das Keimplasma: eine Theorie der Vererbung*](https://archive.org/details/bub_gb_f5U-AAAAYAAJ). Jena: Fischer.
-- <span id="ziman-2000"></span>**[Ziman, John](https://en.wikipedia.org/wiki/John_Ziman)** (ed.) (2000). *Technological Innovation as an Evolutionary Process*. Cambridge: Cambridge University Press.
-
----
-
-See also: [Evolution](/positioning/subjects/e/evolution/) (the subject landing) · [The criterion](/positioning/subjects/e/evolution/the-criterion/)
+- <span id="weismann-1893"></span>**[Weismann, August](https://en.wikipedia.org/wiki/August_Weismann)** (1893). [The all-sufficiency of natural selection: a reply to Herbert Spencer](https://archive.org/details/contemporary-review_july-december-1893_64). *The Contemporary Review* 64: 309–338 and 596–610.

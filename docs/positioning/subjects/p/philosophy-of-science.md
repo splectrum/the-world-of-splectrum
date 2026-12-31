@@ -120,4 +120,4 @@ From the 1960s on, physics, biology and others gained [philosophies of their own
 
 ---
 
-See also: [Epistemology](/positioning/subjects/e/epistemology/) · [Science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/)
+See also: [Epistemology](/positioning/subjects/e/epistemology/) · [Evolutionary epistemology](/positioning/subjects/e/evolution/science-and-knowledge/)

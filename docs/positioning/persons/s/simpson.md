@@ -34,7 +34,7 @@ summary: "George Gaylord Simpson was an American palaeontologist who argued that
 
 ## Other work
 
-**The Baldwin effect** is the name he gave to the idea that learned behaviour can steer selection until a trait becomes inborn. He thought it possible but not shown to be frequent ([1953b](#simpson-1953b)). The idea is told under [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+**The Baldwin effect** is the name he gave to the idea that learned behaviour can steer selection until a trait becomes inborn. He thought it possible but not shown to be frequent ([1953b](#simpson-1953b)). The idea is told under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 **Mammals and continents.** Simpson studied the fossil mammals of South America, which had evolved in isolation. How mammals came to be spread over the continents he explained by land bridges and chance crossings. For a long time he therefore saw no need for continents that drift, until the evidence of plate tectonics ([Laporte](#laporte-simpson)).
 

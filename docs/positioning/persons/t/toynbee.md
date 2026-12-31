@@ -48,4 +48,4 @@ summary: "Arnold J. Toynbee was an English historian who compared the civilisati
 
 ---
 
-See also: [Civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)
+See also: [The life course of civilisations](/positioning/subjects/e/evolution/civilisation-as-morphology/) · [Philosophy of history](/positioning/subjects/p/philosophy-of-history/)

@@ -4,7 +4,7 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (19)
+## Subject pages not yet reworked (14)
 
 Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
 
@@ -12,14 +12,9 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 |---|---|---|
 | 48 | p/philosophy-of-history/critiques-of-progress | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
 | 48 | p/philosophy-of-history/historical-time | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
-| 45 | e/evolution/cosmic-evolution | Page's own sorting ("arrow reading", "sharpest crossing"); critics of Chaisson and Smolin unnamed; quotation-heavy; big history without its critics. |
-| 45 | e/evolution/the-criterion | Page-voice theses ("What the criterion does not measure"); dense parameters H, C, S; "consequence that mattered"; replicator, interactor unexplained; Witt gets no reply. |
-| 42 | e/evolution/mineral-evolution | Objections never stated, only cited; Rosing and Eldredge convoluted; quote-heavy; functional information unexplained; dispute with Root-Bernstein compressed to a line. |
 | 42 | k/kafka/streaming-and-ecosystem | Metaphor claims unsourced ("backbone", "central nervous system"); event sourcing, windowing, joins unexplained; note-style list; adoption without evidence or limits. |
 | 42 | l/language/music-and-meaning/index | Opening argues in page voice ("No side has won", "seems unmistakably"); no account reconciles thesis; entries for Schopenhauer and Nietzsche thin; page describes itself. |
-| 40 | e/evolution/cultural-evolution | Page-voice grading ("most ambitious", memetics "did not establish"); Sterelny and Birch named without argument; placement section repeats criterion; group-selection reply missing. |
 | 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
-| 38 | e/evolution/the-word | Dense dating and quotation detail; clever phrasing ("word's sponsor", "sat astride"); pointers to "next page"; translations paragraph unsourced; central dispute well named. |
 | 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
 | 36 | k/kafka/index | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
 | 30 | g/git/ecosystem-and-adoption | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
