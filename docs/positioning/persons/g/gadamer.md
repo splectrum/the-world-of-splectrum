@@ -64,7 +64,7 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 **The critique of ideology.** Whoever trusts in tradition does not see where power has distorted it, objected [Jürgen Habermas](#habermas-1977) (1970). The critic too stands in a tradition, Gadamer answered, and can criticise it only from there.
 
-**Derrida's question.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas](#malpas-2026)). All three disputes are told in full under [the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+**Derrida's question.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas](#malpas-2026)). All three disputes are told in full under [the ontological turn in hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 ---
 

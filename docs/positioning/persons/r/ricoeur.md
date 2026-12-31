@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-31
 title: "Paul Ricoeur (1913–2005)"
 description: "Paul Ricoeur, philosopher of interpretation: the hermeneutics of suspicion, living metaphor, narrative identity, the capable human being, and translation."
 summary: "Paul Ricoeur was a French philosopher who held that we come to know ourselves only by a detour, through the signs, texts and stories in which people have expressed themselves."
@@ -25,6 +25,8 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 **Freud as an interpreter.** [*Freud and Philosophy*](#ricoeur-1965) (1965) argues that [psychoanalysis](/positioning/subjects/p/psychoanalysis/) does two things at once. It explains by forces in the mind, and it interprets meanings, those of dreams above all. It cannot do without either.
 
 **Explaining and understanding** are often opposed, the one as the way of the natural sciences and the other as that of the humanities. For Ricoeur they need each other: one should explain more in order to understand better ([2000b](#ricoeur-2000b)).
+
+**The autonomy of the text.** Someone who speaks can be asked what they meant, and a text cannot. For Ricoeur it has come away from the moment in which it was written, from what its author had in mind and from its first readers (*distanciation*, [1981](#ricoeur-1981)). What one has to understand is then not something hidden behind the text, but a possible world that it opens in front of the reader. So the author does not decide how it is to be read, and one has to argue for a reading. More is told under [the ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/#suspicion-and-the-autonomy-of-the-text).
 
 **Tradition and the critique of ideology.** Between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), for whom all understanding stands in a tradition, and [Jürgen Habermas](/positioning/persons/h/habermas/), who wants to criticise what tradition hands down, Ricoeur mediates. Criticism lives from a tradition of its own, which it interprets anew, and interpretation needs criticism ([1981](#ricoeur-1981); [Marcelo](#marcelo-2012)). The dispute between the two is told under [the ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 

@@ -468,3 +468,6 @@ Paths under `docs/positioning/`; persons by name.
 | Recognition, master and slave, ethical life, empty formalism, the cunning of reason | Hegel, `subjects/g/german-idealism` |
 | Kierkegaard, Marx, Popper and Kaufmann on Hegel | Hegel, `subjects/g/german-idealism` |
 | Who may write to the central store | Torvalds, `subjects/g/git/the-distributed-model` |
+| Prejudice, effective history, fusion of horizons, application, language | Gadamer, `subjects/h/hermeneutics/the-ontological-turn` |
+| Lived experience and expression, empathy, objective spirit | Dilthey, `subjects/h/hermeneutics/the-general-turn` |
+| The long route, the autonomy of the text | Ricoeur, `subjects/h/hermeneutics/the-ontological-turn` |
