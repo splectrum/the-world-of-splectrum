@@ -4,7 +4,7 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (14)
+## Subject pages not yet reworked (10)
 
 Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
 
@@ -17,13 +17,9 @@ Paths under `docs/positioning/subjects/`. The site review's own findings on thes
 | 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
 | 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
 | 36 | k/kafka/index | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
-| 30 | g/git/ecosystem-and-adoption | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
-| 30 | g/git/index | Pages and Persons headings on hub; Persons list repeats body; dated origin detail; otherwise plain and clear. |
 | 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
 | 28 | k/kafka/distribution-and-durability | Compressed; in-sync replicas, round-robin, Raft barely explained; one general reference; "a store, not merely a pipe" aphorism. |
-| 25 | g/git/refs-and-history | Mostly clear; aphoristic phrases ("encodes causality, not merely time"); commands unexplained; single reference. |
 | 24 | u/uri/the-syntax | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
-| 22 | g/git/the-object-model | Clear, terms glossed; small faults: packfiles, zlib unexplained, "makes integrity intrinsic", Torvalds' account without entry. |
 
 ## Repairs from the quality review of 2026-12-27 (9)
 

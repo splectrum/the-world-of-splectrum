@@ -62,7 +62,7 @@ summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's phi
 
 ## Reception
 
-**German idealism.** With [Friedrich Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Andrew Bowie](#bowie-2025)). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed.
+**German idealism.** With [Friedrich Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) and [Hegel](/positioning/persons/h/hegel/) Fichte belongs to [German idealism](/positioning/subjects/g/german-idealism/). Schelling began as his follower, and he and Hegel both came to criticise him. Schelling objected that nature is there in his philosophy only to be used ([Andrew Bowie](#bowie-2023), 2023). Hegel ([1801](#hegel-1801)) held that the unity of subject and object remains on the side of the subject, so that *I = I* turns into *I ought to equal I*, and that Schelling succeeded where Fichte had failed.
 
 **Kant's declaration.** Kant disowned the *Wissenschaftslehre* in 1799, as an attempt to draw knowledge of objects from logic alone ([*Internet Encyclopedia of Philosophy*](#iep-fichte)).
 
@@ -71,7 +71,7 @@ summary: "Johann Gottlieb Fichte was a German philosopher who rebuilt Kant's phi
 ## References
 
 - <span id="abizadeh-2005"></span>**[Abizadeh, Arash](https://en.wikipedia.org/wiki/Arash_Abizadeh)** (2005). [Was Fichte an ethnic nationalist? On cultural nationalism and its double](https://www.profs-polisci.mcgill.ca/abizadeh/Fichte.htm). *History of Political Thought* 26(2): 334–359.
-- <span id="bowie-2025"></span>**Bowie, Andrew**. [Friedrich Wilhelm Joseph von Schelling](https://plato.stanford.edu/entries/schelling/). *Stanford Encyclopedia of Philosophy*.
+- <span id="bowie-2023"></span>**Bowie, Andrew** (2023). [Friedrich Wilhelm Joseph von Schelling](https://plato.stanford.edu/entries/schelling/). *Stanford Encyclopedia of Philosophy* (first published 22 October 2001; substantive revision 9 February 2023).
 - <span id="breazeale-2022"></span>**Breazeale, Dan** (2022). [Johann Gottlieb Fichte](https://plato.stanford.edu/entries/johann-fichte/). *Stanford Encyclopedia of Philosophy* (first published 30 August 2001; substantive revision 18 February 2022).
 - <span id="fichte-1793"></span>**Fichte, Johann Gottlieb** (1793). *Beitrag zur Berichtigung der Urtheile des Publicums über die französische Revolution*.
 - <span id="fichte-1794"></span>**Fichte, Johann Gottlieb** (1794–95). [*Grundlage der gesammten Wissenschaftslehre*](https://archive.org/details/grundlagedergesa00fich). Leipzig: Christian Ernst Gabler. Quoted from [*The Science of Knowledge*](https://archive.org/details/thescienceofknow00fichuoft), tr. A. E. Kroeger. London: Trübner, 1889.

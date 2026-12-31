@@ -464,3 +464,7 @@ Paths under `docs/positioning/`; persons by name.
 | Energy rate density, with Solis's objection | Chaisson, `subjects/e/evolution/cosmic-evolution` |
 | Autocatalytic sets and Vasas | Kauffman, `subjects/e/evolution/chemical-evolution` |
 | Tierra, open-ended evolution | `subjects/c/complex-adaptive-systems/methods-and-uses`, `subjects/e/evolution/evolutionary-computation` |
+| Self-positing, intellectual intuition, striving, the summons | Fichte, `subjects/g/german-idealism` |
+| Recognition, master and slave, ethical life, empty formalism, the cunning of reason | Hegel, `subjects/g/german-idealism` |
+| Kierkegaard, Marx, Popper and Kaufmann on Hegel | Hegel, `subjects/g/german-idealism` |
+| Who may write to the central store | Torvalds, `subjects/g/git/the-distributed-model` |

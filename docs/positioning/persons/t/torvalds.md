@@ -32,7 +32,7 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 
 **[Git](/positioning/subjects/g/git/)** keeps the history of a project's files. He wrote it in 2005, after the kernel lost its free licence for BitKeeper, the system it had used ([Robert McMillan](#mcmillan-2005)). He wanted it distributed, fast, and giving back exactly what was put in ([2007](#torvalds-2007)). Within months he handed it to Junio Hamano ([2005](#torvalds-2005)).
 
-**Distributed version control.** Everyone has a full copy of the history. With one central store, he argued, somebody must decide who may write to it, and people quarrel; with your own copy you may change what you like ([2007](#torvalds-2007)). More is told under [the distributed model](/positioning/subjects/g/git/the-distributed-model/).
+**Distributed version control.** Everyone has a full copy of the history. With one central store, he argued, somebody must decide who may write to it, and people quarrel; with your own copy you may change what you like ([2007](#torvalds-2007)). More is told under [Git as a distributed system](/positioning/subjects/g/git/the-distributed-model/).
 
 **Names made from content.** Each thing Git stores is named by a number worked out from its content (a *hash*), so that damage shows. He meant this against accidents more than attackers ([2007](#torvalds-2007)).
 
@@ -56,5 +56,5 @@ summary: "Linus Torvalds is a Finnish-American software engineer who began the L
 - <span id="torvalds-1991"></span>**Torvalds, Linus** (1991). [Notes for Linux release 0.01](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01).
 - <span id="torvalds-1992"></span>**Torvalds, Linus** (1992a). [Linux's history](https://www.cs.cmu.edu/~awb/linux.history.html). 31 July 1992.
 - <span id="torvalds-1992b"></span>**Torvalds, Linus** (1992b). [Release notes for Linux 0.12](https://www.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.12).
-- <span id="torvalds-2005"></span>**Torvalds, Linus** (2005). [Meet the new maintainer..](https://marc.info/?l=git&m=112243466603239). Git mailing list, 27 July 2005.
+- <span id="torvalds-2005"></span>**Torvalds, Linus** (2005). [Meet the new maintainer..](https://lore.kernel.org/git/Pine.LNX.4.58.0507262004320.3227@g5.osdl.org/). Git mailing list, 27 July 2005.
 - <span id="torvalds-2007"></span>**Torvalds, Linus** (2007). [Talk on Git at Google](https://archive.kernel.org/oldwiki/git.wiki.kernel.org/index.php/LinusTalk200705Transcript.html), May 2007. Transcript.
