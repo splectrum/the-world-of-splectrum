@@ -54,8 +54,6 @@ Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* t
 
 | Score | Page | Lost or thin |
 |---|---|---|
-| 35 | c/cosmopolitics | Lost: decolonial criticism (Mignolo: too European; de la Cadena, Blaser: Andean, indigenous cosmopolitics), giving place to frightened voices, link to process philosophy; tolerance entry thin. |
-| 29 | b/behaviourism | Decline thinned: poverty of stimulus, Tolman's part; path from logical behaviourism to identity theory and functionalism, Dennett, Sellars; three-term contingency; circular-dispositions objection. |
 | 26 | a/aesthetics-in-philosophy/index | Lost: Chinese wen (needs a source). |
 
 ## Person pages that lost something in their rework (74)

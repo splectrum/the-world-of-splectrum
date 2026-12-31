@@ -382,3 +382,12 @@ Paths under `docs/positioning/`; persons by name.
 | Intuition as the first form of knowledge; expression and consciousness | Croce, Collingwood, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
 | Attention; the distribution of the sensible | Murdoch, Rancière, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
 | Art as the organ of philosophy | `subjects/g/german-idealism`, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Operant conditioning, private events, selection by consequences | Skinner, `subjects/b/behaviourism` |
+| Classical conditioning | Pavlov, Watson, `subjects/b/behaviourism` |
+| Logical behaviourism, the super-spartans, Tanney's reading | Ryle, Putnam, `subjects/b/behaviourism` |
+| Genes and interpretation; Sonesson's objection | Hoffmeyer, `subjects/b/biosemiotics`, `subjects/s/semiotics` |
+| The toolkit of the cognitive cell; minimal cognition | Lyon, `subjects/b/basal-cognition` |
+| Assimilation and accommodation; knowledge as built | Piaget, `subjects/c/constructivism` |
+| Learning first between people; help and scaffolding | Vygotsky, `subjects/c/constructivism` |
+| Solipsism and the theory applied to itself | Von Glasersfeld, `subjects/c/constructivism` |
+| Cosmos, the proposal, the idiot, tolerance, reciprocal capture | Stengers, `subjects/c/cosmopolitics` |
