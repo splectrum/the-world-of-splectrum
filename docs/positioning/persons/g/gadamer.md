@@ -83,4 +83,4 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 ---
 
-See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

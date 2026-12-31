@@ -54,7 +54,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 
 ## Art
 
-**Art as experience.** Sometimes an experience runs its course and comes to fulfilment, a meal or a conversation for example, and then we speak of *an* experience. In every such experience there is for Dewey something aesthetic, and art makes it clearer and more intense. He therefore objected to a view that shuts art up in museums, away from ordinary life ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Art as experience.** Sometimes an experience runs its course and comes to fulfilment, a meal or a conversation for example, and then we speak of *an* experience. In every such experience there is for Dewey something aesthetic, and art makes it clearer and more intense. He therefore objected to a view that shuts art up in museums, away from ordinary life ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). More is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 

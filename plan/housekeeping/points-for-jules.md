@@ -182,7 +182,7 @@ Wording on Jules's own pages (posts, seed, rings, reality, language, vocabulary)
 
 ## Choices on subject pages
 
-- **Titles.** *The subordination of aesthetics* states a thesis that only Danto comes near (proposal: *Aesthetics, truth and morals*). *Cognition as a Property of Life* names one side's answer (proposal: *How far cognition reaches*). *The mechanism* hides natural and sexual selection. *Beyond the Western frame* and *Identity and significance* were kept. Changed, yours to change back: *Notation beyond software*, *The philosophical debate on emergence*, *Reading on emergence*, *Emergence and mechanism*.
+- **Titles.** *Cognition as a Property of Life* names one side's answer (proposal: *How far cognition reaches*). *The mechanism* hides natural and sexual selection. *Beyond the Western frame* and *Identity and significance* were kept. Changed, yours to change back: *Notation beyond software*, *The philosophical debate on emergence*, *Reading on emergence*, *Emergence and mechanism*.
 - **Deconstruction**: one sentence on the Cambridge protest of 1992, or leave it out?
 - **Psychoanalysis**: keep it as a subject page?
 - **Legal pluralism**: a page, a part of *The one and the many*, or not at all?

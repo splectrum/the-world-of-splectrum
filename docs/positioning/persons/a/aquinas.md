@@ -52,7 +52,7 @@ summary: "Thomas Aquinas was an Italian Dominican theologian and philosopher of 
 
 **Happiness** that is complete is found only in seeing God, and so not in this life, Aquinas held ([*Summa*](#aquinas-1947) I-II, q. 3). The happiness that can be had here is incomplete.
 
-**Beauty.** "Beautiful things are those which please when seen" ([*Summa*](#aquinas-1947) I, q. 5). Whether everything that exists is for him also beautiful is disputed, as is told under [the subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+**Beauty.** "Beautiful things are those which please when seen" ([*Summa*](#aquinas-1947) I, q. 5). Whether everything that exists is for him also beautiful is disputed, as is told under [aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
 ---
 

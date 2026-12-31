@@ -1,48 +1,41 @@
 ---
 layout: default
-lastmod: 2026-05-29
-title: "Protocols and containers"
-description: "Avro beyond serialization: object container files, the RPC protocol and its schema-exchanging handshake, and logical types over the base type system."
+lastmod: 2026-12-31
+title: "Avro Files, Messages and Remote Calls"
+description: "How the Avro schema travels with the data: in object container files, by a fingerprint in single messages, and by a handshake in remote calls."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Protocols and containers
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Avro Files, Messages and Remote Calls
 
-# Protocols and containers
+# Avro Files, Messages and Remote Calls
 
-[Serialization](/positioning/subjects/a/avro/schemas-and-encoding/) is the core, but Avro also defines how serialized data is stored in files, how it moves across a network as remote procedure calls, and how richer semantic types are layered over the base type system. Each of these is where the principle that *the schema travels with the data* gets its concrete mechanism.
+Data written with Avro cannot be read without the schema of its writer. So the schema has to reach the reader too, and how it does so depends on what is sent. A file can hold it, two programs in conversation can exchange it once, and a single message can carry a short sign by which it is found.
 
-## Object container files
+---
 
-An object container file is Avro's format for storing a sequence of records in a single file with the schema embedded. The structure is:
+## Files
 
-- **A header** — the four bytes `O`, `b`, `j`, `0x01`; a metadata map; and a 16-byte random **sync marker**.
-- **File metadata** — chiefly `avro.schema`, the writer's schema as JSON, and optionally `avro.codec`, the compression codec.
-- **Data blocks** — each a count of objects, the serialized byte length, the serialized objects themselves, and a copy of the sync marker. The repeated marker lets a reader find block boundaries and split a large file for parallel processing.
+**Object container files** hold many records written with the same schema. At the head of the file stands the schema, as JSON, together with the name of the compression used. Whoever opens the file therefore finds in it all that is needed to read it, and can [resolve](/positioning/subjects/a/avro/schema-resolution/) the schema against their own.
 
-Because the schema lives in the header, an object container file is self-contained: any reader can open it, recover the writer's schema, and [resolve](/positioning/subjects/a/avro/schema-resolution/) it against its own. Two compression codecs are required by the spec — `null` (uncompressed) and `deflate` — and four are optional: `snappy`, `bzip2`, `xz`, and `zstandard`.
+**Blocks.** The records follow in blocks, and each block ends with the same sixteen bytes, chosen at random for the file. Such a *sync marker* lets a program that starts reading in the middle find where the next block begins. A large file can so be divided among many machines. Each block can be compressed by itself. Every implementation must know the method *deflate*, and others, such as *snappy* and *zstandard*, are optional.
 
-## Protocols and RPC
+---
 
-Avro is also a remote-procedure-call framework. A **protocol** is a named declaration of **messages**, each with a request — a list of parameters handled like an anonymous record — a response schema, and an optional union of declared error types. Protocols, like schemas, are written in JSON (or in the higher-level [Avro IDL](https://avro.apache.org/docs/)).
+## Single messages
 
-The distinctive part is the **handshake**. Before exchanging messages, client and server reconcile their protocols so each can resolve the other's schemas — the same writer/reader resolution as for stored data, applied to a live connection. The handshake is defined by two schemas, `HandshakeRequest` and `HandshakeResponse`. Rather than send full protocol text on every call, each side sends an **MD5 hash** of its protocol; the full text is transmitted only when a hash is unrecognised, after which both sides cache it. The handshake response carries a `match` result indicating whether the protocols were already known on both sides. Two transports are defined: **HTTP**, stateless, with messages POSTed as `avro/binary`; and a stateful **socket** transport over a persistent connection.
+**Single-object encoding** is for a record that is kept or sent alone, for instance in a queue of messages. A full schema would often be longer than the record. In its place stand two bytes that mark the message as Avro and a *fingerprint* of the schema, eight bytes long. The reader looks up the schema that belongs to the fingerprint.
 
-Avro's broader machinery for identifying schemas — schema **fingerprinting** — recommends three algorithms: 64-bit [Rabin](https://en.wikipedia.org/wiki/Rabin_fingerprint) (CRC-64-AVRO), MD5, and [SHA-256](https://en.wikipedia.org/wiki/SHA-2). The handshake uses MD5 specifically.
+**Fingerprints.** A fingerprint is a short number computed from a longer text. Two schemas may differ only in spaces or in the order of their attributes and still mean the same. So the schema is first brought into a fixed form, the *Parsing Canonical Form*, and the fingerprint is taken of that. The specification recommends three methods. The shortest, with eight bytes, is enough to tell apart the schemas in a store of up to a million. Where longer ones can be afforded, it recommends SHA-256.
 
-## Logical types
+---
 
-A logical type annotates one of the base types with an interpretation, letting Avro carry semantic types it has no dedicated primitive for. The annotation rides on the base type, so a reader that does not recognise the logical type still reads the underlying value correctly. The current set:
+## Remote calls
 
-- **decimal** — arbitrary-precision signed decimal, over `bytes` or `fixed`, with declared precision and scale.
-- **big-decimal** — over `bytes`.
-- **uuid** — over `string` (or a 16-byte `fixed`).
-- **date** — days from the epoch, over `int`.
-- **time-millis** / **time-micros** — time of day, over `int` / `long`.
-- **timestamp-millis** / **timestamp-micros** / **timestamp-nanos** — instants in UTC, over `long`.
-- **local-timestamp-millis** / **local-timestamp-micros** / **local-timestamp-nanos** — local date-times, over `long`.
-- **duration** — months, days, and milliseconds, over a 12-byte `fixed`.
+**Protocols.** With Avro one program can also call a function of another over a network (*remote procedure call*, RPC). A *protocol* lists the messages that can be exchanged. Each has a request, a response and, if needed, the errors that may occur, and all of them are described by schemas. Like schemas, protocols are written in JSON or in Avro IDL.
 
-The [specification](#avro-spec) gives the precise representation rules for each.
+**The handshake.** Before they exchange data, client and server make sure that each has the other's protocol. To send it in full each time would be wasteful, so each first sends a fingerprint of it (an MD5 hash). Only if the other side does not know the fingerprint is the whole protocol sent, and then kept for later. Over a connection that stays open this happens once. Where each call stands alone, as with HTTP, a handshake goes with every request, but it is mostly just the fingerprints. The details are in the [specification](#avro-spec).
+
+---
 
 ## References
 

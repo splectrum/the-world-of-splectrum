@@ -62,7 +62,7 @@ summary: "R. G. Collingwood was an English philosopher and archaeologist for who
 
 **Access to other minds.** Nobody can look into the minds of others, objected early critics of re-enactment, and much of what people do is not reasonable. For [D'Oro and Connelly](#doro-2026) such objections miss the point, because Collingwood says what history is about, and does not offer a method.
 
-**The work of art as an experience.** If the work is an experience, two people cannot disagree about it, objects [Gary Kemp](#kemp-2021) (2021), for each has only their own. It is disputed whether Collingwood really took the work to be only in the head. For [Aaron Ridley](#ridley-1997) (1997) he never did. The dispute is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**The work of art as an experience.** If the work is an experience, two people cannot disagree about it, objects [Gary Kemp](#kemp-2021) (2021), for each has only their own. It is disputed whether Collingwood really took the work to be only in the head. For [Aaron Ridley](#ridley-1997) (1997) he never did. The dispute is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 

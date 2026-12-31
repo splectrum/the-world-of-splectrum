@@ -43,7 +43,7 @@ A single living being is born, lives and dies. Life itself goes on, and changes 
 
 ## Life beyond chemistry
 
-**Selection without chemistry.** If evolving is what makes life what it is, does it have to be made of chemistry? The NASA definition says so. Walker ([2023](#walker-2023)) does not: for her, life is all that can come about only through evolution and selection, whatever it is made of. [Assembly theory](/positioning/subjects/a/assembly-theory/), which she develops with [Lee Cronin](/positioning/persons/c/cronin/), turns this into something to look for: objects that take many steps to make and are found in many copies (told under [a sign of life](/positioning/subjects/a/assembly-theory/a-sign-of-life/)). How far the idea of evolution itself reaches beyond living things is told under [evolution](/positioning/subjects/e/evolution/).
+**Selection without chemistry.** If evolving is what makes life what it is, does it have to be made of chemistry? The NASA definition says so. Walker ([2023](#walker-2023)) does not: for her, life is all that can come about only through evolution and selection, whatever it is made of. [Assembly theory](/positioning/subjects/a/assembly-theory/), which she develops with [Lee Cronin](/positioning/persons/c/cronin/), turns this into something to look for: objects that take many steps to make and are found in many copies (told under [assembly theory and the search for life](/positioning/subjects/a/assembly-theory/a-sign-of-life/)). How far the idea of evolution itself reaches beyond living things is told under [evolution](/positioning/subjects/e/evolution/).
 
 ---
 

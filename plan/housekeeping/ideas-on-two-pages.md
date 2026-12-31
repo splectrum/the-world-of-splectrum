@@ -374,3 +374,11 @@ Paths under `docs/positioning/`; persons by name.
 | Decoherence and the single result | Zeh, Zurek, `subjects/e/evolution/time-evolution` |
 | The recurrence objection | Zermelo, Boltzmann, Poincaré, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
 | The fish trap and the wheelwright | Zhuangzi, `subjects/m/metaphilosophy/beyond-words` |
+| The biology of cognition, the observer, organisation and structure, structural determinism | Maturana, `subjects/a/autopoiesis` |
+| Adaptivity | Di Paolo, Varela, `subjects/a/autopoiesis` |
+| The purpose of what keeps itself going | Varela, Maturana, `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology` |
+| Beauty without advantage | Hutcheson, `subjects/a/aesthetics-in-philosophy/the-subordination-arc` |
+| The work of art and truth | Heidegger, Gadamer, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Intuition as the first form of knowledge; expression and consciousness | Croce, Collingwood, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Attention; the distribution of the sensible | Murdoch, Rancière, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Art as the organ of philosophy | `subjects/g/german-idealism`, `subjects/a/aesthetics-in-philosophy/the-counter-current` |

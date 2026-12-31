@@ -20,7 +20,7 @@ summary: "Friedrich Nietzsche was a German philosopher who asked where our value
 
 **The Apollonian and the Dionysian** are two drives in art. The one is like a dream: clear figures, each for itself. For this stands the god Apollo. The other is like intoxication, in which the limits between one person and another fall away. For this stands Dionysus, and music is its art. Greek tragedy joined the two. It died, he held, of the spirit of [Socrates](https://en.wikipedia.org/wiki/Socrates), for whom everything had to be intelligible in order to be beautiful ([*The Birth of Tragedy*](#nietzsche-1872), 1872).
 
-**The aesthetic justification of the world.** The world is justified "only as an æsthetic phenomenon", says the same book, and not by morality, as its preface of 1886 adds. In a [notebook](#nietzsche-1870) of these years Nietzsche calls his philosophy an *inverted Platonism*: the further something is from what truly is, the more beautiful and the better it is. Its place in the philosophy of art is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**The aesthetic justification of the world.** The world is justified "only as an æsthetic phenomenon", says the same book, and not by morality, as its preface of 1886 adds. In a [notebook](#nietzsche-1870) of these years Nietzsche calls his philosophy an *inverted Platonism*: the further something is from what truly is, the more beautiful and the better it is. Its place in the philosophy of art is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 

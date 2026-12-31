@@ -35,7 +35,7 @@ To stay alive, a living thing has to take in matter and energy and give them off
 
 ## Signs of life in the air
 
-**Life detection from the atmosphere.** Even if a steady supply does not make a thing alive, it can leave traces from which one sees that life is there. The Earth's air holds oxygen and methane, two gases that react with each other. If both persist, something must be making them all the time. [Dian Hitchcock and James Lovelock](#hitchcock-1967) (1967) proposed to look for life on other planets in this way; the air of Mars and Venus has hardly anything left to react. Newer proposals are told under [a sign of life?](/positioning/subjects/a/assembly-theory/a-sign-of-life/), and what life does to a planet under [life and alive](/positioning/subjects/l/life/life-and-alive/).
+**Life detection from the atmosphere.** Even if a steady supply does not make a thing alive, it can leave traces from which one sees that life is there. The Earth's air holds oxygen and methane, two gases that react with each other. If both persist, something must be making them all the time. [Dian Hitchcock and James Lovelock](#hitchcock-1967) (1967) proposed to look for life on other planets in this way; the air of Mars and Venus has hardly anything left to react. Newer proposals are told under [assembly theory and the search for life](/positioning/subjects/a/assembly-theory/a-sign-of-life/), and what life does to a planet under [life and alive](/positioning/subjects/l/life/life-and-alive/).
 
 ---
 

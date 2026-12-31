@@ -60,7 +60,7 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 ## Art and philosophy
 
-**The end of art.** Art lets spirit appear to the senses. In its highest task it is for us "a thing of the past", Hegel held ([lectures on aesthetics](#hegel-1835), as quoted by [Stephen Houlgate](#houlgate-2024)). He did not mean that no more art would be made. But we no longer look for the highest truth in it, and turn to religion and philosophy. More is told under [the subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+**The end of art.** Art lets spirit appear to the senses. In its highest task it is for us "a thing of the past", Hegel held ([lectures on aesthetics](#hegel-1835), as quoted by [Stephen Houlgate](#houlgate-2024)). He did not mean that no more art would be made. But we no longer look for the highest truth in it, and turn to religion and philosophy. More is told under [aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
 **Philosophy and its history.** The systems of the past are for Hegel stages of one philosophy, each of which is kept in the next ([1833](#hegel-1833)). In his Logic, he said, there is no sentence of [Heraclitus](/positioning/persons/h/heraclitus/) that he has not taken up.
 
