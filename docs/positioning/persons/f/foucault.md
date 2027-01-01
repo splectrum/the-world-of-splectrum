@@ -89,4 +89,4 @@ summary: "Michel Foucault was a French philosopher and historian who asked how w
 
 ---
 
-See also: [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Power, critique and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)
+See also: [Critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Political power and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/)

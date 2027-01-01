@@ -60,7 +60,7 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 ## Art, language, technology
 
-**The work of art.** A work of art opens a world, Heidegger held in ["The Origin of the Work of Art"](#heidegger-1935) (1935–36). It lets people see for the first time how things stand for them, and so truth happens in it. He argued against an aesthetics that begins with the feelings of a subject before something beautiful ([Thomson](#thomson-2024), 2024). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**The work of art.** A work of art opens a world, Heidegger held in ["The Origin of the Work of Art"](#heidegger-1935) (1935–36). It lets people see for the first time how things stand for them, and so truth happens in it. He argued against an aesthetics that begins with the feelings of a subject before something beautiful ([Thomson](#thomson-2024), 2024). More is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 **Language** is for the later Heidegger not a tool, but that in which things first show themselves: "the house of Being" ([*Letter on Humanism*](#heidegger-1947), 1947). In *Being and Time* language still rested on a meaning that was there before the words. Later he held that without language there is no understanding of being, and that poetry shows most clearly what language does.
 
@@ -97,4 +97,4 @@ summary: "Martin Heidegger was a German philosopher who asked what it means to b
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/)

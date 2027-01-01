@@ -52,13 +52,13 @@ summary: "William James was an American psychologist and philosopher who describ
 
 ## One world or many
 
-**Pluralism** is the view that the world is many things partly joined, and not one whole ([*A Pluralistic Universe*](#james-1909a), 1909). It is "more like a federal republic than like an empire or a kingdom", James wrote. He put this forward as a hypothesis, against the *Absolute*, the single whole that includes everything, as [G. W. F. Hegel](/positioning/persons/h/hegel/) and [Francis Herbert Bradley](/positioning/persons/b/bradley/) had taught it. Such a world is still in the making for him, and new things come into it here and there. The whole never closes, he held: of every attempt to take in everything one has to say "ever not quite". More is told under [the dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) and [pluralism and its disputes](/positioning/subjects/p/pluralism/the-disputes/).
+**Pluralism** is the view that the world is many things partly joined, and not one whole ([*A Pluralistic Universe*](#james-1909a), 1909). It is "more like a federal republic than like an empire or a kingdom", James wrote. He put this forward as a hypothesis, against the *Absolute*, the single whole that includes everything, as [G. W. F. Hegel](/positioning/persons/h/hegel/) and [Francis Herbert Bradley](/positioning/persons/b/bradley/) had taught it. Such a world is still in the making for him, and new things come into it here and there. The whole never closes, he held: of every attempt to take in everything one has to say "ever not quite". More is told under [the kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/) and [pluralism and its disputes](/positioning/subjects/p/pluralism/the-disputes/).
 
 **Vicious intellectualism** is James's name for a mistake about concepts: to treat a name as if it excluded everything that it does not mention ([1909a](#james-1909a)). By this rule someone who has once been called a rider could never go on foot. He found the mistake in the arguments for the Absolute.
 
 **Radical empiricism** admits only what is experienced, and leaves out nothing that is experienced ([1912](#james-1912)). James's main point is that the relations between things are experienced as directly as the things. So no higher unity is needed to join them.
 
-**Pure experience.** Mind and matter are not two kinds of stuff, James argued in [1904](#james-1904). The same piece of experience is a thing in one context and a thought in another, just as the room in which one sits belongs both to the history of the house and to one's own life. This view is usually counted as *neutral monism*, a later name ([Leopold Stubenberg and Donovan Wishon](#stubenberg-2023)), and [Bertrand Russell](#russell-1921) took up a form of it. More is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
+**Pure experience.** Mind and matter are not two kinds of stuff, James argued in [1904](#james-1904). The same piece of experience is a thing in one context and a thought in another, just as the room in which one sits belongs both to the history of the house and to one's own life. This view is usually counted as *neutral monism*, a later name ([Leopold Stubenberg and Donovan Wishon](#stubenberg-2023)), and [Bertrand Russell](#russell-1921) took up a form of it. More is told under [where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
 ---
 
@@ -89,4 +89,4 @@ summary: "William James was an American psychologist and philosopher who describ
 
 ---
 
-See also: [Changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)
+See also: [Changing the world](/positioning/subjects/m/metaphilosophy/changing-the-world/) · [Process philosophy](/positioning/subjects/p/process-philosophy/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/)

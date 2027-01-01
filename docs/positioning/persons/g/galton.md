@@ -36,7 +36,7 @@ summary: "Francis Galton was an English polymath who made the differences betwee
 
 **Twin studies** compare twins in order to weigh nature against nurture, and Galton was the first to use them in this way ([David Burbridge](#burbridge-2001), 2001). He asked whether twins who are alike grow apart when they live differently, and whether unlike ones grow alike when they are brought up together. Nature is far stronger than nurture, he [concluded](#galton-1883), as long as the differences in nurture are no greater than among people of the same class in the same country.
 
-**The biometric approach** studies heredity by measurements on whole populations, without assuming how it works in the body. Galton began it, and Pearson and W. F. R. Weldon carried it on. How it came into conflict with the followers of Mendel is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**The biometric approach** studies heredity by measurements on whole populations, without assuming how it works in the body. Galton began it, and Pearson and W. F. R. Weldon carried it on. How it came into conflict with the followers of Mendel is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **The law of ancestral heredity** says how much each generation contributes on the average to a child: the two parents together a half, the four grandparents together a quarter, and so on ([1897](#galton-1897)). [Pearson](/positioning/persons/p/pearson/) later reworked the law.
 

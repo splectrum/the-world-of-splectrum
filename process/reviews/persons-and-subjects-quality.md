@@ -49,6 +49,19 @@ Nine aspects, each scored 1–5. The ninth, *Flow*, was added on 2026-12-29 (Jul
 - **2** the aspect needs substantial repair;
 - **1** the page fails the aspect.
 
+**A subject with several pages is also scored as a whole** (Jules, 2026-12-31). The page scores come first. Then the landing and all its pages are read in the order of the landing, as one text about one subject, and get one row of their own with the same nine aspects. The question is how well the landing and the pages hang together **as they are set up**. Whether the subject should have more, fewer or other pages is advice: it goes into the report under its own heading and costs no point. A review round improves the subject within the pages it has:
+- **1 Opening and form:** the landing introduces the whole subject, and its entries match what the pages hold. The titles are of one kind and, side by side, show what each page adds.
+- **2 Breadth:** the main ideas of the subject are there, wherever they stand. A gap that no single page shows counts here.
+- **3 Clarity:** somebody who does not know the field finds from the landing where each idea is told, and a term has one name and one meaning on all pages.
+- **4 Proportion:** across the pages a dispute or a side matter does not take up more room than the ideas.
+- **5 Neutral voice:** the set as a whole favours no side, also in its titles.
+- **6 Say it once:** each idea has one page within the subject, and the others point to it.
+- **7 References and links:** the pages link to each other where one needs the other, and a work has the same entry everywhere.
+- **8 Accuracy signals:** the pages do not contradict each other.
+- **9 Flow:** the pages follow on from each other. The first idea comes first, and each page takes up what the one before leaves open.
+
+The row for the whole is not the mean of the pages: good pages can make a poor subject. It has its own verdict by the same rule, and a subject is done when the whole and all its pages are fine. A subject inside a meta subject is scored as a whole by itself, and the meta subject once more when all its parts are done.
+
 **Verdict, from the lowest score of aspects 1–7 and 9.** Aspect 8 is reported beside the verdict and goes to research; it does not set the verdict.
 - **fine**: all of these 4 or 5;
 - **targeted fixes**: the lowest is 3;
@@ -87,12 +100,12 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 >
 > **Your pages.** [The list of files; the mechanics output for them (check.py, refchecks, slugs.md) by path.]
 >
-> **What to do.** Read each page in full and score the nine aspects. Grep the layer where an aspect needs it: say it once, half-states, contradictions, index entry. Judge by the rules, not by what the pages have in common. A clean page is a valid result; do not mark down to spread the scores. Do not check facts against sources: flag them.
+> **What to do.** Read each page in full and score the nine aspects. For a subject with several pages, then score the subject as a whole (see the rubric). Grep the layer where an aspect needs it: say it once, half-states, contradictions, index entry. Judge by the rules, not by what the pages have in common. A clean page is a valid result; do not mark down to spread the scores. Do not check facts against sources: flag them.
 >
 > **Output: a briefing.** Plain and concrete, for Jules to read in a few minutes.
 > 1. **The slice in one paragraph:** its overall quality, and the one thing to know.
 > 2. **Aspect averages:** a table (aspect · mean · lowest page), with one line on what drives each.
-> 3. **Scores:** one row per page: page · scores 1–9 · mean · verdict · the main fault in at most 20 words, quoting the page where it helps.
+> 3. **Scores:** one row per page, and one row per subject with several pages for the whole: page · scores 1–9 · mean · verdict · the main fault in at most 20 words, quoting the page where it helps.
 > 4. **Patterns:** per aspect where there is one, two or three examples with short exact quotes and the file.
 > 5. **Simple fixes:** punctuation, a doubled sentence, a broken label (nothing that touches wording or meaning), with file and exact text.
 > 6. **Accuracy flags:** with file and exact text.
@@ -101,6 +114,7 @@ Within a verdict, pages are ordered by the number of aspects below 5, then by th
 
 ## Tuning log
 
+- **2026-12-31, the subject as a whole** (Jules, at the first batch of subjects: "you need to score a multi-page subject on its totality, not just page per page"). A row for the whole, with the same nine aspects, so that it can be compared with a subject on one page. The setup of the pages is taken as given; advice on the number of pages goes into the report and is not acted on in the round (Jules, the same day). First used on the letter A.
 - **2026-12-29, trial with the nine aspects** (31 pages, two readers, one reading the list from the back). Same mark for Flow on 21 pages, one point apart on 10, never more; over all aspects 66 per cent the same, one case more than a point apart; same verdict on 25 pages, on the other six a step apart. So a single verdict can be a step off, and the pattern over many pages holds. 11 and 13 pages fine. Five lines that both found hard to apply were made clearer: 2 or 3 for Flow, the history of a school, one pointer for a section, questions and maxims as labels, and ideas told at equal length by two subjects. Models chosen for a piece and a landing. Cost: about 300,000 tokens for 31 pages and one reader.
 - **2026-12-29, in batches** (Jules): the review is run on the person pages first, letter by letter, and each batch is repaired before the next. Criteria stay frozen within a batch. After each batch the result goes to Jules, and the next batch starts only on Jules's word.
 - **2026-12-29, flow across the page** (Jules, on *Life and Energy*: "overall flow (across paragraphs) is not really great"). Two readers had given the page a 4 for flow, or better, since the anchors count notes and heavy blocks. The test of first sentences was added and the page rewritten.

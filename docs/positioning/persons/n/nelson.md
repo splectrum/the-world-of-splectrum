@@ -22,7 +22,7 @@ summary: "Richard R. Nelson was an American economist who described how firms ch
 
 **Routines** are the regular ways in which a firm does things. They are its memory, kept up by use, and they play the part of genes: they last, are passed on and are selected. A firm in trouble tries to improve its routines or copies those of others. Firms with better routines earn more and grow, and so their routines spread ([1982](#nelson-1982)).
 
-**Lamarckian change.** Firms change on purpose, in response to trouble, and pass on what they have learned. The authors therefore called their theory *Lamarckian* ([1982](#nelson-1982)), after the view that what is acquired in life is inherited. This view is told under [Lamarck and the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
+**Lamarckian change.** Firms change on purpose, in response to trouble, and pass on what they have learned. The authors therefore called their theory *Lamarckian* ([1982](#nelson-1982)), after the view that what is acquired in life is inherited. This view is told under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 **Competition through innovation.** From [Schumpeter](/positioning/persons/s/schumpeter/) the authors took the picture of competition as innovation under uncertainty, never at rest. Their approach, they wrote, could as well be called *neo-Schumpeterian* ([Fagerberg](#fagerberg-2003)).
 
@@ -71,4 +71,4 @@ summary: "Richard R. Nelson was an American economist who described how firms ch
 
 ---
 
-See also: [Economic and institutional change](/positioning/subjects/e/evolution/economic-change/)
+See also: [Evolutionary economics](/positioning/subjects/e/evolution/economic-change/)

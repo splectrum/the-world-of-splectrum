@@ -48,9 +48,9 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 ## Painting and flesh
 
-**Painting** shows how things become visible, Merleau-Ponty held. On his reading, Paul Cézanne tried to paint how the world comes to be seen, before we have sorted it into things (["Cézanne's Doubt"](#merleau-ponty-1948), 1945). In ["Eye and Mind"](#merleau-ponty-1961) (1961) he argued against [René Descartes](/positioning/persons/d/descartes/), who explained seeing as a work of thought. A painter can see and paint things, he answered, because the painter's body is of the same stuff as they are. The place of these essays in aesthetics is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Painting** shows how things become visible, Merleau-Ponty held. On his reading, Paul Cézanne tried to paint how the world comes to be seen, before we have sorted it into things (["Cézanne's Doubt"](#merleau-ponty-1948), 1945). In ["Eye and Mind"](#merleau-ponty-1961) (1961) he argued against [René Descartes](/positioning/persons/d/descartes/), who explained seeing as a work of thought. A painter can see and paint things, he answered, because the painter's body is of the same stuff as they are. The place of these essays in aesthetics is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
-**Flesh** (*la chair*) is his name for what body and world have in common. He did not mean a material, but an *element* in the old sense, as people once spoke of water or air ([*The Visible and the Invisible*](#merleau-ponty-1964), 1964). Whoever sees can be seen, and the hand that touches can be touched (*reversibility*). The two sides cross over into each other, and he called this crossing the *chiasm*. But they never coincide: a gap always remains between touching and being touched (*écart*). The place of the flesh in metaphysics is told under [where the stances combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
+**Flesh** (*la chair*) is his name for what body and world have in common. He did not mean a material, but an *element* in the old sense, as people once spoke of water or air ([*The Visible and the Invisible*](#merleau-ponty-1964), 1964). Whoever sees can be seen, and the hand that touches can be touched (*reversibility*). The two sides cross over into each other, and he called this crossing the *chiasm*. But they never coincide: a gap always remains between touching and being touched (*écart*). The place of the flesh in metaphysics is told under [where the branches combine](/positioning/subjects/m/metaphysics/where-the-stances-combine/).
 
 ---
 
@@ -86,4 +86,4 @@ summary: "Maurice Merleau-Ponty was a French philosopher for whom it is the livi
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/)

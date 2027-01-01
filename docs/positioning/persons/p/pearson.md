@@ -38,7 +38,7 @@ summary: "Karl Pearson was a British statistician who gave statistics some of it
 
 ## Heredity and eugenics
 
-**Biometry** is the study of living things by statistics. For Pearson evolution is a matter of whole populations, and has to be studied in the mass. With Weldon he led the *biometricians*. They held that selection works on small differences that pass into one another (*continuous variation*). The followers of [Mendel](/positioning/persons/m/mendel/), led by [William Bateson](/positioning/persons/b/bateson-w/), held that evolution goes by clear steps (*discontinuous variation*). How the two sides came together is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Biometry** is the study of living things by statistics. For Pearson evolution is a matter of whole populations, and has to be studied in the mass. With Weldon he led the *biometricians*. They held that selection works on small differences that pass into one another (*continuous variation*). The followers of [Mendel](/positioning/persons/m/mendel/), led by [William Bateson](/positioning/persons/b/bateson-w/), held that evolution goes by clear steps (*discontinuous variation*). How the two sides came together is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **The law of ancestral heredity** says how much, on the average, each generation of ancestors contributes to a child: the parents most, and each earlier generation less. Pearson took it over from Galton and reworked it ([1898](#pearson-1898)). He did not reject Mendel altogether, and saw that in some cases Mendel's rule leads to this law.
 

@@ -1,48 +1,43 @@
 ---
 layout: default
-lastmod: 2026-05-29
-title: "Schema resolution"
-description: "Avro schema resolution: reconciling writer and reader schemas by name, with defaults, aliases and type promotion, and the schema evolution it enables."
+lastmod: 2026-12-31
+title: "Avro Schema Resolution"
+description: "How Avro reads data written with an older or newer schema: matching by name, defaults, aliases, wider types, and which changes to a schema are safe."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Schema resolution
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Avro Schema Resolution
 
-# Schema resolution
+# Avro Schema Resolution
 
-Schema resolution is what makes Avro distinctive. Data is always written with one schema — the **writer's schema** — and read with another — the **reader's schema**. When the two differ, Avro reconciles them at read time according to a fixed set of rules. The two schemas are often the same, but they need not be, and the gap between them is exactly where schema evolution happens.
+Programs change, and with them the form of their data. A field is added or renamed, while old files remain and other programs have not yet been updated. This is called *schema evolution*. In Avro data is always written with one schema, the **writer's schema**, and read into another, the **reader's schema**. *Schema resolution* is the set of rules by which the reader gets from the one to the other.
 
-This is the mechanism [Martin Kleppmann](#kleppmann-2012) explains, in [Schema evolution in Avro, Protocol Buffers and Thrift](#kleppmann-2012) and in [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4); this page gives the shape and the [specification](#avro-spec) gives the exhaustive rules.
+---
 
-## Matching by name
+## Matching
 
-Avro matches record fields **by name**, not by position in the record and not by a numeric tag. This is the root of its evolution model. Because there are no tags in the [encoded bytes](/positioning/subjects/a/avro/schemas-and-encoding/), there is nothing to keep stable across versions except names — and fields may be reordered freely between writer and reader without consequence, since the reader locates each field by its name.
+**Matching by name.** Which field of the writer is which field of the reader? [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers) settles this by a number that stands beside each value and may never be given to another field ([Martin Kleppmann](#kleppmann-2012), 2012, compares the two byte by byte). The [bytes of Avro](/positioning/subjects/a/avro/schemas-and-encoding/) hold no such number. The reader has both schemas and looks for the same name in each. The order of the fields therefore does not matter, but their names do.
 
-The contrast with [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers) is sharp. There, every field carries a tag number that must never be reused or changed; the tag is the field's identity in the wire format. Avro moves that identity into the schema, where names live, and out of the data.
+**Fields on one side only.** If the writer has a field that the reader does not know, its value is passed over. If the reader expects a field that the writer did not have, it takes the *default* given for this field in its own schema. Without a default the reading fails. For this reason a new field should have one.
 
-## The resolution rules
+**Differing types.** A reader may expect a wider type than was written. An `int` can be read as a `long`, `float` or `double`, a `long` as a `float` or `double`, and a `float` as a `double`. The reverse is an error, since something could be lost. `string` and `bytes` can each be read as the other. If the data holds an enum name that the reader does not have, the default of the reader's enum is used, or the reading fails. In a union the reader takes the first of its types that matches what was written.
 
-When a reader reconciles a writer's record schema with its own:
+**Aliases** make it possible to rename a field, which matching by name would otherwise forbid. If the reader's schema calls a field `name` and lists `username` among its aliases, data written under the old name can still be read.
 
-- **A field in the writer but not the reader** is decoded and ignored. The reader does not need to know about data it has no place for.
-- **A field in the reader but not the writer** is filled from the reader's declared **default** value for that field. If the reader's schema gives no default, resolution fails — this is why adding a field safely means giving it a default.
-- **Reordered fields** resolve without issue, since matching is by name.
-- **Numeric and string promotion** is allowed in one direction: `int` promotes to `long`, `float`, or `double`; `long` to `float` or `double`; `float` to `double`; and `string` and `bytes` promote to each other. A reader expecting a wider type can read data written with a narrower one.
-- **Enums** resolve symbol by symbol; if the writer used a symbol absent from the reader's enum, the reader's declared enum **default** is used if present, otherwise resolution fails.
-- **Unions** resolve by finding, in the reader's union, the branch that matches the writer's selected branch, and resolving recursively.
+---
 
-## Aliases
+## Changing a schema
 
-Renaming is handled by **aliases**. A named type or field in the reader's schema may declare aliases — alternative names that the reader will treat as matching. A field renamed from `username` to `name` in a new reader schema can declare `"aliases": ["username"]`, and data written with the old name still resolves. Aliases map writer names onto reader names, letting a rename happen without breaking older data.
+**Compatible changes** are those that these rules can absorb. What counts as one depends on who changes first, the writer or the reader:
 
-## Schema evolution and compatibility
+- **backward compatible** is a change after which a new reader can read old data, such as removing a field, or adding one with a default;
+- **forward compatible** is a change after which an old reader can read new data, such as adding a field, or removing one that had a default;
+- **fully compatible** is a change that is both, such as adding or removing a field with a default.
 
-These rules together define what changes are safe. Adding a field with a default, removing a field, reordering fields, renaming via aliases, and widening a numeric type are all changes a reader can absorb. Whether a given change is safe depends on which side moves first, which is usually framed as a direction:
+**Finding the writer's schema.** All of this works only if the reader can get the exact schema with which the data was written. How it gets it depends on where the data is, and is told under [Avro files, messages and remote calls](/positioning/subjects/a/avro/protocols-and-containers/). Files and messages can then outlive the programs that wrote them, and not all programs have to be updated on the same day. Whether a new schema is compatible can also be checked before it is used, as a [schema registry](/positioning/subjects/a/avro/ecosystem/) does.
 
-- **Backward compatibility** — a new reader can read data written by an old writer.
-- **Forward compatibility** — an old reader can read data written by a new writer.
-- **Full compatibility** — both hold at once.
+The complete rules are in the [specification](#avro-spec). What such changes mean for a large system is told in Kleppmann's [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4).
 
-Because Avro carries the writer's schema with the data, the reader always has both schemas available to resolve. This is the property that lets long-lived data files and long-running message streams survive schema change without coordinated, simultaneous upgrades. The compatibility checking built on top of these rules — enforced ahead of time rather than discovered at read time — is where systems like the [Confluent Schema Registry](/positioning/subjects/a/avro/ecosystem/) enter.
+---
 
 ## References
 

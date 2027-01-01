@@ -18,7 +18,7 @@ summary: "Herbert Marcuse was a German-American philosopher who argued that rich
 
 ## Thinking against what is
 
-**Critical theory** is the programme of the Frankfurt School, which joins philosophy with research on society and wants to help people become free ([Robin Celikates and Jeffrey Flynn](#celikates-2023)). Marcuse belonged to its first generation. The place of critical theory among theories of power is told under [the critique of power](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/).
+**Critical theory** is the programme of the Frankfurt School, which joins philosophy with research on society and wants to help people become free ([Robin Celikates and Jeffrey Flynn](#celikates-2023)). Marcuse belonged to its first generation. The place of critical theory among theories of power is told under [political power and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/).
 
 **Negative thinking** measures what is by what it could be, and is therefore able to say no ([*Reason and Revolution*](#marcuse-1941), 1941). Marcuse found it in [G. W. F. Hegel](/positioning/persons/h/hegel/) and [Karl Marx](/positioning/persons/m/marx/). In a preface of 1960 he feared that it was being lost.
 

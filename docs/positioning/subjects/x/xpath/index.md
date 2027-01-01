@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "XPath (XML Path Language)"
-description: "XPath, the XML Path Language for navigating tree-structured documents: location paths of steps along axes that select nodes, grown into a query language."
+description: "XPath, the XML Path Language, a small language for pointing to places in a document built like a tree: what it was made for, and its versions."
 index_name: "XPath"
 field: "query language, software engineering"
 summary: "XPath is a language for finding and selecting parts of tree-structured documents, such as those written in XML."
@@ -14,21 +14,33 @@ summary: "XPath is a language for finding and selecting parts of tree-structured
 
 {% include subject-summary.html %}
 
-The organising idea of XPath is the location path: navigation expressed as steps along **axes**. `/catalog/book/title` reads like a file path, but the model beneath is richer — each step chooses an **axis** (which direction to move: child, descendant, ancestor, parent, sibling, attribute, self…), a **node test** (which nodes to keep), and optional **predicates** (conditions). XPath turns "where in this structure" into a precise, composable expression.
+"The titles of all books in the catalogue that cost less than ten euros." **XPath** (*XML Path Language*) is a small language for saying such things to a computer. It points to places in a document that is built like a tree, with parts inside parts, as a book has chapters, chapters have sections and sections have paragraphs. `/catalog/book[price < 10]/title` means: go to the catalogue, in it to the books whose price is less than ten, and in each of these to the title. It is a [domain-specific language](/positioning/subjects/d/domain-specific-languages/), made for one task and mostly used inside other languages.
 
-## Origin
+---
 
-XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](#clark-1999) and [Steven DeRose](#clark-1999) as editors, to serve two specifications at once: [XSLT](https://en.wikipedia.org/wiki/XSLT) (transforming XML) and [XPointer](https://en.wikipedia.org/wiki/XPointer) (addressing into XML). [XPath 1.0](#clark-1999) (1999) remains widely used, and is the version built into browsers; [2.0](#berglund-2007) (2007) realigned it onto a sequence-based data model shared with [XQuery](https://en.wikipedia.org/wiki/XQuery), and [3.0](#robie-2014) (2014) / [3.1](#robie-2017) (2017) extended it further — the arc from a compact path syntax to a full, typed query language.
+## How it works and what it is used for
 
-## Pages
+**[The XPath navigation model](/positioning/subjects/x/xpath/the-model/).** How can one find one's way in a tree? Steps, directions and conditions, what comes out in the end, and where one easily goes wrong.
 
-- [The navigation model](/positioning/subjects/x/xpath/the-model/) — location paths and steps, the axis/node-test/predicate structure, the compact and full syntaxes, and what a path yields.
-- [Addressing and influence](/positioning/subjects/x/xpath/addressing-and-influence/) — directions and conditions in a path, XPointer, the later versions, CSS selectors as an older neighbour, and JSONPath, which took up XPath's idea.
+**[XPath in use](/positioning/subjects/x/xpath/addressing-and-influence/).** What is it used for? Pointing into a document, testing websites, asking questions of data. What are its dangers, how fast can it be, and what are its relatives?
 
-## Persons
+---
 
-- [James Clark](/positioning/persons/c/clark/) — co-editor of the XPath 1.0 specification.
-- [Steven DeRose](/positioning/persons/d/derose/) — co-editor of XPath 1.0 and of the `xpointer()` scheme of XPointer; descriptive markup, XML, and hypertext.
+## What it was made for
+
+**XML.** The *Extensible Markup Language* is a way of writing down documents and data so that the parts are named: `<title>Moby-Dick</title>`. It has been used for books, invoices, office documents and much else.
+
+**XSLT and XPointer.** One language, *XSLT*, turns such documents into others, for example into web pages, and has to say which part is to be changed into what. Another, *XPointer*, was to let a link lead to a place inside a document. Both needed a way of pointing. So one was made for both in 1999, edited by [James Clark](/positioning/persons/c/clark/) and [Steven DeRose](/positioning/persons/d/derose/) ([XPath 1.0](#clark-1999)).
+
+---
+
+## Versions
+
+**XPath 1.0** (1999) finds parts of a document, and can count and compare a little. It is still the version most widely built in, in browsers for example, though it is no longer looked after.
+
+**XPath 2.0 and 3.** The later versions ([2007](#berglund-2007), [2014](#robie-2014), [2017](#robie-2017)) made of it a language in which one can calculate. They are the core of *XQuery*, a language for asking questions of large collections of documents. What changed is told under [the navigation model](/positioning/subjects/x/xpath/the-model/#what-a-path-yields).
+
+---
 
 ## References
 
@@ -39,4 +51,4 @@ XPath was defined by the [W3C](https://www.w3.org/) in 1999, with [James Clark](
 
 ---
 
-See also: [URI](/positioning/subjects/u/uri/) · [Domain-Specific Languages](/positioning/subjects/d/domain-specific-languages/)
+See also: [URI](/positioning/subjects/u/uri/)

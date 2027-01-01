@@ -26,7 +26,7 @@ summary: "Émile Durkheim was a French sociologist, one of the founders of the s
 
 **Collective representations** are the ideas and symbols in which a group thinks ([1898](#durkheim-1898)). They arise from the association of individuals, and not from any of them singly. For this reason, he argues, sociology cannot be reduced to psychology.
 
-**Emergence** means that a whole has properties which its parts, taken singly, do not have. The word is not Durkheim's, but [R. Keith Sawyer](#sawyer-2002) (2002) finds the idea running through his whole work. What is meant by the word in sociology is told under [the types](/positioning/subjects/e/emergence/the-types/).
+**Emergence** means that a whole has properties which its parts, taken singly, do not have. The word is not Durkheim's, but [R. Keith Sawyer](#sawyer-2002) (2002) finds the idea running through his whole work. What is meant by the word in sociology is told under [the meanings of emergence](/positioning/subjects/e/emergence/the-types/).
 
 ---
 

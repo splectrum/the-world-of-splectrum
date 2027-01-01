@@ -36,7 +36,7 @@ summary: "Edmund Husserl was a German philosopher, born in Moravia, who founded 
 
 **The phenomenological reduction** is the next step: one goes back from the world to how it is given to consciousness. What seemed to be just there then shows itself as something to which consciousness contributes (*constitution*).
 
-**Transcendental idealism** is Husserl's view that the world has its meaning for a consciousness. This does not mean that the world is in the mind: a material thing, he wrote, is something wholly different from an experience. But between consciousness and reality there "yawns a veritable abyss of sense" ([*Ideas I*](#husserl-1913), §49). Consciousness exists for him absolutely, and the world only in relation to it. For some of his readers only the meaning of the world depends on consciousness here, and for others its being too ([Zahavi](#zahavi-2025)). Many of his early followers refused the step. What they did instead is told under [the disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) of metaphysics.
+**Transcendental idealism** is Husserl's view that the world has its meaning for a consciousness. This does not mean that the world is in the mind: a material thing, he wrote, is something wholly different from an experience. But between consciousness and reality there "yawns a veritable abyss of sense" ([*Ideas I*](#husserl-1913), §49). Consciousness exists for him absolutely, and the world only in relation to it. For some of his readers only the meaning of the world depends on consciousness here, and for others its being too ([Zahavi](#zahavi-2025)). Many of his early followers refused the step. What they did instead is told under [phenomenology](/positioning/subjects/p/phenomenology/).
 
 **Philosophy as rigorous science.** Philosophy should become a science of its own kind, Husserl held, which describes how things are given to consciousness. In ["Philosophy as Rigorous Science"](#husserl-1911) (1911) he argued against a philosophy that takes its method from the natural sciences (*naturalism*), since consciousness is not one object among others in nature, but that for which there are objects at all. He also argued against a philosophy that dissolves everything into history (*historicism*), and here he turned against [Wilhelm Dilthey](/positioning/persons/d/dilthey/).
 
@@ -90,4 +90,4 @@ summary: "Edmund Husserl was a German philosopher, born in Moravia, who founded 
 
 ---
 
-See also: [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)
+See also: [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [Philosophy and the sciences](/positioning/subjects/m/metaphilosophy/philosophy-and-the-sciences/)

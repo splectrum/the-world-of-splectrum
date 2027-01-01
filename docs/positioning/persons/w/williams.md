@@ -69,4 +69,4 @@ summary: "George C. Williams was an American biologist who asked what may rightl
 
 ---
 
-See also: [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [The course of a life](/positioning/subjects/l/life/the-course-of-a-life/)
+See also: [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/) · [The course of a life](/positioning/subjects/l/life/the-course-of-a-life/)

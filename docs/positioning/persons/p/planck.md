@@ -38,7 +38,7 @@ summary: "Max Planck was a German physicist who brought the quantum into physics
 
 **The second law.** Processes such as friction cannot be completely undone: entropy only grows. This, he says in his [Leiden lecture](#planck-1908), has nothing to do with what we are able to do. The second law was Planck's main subject until about 1905. He first took the law to hold without exception. From 1900 he used Boltzmann's link between entropy and probability, but accepted only about 1912 that entropy can, very improbably, also decrease ([Kragh](#kragh-2000)).
 
-**S = k log W.** That the entropy of a state goes with the number of ways in which it can be realised was Boltzmann's idea. Planck was the first to write it in this form, and to introduce the constant *k*, which now bears Boltzmann's name ([Kragh](#kragh-2000); [Nobel lecture](#planck-1920)). Its place in physics is told under [what entropy is](/positioning/subjects/t/thermodynamics/what-entropy-is/).
+**S = k log W.** That the entropy of a state goes with the number of ways in which it can be realised was Boltzmann's idea. Planck was the first to write it in this form, and to introduce the constant *k*, which now bears Boltzmann's name ([Kragh](#kragh-2000); [Nobel lecture](#planck-1920)). Its place in physics is told under [entropy in thermodynamics](/positioning/subjects/t/thermodynamics/what-entropy-is/).
 
 ---
 

@@ -24,7 +24,7 @@ summary: "William Connolly was an American political theorist who asked how peop
 
 **Agonistic respect** is respect between opponents who each grant that their own deepest belief can be contested, and that they need the other. It asks for more than tolerance. Connolly applied it to himself. He did not believe in a god, and wrote that there is much to be said for this, but that it can probably never be proved ([1999b](#connolly-1999b)).
 
-With this he belongs to *agonism*, the family of theories for which conflict is a part of democracy and not a fault in it. How his version differs from others is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+With this he belongs to *agonism*, the family of theories for which conflict is a part of democracy and not a fault in it. How his version differs from others is told under [unity and diversity in political philosophy](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 

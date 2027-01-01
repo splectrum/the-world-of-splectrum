@@ -51,4 +51,4 @@ summary: "Alexander Gottlieb Baumgarten was a German philosopher who gave aesthe
 
 ---
 
-See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [The subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/)
+See also: [The standing of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/) · [Aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/)

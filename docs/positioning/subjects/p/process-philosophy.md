@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Process philosophy"
-description: "Process philosophy: change before substance. Heraclitus, Bergson, Whitehead's actual occasions, Rescher and Seibt, and Strawson's case for bodies."
+description: "Process philosophy: change before things, lived time, events, what a process is, organisms and physics, and whether we need things first."
 index_name: "Process philosophy"
 field: "philosophy"
 summary: "Process philosophy starts from change and activity, and asks how lasting things come out of them."
@@ -14,65 +14,71 @@ summary: "Process philosophy starts from change and activity, and asks how lasti
 
 {% include subject-summary.html %}
 
-**Substance metaphysics** holds that what is basic is things, which stay the same while they change. For process philosophy it is the other way round: activity is basic, and what lasts is what has to be explained. Johanna Seibt calls substance metaphysics "the dominant research paradigm in the history of Western philosophy since Aristotle" ([2022](#seibt-2022)), and describes process philosophy not as a school: what unites it today, she says, is the aim of revising such long-standing habits of thought.
+The water in a river is never the same, and yet it is the same river. The people in a queue change, and the queue is still there. **Process philosophy** holds that a stone or a person is like this too, only slower or more intricate: what lasts is something that goes on. The more common view in Western philosophy starts from things that stay the same while they change (*substance metaphysics*). Here activity comes first, and that something lasts is what has to be explained. It is a family of views and not a school, and reaches from [Heraclitus](/positioning/persons/h/heraclitus/) to [Henri Bergson](/positioning/persons/b/bergson/) and [Alfred North Whitehead](/positioning/persons/w/whitehead/) in the twentieth century ([Johanna Seibt](#seibt-2022), 2022).
 
 ---
 
-## Antiquity and other traditions
+## Change before things
 
-**[Heraclitus](/positioning/persons/h/heraclitus/)** is often named as the first: "On those stepping into rivers staying the same other and other waters flow" (B12, tr. [Graham](#graham-2023)). On Daniel Graham's reading, something can last precisely because it changes. Plato has him say "that all things move and nothing remains still" ([*Cratylus*](#plato-1926) 402a), the doctrine of **flux**, often summed up in the slogan *panta rhei*, "everything flows" ([Seibt](#seibt-2022)). Graham thinks this doctrine more than Heraclitus said, and [Jonathan Barnes](#barnes-1982) holds to Plato's reading. [Parmenides](/positioning/persons/p/parmenides/), usually read as denying all change, stands at the other extreme.
+**Flux.** "On those stepping into rivers staying the same other and other waters flow", wrote [Heraclitus](/positioning/persons/h/heraclitus/) (B12). Something can last because it changes, on Daniel Graham's [reading](#graham-2023): a river that stood still would be a pond. [Plato](#plato-1926) ascribed to him more than this, that everything moves and nothing stays (*Cratylus* 402a). At the other end stands [Parmenides](/positioning/persons/p/parmenides/), who is mostly read as denying all change.
 
-**[Aristotle](/positioning/persons/a/aristotle/)** distinguished doings that are complete at every moment, such as seeing, from those that are not finished until their end is reached, such as building a house ([*Metaphysics*](#aristotle-1928b) IX.6), a distinction later process philosophers use ([Seibt](#seibt-2022)).
+**Dependent arising.** For Buddhists everything comes about through other things and passes away again. So there is no lasting self either. This is told under [Madhyamaka](/positioning/subjects/m/madhyamaka/).
 
-Many Buddhists and Taoists begin with change; for Buddhists everything arises in dependence on other things and there is no lasting self ([J. R. Hustwit](#hustwit-iep) counts both). See [Madhyamaka](/positioning/subjects/m/madhyamaka/).
+**Two kinds of doing.** Building a house is finished when the house stands. Seeing is complete at every moment and can go on. [Aristotle](/positioning/persons/a/aristotle/) drew this line ([*Metaphysics*](#aristotle-1928b) IX.6), and process philosophers use it: some processes lead to an end, others simply go on ([Seibt](#seibt-2022), 2022).
 
-Seibt also counts [Hegel](/positioning/persons/h/hegel/), for whom one concept passes into the next; [Schelling](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling) objected that Hegel describes the forms and not the force that drives them.
-
----
-
-## Bergson and the pragmatists
-
-For [Henri Bergson](/positioning/persons/b/bergson/) time as we live it is **duration**, in which states flow into one another like the notes of a tune; practical thought takes snapshots of it, as a film camera does, and takes the world to consist of them. "There are changes, but no things that change; change needs no support" ([1911](#bergson-1911)). [Bertrand Russell](#russell-1912) (1912) attacked this as "an anti-intellectual philosophy".
-
-For [Peirce](/positioning/persons/p/peirce/) even the laws of nature have evolved ([1891](#peirce-1891)). [James](/positioning/persons/j/james/) described consciousness as a **stream** ([1890](#james-1890)) and reality as "still in the making" ([1907](#james-1907)), and [Dewey](/positioning/persons/d/dewey/) wrote that every existence is an event ([1925](#dewey-1925)). What else they held is told under [pragmatism](/positioning/subjects/p/pragmatism/). [Samuel Alexander](/positioning/persons/a/alexander-s/) and [C. Lloyd Morgan](/positioning/persons/m/morgan-cl/) asked how new things arise in evolution (**emergent evolution**; [Seibt](#seibt-2022)).
+**Dialectic.** The bud gives way to the blossom, and the blossom to the fruit. Each seems to deny the one before, and the plant is all of them. In this way what is true is for [Hegel](/positioning/persons/h/hegel/) ([1807](#hegel-1807)) the whole movement and not one stage of it. He describes at best what such a movement has to look like, objected Schelling, and does not explain what drives it ([Seibt](#seibt-2022), 2022).
 
 ---
 
-## Whitehead
+## Time and becoming
 
-[Alfred North Whitehead](/positioning/persons/w/whitehead/) ([1929](#whitehead-1929)) built the best-known system. The world consists of momentary happenings, **actual occasions**, each of which takes up what has gone before (**prehension**), makes of it something of its own and perishes, to be taken up in turn: "The many become one, and are increased by one." The principle by which such new unities arise he calls **creativity**, and a lasting thing such as a stone is a **society** of occasions that share a pattern. See [philosophy of organism](/positioning/subjects/p/philosophy-of-organism/).
+**Duration.** The notes of a tune run into one another, and none stands alone. So it is with time as we live it, held [Henri Bergson](/positioning/persons/b/bergson/). For practical ends we take snapshots of it, as a film camera does, and then believe that the world consists of such pictures. "There are changes, but no things that change" ([1911](#bergson-1911)). [Bertrand Russell](#russell-1912) (1912) found that this philosophy sets instinct above thought, and called it "anti-intellectual".
 
-**Process theology.** For [Charles Hartshorne](#hartshorne-1948) (1948) God changes: what happens to us affects God, who persuades and does not force, so that evil is not God's doing. David Basinger objects that sometimes one ought to use force ([Donald Viney](#viney-2026) surveys the dispute). [Donald Sherburne](#sherburne-1967) (1967) wanted Whitehead without God.
+**The stream of consciousness.** Thoughts too do not come in separate pieces but flow, held [William James](/positioning/persons/j/james/) ([1890](#james-1890)). For him reality as a whole is "still in the making" ([1907](#james-1907)).
 
-[Gilles Deleuze](/positioning/persons/d/deleuze/) and [Isabelle Stengers](/positioning/persons/s/stengers/) took Whitehead up in French-language philosophy, Stengers in a whole book on him.
-
----
-
-## Without Whitehead
-
-For [Nicholas Rescher](#rescher-1996) (1996) a process is what we commonly call one, something that happens in an ordered succession of steps, and a person is a process too. [Wilfrid Sellars](/positioning/persons/s/sellars/) held that to see blue is not to have a blue item in the mind: one senses *bluely*, and this is something that goes on. In late lectures he sketched an ontology of **absolute processes**, which are not the doings of any thing ([1981](#sellars-1981); [Seibt](#seibt-2022)).
-
-Grammar marks a difference too. We ask *how much* water and *how many* chairs (**mass** and **count** nouns); likewise how much someone slept and how many times someone arrived. Processes behave in our reasoning like stuffs, events like things ([Alexander Mourelatos](#mourelatos-1978), 1978).
+**Laws that evolve.** If everything changes, why not the laws of nature? They are habits that the world has taken on in the course of time, held [Charles Peirce](/positioning/persons/p/peirce/) ([1891](#peirce-1891)). How new things such as life and mind arise in evolution is told under [emergence](/positioning/subjects/e/emergence/).
 
 ---
 
-## The case for things
+## Whitehead and process theology
 
-[P. F. Strawson](#strawson-1959) (1959) argues that to talk about something we must be able to identify it again, which needs a framework of things that persist; a bang is over at once. So material bodies are the **basic particulars**, and we can speak of happenings only by way of them. Seibt replies that fires and whirlwinds persist and can be pointed to, and that even if we need bodies, it remains open whether a body is not itself a process; her reply, she says, keeps process philosophy in the running.
+**Actual occasions.** The world consists of short events, held [Alfred North Whitehead](/positioning/persons/w/whitehead/) ([1929](#whitehead-1929)). Each takes up what went before, makes of it something of its own, and is over, to be taken up in its turn. A stone is a long row of such events that hand on one pattern. This is told under [philosophy of organism](/positioning/subjects/p/philosophy-of-organism/).
 
----
-
-## Organisms and physics
-
-[Daniel Nicholson and John Dupré](#nicholson-2018) (2018) argue that an organism, which feeds, grows and cannot live without others, is a network of interacting processes, and that whether it counts as the same depends on the time span considered (as [Seibt](#seibt-2022) reports). [David Wiggins](#wiggins-2016) (2016) grants processes but holds that there are also continuants that persist, and that one can say which, even with slime moulds. [Christopher Austin](#austin-2020) (2020) argues that to say which process is a given animal one needs what the old doctrine called substance.
-
-In physics, too, Seibt holds, the smallest constituents cannot be counted like things. On [Karen Barad](#barad-2007)'s **agential realism** (2007) separate entities arise only within particular experimental arrangements.
+**Process theology.** Can God change? If God loves us, then what happens to us must make a difference to God, held [Charles Hartshorne](#hartshorne-1948) (1948). Such a God persuades and does not force, and so evil is not God's doing. But sometimes one ought to use force, objects David Basinger, as when one pulls a child back from the road ([Viney](#viney-2026), 2026). [Donald Sherburne](#sherburne-1967) (1967) wanted to keep Whitehead's system without God.
 
 ---
 
-## Direction and progress
+## What is a process?
 
-Process philosophers disagree about whether the world is heading anywhere. Rescher distinguishes those for whom it has a goal, as for [Teilhard de Chardin](#teilhard-1955), from those for whom it merely goes on, with others holding that on the whole it improves though everything passes. Seibt doubts that this can be shown.
+**Order in time.** A process is a series of steps of which each prepares the next, as in baking bread. In this everyday sense [Nicholas Rescher](#rescher-1996) (1996) built a process philosophy without Whitehead's system. What makes it the same process is its pattern and not its material.
+
+**Processes without a doer.** "It is raining." Who or what rains? Not every activity is the activity of something. To see blue is not to have a blue thing in the mind either, held [Wilfrid Sellars](/positioning/persons/s/sellars/). One senses *bluely*, and this is something that goes on. In late lectures he sketched a world of such *absolute processes* ([1981](#sellars-1981)).
+
+**How much or how many?** We ask how much water there is, and how many chairs. In the same way we ask how much somebody slept, and how many times somebody arrived. So grammar treats some of what happens like stuff and some like things, showed [Alexander Mourelatos](#mourelatos-1978) (1978). Processes are of the first kind and events of the second.
+
+**What then is a person?** On this view someone is not a thing that *has* experiences and deeds, but how these hang together over time, as the notes make the tune ([Seibt](#seibt-2022), 2022). Who then made the promise last year that is to be kept today, one may object? The same going-on, is the answer, as it is the same river that burst its banks last year.
+
+---
+
+## In biology and physics
+
+**Organisms.** The matter of a body is replaced in the course of the years, and a caterpillar becomes a butterfly. No animal lives without the bacteria in it. So an organism is better understood as a process that keeps itself stable than as a thing, argue [Daniel Nicholson and John Dupré](#nicholson-2018) (2018). Then one must say which process is this animal and not another, objects [Christopher Austin](#austin-2020) (2020), and for that one needs what used to be called its substance. There are processes, grants [David Wiggins](#wiggins-2016) (2016), but there are also things that go through them.
+
+**Physics.** I have two euros in the bank and spend one. Which of the two was it? The question makes no sense. In much the same way the smallest parts of the world cannot be told apart as marbles can, holds [Seibt](#seibt-2022) (2022), and so they are badly described as things. For [Karen Barad](#barad-2007) (2007) there are no separate things at all before one sets up an experiment that separates them.
+
+---
+
+## Do we need things first?
+
+**Basic particulars.** To talk about something, you and I must be able to find it again. A bang is over at once, and we find it only by way of things that last: the bang *of that door*. So things come first in our thought, argued [P. F. Strawson](#strawson-1959) (1959). A fire or a whirlwind can be found again too, replies [Seibt](#seibt-2022) (2022). And even if we need lasting bodies to talk at all, a body may still be a process.
+
+**What is gained?** Whoever begins with finished things has to explain how anything new comes about, and how life and mind could arise. Whoever begins with activity has to explain only why some of it is so steady, say process philosophers. Which of the two one takes as basic is for Seibt in the end a question of which explains more.
+
+---
+
+## Is the world going somewhere?
+
+If everything is on its way, is it on its way to something? Process philosophers are divided ([Seibt](#seibt-2022), 2022). For [Pierre Teilhard de Chardin](#teilhard-1955) (1955) evolution runs towards a goal. For Bergson and Whitehead it makes new things, and which ones is not laid down beforehand.
 
 ---
 
@@ -81,12 +87,10 @@ Process philosophers disagree about whether the world is heading anywhere. Resch
 - <span id="aristotle-1928b"></span>**[Aristotle](/positioning/persons/a/aristotle/)**. [*Metaphysics*](https://archive.org/details/worksofaristotle0008wdro_z2x3), I.3, IV.3, IV.5, IX.6. Trans. W. D. Ross, in J. A. Smith and W. D. Ross (eds), *The Works of Aristotle*, vol. 8, 2nd edition. Oxford: Clarendon Press, 1928.
 - <span id="austin-2020"></span>**Austin, Christopher J.** (2020). [Organisms, activity, and being: on the substance of process ontology](https://doi.org/10.1007/s13194-020-0278-0). *European Journal for Philosophy of Science* 10(2).
 - <span id="barad-2007"></span>**[Barad, Karen](https://en.wikipedia.org/wiki/Karen_Barad)** (2007). [*Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning*](https://doi.org/10.1215/9780822388128). Durham, NC: Duke University Press.
-- <span id="barnes-1982"></span>**[Barnes, Jonathan](https://en.wikipedia.org/wiki/Jonathan_Barnes)** (1982). *The Presocratic Philosophers*. London: Routledge & Kegan Paul.
 - <span id="bergson-1911"></span>**[Bergson, Henri](/positioning/persons/b/bergson/)** (1911). [*La Perception du changement*](https://archive.org/details/perceptionchange00berguoft). Oxford: Clarendon Press.
-- <span id="dewey-1925"></span>**[Dewey, John](/positioning/persons/d/dewey/)** (1925). [*Experience and Nature*](https://archive.org/details/experiencenature00dewe_0). Chicago: Open Court.
 - <span id="graham-2023"></span>**Graham, Daniel W.** (2023). [Heraclitus](https://plato.stanford.edu/entries/heraclitus/). *Stanford Encyclopedia of Philosophy* (first published 8 February 2007; substantive revision 8 December 2023).
 - <span id="hartshorne-1948"></span>**[Hartshorne, Charles](https://en.wikipedia.org/wiki/Charles_Hartshorne)** (1948). *The Divine Relativity*. New Haven: Yale University Press.
-- <span id="hustwit-iep"></span>**Hustwit, J. R.** (n.d.). [Process philosophy](https://iep.utm.edu/processp/). *Internet Encyclopedia of Philosophy*.
+- <span id="hegel-1807"></span>**[Hegel, Georg Wilhelm Friedrich](/positioning/persons/h/hegel/)** (1807). *System der Wissenschaft. Erster Theil, die Phänomenologie des Geistes* (*Phenomenology of Spirit*). Bamberg and Würzburg: Joseph Anton Goebhardt. Quoted from [*The Phenomenology of Mind*](https://archive.org/details/cu31924097557171), tr. J. B. Baillie, 2 vols. London: Swan Sonnenschein, 1910.
 - <span id="james-1890"></span>**[James, William](/positioning/persons/j/james/)** (1890). [*The Principles of Psychology*](https://www.gutenberg.org/ebooks/57628), 2 vols ([vol. 2](https://www.gutenberg.org/ebooks/57634)). New York: Henry Holt.
 - <span id="james-1907"></span>**[James, William](/positioning/persons/j/james/)** (1907). [*Pragmatism: A New Name for Some Old Ways of Thinking*](https://archive.org/details/pragmatismnewnam00jame). New York: Longmans, Green.
 - <span id="mourelatos-1978"></span>**Mourelatos, Alexander P. D.** (1978). [Events, processes, and states](https://doi.org/10.1007/BF00149015). *Linguistics and Philosophy* 2(3): 415–434.

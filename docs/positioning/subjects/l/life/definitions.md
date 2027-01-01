@@ -75,7 +75,7 @@ On another family of definitions, what lives acts, and does not only have things
 
 **Okasha's objection.** Very often *agency* seems "no more than a fancy synonym" for the way in which living things adjust to what they meet, finds [Samir Okasha](#ball-2026) (2026). To say that they are agents is one thing, he holds, and to say that they behave *as if* they were is another.
 
-Whether to live is also to know is told under [cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/).
+Whether to live is also to know is told under [how far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/).
 
 ---
 

@@ -54,7 +54,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 
 ## Art
 
-**Art as experience.** Sometimes an experience runs its course and comes to fulfilment, a meal or a conversation for example, and then we speak of *an* experience. In every such experience there is for Dewey something aesthetic, and art makes it clearer and more intense. He therefore objected to a view that shuts art up in museums, away from ordinary life ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). More is told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**Art as experience.** Sometimes an experience runs its course and comes to fulfilment, a meal or a conversation for example, and then we speak of *an* experience. In every such experience there is for Dewey something aesthetic, and art makes it clearer and more intense. He therefore objected to a view that shuts art up in museums, away from ordinary life ([*Art as Experience*](#dewey-1934), 1934; [Leddy and Puolakka](#leddy-2025)). More is told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 ---
 
@@ -62,7 +62,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 
 **Knowledge and freedom.** [Bertrand Russell](/positioning/persons/r/russell/) ([1919](#russell-1919)) objected that knowledge opens a way out of our own concerns, and that instrumentalism closes it again and leaves us with a man-made world. Dewey held that a thing cut off from every relation to us could not be an object of knowledge at all ([Field](#field-iep)).
 
-**Metaphysics.** [Richard Rorty](/positioning/persons/r/rorty/) praised the Dewey who frees us from old problems and regretted the one who built a theory of experience ([1982](#rorty-1982)). Others defend this theory, which is his metaphysics. Whether pragmatism can do without the notion of experience is still argued ([Legg and Hookway](#legg-2024)); the wider story is told under [pragmatism](/positioning/subjects/p/pragmatism/).
+**Metaphysics.** [Richard Rorty](/positioning/persons/r/rorty/) praised the Dewey who frees us from old problems and regretted the one who built a theory of experience ([1982](#rorty-1982)). Others defend this theory, which is his metaphysics: it is of a new kind, answers [Jim Garrison](#garrison-2005) (2005), a map that helps us to criticise and improve the way we live ([Hildebrand](#hildebrand-2024)). Whether pragmatism can do without the notion of experience is still argued ([Legg and Hookway](#legg-2024)); the wider story is told under [pragmatism](/positioning/subjects/p/pragmatism/).
 
 ---
 
@@ -83,6 +83,7 @@ summary: "John Dewey was an American pragmatist philosopher for whom knowing is 
 - <span id="dewey-1949"></span>**Dewey, John** and [Arthur F. Bentley](https://en.wikipedia.org/wiki/Arthur_F._Bentley) (1949). *Knowing and the Known*. Boston: Beacon Press.
 - <span id="festenstein-2023"></span>**Festenstein, Matthew** (2023). [Dewey's Political Philosophy](https://plato.stanford.edu/entries/dewey-political/). *Stanford Encyclopedia of Philosophy* (first published 9 February 2005; substantive revision 9 February 2023).
 - <span id="field-iep"></span>**Field, Richard** (n.d.). [John Dewey](https://iep.utm.edu/john-dewey/). *Internet Encyclopedia of Philosophy*.
+- <span id="garrison-2005"></span>**Garrison, Jim** (2005). [Dewey on metaphysics, meaning making, and maps](https://doi.org/10.2979/tra.2005.41.4.818). *Transactions of the Charles S. Peirce Society* 41(4): 818–844.
 - <span id="hildebrand-2024"></span>**Hildebrand, David** (2024). [John Dewey](https://plato.stanford.edu/entries/dewey/). *Stanford Encyclopedia of Philosophy* (first published 1 November 2018; substantive revision 31 March 2024).
 - <span id="leddy-2025"></span>**Leddy, Tom** and Kalle Puolakka (2025). [Dewey's Aesthetics](https://plato.stanford.edu/entries/dewey-aesthetics/). *Stanford Encyclopedia of Philosophy* (first published 29 September 2006; substantive revision 30 September 2025).
 - <span id="legg-2024"></span>**Legg, Catherine** and Christopher Hookway (2024). [Pragmatism](https://plato.stanford.edu/entries/pragmatism/). *Stanford Encyclopedia of Philosophy* (first published 16 August 2008; substantive revision 30 September 2024).

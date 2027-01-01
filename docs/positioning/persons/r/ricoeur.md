@@ -1,6 +1,6 @@
 ---
 layout: default
-lastmod: 2026-12-24
+lastmod: 2026-12-31
 title: "Paul Ricoeur (1913–2005)"
 description: "Paul Ricoeur, philosopher of interpretation: the hermeneutics of suspicion, living metaphor, narrative identity, the capable human being, and translation."
 summary: "Paul Ricoeur was a French philosopher who held that we come to know ourselves only by a detour, through the signs, texts and stories in which people have expressed themselves."
@@ -26,6 +26,8 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 **Explaining and understanding** are often opposed, the one as the way of the natural sciences and the other as that of the humanities. For Ricoeur they need each other: one should explain more in order to understand better ([2000b](#ricoeur-2000b)).
 
+**The autonomy of the text.** Someone who speaks can be asked what they meant, and a text cannot. For Ricoeur it has come away from the moment in which it was written, from what its author had in mind and from its first readers (*distanciation*, [1981](#ricoeur-1981)). What one has to understand is then not something hidden behind the text, but a possible world that it opens in front of the reader. So the author does not decide how it is to be read, and one has to argue for a reading. More is told under [the ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/#suspicion-and-the-autonomy-of-the-text).
+
 **Tradition and the critique of ideology.** Between [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), for whom all understanding stands in a tradition, and [Jürgen Habermas](/positioning/persons/h/habermas/), who wants to criticise what tradition hands down, Ricoeur mediates. Criticism lives from a tradition of its own, which it interprets anew, and interpretation needs criticism ([1981](#ricoeur-1981); [Marcelo](#marcelo-2012)). The dispute between the two is told under [the ontological turn](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 **The limits of structuralism.** [Structuralism](/positioning/subjects/s/structuralism/) studies language as a system of signs. As a method Ricoeur finds this good, but not as a philosophy, because it leaves out what speaking is: somebody says something about something to somebody ([1969](#ricoeur-1969)).
@@ -40,7 +42,7 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 **Time and narrative.** The time of the calendar goes on without us, and the time we live through has a past and hopes. [Augustine](/positioning/persons/a/augustine/), in the eleventh book of his *Confessions*, had found this lived time in the soul. For Ricoeur neither of the two can be derived from the other, but a story joins them. Time becomes human time when it is told.
 
-**The debt to the past.** Those who write history also tell stories, but they are not as free as a novelist. For Ricoeur we are heirs of the past, and owe it a debt ([Gagnebin](#gagnebin-2018)), as told under [the critical tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/). In [*Memory, History, Forgetting*](#ricoeur-2000) (2000a) Ricoeur asks how memory can be abused, what history adds to it, and how there can be forgiveness.
+**The debt to the past.** Those who write history also tell stories, but they are not as free as a novelist. For Ricoeur we are heirs of the past, and owe it a debt ([Gagnebin](#gagnebin-2018)), as told under [critical philosophy of history](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/). In [*Memory, History, Forgetting*](#ricoeur-2000) (2000a) Ricoeur asks how memory can be abused, what history adds to it, and how there can be forgiveness.
 
 ---
 
@@ -56,7 +58,7 @@ summary: "Paul Ricoeur was a French philosopher who held that we come to know ou
 
 ## Translation
 
-**Linguistic hospitality** is Ricoeur's name for what translation gives us: we dwell in the other's language, and receive the foreign word in our own. A perfect translation would need a third language above the two, by which it could be tested, and there is none. What a translation can reach is an *equivalence without identity*. To give up the dream of the perfect one is a kind of mourning ([*On Translation*](#ricoeur-2004), 2004; [Foran](#foran-2015)). The discussion is told under [the original and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
+**Linguistic hospitality** is Ricoeur's name for what translation gives us: we dwell in the other's language, and receive the foreign word in our own. A perfect translation would need a third language above the two, by which it could be tested, and there is none. What a translation can reach is an *equivalence without identity*. To give up the dream of the perfect one is a kind of mourning ([*On Translation*](#ricoeur-2004), 2004; [Foran](#foran-2015)). The discussion is told under [indeterminacy and the untranslatable](/positioning/subjects/t/translation-theory/the-original-and-the-untranslatable/).
 
 ---
 

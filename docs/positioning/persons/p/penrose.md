@@ -101,4 +101,4 @@ summary: "Roger Penrose is an English mathematician and physicist who works on b
 
 ---
 
-See also: [The laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)
+See also: [The laws of thermodynamics](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/)

@@ -38,7 +38,7 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 **Conversation** is Gadamer's model for all understanding. In a real conversation neither partner leads; both are led by the matter they talk about. Whoever comes to an understanding in it is changed: the partners are "transformed into a communion in which we do not remain what we were" ([1960](#gadamer-1960)).
 
-**Question and answer.** To understand a text is to find the question to which it is an answer. That the question comes first Gadamer took from Plato's dialogues and from [R. G. Collingwood](/positioning/persons/c/collingwood/) ([Jeff Malpas](#malpas-2026)).
+**Question and answer.** To understand a text is to find the question to which it is an answer. That the question comes first Gadamer took from Plato's dialogues and from [R. G. Collingwood](/positioning/persons/c/collingwood/) ([Jeff Malpas and Niall Keane](#malpas-2026)).
 
 **Language** is for Gadamer the medium in which we understand. "Being that can be understood is language" is his best-known sentence ([1960](#gadamer-1960)). Whatever can be understood can be put into words. We have no view of the world outside language, he held, but the views that different languages give are open to one another.
 
@@ -64,7 +64,7 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 
 **The critique of ideology.** Whoever trusts in tradition does not see where power has distorted it, objected [Jürgen Habermas](#habermas-1977) (1970). The critic too stands in a tradition, Gadamer answered, and can criticise it only from there.
 
-**Derrida's question.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas](#malpas-2026)). All three disputes are told in full under [the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
+**Derrida's question.** Whoever talks with others must have the good will to understand them, Gadamer said in Paris in 1981. Does this will not pass over the breaks and differences that an interpretation should leave open? So [Jacques Derrida](#derrida-1984) asked, in effect ([Jeff Malpas and Niall Keane](#malpas-2026)). All three disputes are told in full under [the ontological turn in hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/).
 
 ---
 
@@ -79,8 +79,8 @@ summary: "Hans-Georg Gadamer was a German philosopher who asked what happens to 
 - <span id="habermas-1977"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1970). Der Universalitätsanspruch der Hermeneutik. Cited from the printing of 1977 in Karl-Otto Apel and others (eds), *Hermeneutik und Ideologiekritik*, 120–158. Frankfurt am Main: Suhrkamp. English: "The Hermeneutic Claim to Universality", in Gayle Ormiston and Alan Schrift (eds), *The Hermeneutic Tradition*. Albany: State University of New York Press, 1990.
 - <span id="hirsch-1967"></span>**[Hirsch, E. D.](https://en.wikipedia.org/wiki/E._D._Hirsch)** (1967). *Validity in Interpretation*. New Haven: Yale University Press.
 - <span id="joll-iep"></span>**Joll, Nicholas** (2010). [Metaphilosophy](https://iep.utm.edu/con-meta/). *Internet Encyclopedia of Philosophy* (first published 17 November 2010, last revised 1 August 2017).
-- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
+- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** and Niall Keane (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
 
 ---
 
-See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The disclosive branch](/positioning/subjects/m/metaphysics/the-disclosive-branch/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

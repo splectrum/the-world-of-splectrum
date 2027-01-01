@@ -1,61 +1,55 @@
 ---
 layout: default
-lastmod: 2026-12-24
-title: "The distributed model"
-description: "Git's distributed model: every clone holds the full history, repositories exchange by fetch and push, and a central server is a convention."
+lastmod: 2026-12-31
+title: "Git as a Distributed System"
+description: "Git as a distributed system: every copy holds the whole history, how copies exchange work, the central copy as a convention, and very large projects."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Git](/positioning/subjects/g/git/) > The distributed model
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Git](/positioning/subjects/g/git/) > Git as a distributed system
 
-# The distributed model
+# Git as a Distributed System
 
-[Git](/positioning/subjects/g/git/) is a **distributed** version-control system: by default every copy of a project holds all of it, with its whole history, and no copy is central by design.
+With Git every copy of a project holds all of it, with its whole history, and no copy is central by design. How do many people then work on one thing, and who has the valid version?
 
 ---
 
 ## Centralised and distributed version control
 
-In **centralised** version control, as in CVS or Subversion, one server keeps the history, and users fetch from it the files they work on. If the server is down nobody can save a new version, and if its disk is lost without a backup the history is lost. In Git each user has a whole **repository**, the files with their history, and a lost server can be restored from any of them ([Scott Chacon and Ben Straub](#chacon-2014)).
+In **centralised** version control, as in CVS or Subversion, one server keeps the history, and users fetch from it the files they work on. If the server is down nobody can save a new version. If its disk is lost without a backup, so is the history. In Git each user has a whole **repository**, the files with their history. Such a repository is what is meant here by a *copy* of the project, and a lost server can be restored from any of them ([Scott Chacon and Ben Straub](#chacon-2014), 2014).
 
-So most work needs no network: one can **commit** (save a state of the files), branch, compare and read old versions on one's own machine.
+So most work needs no network. One can save a state of the files (a **commit**), open a line of work of one's own (a **branch**), compare and read old versions on one's own machine.
 
 ---
 
 ## Exchange between repositories
 
-- **Clone**: make a copy of a whole repository, with its history.
-- **Remote**: the name under which one repository knows another.
-- **Fetch**: get what is new in another repository, without changing one's own work.
-- **Pull**: fetch, and **merge** the new work into one's own.
-- **Push**: send one's own commits to another repository.
+**Clone.** One begins with a *clone*, a copy of a whole repository with its history. The clone knows the one it came from under a name, and such a known repository is called a *remote*.
 
-A push is refused if the other copy has meanwhile moved on: one must first fetch what others have done and join it to one's own work. How two lines of work are joined is told under [refs and history](/positioning/subjects/g/git/refs-and-history/).
+**Fetch and pull.** To *fetch* is to get what is new in the other repository, without touching one's own work. To *pull* is to fetch it and join it to one's own work at once (*merge*).
+
+**Push.** To *push* is to send one's own commits to the other repository. A push is refused if the other copy has meanwhile moved on. One must first fetch what others have done and join it to one's own work. How two lines of work are joined is told under [branches and history in Git](/positioning/subjects/g/git/refs-and-history/).
+
+**A copy from a stranger.** Can one trust a copy, if anyone may have one? The name of a commit is computed from its content and from all that came before it. Someone who has the name of the latest commit from a trusted source can check a copy that comes from anywhere. How far this protects is told under [the Git object model](/positioning/subjects/g/git/the-object-model/#a-hash-that-vouches-for-the-whole).
 
 ---
 
-## The central server as convention
+## The central copy as a convention
 
-Most projects still have a shared copy, often on a service such as GitHub or GitLab. For Git it is a repository like any other, which the participants agree to treat as the meeting point. They can arrange this in several ways ([Chacon and Straub](#chacon-2014)):
+Most projects still have a shared copy, often on a [hosting site](/positioning/subjects/g/git/ecosystem-and-adoption/) such as GitHub. For Git it is a repository like any other, which the participants agree to treat as the meeting point. They can arrange this in several ways ([Chacon and Straub](#chacon-2014)):
 
-- **Shared repository** (the *centralised workflow*): everyone in a group pushes to one place.
-- **Integration manager**: one person looks at what others offer and takes it in, or does not; the offer is often called a **pull request**.
+- **Centralised workflow**: everyone in a group pushes to one place.
+- **Integration manager**: others offer their work, and one person takes it in or does not. The offer is often called a **pull request**.
 - **Dictator and lieutenants**: in very large projects, people who look after a part collect the work and pass it on. In the Linux kernel, for which Git was made, what [Linus Torvalds](/positioning/persons/t/torvalds/) takes in is the official kernel ([Linux kernel documentation](#kernel-process)).
 
-[Torvalds](#torvalds-2007) argued in 2007 that where everyone has a copy, nobody need quarrel over who may write. Asked whether this only moves the politics to who decides what is taken in, he agreed, and said that in practice it rests on trust in a few people.
+**Who may write?** Where there is one central store, somebody has to decide who may write to it, and people quarrel over this. Where everyone has a copy, nobody need ask, argued [Torvalds](#torvalds-2007) in 2007. Asked whether this only moves the politics to the question whose work is taken in, he agreed. In practice it rests on trust in a few people, he said.
 
 ---
 
-## Integrity
+## Very large projects
 
-Git names everything it stores by a **hash**, a number computed from its content (**content addressing**), so that a changed letter gives another name. Someone who has the hash of the latest commit from a trusted source can therefore check a copy obtained from anyone. Torvalds meant this against accidents more than against attackers ([2007](#torvalds-2007)). In 2017 two different files with the same SHA-1, the hash Git uses by default, were made on purpose; Git has since added protection against such attacks ([Chacon and Straub](#chacon-2014)); see [the object model](/positioning/subjects/g/git/the-object-model/).
+Copying the whole of a very large project can take hours, and most of its history is never looked at. A **shallow clone** fetches only the latest part of the history. A [**partial clone**](#git-partial-clone) leaves out the contents of files, or only of large ones, until they are needed, and a **sparse checkout** writes to the disk only the folders one works on. The price is that what was left out has to be fetched when it is needed, and so one depends on a server again.
 
----
-
-## Costs
-
-**Learning.** [Santiago Perez De Rosso and Daniel Jackson](#perez-de-rosso-2013) (2013) argue that even experienced developers are puzzled by Git because of the design of its concepts, some of which could be merged or left out, and built a simpler version as a trial.
-
-**Size.** Copying the whole of a very large project can take hours. A **shallow clone** fetches only the latest part of the history, and a [**partial clone**](#git-partial-clone) leaves large files out until they are needed, and then depends on a server again.
+**An example.** Microsoft keeps Windows in one repository of some 300 gigabytes, and at first had to write a file system of its own for this ([Brian Harry](#harry-2017), 2017). Later such means were built into Git itself ([Derrick Stolee and Victoria Dye](#stolee-2022), 2022).
 
 ---
 
@@ -63,6 +57,7 @@ Git names everything it stores by a **hash**, a number computed from its content
 
 - <span id="chacon-2014"></span>**Chacon, Scott** and Ben Straub (2014). [*Pro Git*](https://git-scm.com/book/en/v2), 2nd edition. Apress.
 - <span id="git-partial-clone"></span>**Git project** (n.d.). [Partial clone](https://git-scm.com/docs/partial-clone). Git documentation.
+- <span id="harry-2017"></span>**Harry, Brian** (2017). [The largest Git repo on the planet](https://devblogs.microsoft.com/bharry/the-largest-git-repo-on-the-planet/). Microsoft, 24 May 2017.
 - <span id="kernel-process"></span>**Linux kernel project** (n.d.). [How the development process works](https://docs.kernel.org/process/2.Process.html). The Linux Kernel documentation.
-- <span id="perez-de-rosso-2013"></span>**Perez De Rosso, Santiago** and Daniel Jackson (2013). [What's wrong with Git? A conceptual design analysis](https://doi.org/10.1145/2509578.2509584). In *Onward! 2013*, 37–52. [Open copy](https://spderosso.github.io/onward13.pdf).
+- <span id="stolee-2022"></span>**Stolee, Derrick** and Victoria Dye (2022). [The story of Scalar](https://github.blog/open-source/git/the-story-of-scalar/). *GitHub Blog*, 13 October 2022.
 - <span id="torvalds-2007"></span>**[Torvalds, Linus](/positioning/persons/t/torvalds/)** (2007). [Talk on Git at Google](https://archive.kernel.org/oldwiki/git.wiki.kernel.org/index.php/LinusTalk200705Transcript.html), May 2007. Transcript.

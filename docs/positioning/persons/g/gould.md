@@ -40,9 +40,9 @@ summary: "Stephen Jay Gould was an American palaeontologist and essayist who arg
 
 **Contingency.** If the tape of life were run again from an early point, the result would be different, Gould argued. Small events early on change all that follows, and mass extinctions remove whole groups regardless of how well adapted they were. Human beings are therefore no necessary outcome ([*Wonderful Life*](#gould-1989), 1989).
 
-**No trend towards progress.** On Gould's account life began near the lowest possible complexity and could spread in one direction only. That some forms became more complex shows no drive towards complexity, and most life has remained bacterial ([*Full House*](#gould-1996), 1996). The debate is told under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
+**No trend towards progress.** On Gould's account life began near the lowest possible complexity and could spread in one direction only. That some forms became more complex shows no drive towards complexity, and most life has remained bacterial ([*Full House*](#gould-1996), 1996). The debate is told under [progress and direction in evolution](/positioning/subjects/e/evolution/progress-and-direction/).
 
-**Culture.** Human culture, unlike life, passes on what has been acquired, by teaching and writing. In this sense he called it *Lamarckian* ([1980](#gould-1980)); see [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+**Culture.** Human culture, unlike life, passes on what has been acquired, by teaching and writing. In this sense he called it *Lamarckian* ([1980](#gould-1980)); see [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 ---
 
@@ -62,7 +62,7 @@ summary: "Stephen Jay Gould was an American palaeontologist and essayist who arg
 
 ## Criticism
 
-**The debate on punctuated equilibrium.** The theory was at first no challenge to the Modern Synthesis, on whose account of new species it built. In the 1980s Gould went further. He took stasis to mean that steady selection in one direction counts for less in evolution than many had thought, and this met with much opposition ([Turner and Havstad](#turner-2025)). Critics also asked what keeps a species the same for so long. To this Gould and Eldredge gave no very clear answer, in the judgement of Derek Turner and Joyce Havstad ([2025](#turner-2025)). More on the debate is told under [after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
+**The debate on punctuated equilibrium.** The theory was at first no challenge to the Modern Synthesis, on whose account of new species it built. In the 1980s Gould went further. He took stasis to mean that steady selection in one direction counts for less in evolution than many had thought, and this met with much opposition ([Turner and Havstad](#turner-2025)). Critics also asked what keeps a species the same for so long. To this Gould and Eldredge gave no very clear answer, in the judgement of Derek Turner and Joyce Havstad ([2025](#turner-2025)). More on the debate is told under [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/).
 
 **The test by fossils.** [Gene Hunt](#hunt-2007) (2007) examined more than 250 series of measurements on fossils, each following one trait through time. Steady change in one direction was rare, about five per cent; the rest were divided about equally between stasis and change without direction. A later study with finer methods found steady change in 13 per cent ([Hunt, Hopkins and Lidgard](#hunt-2015), 2015).
 

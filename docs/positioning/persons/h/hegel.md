@@ -24,9 +24,9 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 **Determinate negation** is a *no* that leaves something definite behind. A belief that has been refuted leaves not nothing but a result, Hegel held, and from this the next belief begins. This rests on a sentence that he took from [Baruch Spinoza](/positioning/persons/s/spinoza/) and read in his own way: every determination is a negation. What a thing is not belongs to what it is, as a north pole is what it is only over against a south pole.
 
-**Sublation** (*Aufhebung*). The German word means both to put an end to something and to keep it, and Hegel used it in both senses at once. Each stage of a development does away with the one before, and also preserves it ([1817](#hegel-1817), § 96, addition).
+**Sublation** (*Aufhebung*). The German word means both to put an end to something and to keep it, and Hegel used it in both senses at once. Each stage of a development does away with the one before, and also preserves it ([1830](#hegel-1817), § 96, addition).
 
-**The limit of knowledge.** What looks like a limit is for Hegel a stage that thought passes through. Kant held that we cannot know things as they are in themselves. The thing in itself is "still only a product of thought", Hegel answered: it is what remains when one leaves out everything that we know of it ([1817](#hegel-1817), § 44, tr. Wallace). And whoever knows something as a limit is already beyond it (§ 60).
+**The limit of knowledge.** What looks like a limit is for Hegel a stage that thought passes through. Kant held that we cannot know things as they are in themselves. The thing in itself is "still only a product of thought", Hegel answered: it is what remains when one leaves out everything that we know of it ([1830](#hegel-1817), § 44, tr. Wallace). And whoever knows something as a limit is already beyond it (§ 60).
 
 ---
 
@@ -52,7 +52,7 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 **The rational and the actual.** "What is rational is actual and what is actual is rational" ([1820](#hegel-1820), as quoted by [David Duquette](#duquette-iep)). This does not bless whatever there is, Hegel explained in a later edition of the *Encyclopaedia* ([§ 6](#hegel-1817)). What exists is in part mere appearance, and an error, an evil or a mere chance does not deserve to be called *actual*.
 
-**The philosophy of history.** World history is the progress of the consciousness of freedom, Hegel held in his [lectures](#hegel-1837). In the East people knew only that one is free, the ruler, in Greece and Rome that some are, and in the modern world that all are. Individuals such as Caesar follow their own passions, and without knowing it do what the time needs (the *cunning of reason*). More is told under [the speculative tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
+**The philosophy of history.** World history is the progress of the consciousness of freedom, Hegel held in his [lectures](#hegel-1837). In the East people knew only that one is free, the ruler, in Greece and Rome that some are, and in the modern world that all are. Individuals such as Caesar follow their own passions, and without knowing it do what the time needs (the *cunning of reason*). More is told under [speculative philosophy of history](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/).
 
 **Peoples outside history.** Africa was for Hegel no part of world history, and America only the land of the future. With such judgements Hegel justified colonial rule, argue [Daniel James and Franz Knappik](#james-2025) (2025), and they see them as tied to central ideas of his philosophy. What he said of philosophy in the East is told under [who has philosophy?](/positioning/subjects/m/metaphilosophy/who-has-philosophy/).
 
@@ -60,7 +60,7 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 ## Art and philosophy
 
-**The end of art.** Art lets spirit appear to the senses. In its highest task it is for us "a thing of the past", Hegel held ([lectures on aesthetics](#hegel-1835), as quoted by [Stephen Houlgate](#houlgate-2024)). He did not mean that no more art would be made. But we no longer look for the highest truth in it, and turn to religion and philosophy. More is told under [the subordination of aesthetics](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+**The end of art.** Art lets spirit appear to the senses. In its highest task it is for us "a thing of the past", Hegel held ([lectures on aesthetics](#hegel-1835), as quoted by [Stephen Houlgate](#houlgate-2024)). He did not mean that no more art would be made. But we no longer look for the highest truth in it, and turn to religion and philosophy. More is told under [aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
 **Philosophy and its history.** The systems of the past are for Hegel stages of one philosophy, each of which is kept in the next ([1833](#hegel-1833)). In his Logic, he said, there is no sentence of [Heraclitus](/positioning/persons/h/heraclitus/) that he has not taken up.
 
@@ -86,7 +86,7 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 - <span id="duquette-iep"></span>**Duquette, David A.** (n.d.). [Hegel: social and political thought](https://iep.utm.edu/hegelsoc/). *Internet Encyclopedia of Philosophy*.
 - <span id="hegel-1807"></span>**Hegel, Georg Wilhelm Friedrich** (1807). *System der Wissenschaft. Erster Theil, die Phänomenologie des Geistes* (*Phenomenology of Spirit*). Bamberg and Würzburg: Joseph Anton Goebhardt. Quoted from [*The Phenomenology of Mind*](https://archive.org/details/cu31924097557171), tr. J. B. Baillie, 2 vols. London: Swan Sonnenschein, 1910.
 - <span id="hegel-1812"></span>**Hegel, Georg Wilhelm Friedrich** (1812–16). *Wissenschaft der Logik*, 2 vols. Nuremberg: Johann Leonhard Schrag. English: *Hegel's Science of Logic*, tr. A. V. Miller. London: George Allen & Unwin, 1969.
-- <span id="hegel-1817"></span>**Hegel, Georg Wilhelm Friedrich** (1817). *Encyklopädie der philosophischen Wissenschaften im Grundrisse* (*Encyclopaedia of the Philosophical Sciences*). Heidelberg: August Oßwald (revised 1827, 1830). The Logic quoted from [*The Logic of Hegel*](https://www.gutenberg.org/ebooks/55108), tr. William Wallace, 2nd edition. Oxford: Clarendon Press, 1892.
+- <span id="hegel-1817"></span>**Hegel, Georg Wilhelm Friedrich** (1817). *Encyklopädie der philosophischen Wissenschaften im Grundrisse* (*Encyclopaedia of the Philosophical Sciences*). Heidelberg: August Oßwald (revised 1827, 1830). Paragraph numbers are those of the third edition, 1830. The Logic quoted from [*The Logic of Hegel*](https://www.gutenberg.org/ebooks/55108), tr. William Wallace, 2nd edition. Oxford: Clarendon Press, 1892.
 - <span id="hegel-1820"></span>**Hegel, Georg Wilhelm Friedrich** (1820). *Grundlinien der Philosophie des Rechts*. Berlin: Nicolai. Quoted from [*Hegel's Philosophy of Right*](https://archive.org/details/cu31924014578979), tr. S. W. Dyde. London: George Bell and Sons, 1896.
 - <span id="hegel-1833"></span>**Hegel, Georg Wilhelm Friedrich** (1833–36). *Vorlesungen über die Geschichte der Philosophie*, ed. Karl Ludwig Michelet, 3 vols. Berlin: Duncker und Humblot. English: [*Lectures on the History of Philosophy*](https://www.gutenberg.org/ebooks/51635), tr. E. S. Haldane and Frances H. Simson, 3 vols. London: Kegan Paul, Trench, Trübner, 1892–96 (linked: vol. 1).
 - <span id="hegel-1835"></span>**Hegel, Georg Wilhelm Friedrich** (1835–38). *Vorlesungen über die Ästhetik*, ed. Heinrich Gustav Hotho, 3 vols. Berlin: Duncker und Humblot. Quoted from *Aesthetics: Lectures on Fine Art*, tr. T. M. Knox, 2 vols. Oxford: Clarendon Press, 1975.
@@ -103,4 +103,4 @@ summary: "G. W. F. Hegel was a German philosopher for whom everything finite is 
 
 ---
 
-See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Cognition in core philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)
+See also: [German idealism](/positioning/subjects/g/german-idealism/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The critical branch](/positioning/subjects/m/metaphysics/the-critical-branch/)

@@ -44,7 +44,7 @@ summary: "Benedetto Croce was an Italian philosopher and historian for whom to h
 
 ## Criticism
 
-**The work in the mind.** If the work is only in the mind, my Botticelli and yours can never be compared, objects [Kemp](#kemp-2021), and nobody could be said to understand it better than another. Croce himself disowned this consequence. The same objection has been made to Collingwood, as told under [the counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
+**The work in the mind.** If the work is only in the mind, my Botticelli and yours can never be compared, objects [Kemp](#kemp-2021), and nobody could be said to understand it better than another. Croce himself disowned this consequence. The same objection has been made to Collingwood, as told under [the primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/).
 
 **The struggle between classes.** [Antonio Gramsci](https://en.wikipedia.org/wiki/Antonio_Gramsci) held that Croce rightly drew attention to culture and consent, but left the struggle between classes out of his histories ([James Martin](#martin-2023)).
 

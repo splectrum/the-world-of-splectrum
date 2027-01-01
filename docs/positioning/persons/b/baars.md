@@ -34,7 +34,7 @@ summary: "Bernard Baars is an American cognitive scientist who holds that someth
 
 ## In the brain
 
-**The place of the workspace.** Where in the brain is all this? [Stanislas Dehaene, Michel Kerszberg and Jean-Pierre Changeux](#dehaene-1998) (1998) place the workspace in nerve cells with long connections, above all in the front of the brain (the *global neuronal workspace*). For Baars their model belongs to the same family as his own theory. But he does not bind the workspace to one place: a broadcast, he holds, can begin in many ([2013](#baars-2013)). Dehaene's model and its tests are told under [process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
+**The place of the workspace.** Where in the brain is all this? [Stanislas Dehaene, Michel Kerszberg and Jean-Pierre Changeux](#dehaene-1998) (1998) place the workspace in nerve cells with long connections, above all in the front of the brain (the *global neuronal workspace*). For Baars their model belongs to the same family as his own theory. But he does not bind the workspace to one place: a broadcast, he holds, can begin in many ([2013](#baars-2013)). Dehaene's model and its tests are told under [cognition in the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
 
 **The dynamic core** is, in [Edelman](/positioning/persons/e/edelman/)'s theory, a changing set of nerve cell groups from which consciousness arises. It and the global workspace complement each other, write Edelman, Joseph Gally and Baars ([2011](#edelman-2011)). A broadcast would be like a snapshot of the core at one moment.
 
@@ -46,7 +46,7 @@ summary: "Bernard Baars is an American cognitive scientist who holds that someth
 
 **Fame in the brain** is [Dennett](#dennett-2001)'s picture of consciousness (2001): for a content, to have influence everywhere is already to be conscious, just as fame is nothing beyond being known. He agrees with the theory in the main, but warns against the thought that a content first gains influence and *then* becomes conscious. Baars says in [2021](#baars-2021) only that the theory suggests that the broadcast corresponds to conscious experience.
 
-**Access and experience.** Does the theory explain what an experience is like, or only what we can do with it? [Ned Block](#block-1995) (1995) distinguishes the two. In *access consciousness* a content can be used for thinking, speaking and acting, and *phenomenal consciousness* is what it is like to have the experience. We may experience more than we have access to, he argues ([2007](#block-2007)), and then a broadcast is not the whole of consciousness. How the theory has fared in a joint test with integrated information theory is told under [process models of the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
+**Access and experience.** Does the theory explain what an experience is like, or only what we can do with it? [Ned Block](#block-1995) (1995) distinguishes the two. In *access consciousness* a content can be used for thinking, speaking and acting, and *phenomenal consciousness* is what it is like to have the experience. We may experience more than we have access to, he argues ([2007](#block-2007)), and then a broadcast is not the whole of consciousness. How the theory has fared in a joint test with integrated information theory is told under [cognition in the brain](/positioning/subjects/c/cognition/neuroscience/process-models/).
 
 ---
 

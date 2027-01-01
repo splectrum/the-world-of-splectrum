@@ -1,8 +1,8 @@
 ---
 layout: default
-lastmod: 2026-12-26
+lastmod: 2026-12-31
 title: "Apache Avro"
-description: "Apache Avro, a data serialization system: schemas defined in JSON, compact binary encoding, and the schema carried with the data, with no generated code."
+description: "Apache Avro turns data into compact bytes and keeps the schema with them: how it differs from similar systems, its limits, and how it works."
 index_name: "Avro"
 field: "data serialization, software engineering"
 summary: "Apache Avro is a system for turning data into compact bytes, to be stored or sent between programs. The description of the data's form, the *schema*, is kept with the data."
@@ -14,30 +14,34 @@ summary: "Apache Avro is a system for turning data into compact bytes, to be sto
 
 {% include subject-summary.html %}
 
-Avro stores and sends data by means of a *schema*, which describes the form of the data: which fields there are and of what type. The current release is [1.12.2](https://avro.apache.org/blog/releases/) (August 2026); the canonical reference is the [Avro specification](#avro-spec).
+A program that stores data or sends it to another program has to turn it into a row of bytes, and the reader has to know what the bytes mean. Turning data into bytes is called *serialization*. Apache Avro does this with a *schema*, which says which fields there are and of what type. The schema is kept with the data.
 
-## Design philosophy
+[Doug Cutting](/positioning/persons/c/cutting/) and Sharad Agarwal wrote Avro, and Cutting [proposed it](#cutting-2009) in 2009 as a part of [Hadoop](https://en.wikipedia.org/wiki/Apache_Hadoop), a system for storing and processing large amounts of data on many machines. Since May 2010 it has been a project of its own at the [Apache Software Foundation](https://www.apache.org/). The current release is [1.12.2](https://avro.apache.org/blog/releases/) (August 2026), and the [Avro specification](#avro-spec) is the authority on how it works.
 
-Four choices set Avro apart from the binary serialization formats it grew up beside, [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift) and [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers):
+---
 
-- **The schema travels with the data.** An Avro [object container file](/positioning/subjects/a/avro/protocols-and-containers/) embeds the writer's schema in its header; in remote calls, client and server make sure in a handshake that each has the other's protocol, with its schemas. The bytes cannot be read without the schema.
-- **Code generation is not required.** Thrift and Protocol Buffers lean on classes generated from a schema and compiled into the program. Avro can do this too, but its native mode is dynamic: a schema read at runtime is enough to read or write conforming data. This suits dynamic languages and systems where schemas are discovered at run time.
-- **No field tags in the data.** Protocol Buffers tag every field with a number that must stay stable across versions. Avro writes field values in schema order with nothing between them — no tags, no names, no delimiters. Fields are matched by name at read time, not by position or number in the stream.
-- **Compactness.** With no tags or field names in the payload and integers written in a variable-length encoding, the encoded form is small. The schema, held once per file or once per connection, carries the structure the bytes omit.
+## The schema and the data
 
-## Origin
+**Untagged data.** Similar systems, such as [Protocol Buffers](https://en.wikipedia.org/wiki/Protocol_Buffers) and [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift), give each field a number and write it beside the value. Avro writes the values one after another, without field numbers. This keeps the data small, but nobody can read it without the schema with which it was written.
 
-Avro was created by [Doug Cutting](/positioning/persons/c/cutting/) and Sharad Agarwal. Cutting had already written [Lucene](https://en.wikipedia.org/wiki/Apache_Lucene) and, with Mike Cafarella, [Hadoop](https://en.wikipedia.org/wiki/Apache_Hadoop). The format was proposed as a Hadoop sub-project in 2009. Hadoop needed a serialization format and a wire protocol for moving data between processes written in different languages, and the existing options required code generation and stable field tags that sat awkwardly with Hadoop's dynamic, multi-language environment. Avro's answer was to keep the schema with the data and resolve differences at read time. It graduated to a top-level [Apache](https://www.apache.org/) project in May 2010 and is now used well beyond its origin — most visibly in the [Apache Kafka](/positioning/subjects/k/kafka/) ecosystem, in [Apache Spark](https://en.wikipedia.org/wiki/Apache_Spark), and across data lakes and pipelines where schemas change over time. [Martin Kleppmann](/positioning/persons/k/kleppmann/) explains how readers cope with such change in [a post of 2012](#kleppmann-2012) and in [*Designing Data-Intensive Applications*](#kleppmann-2017) (first edition, ch. 4).
+**Code generation.** The other two usually have a tool write program code from the schema. An Avro program can read the schema while it runs, and so it can handle data whose form was not known when the program was written. Generating code is possible too, as an option.
 
-## Pages
+**The limits of the design** follow from the same choice. A reader needs the exact schema of the writer, and so the schemas have to be stored and handed out somewhere ([Martin Kleppmann](#kleppmann-2012), 2012). For a large file this costs next to nothing, since the schema stands once at its head. For a single small message it would cost too much, and [another way](/positioning/subjects/a/avro/protocols-and-containers/) is needed. Avro also writes record after record. A query that needs only one field of each has to pass over the others, and for this there are formats that store the data by column, such as [Parquet](#parquet).
 
-- [Schemas and encoding](/positioning/subjects/a/avro/schemas-and-encoding/) — schemas defined in JSON, the primitive and complex type system, and the binary and JSON encodings.
-- [Schema resolution](/positioning/subjects/a/avro/schema-resolution/) — the writer's-schema / reader's-schema model, matching by name, defaults and aliases, type promotion, and the schema evolution this enables.
-- [Protocols and containers](/positioning/subjects/a/avro/protocols-and-containers/) — object container files, the RPC protocol layer and its handshake, and logical types layered over the base types.
-- [Implementations and use](/positioning/subjects/a/avro/ecosystem/) — implementations across languages, the Confluent Schema Registry as a major user, and where Avro is used in practice.
+---
+
+## How it works
+
+- **[Avro Schemas and Encoding](/positioning/subjects/a/avro/schemas-and-encoding/)**: how a schema is written, which types there are, and how values become bytes.
+- **[Avro Schema Resolution](/positioning/subjects/a/avro/schema-resolution/)**: how a program reads data that was written with an older or newer schema than its own, and which changes to a schema are safe.
+- **[Avro Files, Messages and Remote Calls](/positioning/subjects/a/avro/protocols-and-containers/)**: how the schema goes along with the data in a file, in a single message and in a call from one program to another.
+- **[Avro Implementations and Use](/positioning/subjects/a/avro/ecosystem/)**: the languages in which Avro can be used, and its use with Apache Kafka, where a registry keeps the schemas.
+
+---
 
 ## References
 
 - <span id="avro-spec"></span>**Apache Software Foundation** (n.d.). [Apache Avro specification](https://avro.apache.org/docs/++version++/specification/). Apache Avro documentation.
+- <span id="parquet"></span>**Apache Software Foundation** (n.d.). [Apache Parquet: overview](https://parquet.apache.org/docs/overview/). Apache Parquet documentation.
+- <span id="cutting-2009"></span>**[Cutting, Doug](/positioning/persons/c/cutting/)** (2009). [[PROPOSAL] new subproject: Avro](https://www.mail-archive.com/general@hadoop.apache.org/msg00146.html). Hadoop general mailing list, 2 April 2009.
 - <span id="kleppmann-2012"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2012). [Schema evolution in Avro, Protocol Buffers and Thrift](https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html). Blog post, 5 December 2012.
-- <span id="kleppmann-2017"></span>**[Kleppmann, Martin](/positioning/persons/k/kleppmann/)** (2017). *Designing Data-Intensive Applications*. Sebastopol, CA: O'Reilly Media. Second edition, with Chris Riccomini, 2026 ([publisher's page](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/)).

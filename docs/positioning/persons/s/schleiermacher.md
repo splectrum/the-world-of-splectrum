@@ -26,13 +26,13 @@ summary: "Friedrich Schleiermacher was a German theologian and philosopher who w
 
 **Grammatical and psychological interpretation.** The *grammatical* side asks what the words can mean in the language, and the *psychological* side what this author does with them. Each needs the other ([Theodore George](#george-2025)). Two methods serve both sides. To *compare* is to set one use of a word beside others. To *divine* is to guess, going beyond the evidence and open to correction ([Forster](#forster-2022)). The aim is to understand a text "just as well or even better than its creator", and this task never ends ([George](#george-2025)).
 
-**The hermeneutic circle.** The whole is understood from the parts, and the parts from the whole. For Schleiermacher this is no trap: understanding comes by degrees, reading by reading ([Forster](#forster-2022)). More is told under [the general turn](/positioning/subjects/h/hermeneutics/the-general-turn/).
+**The hermeneutic circle.** The whole is understood from the parts, and the parts from the whole. For Schleiermacher this is no trap: understanding comes by degrees, reading by reading ([Forster](#forster-2022)). More is told under [general hermeneutics](/positioning/subjects/h/hermeneutics/the-general-turn/).
 
 ---
 
 ## Translation
 
-**Two ways of translating.** The translator either leaves the author in peace and moves the reader towards the author, or leaves the reader in peace and moves the author towards the reader. To mix the two gives a most unreliable result, Schleiermacher held ([1813](#schleiermacher-1813)). He chose the first. The translation, he held, should bend its own language, so that the reader feels what is foreign, and the language is enriched by it ([Forster](#forster-2022)). The question is told further under [the foreign and the home](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
+**Two ways of translating.** The translator either leaves the author in peace and moves the reader towards the author, or leaves the reader in peace and moves the author towards the reader. To mix the two gives a most unreliable result, Schleiermacher held ([1813](#schleiermacher-1813)). He chose the first. The translation, he held, should bend its own language, so that the reader feels what is foreign, and the language is enriched by it ([Forster](#forster-2022)). The question is told further under [word, sense and the foreign](/positioning/subjects/t/translation-theory/the-foreign-and-the-home/).
 
 ---
 

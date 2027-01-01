@@ -32,7 +32,7 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 **Reflective equilibrium** is the state in which our principles and our considered judgements fit each other ([1971](#rawls-1971)). We reach it by going back and forth and adjusting now the one and now the other. [Nelson Goodman](/positioning/persons/g/goodman/) had described this for the rules of inference. Rawls gave it its name.
 
-**The natural duty of justice** is everyone's duty to support just institutions. In a fairly just state most citizens have no general *obligation* to obey, which one takes on only by one's own acts, Rawls held. But because of this duty they must as a rule obey after all ([Richard Dagger and David Lefkowitz](#dagger-2021)). More is told under [authority, legitimacy, and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
+**The natural duty of justice** is everyone's duty to support just institutions. In a fairly just state most citizens have no general *obligation* to obey, which one takes on only by one's own acts, Rawls held. But because of this duty they must as a rule obey after all ([Richard Dagger and David Lefkowitz](#dagger-2021)). More is told under [political authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
 
 ---
 
@@ -40,7 +40,7 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 **Political liberalism** asks how people can share a just state although they will always differ about religion and the good life ([*Political Liberalism*](#rawls-1993), 1993). This lasting difference is for Rawls no failure, but what comes about where people are free (*reasonable pluralism*). *A Theory of Justice* had assumed that all citizens would come to share one doctrine, and in this he saw a serious problem ([Henry Richardson](#richardson-iep)). Justice must therefore be "political, not metaphysical", he now held ([Richardson](#richardson-iep)). It may not rest on any one doctrine, nor on a view of what a self is.
 
-**The overlapping consensus.** Citizens support the same principles of justice, each for reasons of their own, out of their own religion or philosophy ([1993](#rawls-1993)). This is more than a truce (*modus vivendi*), which lasts only until one side grows stronger. More is told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+**The overlapping consensus.** Citizens support the same principles of justice, each for reasons of their own, out of their own religion or philosophy ([1993](#rawls-1993)). This is more than a truce (*modus vivendi*), which lasts only until one side grows stronger. More is told under [unity and diversity in political philosophy](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 **Legitimacy and public reason.** Power is legitimate, Rawls held, if it follows a constitution whose essentials all citizens can reasonably be expected to endorse ([1993](#rawls-1993)). For him a state can be legitimate without being fully just. On basic questions officials and voters have a moral duty to give reasons that others too could accept (*public reason*).
 
@@ -52,7 +52,7 @@ summary: "John Rawls was an American philosopher for whom a society is just if i
 
 **Patterns and liberty.** Whoever wants goods to be spread according to a pattern, such as the difference principle, must interfere without end in what people freely do, objected [Robert Nozick](#nozick-1974) (1974). Just is for him whatever came about by just steps. Taxes that are known in advance are no such interference, Rawls answered in 1993 ([Eric Mack](#mack-2026)).
 
-**The unencumbered self.** The chooser behind the veil is an *unencumbered self*, which is there before its aims and ties, objected [Michael Sandel](#sandel-1982) (1982, [1984](#sandel-1984)). But we are made, he held, by our families and communities. More is told under [liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/).
+**The unencumbered self.** The chooser behind the veil is an *unencumbered self*, which is there before its aims and ties, objected [Michael Sandel](#sandel-1982) (1982, [1984](#sandel-1984)). But we are made, he held, by our families and communities. More is told under [political liberty and the self](/positioning/subjects/p/political-philosophy/liberty-and-the-self/).
 
 **Goods and what people can do with them.** People need different amounts of primary goods to live equally well, objected [Amartya Sen](#sen-1979) (1979). Somebody who cannot walk, for instance, gets less out of the same income.
 

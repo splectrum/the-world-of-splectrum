@@ -67,4 +67,4 @@ summary: "Isabelle Stengers is a Belgian philosopher of science who asks how ver
 
 ---
 
-See also: [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [Philosophy of organism](/positioning/subjects/p/philosophy-of-organism/) · [The kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

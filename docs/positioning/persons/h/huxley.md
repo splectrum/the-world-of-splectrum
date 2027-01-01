@@ -26,7 +26,7 @@ lastmod: 2026-12-30
 
 **Birds and dinosaurs.** From 1868 on Huxley argued that birds are related to the dinosaurs. The early bird *Archaeopteryx* resembles small dinosaurs such as *Compsognathus*. [Carl Gegenbaur](https://en.wikipedia.org/wiki/Carl_Gegenbaur) and [Edward Drinker Cope](https://en.wikipedia.org/wiki/Edward_Drinker_Cope) had suggested something like it shortly before him, and Huxley made the comparison in detail ([1870](#huxley-1870)). That birds descend from dinosaurs is generally accepted today.
 
-**The word *evolution*.** In an article of [1878](#huxley-1878) Huxley set apart two senses. In the older one, *evolution* is the unfolding of a germ in which everything is already there. In the newer one it is the series of steps by which a living being, or the living world as a whole, has come to be what it is. More is told under [the word](/positioning/subjects/e/evolution/the-word/).
+**The word *evolution*.** In an article of [1878](#huxley-1878) Huxley set apart two senses. In the older one, *evolution* is the unfolding of a germ in which everything is already there. In the newer one it is the series of steps by which a living being, or the living world as a whole, has come to be what it is. More is told under [the word *evolution*](/positioning/subjects/e/evolution/the-word/).
 
 **The Wallace Line** divides the animals of Asia from those of Australia. [Alfred Russel Wallace](/positioning/persons/w/wallace/) had found it, and Huxley gave it its name in [1868](#huxley-1868b), when he studied how pheasants, fowls and their relatives are spread over the earth. The birds of the Philippines seemed to him so unlike those of Asia that he drew the line west of these islands.
 

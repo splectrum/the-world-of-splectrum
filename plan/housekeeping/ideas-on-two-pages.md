@@ -374,3 +374,149 @@ Paths under `docs/positioning/`; persons by name.
 | Decoherence and the single result | Zeh, Zurek, `subjects/e/evolution/time-evolution` |
 | The recurrence objection | Zermelo, Boltzmann, Poincaré, `subjects/t/thermodynamics/the-laws-and-the-reduction` |
 | The fish trap and the wheelwright | Zhuangzi, `subjects/m/metaphilosophy/beyond-words` |
+| The biology of cognition, the observer, organisation and structure, structural determinism | Maturana, `subjects/a/autopoiesis` |
+| Adaptivity | Di Paolo, Varela, `subjects/a/autopoiesis` |
+| The purpose of what keeps itself going | Varela, Maturana, `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology` |
+| Beauty without advantage | Hutcheson, `subjects/a/aesthetics-in-philosophy/the-subordination-arc` |
+| The work of art and truth | Heidegger, Gadamer, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Intuition as the first form of knowledge; expression and consciousness | Croce, Collingwood, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Attention; the distribution of the sensible | Murdoch, Rancière, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Art as the organ of philosophy | `subjects/g/german-idealism`, `subjects/a/aesthetics-in-philosophy/the-counter-current` |
+| Operant conditioning, private events, selection by consequences | Skinner, `subjects/b/behaviourism` |
+| Classical conditioning | Pavlov, Watson, `subjects/b/behaviourism` |
+| Logical behaviourism, the super-spartans, Tanney's reading | Ryle, Putnam, `subjects/b/behaviourism` |
+| Genes and interpretation; Sonesson's objection | Hoffmeyer, `subjects/b/biosemiotics`, `subjects/s/semiotics` |
+| The toolkit of the cognitive cell; minimal cognition | Lyon, `subjects/b/basal-cognition` |
+| Assimilation and accommodation; knowledge as built | Piaget, `subjects/c/constructivism` |
+| Learning first between people; help and scaffolding | Vygotsky, `subjects/c/constructivism` |
+| Solipsism and the theory applied to itself | Von Glasersfeld, `subjects/c/constructivism` |
+| Cosmos, the proposal, the idiot, tolerance, reciprocal capture | Stengers, `subjects/c/cosmopolitics` |
+| The logarithm from probabilities to distances | Vlassopoulos, `subjects/c/ct/enriched-category-theory` |
+| The structuralist hypothesis, Sahlgren, Bender and Koller | Gastaldi, Bradley, `subjects/s/structuralism`, `subjects/c/ct/category-theory-of-language` |
+| Category theory as language, field and foundation; structuralism | Eilenberg, Lawvere, `subjects/c/ct`, `subjects/l/language/formal-languages/mathematics-as-language` |
+| Natural transformation, universal property of the product | Eilenberg, Mac Lane, `subjects/c/ct/what-is-category-theory` |
+| Adjoint functors, with multiplying by three | Lawvere, `subjects/c/ct/what-is-category-theory` |
+| Magnitude of texts; effective number of species | Bradley, `subjects/c/ct/probability-and-entropy`, `subjects/e/entropy` |
+| Equality and Buzzard | Grothendieck, `subjects/c/ct/what-is-category-theory` |
+| Self-organized criticality, sand and rice | Bak, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Self-organisation against emergence | `subjects/e/emergence/under-other-names`, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Effective complexity, schema, frozen accidents | Gell-Mann, `subjects/c/complex-adaptive-systems` |
+| The adjacent possible | Kauffman, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Increasing returns, El Farol, the artificial stock market | Arthur, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Segregation; tit for tat | Schelling, Axelrod, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Scale-free networks | Barabási, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Resilience and the adaptive cycle | Holling, `subjects/c/complex-adaptive-systems` |
+| Artificial life, open-ended evolution | Langton, Bedau, `subjects/c/complex-adaptive-systems/methods-and-uses`, `subjects/l/life/life-as-organisation` |
+| More is different | Anderson, `subjects/p/phase-transitions`, `subjects/c/complex-adaptive-systems/ideas-and-roots` |
+| Neuronal group selection | Edelman, `subjects/c/cognition/neuroscience/process-models` |
+| Global workspace, access and experience | Baars, `subjects/c/cognition/neuroscience/process-models` |
+| The dark room | Friston, `subjects/c/cognition/neuroscience/process-models` |
+| The Chinese room; the Turing test | Searle, Turing, `subjects/c/cognition` |
+| Otto's notebook | Clark, `subjects/c/cognition/cognitive-science` |
+| Functionalism | Putnam, Fodor, `subjects/b/behaviourism`, `subjects/c/cognition/cognitive-science` |
+| The frame problem | McCarthy, Dennett, `subjects/c/cognition/cognitive-science` |
+| Bitbol and Luisi, Villalobos and Ward | `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology` |
+| Recollection, white paper, the marble with veins | Plato, Locke, Leibniz, `subjects/n/nativism`, `subjects/c/cognition/philosophy/core` |
+| Dual inheritance, memes, cultural attraction | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/cultural-evolution`, Dawkins, Sperber |
+| Universal Darwinism, Lewontin's conditions, Witt | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution`, Lewontin |
+| Routines as genes; Fracchia and Lewontin on history | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution`, `subjects/p/philosophy-of-history/deep-time-and-evolution`, Nelson |
+| Cheater detection; modules of the mind | Cosmides, `subjects/d/darwinism/cultural-extensions` |
+| Epigenetic inheritance | `subjects/d/darwinism/after-the-synthesis`, `subjects/e/evolution/lamarck` |
+| Punctuated equilibrium | Gould, Eldredge, `subjects/d/darwinism/after-the-synthesis` |
+| Hamilton's rule; group selection; evolutionarily stable strategies | Hamilton, Wynne-Edwards, Williams, D. S. Wilson, Maynard Smith, `subjects/d/darwinism/after-the-synthesis` |
+| Neutral theory | Kimura, Ohta, `subjects/d/darwinism/after-the-synthesis` |
+| Runaway selection; parental investment | Fisher, Trivers, `subjects/d/darwinism/the-mechanism` |
+| Mendelians and biometricians; genetic drift and the landscape | W. Bateson, Pearson, Mendel, Wright, `subjects/d/darwinism/integration-with-genetics` |
+| Three domains, gene transfer, endosymbiosis | Woese, Doolittle, Margulis, `subjects/d/darwinism/common-descent` |
+| The name social Darwinism; survival of the fittest | Hofstadter, Spencer, Wallace, `subjects/d/darwinism/social-darwinism` |
+| Usage-based learning, statistical learning, core knowledge | `subjects/d/developmental-psychology`, `subjects/n/nativism` |
+| Zone of proximal development, scaffolding | Vygotsky, `subjects/d/developmental-psychology`, `subjects/c/constructivism` |
+| Stages, object permanence, conservation | Piaget, `subjects/d/developmental-psychology` |
+| Attachment; Gilligan and care | Bowlby, `subjects/d/developmental-psychology`, `subjects/e/ethics` |
+| Structure and centre, iterability, différance, justice, the dispute with Searle | Derrida, `subjects/d/deconstruction`, `subjects/s/structuralism` |
+| Heteroglossia, polyphony, chronotope, carnival, surplus of seeing | Bakhtin, `subjects/d/dialogism` |
+| Multiaccentuality, inner speech, the two schools | Voloshinov, `subjects/d/dialogism` |
+| Frege's microscope; Leibniz's signs; the score; the suburbs of language | Frege, Leibniz, Goodman, Wittgenstein, `subjects/d/domain-specific-languages/the-pattern-beyond-software` |
+| Weak and strong emergence | Bedau, Chalmers, Wilson, `subjects/e/emergence/the-sortings` |
+| The exclusion argument and the thirst; downward causation | Kim, Wilson, Bedau, Campbell, `subjects/e/emergence/the-principals`, `subjects/e/emergence/relation-with-mechanism` |
+| Trans-ordinal laws, the archangel; emergent evolution | Broad, Alexander, Morgan, `subjects/e/emergence` |
+| Patterns from rules; boids; dual control | Holland, Langton, Polanyi, `subjects/e/emergence` |
+| The infinite limit, universality, broken symmetry | `subjects/p/phase-transitions`, `subjects/e/emergence` |
+| Multiple realisability | Putnam, Fodor, `subjects/e/emergence/the-principals`, `subjects/c/cognition/cognitive-science` |
+| Spontaneous order; social facts; self-organisation | Hayek, Durkheim, `subjects/c/complex-adaptive-systems`, `subjects/e/emergence/under-other-names` |
+| Autonomy, adaptivity, sense-making, the candle flame | Varela, Di Paolo, `subjects/a/autopoiesis`, `subjects/c/cognition/philosophy/biology`, `subjects/e/enactivism` |
+| Participatory sense-making | Di Paolo, `subjects/e/enactivism` |
+| Enactivism and Gibson; enactivism and free energy | `subjects/e/ecological-psychology`, Friston, `subjects/e/enactivism` |
+| Clausius, Boltzmann and Gibbs entropy; maximum entropy; one idea or several | `subjects/t/thermodynamics/what-entropy-is`, `subjects/e/entropy` |
+| Entropy of a source; diversity; the axioms | Shannon, `subjects/c/ct/probability-and-entropy`, `subjects/e/entropy` |
+| Entropy as disorder | Poincaré, Loschmidt, Hawking, Schrödinger, `subjects/l/life/life-and-energy` use the gloss that `subjects/e/entropy` discusses |
+| Knowledge first; E = K; knowing how | Williamson, Ryle, `subjects/e/epistemology` |
+| The myth of the given; the brain in a vat; hinges | Sellars, Putnam, Wittgenstein, `subjects/e/epistemology` |
+| The problem of induction | Hume, Popper, Goodman, `subjects/e/epistemology` |
+| The trolley problem | Foot, `subjects/e/ethics` |
+| Moral luck; the morality system; attention | Nagel, B. Williams, Murdoch, `subjects/e/ethics` |
+| The Frege–Geach problem; norm expressivism | Blackburn, Gibbard, `subjects/e/ethics` |
+| Evolution and ethics | `subjects/d/darwinism/social-darwinism`, `subjects/e/ethics` |
+| Cumulative culture and the kayak | Henrich, `subjects/d/darwinism/cultural-extensions`, `subjects/p/philosophy-of-history/deep-time-and-evolution`, `subjects/e/evolution/cultural-evolution` |
+| Tylor, Morgan and Boas on stages | Morgan, Boas, `subjects/p/philosophy-of-history/deep-time-and-evolution`, `subjects/e/evolution/the-stage-schemes` |
+| Generalised Darwinism; the continuity hypothesis | `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/the-criterion` |
+| Lamarckian firms, with Hodgson and Knudsen's objection | Nelson, `subjects/d/darwinism/cultural-extensions`, `subjects/e/evolution/lamarck` |
+| Energy rate density, with Solis's objection | Chaisson, `subjects/e/evolution/cosmic-evolution` |
+| Autocatalytic sets and Vasas | Kauffman, `subjects/e/evolution/chemical-evolution` |
+| Tierra, open-ended evolution | `subjects/c/complex-adaptive-systems/methods-and-uses`, `subjects/e/evolution/evolutionary-computation` |
+| Self-positing, intellectual intuition, striving, the summons | Fichte, `subjects/g/german-idealism` |
+| Recognition, master and slave, ethical life, empty formalism, the cunning of reason | Hegel, `subjects/g/german-idealism` |
+| Kierkegaard, Marx, Popper and Kaufmann on Hegel | Hegel, `subjects/g/german-idealism` |
+| Who may write to the central store | Torvalds, `subjects/g/git/the-distributed-model` |
+| Prejudice, effective history, fusion of horizons, application, language | Gadamer, `subjects/h/hermeneutics/the-ontological-turn` |
+| Lived experience and expression, empathy, objective spirit | Dilthey, `subjects/h/hermeneutics/the-general-turn` |
+| The long route, the autonomy of the text | Ricoeur, `subjects/h/hermeneutics/the-ontological-turn` |
+| In-sync replicas, all copies or a majority | Rao, `subjects/k/kafka/distribution-and-durability` |
+| Exactly once, event sourcing | Narkhede, `subjects/k/kafka/the-log-and-the-record` |
+| Stream and batch; keeping data in Kafka | Kreps, `subjects/k/kafka/streaming-and-ecosystem`, `subjects/k/kafka/the-log-and-the-record` |
+| Design features, the bee dance | Hockett, `subjects/l/language/what-makes-a-language`, `subjects/l/language/biology/animal-communication` |
+| Compositionality | `subjects/l/language/what-makes-a-language`, `philosophy-of-language/how-words-mean`, `formal-languages/natural-and-formal-languages` |
+| Sapir–Whorf hypothesis, language of thought | Sapir, Whorf, Fodor, `subjects/l/language/language-and-thought` |
+| Sense and reference, descriptions, names, Twin Earth, speech acts, implicature, gavagai | Frege, Russell, Kripke, Putnam, Austin, Searle, Grice, Quine, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| Object language and metalanguage | Tarski, `subjects/l/language/formal-languages/natural-and-formal-languages` |
+| Redundancy, channel capacity, semantic information | Shannon, Carnap, `subjects/l/language/information/index` |
+| Hanslick's formalism, the unconsummated symbol | Hanslick, Langer, `subjects/l/language/music-and-meaning/formalism-and-expression` |
+| Candrakīrti and Śāntarakṣita on mind-only | `subjects/m/madhyamaka`, `subjects/y/yogacara` |
+| Garfield's answer to Huntington | Garfield, `subjects/m/madhyamaka`, `subjects/m/metaphysics/beyond-the-western-frame` |
+| Strawson on finding a thing again | `subjects/m/metaphysics/the-constructive-branch`, `subjects/m/metaphysics/the-critical-branch`, `subjects/p/process-philosophy` |
+| Epoché, intentionality | Husserl, `subjects/p/phenomenology`, `subjects/m/metaphysics/the-disclosive-branch` |
+| Calcite and left-handed and right-handed molecules | Hazen, `subjects/m/mineral-evolution/index` |
+| Reciprocity and the prisoner's dilemma | Axelrod, Trivers, `subjects/m/mutualism/biology`, `subjects/d/darwinism/after-the-synthesis`, `subjects/c/complex-adaptive-systems/methods-and-uses` |
+| Works or needs | Kropotkin, Proudhon, `subjects/m/mutualism/social-and-economic-thought` |
+| Tanabe's objection to Nishida, 1930 | Nishida, `subjects/m/metaphilosophy/beyond-words`, `subjects/m/metaphysics/where-the-stances-combine` |
+| God in natural philosophy | Newton, `subjects/m/metaphilosophy/natural-philosophy` |
+| Whoever argues against philosophy is doing some | `subjects/m/metaphilosophy/reason-and-faith`, `the-end-of-philosophy`, `philosophy-and-the-sciences` |
+| The investigation of things | `subjects/m/metaphilosophy/knowledge-of-the-whole`, `natural-philosophy` |
+| Naturalised epistemology | Quine, `subjects/e/epistemology`, `subjects/m/metaphilosophy/philosophy-and-the-sciences` |
+| Statistical learning (Saffran, Tomasello) | `subjects/n/nativism`, `subjects/d/developmental-psychology` |
+| Scientific pluralism | `subjects/p/philosophy-of-science`, `subjects/p/pluralism/the-dimensions` |
+| Tylor, Morgan and Boas on stages of society | `subjects/e/evolution/the-stage-schemes`, `subjects/p/philosophy-of-history/deep-time-and-evolution` |
+| Peoples treated as belonging to another time | `subjects/p/philosophy-of-history/critiques-of-progress`, `historical-time` |
+| Conceptual relativity (the three marbles) | `subjects/p/pluralism/the-disputes`, `subjects/m/metaphysics/the-deflationary-branch`, `persons/p/putnam`, `persons/d/davidson` |
+| James's squirrel | `subjects/p/pragmatism`, `subjects/m/metaphysics/the-deflationary-branch` |
+| The stars and the Big Dipper | `subjects/p/pluralism/the-disputes`, `persons/g/goodman` |
+| Saussure on sign, arbitrariness and value | `subjects/s/semiotics`, `subjects/s/structuralism`, `persons/s/saussure` |
+| Barthes's magazine cover | `subjects/s/semiotics`, `persons/b/barthes` |
+| Derrida's lecture at Baltimore | `subjects/s/structuralism`, `subjects/d/deconstruction`, `persons/d/derrida` |
+| The structuralist hypothesis | `subjects/s/structuralism`, `subjects/c/ct/category-theory-of-language` |
+| The atom of kinship; Leach's objection | `subjects/s/structuralism`, `persons/l/levi-strauss` |
+| The standing of science among the forms | `subjects/s/symbolic-forms`, `persons/c/cassirer` |
+| Generalisation in the theory of rasa | `subjects/r/rasa`, `persons/a/abhinavagupta` |
+| The semiosphere | `subjects/s/semiotics`, `subjects/b/biosemiotics` |
+| Bender and Koller's octopus | `subjects/t/translation-theory/machine-translation`, `subjects/c/ct/category-theory-of-language` |
+| Dissipative structures; Bénard cells | `subjects/t/thermodynamics/away-from-equilibrium`, `persons/p/prigogine`, `subjects/p/phase-transitions`, `subjects/l/life/life-and-energy` |
+| The principle of charity | `subjects/t/translation-theory/the-original-and-the-untranslatable`, `subjects/l/language/philosophy-of-language/how-words-mean` |
+| Schleiermacher, Goethe and Humboldt on translating | `subjects/t/translation-theory/the-foreign-and-the-home`, their person pages |
+| Clausius, Boltzmann and Gibbs entropy | `subjects/t/thermodynamics/what-entropy-is`, `subjects/t/thermodynamics/the-laws-and-the-reduction`, `subjects/e/entropy` |
+| Entropy relative to a coupling | `subjects/t/thermodynamics/what-entropy-is`, `persons/r/rovelli` |
+| Three kinds of translation; "I hired a worker" | `subjects/t/translation-theory/equivalence-and-purpose`, `persons/j/jakobson` |
+| Maxwell's demon | `subjects/t/thermodynamics/information-and-computation`, `persons/m/maxwell` |
+| Candrakīrti and Śāntarakṣita on mind-only | `subjects/y/yogacara`, `subjects/m/madhyamaka`, `persons/c/candrakirti` |
+| Lasting addresses; page or thing; linking without a central store | `subjects/u/uri`, `persons/b/berners-lee`, `persons/f/fielding` |
+| Personhood by degrees | `subjects/u/ubuntu`, `subjects/m/metaphysics/beyond-the-western-frame` |
+| XPointer | `subjects/x/xpath/addressing-and-influence`, `persons/d/derose` |

@@ -38,7 +38,7 @@ summary: "Francis Hutcheson was an Ulster-born philosopher who held that moralit
 
 **The sense of beauty** is for Hutcheson an *inner sense*, by which we take pleasure in what the outer senses bring ([1725](#hutcheson-1725)). Somebody may hear perfectly well and take no pleasure in music. What pleases this sense in things is *uniformity amidst variety*. A square is more beautiful for him than a triangle with equal sides, since it is as regular and has more sides. Tastes differ, he explained, because people connect different things with what they see.
 
-**Beauty apart from use.** Something beautiful pleases at once, Hutcheson held, without any knowledge of what it is good for, and no thought of advantage can change this. Such pleasure is called *disinterested* ([James Shelley](#shelley-2026)). How this fits into the history of aesthetics is told under [the subordination arc](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
+**Beauty apart from use.** Something beautiful pleases at once, Hutcheson held, without any knowledge of what it is good for, and no thought of advantage can change this. Such pleasure is called *disinterested* ([James Shelley](#shelley-2026)). How this fits into the history of aesthetics is told under [aesthetics, truth and a good life](/positioning/subjects/a/aesthetics-in-philosophy/the-subordination-arc/).
 
 ---
 

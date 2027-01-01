@@ -39,7 +39,7 @@ A life begins, goes through its stages and ends. When does it begin, and what ar
 
 **Lasting without ageing.** A radioactive atom breaks up at some moment, and nobody can say when. Its chance of doing so stays the same, however long it has already lasted. Its "expectation of future life" is "independent of its age", wrote the chemist [Frederick Soddy](#soddy-1909) (1909), while ours, after the first years, grows less and less. For us to be like the atoms, he explained, an angel of death would have to pick a fixed share of the living every minute, old and young alike. The *half-life* is the time in which half of a great many atoms are gone. It does not say when any single one will go.
 
-A star and a civilisation are also said to be born, to age and to die. How the course of a star was found is told under [stellar evolution](/positioning/subjects/e/evolution/stellar-evolution/), and whether a society has such a course under [civilisation as morphology](/positioning/subjects/e/evolution/civilisation-as-morphology/).
+A star and a civilisation are also said to be born, to age and to die. How the course of a star was found is told under [stellar evolution](/positioning/subjects/e/evolution/stellar-evolution/), and whether a society has such a course under [the life course of civilisations](/positioning/subjects/e/evolution/civilisation-as-morphology/).
 
 ---
 

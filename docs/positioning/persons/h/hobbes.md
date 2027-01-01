@@ -46,7 +46,7 @@ summary: "Thomas Hobbes was an English philosopher who asked why people need a s
 
 **The command theory of law.** Law is not advice, says Hobbes, but the command of one whom the hearer is already bound to obey (XXVI). This is a root of *legal positivism*, for which law is made by people ([Green and Adams](#green-2025)). Good laws are like hedges, he adds. They are there "not to stop travellers, but to keep them in the way" (XXX).
 
-**A science of the state.** We can prove what we say of lines and figures, Hobbes holds, because we draw them ourselves. Of the bodies of nature we can only say what their causes may be. The state is like the figures: "civil philosophy is demonstrable, because we make the commonwealth ourselves" ([1656](#hobbes-1656)). How others have thought about the state since is told under [authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
+**A science of the state.** We can prove what we say of lines and figures, Hobbes holds, because we draw them ourselves. Of the bodies of nature we can only say what their causes may be. The state is like the figures: "civil philosophy is demonstrable, because we make the commonwealth ourselves" ([1656](#hobbes-1656)). How others have thought about the state since is told under [political authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
 
 ---
 

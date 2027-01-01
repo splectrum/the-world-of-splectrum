@@ -4,59 +4,11 @@ The person and subject pages that still need work, heaviest first. From the scre
 
 The full screening, with the pages that scored under 25, is in git at fb0186bb (`submissions/rework-priority-2026-12-25.md`).
 
-## Subject pages not yet reworked (23)
-
-Paths under `docs/positioning/subjects/`. The site review's own findings on these pages are in git at fb0186bb (`submissions/site-review-2026-12-24.md`, part 2d). Darwinism has its review ready: `darwinism-review.md`. *The word* was corrected in part since the screening. The last three are fine but for small touches.
-
-| Score | Page | Main faults |
-|---|---|---|
-| 48 | p/philosophy-of-history/critiques-of-progress | Page thesis groups critics as one attack; no reply from Blumenberg or other defenders; repeats opening; ideas unheaded; unexplained "now-time", historicism. |
-| 48 | p/philosophy-of-history/historical-time | Dense unheaded paragraphs; closing page-voice verdict on Braudel; no critics of Koselleck, Hartog, Chakrabarty or Annales; untranslated terms. |
-| 45 | d/darwinism/common-descent | Page adjudicates ("right about the kinship"); LUCA, tree dispute with unnamed "others"; plasmids, transduction, eocyte unexplained; only five references for many claims. |
-| 45 | e/evolution/cosmic-evolution | Page's own sorting ("arrow reading", "sharpest crossing"); critics of Chaisson and Smolin unnamed; quotation-heavy; big history without its critics. |
-| 45 | e/evolution/the-criterion | Page-voice theses ("What the criterion does not measure"); dense parameters H, C, S; "consequence that mattered"; replicator, interactor unexplained; Witt gets no reply. |
-| 42 | d/darwinism/integration-with-genetics | Verdicts ("real and sharp", "exactly the substrate"); summing-up "what it settled"; Synthesis historiography dispute one-sided; closing debates unnamed; dense name sequence. |
-| 42 | e/evolution/mineral-evolution | Objections never stated, only cited; Rosing and Eldredge convoluted; quote-heavy; functional information unexplained; dispute with Root-Bernstein compressed to a line. |
-| 42 | k/kafka/streaming-and-ecosystem | Metaphor claims unsourced ("backbone", "central nervous system"); event sourcing, windowing, joins unexplained; note-style list; adoption without evidence or limits. |
-| 42 | l/language/music-and-meaning/index | Opening argues in page voice ("No side has won", "seems unmistakably"); no account reconciles thesis; entries for Schopenhauer and Nietzsche thin; page describes itself. |
-| 40 | d/darwinism/the-mechanism | Page-voice verdicts ("central insight", "misleads", "historically underweighted"); biological design as settled polemic; levels-of-selection dispute ends in unnamed "contested". |
-| 40 | e/evolution/cultural-evolution | Page-voice grading ("most ambitious", memetics "did not establish"); Sterelny and Birch named without argument; placement section repeats criterion; group-selection reply missing. |
-| 40 | x/xpath/index | Landing with Origin, Pages, Persons headings and Persons list; "organising idea" gloss; XSLT and XPointer little explained; version list. |
-| 38 | e/evolution/the-word | Dense dating and quotation detail; clever phrasing ("word's sponsor", "sat astride"); pointers to "next page"; translations paragraph unsourced; central dispute well named. |
-| 38 | u/uri/index | Landing with Origin, Pages, Persons headings and Persons list; RFC list bare; "organising idea" gloss; intro partly repeats summary. |
-| 36 | k/kafka/index | Page-voice significance ("reshaped", "general substrate", "seam between systems"); Pages and Persons headings; Persons list; origin detail; quotation unsourced. |
-| 30 | g/git/ecosystem-and-adoption | Superlatives and ranking ("market leader", "dominant"); implementation list; reach section vague, unsourced thesis; thin. |
-| 30 | g/git/index | Pages and Persons headings on hub; Persons list repeats body; dated origin detail; otherwise plain and clear. |
-| 30 | x/xpath/the-model | Note style; "conceptual heart" page voice; node-set, sequence and context node not explained; no example with result. |
-| 28 | k/kafka/distribution-and-durability | Compressed; in-sync replicas, round-robin, Raft barely explained; one general reference; "a store, not merely a pipe" aphorism. |
-| 25 | g/git/refs-and-history | Mostly clear; aphoristic phrases ("encodes causality, not merely time"); commands unexplained; single reference. |
-| 24 | u/uri/the-syntax | Accurate and short; terse note style, no worked example, base URI and fragment barely explained. |
-| 22 | g/git/the-object-model | Clear, terms glossed; small faults: packfiles, zlib unexplained, "makes integrity intrinsic", Torvalds' account without entry. |
-| 15 | d/darwinism/index | Sound hub; list form right; opening paragraph thin, repeats summary, no principal names beyond Darwin. |
-
-## Repairs from the quality review of 2026-12-27 (9)
-
-Pages the quality review (`reviews/quality-review-2026-12.md`) put at *repair* that were not on this list. Its other four repairs are above: critiques of progress, historical time, the URI landing and the URI syntax. Mean of aspects 1–7 on its 1–5 rubric; the slice briefing has the detail.
-
-| Mean | Page | Main faults |
-|---|---|---|
-| 3.43 | c/cognition/neuroscience/index | Stub landing, one bullet, no introduction, linked from nowhere. Fill or fold into the cognition landing (folding removes the page: Jules's word). |
-| 3.57 | c/cognition/philosophy/index | Stub landing, two bullets, linked from nowhere, repeats the cognition landing. Fill or fold, as above. |
-| 3.57 | l/language/linguistics/functional-and-cognitive-linguistics | Ideas listed, not explained; first section is Croft and Cruse quoted; six names without a work. |
-| 3.86 | l/language/philosophy-of-language/how-words-mean | 34% quotation; ideas told through encyclopedia entries; headers hide externalism and speech acts. Frege, Austin, Davidson and Grice tell it better: move the telling here first. |
-| 4.00 | l/language/formal-languages/mathematics-as-language | 41% quotation; each position in an encyclopedia's words. |
-| 4.00 | l/language/formal-languages/natural-and-formal-languages | 37% quotation; tells Frege's microscope in full, then points to Frege for it. |
-| 4.00 | l/language/information/signals-and-codes | 33% quotation, "in the words of the entry" throughout; self-narration. |
-| 4.00 | c/ct/category-theory-of-language | 55 quoted passages, 30% of the words; paper titles and venues in the text. Plain wording largely on the person pages. |
-| 4.43 | p/pluralism/index | Introduction never says what pluralism is; entries narrate the pieces instead of naming ideas. |
-
-## Subject pages that lost something in their rework (3)
+## Subject pages that lost something in their rework (1)
 
 | Score | Page | Lost or thin |
 |---|---|---|
-| 35 | c/cosmopolitics | Lost: decolonial criticism (Mignolo: too European; de la Cadena, Blaser: Andean, indigenous cosmopolitics), giving place to frightened voices, link to process philosophy; tolerance entry thin. |
-| 29 | b/behaviourism | Decline thinned: poverty of stimulus, Tolman's part; path from logical behaviourism to identity theory and functionalism, Dennett, Sellars; three-term contingency; circular-dispositions objection. |
-| 26 | a/aesthetics-in-philosophy/index | Lost: Chinese wen, Japanese dō and the point that these traditions never separated the aesthetic; now nowhere on site. Links to Schiller, Rancière, phenomenology gone. |
+| 26 | a/aesthetics-in-philosophy/index | Lost: Chinese wen (needs a source). |
 
 ## Person pages that lost something in their rework (74)
 

@@ -46,7 +46,7 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 **Historicism.** This is his name for the belief that history has laws from which its course can be foretold. It has none, he argued. He found the belief, and with it the defence of the closed society, in [Plato](/positioning/persons/p/plato/), and in modern times in [Hegel](/positioning/persons/h/hegel/) and [Marx](/positioning/persons/m/marx/) ([Gorton](#gorton-iep)). The growth of knowledge shapes history, and we cannot know today what we shall know only tomorrow ([*The Poverty of Historicism*](#popper-1957), 1957). How he and others criticised the idea of progress in history is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/).
 
-**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)). The replies are told under [the one and the many](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
+**The paradox of tolerance.** Unlimited tolerance leads to the end of tolerance. As long as intolerant views can be met by argument it would be unwise to suppress them, but a society should keep the right to do so ([1945](#popper-1945)). The replies are told under [unity and diversity in political philosophy](/positioning/subjects/p/political-philosophy/the-one-and-the-many/).
 
 ---
 
@@ -54,7 +54,7 @@ summary: "Karl Popper was an Austrian-British philosopher for whom a theory is s
 
 **The three worlds.** World 1 is that of physical things and world 2 that of our experiences. World 3 holds the products of the human mind, such as theories, stories and works of art. We make them, but they have features we did not put there and can discover, and through our minds they act on the physical world ([1978](#popper-1978)).
 
-**Evolutionary epistemology.** Knowledge grows by a kind of natural selection among hypotheses, by trial and the removal of error ([1972](#popper-1972)). An animal dies with its mistaken expectations, while we can "let our conjectures, our theories, die in our stead" ([1978](#popper-1978)). The name of this approach comes from [Donald Campbell](/positioning/persons/c/campbell/) ([1974](#campbell-1974)), who worked it out in his own way ([Bradie and Harms](#bradie-2020)). It is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+**Evolutionary epistemology.** Knowledge grows by a kind of natural selection among hypotheses, by trial and the removal of error ([1972](#popper-1972)). An animal dies with its mistaken expectations, while we can "let our conjectures, our theories, die in our stead" ([1978](#popper-1978)). The name of this approach comes from [Donald Campbell](/positioning/persons/c/campbell/) ([1974](#campbell-1974)), who worked it out in his own way ([Bradie and Harms](#bradie-2020)). It is told under [evolutionary epistemology](/positioning/subjects/e/evolution/science-and-knowledge/).
 
 **The standing of Darwinism.** In [1976](#popper-1976) he called the theory of natural selection not a testable theory but a *metaphysical research programme*, a frame that cannot itself be tested and yet guides research to theories that can. Two years later he took back that it cannot be tested, but still thought it worked as a research programme ([1978](#popper-1978)).
 

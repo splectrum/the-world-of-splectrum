@@ -22,7 +22,7 @@ summary: "Herbert Spencer was an English philosopher who looked for one law of e
 
 **From homogeneity to heterogeneity.** The embryologist [Karl Ernst von Baer](/positioning/persons/v/von-baer/) had found that an egg is much the same all through, and that its parts become different as it grows. Spencer made this the law of all progress. The earth was once a molten mass and now has climates and continents. A tribe in which everyone does everything becomes a society of trades. One language becomes many. The reason he gives is that every cause has more than one effect, so that things must grow more varied. By progress he does not mean that people become happier ([1857](#spencer-1857)).
 
-**The formula of evolution.** The parts do not only grow different but also come to depend on one another: evolution is "a change from an indefinite, incoherent homogeneity, to a definite, coherent heterogeneity" ([*First Principles*](#spencer-1862), 1862). It goes on until a balance is reached, and after this comes dissolution. How the word *evolution* came to have this sense is told under [the word](/positioning/subjects/e/evolution/the-word/).
+**The formula of evolution.** The parts do not only grow different but also come to depend on one another: evolution is "a change from an indefinite, incoherent homogeneity, to a definite, coherent heterogeneity" ([*First Principles*](#spencer-1862), 1862). It goes on until a balance is reached, and after this comes dissolution. How the word *evolution* came to have this sense is told under [the word *evolution*](/positioning/subjects/e/evolution/the-word/).
 
 **The unknowable.** What lies behind all this we cannot know, Spencer held. Here he saw a place where science and religion might agree ([*First Principles*](#spencer-1862)).
 
@@ -34,7 +34,7 @@ summary: "Herbert Spencer was an English philosopher who looked for one law of e
 
 **Survival of the fittest.** This is Spencer's name for what [Charles Darwin](/positioning/persons/d/darwin/) had called natural selection ([1864](#spencer-1864)). Darwin took it over. It does not mean the survival of the better or the stronger, Spencer explained later. The fittest are those who suit the conditions they live in. Many parasites are simpler than the forms they come from, and thrive ([1872, in the *Essays*](#spencer-1891)).
 
-**The inheritance of acquired characters.** For Spencer selection alone was not enough. A giraffe with a longer neck also needs other legs, bones and muscles, all at once, and he doubted that chance would bring them together. What is gained by use must therefore be inherited as well (*Lamarckism*). He defended this against [August Weismann](https://en.wikipedia.org/wiki/August_Weismann) in [1893](#spencer-1893). The debate is told under [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+**The inheritance of acquired characters.** For Spencer selection alone was not enough. A giraffe with a longer neck also needs other legs, bones and muscles, all at once, and he doubted that chance would bring them together. What is gained by use must therefore be inherited as well (*Lamarckism*). He defended this against [August Weismann](https://en.wikipedia.org/wiki/August_Weismann) in [1893](#spencer-1893). The debate is told under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 ---
 

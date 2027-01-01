@@ -32,7 +32,7 @@ summary: "Richard Dawkins is a British evolutionary biologist who taught a wide 
 
 **The extended phenotype.** What an animal's genes bring about in its body and behaviour is called its *phenotype*. Dawkins argued that these effects do not stop at the skin. A beaver's dam and a bower bird's bower are effects of genes as much as a tail is. The effect may even lie in another animal: when a small bird feeds a young cuckoo, genes of the cuckoo are at work in what the bird does ([*The Extended Phenotype*](#dawkins-1982), 1982; [1982b](#dawkins-1982b); [1995](#dawkins-1995)). Other ways in which living things change their surroundings are told under [life and alive](/positioning/subjects/l/life/life-and-alive/#living-things-and-their-surroundings).
 
-**Signals as manipulation.** With [John Krebs](#dawkins-1978) (1978) he proposed that animals signal not to inform others but to make them do something, to the advantage of the one that signals. Other accounts of signals are told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+**Signals as manipulation.** With [John Krebs](#dawkins-1978) (1978) he proposed that animals signal not to inform others but to make them do something, to the advantage of the one that signals. Other accounts of signals are told under [information in signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
 
 ---
 
@@ -40,7 +40,7 @@ summary: "Richard Dawkins is a British evolutionary biologist who taught a wide 
 
 **Cumulative selection.** Chance alone, Dawkins argues, could never produce a living thing. But selection keeps each small gain and builds on it. In [*The Blind Watchmaker*](#dawkins-1986) (1986) a computer that starts with random letters, copies them with small errors and always keeps the best copy soon reaches a line from *Hamlet*. The comparison has a limit, which he points out: the program is given its goal, and evolution has none.
 
-**Universal Darwinism.** Complex, well-adapted life on any planet, Dawkins argued, must have come about by selection, since no other known process could produce it ([1983](#dawkins-1983)). How far the scheme reaches beyond life is asked under [the criterion](/positioning/subjects/e/evolution/the-criterion/).
+**Universal Darwinism.** Complex, well-adapted life on any planet, Dawkins argued, must have come about by selection, since no other known process could produce it ([1983](#dawkins-1983)). How far the scheme reaches beyond life is asked under [the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/).
 
 **Memes.** Tunes, catch-phrases and ways of making pots pass from person to person, and some last while others are forgotten. Dawkins called such a unit a *meme*, to show that Darwin's scheme does not depend on genes ([*The Selfish Gene*](#dawkins-1976), last chapter). In 1982 he wrote that the differences between memes and genes might make the comparison misleading (quoted by [Sperber](#sperber-2000)). [Daniel Dennett](/positioning/persons/d/dennett/) and [Susan Blackmore](#blackmore-1999) carried the idea further, as told under [cultural extensions](/positioning/subjects/d/darwinism/cultural-extensions/). *Memetics*, the study that grew from it, has not become well established in science ([Lewens and Buskell](#lewens-2023)).
 

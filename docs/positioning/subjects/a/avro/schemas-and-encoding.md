@@ -1,19 +1,21 @@
 ---
 layout: default
-lastmod: 2026-05-29
-title: "Schemas and encoding"
-description: "Avro's data model — schemas written in JSON, the primitive and complex type system, and the compact binary and JSON encodings the schema drives."
+lastmod: 2026-12-31
+title: "Avro Schemas and Encoding"
+description: "How an Avro schema is written in JSON, its primitive, complex and logical types, and how values become bytes in the binary and JSON encodings."
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Schemas and encoding
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Apache Avro](/positioning/subjects/a/avro/) > Avro Schemas and Encoding
 
-# Schemas and encoding
+# Avro Schemas and Encoding
 
-An Avro schema describes the shape of the data; an encoding turns a value conforming to that schema into bytes. The two are inseparable — without the schema, the bytes cannot be read, because the encoding records no type information of its own.
+In Avro a *schema* describes the form of the data, and an *encoding* turns a value of that form into bytes. The two belong together. The bytes hold the values and almost nothing else, with no names of fields and no types, so that whoever reads them has to follow the schema step by step.
 
-## Schemas in JSON
+---
 
-Avro schemas are written in [JSON](https://en.wikipedia.org/wiki/JSON). A schema is one of three things: a JSON string naming a type (`"int"`, `"string"`), a JSON object describing a type with attributes (`{"type": "array", "items": "string"}`), or a JSON array, which denotes a union of the listed types. A record schema, the workhorse, is a JSON object naming the record and listing its fields, each with a name and a type:
+## The schema
+
+**Schemas in JSON.** A schema is itself a piece of data, written in [JSON](https://en.wikipedia.org/wiki/JSON), so that every language that can read JSON can read it. It is one of three things: the name of a type, a description of a type, or a list of types from which one may be chosen. Most schemas describe a *record*, a set of named fields:
 
 ```json
 {
@@ -27,39 +29,44 @@ Avro schemas are written in [JSON](https://en.wikipedia.org/wiki/JSON). A schema
 }
 ```
 
-A higher-level alternative, [Avro IDL](https://avro.apache.org/docs/) (`.avdl`), offers a C-like declaration syntax for schemas and protocols that compiles down to this JSON form. The JSON representation remains the canonical one.
+Schemas can also be written in [Avro IDL](https://avro.apache.org/docs/++version++/idl-language/), a shorter notation that looks like program code and is translated into JSON.
 
-## The type system
+---
 
-Avro defines eight **primitive types**: `null`, `boolean`, `int` (32-bit signed), `long` (64-bit signed), `float`, `double`, `bytes` (a byte sequence), and `string` (a UTF-8 character sequence).
+## Types
 
-It defines six **complex types**:
+**Primitive types** are the simple values from which all others are built. There are eight: `null`, `boolean`, `int` and `long` (whole numbers of 32 and 64 bits), `float` and `double` (numbers with a fraction), `bytes` and `string`.
 
-- **record** — a named, ordered collection of fields, each with its own type. The composite at the centre of most schemas.
-- **enum** — a named set of symbols.
-- **array** — a sequence of items, all of one type.
-- **map** — a collection of key–value pairs with string keys and values of one type.
-- **union** — a value that may take any one of several listed types, written as a JSON array of those types. Nullable fields are expressed as a union with `null`, as in the `email` field above.
-- **fixed** — a named type holding a fixed number of bytes.
+**Complex types** put them together. There are six:
 
-Records, enums, and fixed types are *named*: they carry a name (and optional namespace and aliases), which is what later allows a reader and writer to line their schemas up.
+- a **record** has named fields in a fixed order, each with its own type;
+- an **enum** is one of a list of names, such as the suits of a pack of cards;
+- an **array** is a row of values of one type;
+- a **map** gives each of a number of text keys a value of one type;
+- a **union** is a value of one of several types, so that a field that may be empty is a union with `null`, as `email` is above;
+- a **fixed** holds a fixed number of bytes.
 
-## Binary encoding
+Records, enums and fixed types carry a name. By these names a reader later [matches](/positioning/subjects/a/avro/schema-resolution/) its own schema with that of the writer.
 
-The binary encoding is compact and carries no type tags — the schema supplies the structure, so the bytes carry only values.
+**Logical types** say how a value is to be understood. A date, for example, is stored as an `int` that counts the days from 1 January 1970. The schema marks this `int` as a `date`, and the bytes stay the same. A program that does not know the logical type ignores the mark and reads the number. Decimal numbers, times of day, points in time, durations and identifiers (`uuid`) are treated in the same way.
 
-- **Integers** (`int`, `long`) use a variable-length [zig-zag](https://en.wikipedia.org/wiki/Variable-length_quantity) encoding: small-magnitude numbers, positive or negative, take few bytes.
-- **`string` and `bytes`** are length-prefixed — a `long` byte count followed by exactly that many bytes.
-- **Records** are the concatenation of their field values in declared order, with nothing between them.
-- **Arrays and maps** are written as one or more blocks, each a `long` item count followed by the items (for maps, key–value pairs), terminated by a zero-count block.
-- **Unions** are written as a `long` branch index — the zero-based position of the chosen type within the union — followed by the value encoded according to that branch.
-- **Enums** are written as the integer position of the symbol; **fixed** values as their raw bytes; `boolean` as a single byte; `float` and `double` in fixed-width [IEEE 754](https://en.wikipedia.org/wiki/IEEE_754) layout.
+---
 
-The [specification](#avro-spec) gives the exhaustive byte-level rules.
+## Encoding
 
-## JSON encoding
+**The binary encoding** writes the values in the order of the schema and adds as little as possible. A record is just its fields one after another. Where the schema does not settle how long something is, a number in front says so:
 
-Alongside the binary encoding, Avro defines a JSON encoding, useful for debugging and for human-readable interchange. Most values map to their natural JSON form. The exception is the **union**: in binary a union value is a numeric branch index, but in JSON a non-null union value is wrapped in a single-member object whose key is the branch type's name — `{"string": "abc"}` for a string branch — while a `null` branch is written as bare JSON `null`. This makes the chosen branch explicit where JSON has no positional index to carry it.
+- text and `bytes` begin with their length;
+- arrays and maps are written in blocks, each with the number of its items in front, and a block of zero items ends them;
+- a union begins with the position of the chosen type in the list, and an enum is only such a position.
+
+Whole numbers take fewer bytes the closer they are to zero. For this Avro uses a *variable-length* code, in which each byte says whether another follows. A *zig-zag* order, 0, −1, 1, −2, 2, keeps small negative numbers short as well.
+
+**The JSON encoding** writes the same values as text that people can read, which helps in looking for errors. It too needs the schema, since JSON does not tell an `int` from a `long`. A value of a union is written together with the name of its type, as in `{"string": "abc"}`, and only `null` stands alone.
+
+**The sort order.** The specification also fixes in which order values stand. So data written by one system can be sorted by another, and the encoded bytes can be compared without first turning them back into values. All details are in the [specification](#avro-spec).
+
+---
 
 ## References
 

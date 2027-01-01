@@ -38,7 +38,7 @@ summary: "Thomas Kuhn was an American historian and philosopher of science who a
 
 ## Progress
 
-**Progress without a goal.** After a revolution science solves more puzzles than before, though some explanations are lost (*Kuhn loss*). But it does not come nearer to a truth that is waiting for it, Kuhn held. Here he compared the growth of science with evolution as [Charles Darwin](/positioning/persons/d/darwin/) described it: rival paradigms are selected in the scientific community, and science develops from simple beginnings, but not towards a goal ([1962](#kuhn-1962)). More is told under [science and knowledge](/positioning/subjects/e/evolution/science-and-knowledge/).
+**Progress without a goal.** After a revolution science solves more puzzles than before, though some explanations are lost (*Kuhn loss*). But it does not come nearer to a truth that is waiting for it, Kuhn held. Here he compared the growth of science with evolution as [Charles Darwin](/positioning/persons/d/darwin/) described it: rival paradigms are selected in the scientific community, and science develops from simple beginnings, but not towards a goal ([1962](#kuhn-1962)). More is told under [evolutionary epistemology](/positioning/subjects/e/evolution/science-and-knowledge/).
 
 **Specialisation.** As science develops, it works out its theories further and divides into more and more fields. Its stages are "marked by an increase in articulation and specialization", Kuhn wrote ([1962](#kuhn-1962)). Later he compared the branching of fields, each with its own words, with the branching of species ([James Marcum](#marcum-iep)).
 

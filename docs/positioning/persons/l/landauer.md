@@ -24,7 +24,7 @@ summary: "Rolf Landauer was a German-American physicist who asked what computing
 
 **Reversible computing.** In 1961 Landauer thought that computers cannot do without steps in which information is lost. [Charles Bennett](/positioning/persons/b/bennett/) showed in [1973](#bennett-1973) that they can, and Landauer came to share this. Copying a bit, measuring it or moving it need not cost anything either, he wrote, as long as one goes slowly enough ([1991](#landauer-1991)).
 
-**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics, by which disorder never decreases by itself. Bennett answered it in [1982](#bennett-1982) with Landauer's principle: the demon must clear its memory again and again, and this costs at least what the sorting has gained. More is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+**Maxwell's demon** is an imagined being that sorts fast and slow molecules and so seems to break the second law of thermodynamics, by which disorder never decreases by itself. Bennett answered it in [1982](#bennett-1982) with Landauer's principle: the demon must clear its memory again and again, and this costs at least what the sorting has gained. More is told under [the thermodynamics of information](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
 **The experimental test.** [Antoine Bérut and others](#berut-2012) (2012) erased a bit that consisted of a single tiny bead in a trap with two hollows. The more slowly they did it, the nearer the heat came to Landauer's figure.
 
@@ -48,7 +48,7 @@ summary: "Rolf Landauer was a German-American physicist who asked what computing
 
 ## Criticism
 
-**Landauer's principle and the second law.** The principle does not save the second law, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed to stop it. If it does not, the principle cannot stop it either. [Bennett](#bennett-2003) (2003) granted that there is something in this, but held that the principle still explains much. The dispute is told under [information and computation](/positioning/subjects/t/thermodynamics/information-and-computation/).
+**Landauer's principle and the second law.** The principle does not save the second law, objected [John Earman and John Norton](#earman-1999) (1999). If the demon obeys the second law anyway, nothing about information is needed to stop it. If it does not, the principle cannot stop it either. [Bennett](#bennett-2003) (2003) granted that there is something in this, but held that the principle still explains much. The dispute is told under [the thermodynamics of information](/positioning/subjects/t/thermodynamics/information-and-computation/).
 
 ---
 

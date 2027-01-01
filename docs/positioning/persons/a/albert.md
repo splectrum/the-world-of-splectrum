@@ -48,7 +48,7 @@ summary: "David Albert is an American philosopher of physics who asks why time h
 
 **GRW jolts in simulation.** In computer simulations the jolts of GRW theory did not lead a system that was moving towards lower entropy back to the usual behaviour, found [Michael te Vrugt and others](#te-vrugt-2021) (2021).
 
-**The reach of the Mentaculus.** Can one set of laws and probabilities really give economics and biology as well? For many philosophers this claims too much, reports [Callender](#callender-2026). Other objections to the Past Hypothesis are told under [the laws and the reduction](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
+**The reach of the Mentaculus.** Can one set of laws and probabilities really give economics and biology as well? For many philosophers this claims too much, reports [Callender](#callender-2026). Other objections to the Past Hypothesis are told under [the laws of thermodynamics](/positioning/subjects/t/thermodynamics/the-laws-and-the-reduction/).
 
 **The rivals of wave function realism.** Albert discusses only one other account of what exists, objects [David Baker](#baker-2015) (2015), though there are many that avoid some or all of its difficulties. Among them is that of [Wallace](/positioning/persons/w/wallace-d/), for whom the quantum state describes properties of regions of ordinary space.
 

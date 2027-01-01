@@ -38,7 +38,7 @@ summary: "Jay Kreps is an American software engineer who co-created Apache Kafka
 
 ## Criticism
 
-**Kafka as the only store.** Kafka should not be the only place where data are kept, [Arjun Narayan and George Fraser](#narayan-fraser) objected in 2020. When two customers order the last piece in stock, it cannot refuse one of them. More is told under [the log and the record](/positioning/subjects/k/kafka/the-log-and-the-record/).
+**Kafka as the only store.** Kafka should not be the only place where data are kept, [Arjun Narayan and George Fraser](#narayan-fraser) objected in 2020. When two customers order the last piece in stock, it cannot refuse one of them. More is told under [the Kafka log](/positioning/subjects/k/kafka/the-log-and-the-record/).
 
 ---
 

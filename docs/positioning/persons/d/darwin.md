@@ -22,7 +22,7 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 **Artificial selection.** Breeders keep the animals that have what they want and breed from them, and small differences add up over generations. In this way all the breeds of domestic pigeon came from the rock pigeon. Darwin begins with this in the *Origin*, since it shows on a small scale what selection can do.
 
-**Natural selection and the struggle for existence.** In nature no one chooses. But, as Darwin found in 1838 on reading [Thomas Malthus](/positioning/persons/m/malthus/) on population, more living things are born than can live. Those with a helpful difference have a better chance of surviving and leaving young, and their young tend to inherit the difference. *Struggle* is meant in a wide sense: a plant at the edge of a desert struggles against drought, and living things depend on one another in many ways. How he came to use [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase *survival of the fittest* is told under [the mechanism](/positioning/subjects/d/darwinism/the-mechanism/).
+**Natural selection and the struggle for existence.** In nature no one chooses. But, as Darwin found in 1838 on reading [Thomas Malthus](/positioning/persons/m/malthus/) on population, more living things are born than can live. Those with a helpful difference have a better chance of surviving and leaving young, and their young tend to inherit the difference. *Struggle* is meant in a wide sense: a plant at the edge of a desert struggles against drought, and living things depend on one another in many ways. How he came to use [Herbert Spencer](/positioning/persons/s/spencer/)'s phrase *survival of the fittest* is told under [social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/#free-competition).
 
 **Gradual change.** Selection works on many small differences, so that species change slowly and by degrees, a view later called *gradualism*. Even an eye can arise in this way, if each step was of use to its owner, and among living animals there are eyes of every degree. Darwin named two findings that would destroy his theory: a complex organ that could not have been formed by "numerous, successive, slight modifications", and a structure formed for the exclusive good of another species ([*Origin*](#darwin-1859), ch. VI). The second bears on [mutualism](/positioning/subjects/m/mutualism/biology/).
 
@@ -30,7 +30,7 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 **Selection of families and groups.** Worker ants leave no young, so how can their special features have been selected? Darwin's answer was that selection may act on the family as well as on the individual. [W. D. Hamilton](/positioning/persons/h/hamilton/) worked this out in exact form ([1964](#hamilton-1964)). Of courage in humans Darwin wrote that within a tribe the brave would often die without children, but a tribe with many brave members would win over other tribes, "and this would be natural selection" ([*Descent*](#darwin-1871), vol. 1). It is an early form of the idea of *group selection* ([Okasha](#okasha-2013)).
 
-**Progress.** Darwin believed "in no law of necessary development". Yet he also expected that, since selection works for the good of each being, bodies and minds "will tend to progress towards perfection". Both stand in the *Origin*; the question is taken up under [progress and direction](/positioning/subjects/e/evolution/progress-and-direction/).
+**Progress.** Darwin believed "in no law of necessary development". Yet he also expected that, since selection works for the good of each being, bodies and minds "will tend to progress towards perfection". Both stand in the *Origin*; the question is taken up under [progress and direction in evolution](/positioning/subjects/e/evolution/progress-and-direction/).
 
 ---
 
@@ -46,7 +46,7 @@ What Darwin explained is now called [evolution](/positioning/subjects/e/evolutio
 
 ## Inheritance
 
-**Pangenesis.** How features are inherited Darwin did not know, and said so. He believed, as [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/) had, that the effects of using or not using an organ could be passed on, but gave them a smaller part than selection. To explain heredity he offered this hypothesis in 1868: all parts of the body give off tiny grains, *gemmules*, which gather in the reproductive cells ([*Variation*](#darwin-1868)). The hypothesis did not last. How natural selection was joined to genetics is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**Pangenesis.** How features are inherited Darwin did not know, and said so. He believed, as [Jean-Baptiste Lamarck](/positioning/persons/l/lamarck/) had, that the effects of using or not using an organ could be passed on, but gave them a smaller part than selection. To explain heredity he offered this hypothesis in 1868: all parts of the body give off tiny grains, *gemmules*, which gather in the reproductive cells ([*Variation*](#darwin-1868)). The hypothesis did not last. How natural selection was joined to genetics is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 ---
 

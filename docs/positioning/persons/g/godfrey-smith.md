@@ -20,7 +20,7 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 **The conditions of natural selection.** When does evolution by natural selection take place? [Richard Lewontin](/positioning/persons/l/lewontin/) had named three conditions: variation, heredity and differences in fitness. Some cases meet them and do not evolve, and others evolve without meeting them, Godfrey-Smith objected ([2007](#godfrey-smith-2007)).
 
-**Darwinian populations.** In place of a list of conditions he sets a scale. A *Darwinian population* is a collection of things that can evolve by natural selection. Such populations are so by degrees, from *paradigm* cases to *marginal* ones. It matters, for example, how faithfully the young take after their parents, and how far success depends on what an individual is like rather than on luck ([2009](#godfrey-smith-2009)). Culture is for him in the main a marginal case. How he argues for this is told under [the criterion](/positioning/subjects/e/evolution/the-criterion/).
+**Darwinian populations.** In place of a list of conditions he sets a scale. A *Darwinian population* is a collection of things that can evolve by natural selection. Such populations are so by degrees, from *paradigm* cases to *marginal* ones. It matters, for example, how faithfully the young take after their parents, and how far success depends on what an individual is like rather than on luck ([2009](#godfrey-smith-2009)). Culture is for him in the main a marginal case. How he argues for this is told under [the conditions for Darwinian evolution](/positioning/subjects/e/evolution/the-criterion/).
 
 **Reproducers.** Many accounts of evolution begin with *replicators*, things of which copies are made, such as genes. Selection needs no copying, Godfrey-Smith argues. It is enough that there are parents and that their offspring resemble them. Genes are not where evolution began. On his account they are "late-comers", which arose as cells found ways to keep down conflict among their parts ([2009](#godfrey-smith-2009); [Massimo Pigliucci](#pigliucci-2009)).
 
@@ -32,7 +32,7 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 ## Minds
 
-**The environmental complexity thesis** says what cognition is for. A living thing in a simple and steady world could always do the same. Where the surroundings change in many ways, it pays to find out how things are and to act accordingly. The function of cognition, on this view, is to deal with a complex environment ([1996](#godfrey-smith-1996)). How far down does it then go? All known living things sense what happens and respond in a way that helps to keep them alive. This is already cognitive or *proto-cognitive* for him, and there is no sharp line around it ([2016b](#godfrey-smith-2016b)). Others who think so are named under [biology and cognition](/positioning/subjects/c/cognition/philosophy/biology/).
+**The environmental complexity thesis** says what cognition is for. A living thing in a simple and steady world could always do the same. Where the surroundings change in many ways, it pays to find out how things are and to act accordingly. The function of cognition, on this view, is to deal with a complex environment ([1996](#godfrey-smith-1996)). How far down does it then go? All known living things sense what happens and respond in a way that helps to keep them alive. This is already cognitive or *proto-cognitive* for him, and there is no sharp line around it ([2016b](#godfrey-smith-2016b)). Others who think so are named under [how far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/).
 
 **The octopus.** The last common ancestor of octopus and human being was probably a small worm-like animal. If both have minds today, these arose separately. That of the octopus is also built differently, for most of its nerve cells are in its arms. To meet an octopus, he writes, is probably the closest that we come to meeting an intelligent alien ([*Other Minds*](#godfrey-smith-2016), 2016a).
 
@@ -46,7 +46,7 @@ summary: "Peter Godfrey-Smith is an Australian philosopher of biology who studie
 
 **Sender and receiver.** A signal is made by a sender and acted on by a receiver. He describes such pairs between organisms and within them, and warns against finding them in every interaction. The genome he reads as a memory of the cell, but one without a sender ([2014](#godfrey-smith-2014); [Marc Artiga](#artiga-2024)).
 
-**Two contents of a signal.** With Nicholas Shea and Rosa Cao he keeps apart what a signal tells about how things are (*informational content*) and what has kept the signal in use (*functional content*) ([2018](#shea-2018)). More is told under [signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
+**Two contents of a signal.** With Nicholas Shea and Rosa Cao he keeps apart what a signal tells about how things are (*informational content*) and what has kept the signal in use (*functional content*) ([2018](#shea-2018)). More is told under [information in signals and codes](/positioning/subjects/l/language/information/signals-and-codes/).
 
 ---
 

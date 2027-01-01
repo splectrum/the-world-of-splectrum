@@ -66,4 +66,4 @@ summary: "Peter Kropotkin was a Russian geographer and anarchist who saw mutual 
 
 ---
 
-See also: [Power, critique, and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)
+See also: [Political power and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/) · [Mutualism](/positioning/subjects/m/mutualism/) · [Social Darwinism](/positioning/subjects/d/darwinism/social-darwinism/)

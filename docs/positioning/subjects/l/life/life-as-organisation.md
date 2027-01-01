@@ -35,7 +35,7 @@ The parts of a watch are made elsewhere and put together by someone. The parts o
 
 **Autopoiesis.** A cell makes the parts, its membrane among them, that in turn make the cell. For [Humberto Maturana](/positioning/persons/m/maturana/) and [Francisco Varela](/positioning/persons/v/varela/) this *self-making* is necessary and sufficient for a living system ([1980](#maturana-1980)). [Lynn Margulis](/positioning/persons/m/margulis/) took it over: "To be alive, an entity must first be autopoietic" ([1986](#margulis-1986), as quoted by [Clarke](#clarke-2019)). The theory is told under [autopoiesis](/positioning/subjects/a/autopoiesis/).
 
-**Autopoiesis and cognition.** [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004) hold autopoiesis to be necessary but not sufficient: *cognition* has to come in as well. See [cognition as a property of life](/positioning/subjects/c/cognition/philosophy/biology/#cells).
+**Autopoiesis and cognition.** [Michel Bitbol and Pier Luigi Luisi](#bitbol-2004) (2004) hold autopoiesis to be necessary but not sufficient: *cognition* has to come in as well. See [how far cognition reaches](/positioning/subjects/c/cognition/philosophy/biology/#cells).
 
 ---
 

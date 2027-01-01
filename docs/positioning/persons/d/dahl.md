@@ -40,7 +40,7 @@ summary: "Robert Dahl was an American political scientist who studied who actual
 
 **The second face of power.** Power also lies in keeping a matter from being raised, [Peter Bachrach and Morton Baratz](#bachrach-1962) (1962) objected to *Who Governs?*. Whoever studies only the decisions that are taken does not see this.
 
-**The third dimension of power.** Power can also shape what people want, so that they do not see what goes against their interests, [Steven Lukes](#lukes-1974) (1974) argued. Then no conflict appears, and there is nothing to observe in who wins. Both objections are told under [power critique](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/).
+**The third dimension of power.** Power can also shape what people want, so that they do not see what goes against their interests, [Steven Lukes](#lukes-1974) (1974) argued. Then no conflict appears, and there is nothing to observe in who wins. Both objections are told under [political power and the radical traditions](/positioning/subjects/p/political-philosophy/power-critique-and-the-radical-traditions/).
 
 ---
 

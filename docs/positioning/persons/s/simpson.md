@@ -18,7 +18,7 @@ summary: "George Gaylord Simpson was an American palaeontologist who argued that
 
 ## Fossils and genetics
 
-**The modern synthesis** joined natural selection with genetics into one theory of evolution. Simpson brought in palaeontology: the fossil record, fast change included, agrees with both, he argued, building above all on [Dobzhansky](/positioning/persons/d/dobzhansky/) and [Sewall Wright](/positioning/persons/w/wright/) ([*Tempo and Mode in Evolution*](#simpson-1944), 1944; [Joe Cain](#cain-1989)). The joining is told under [integration with genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
+**The modern synthesis** joined natural selection with genetics into one theory of evolution. Simpson brought in palaeontology: the fossil record, fast change included, agrees with both, he argued, building above all on [Dobzhansky](/positioning/persons/d/dobzhansky/) and [Sewall Wright](/positioning/persons/w/wright/) ([*Tempo and Mode in Evolution*](#simpson-1944), 1944; [Joe Cain](#cain-1989)). The joining is told under [Darwinism and genetics](/positioning/subjects/d/darwinism/integration-with-genetics/).
 
 **Tempo and mode.** *Tempo* is how fast evolution goes, and *mode* the way it goes. Simpson told apart three modes: the splitting of species, gradual change along a single line, and quantum evolution. Most of the fossil evidence, he held, shows the second ([1944](#simpson-1944); [Cain](#cain-1989)). As for tempo, most groups change at rates within a usual range (*horotely*), but some are exceptionally slow (*bradytely*) or fast (*tachytely*).
 
@@ -34,7 +34,7 @@ summary: "George Gaylord Simpson was an American palaeontologist who argued that
 
 ## Other work
 
-**The Baldwin effect** is the name he gave to the idea that learned behaviour can steer selection until a trait becomes inborn. He thought it possible but not shown to be frequent ([1953b](#simpson-1953b)). The idea is told under [Lamarck](/positioning/subjects/e/evolution/lamarck/).
+**The Baldwin effect** is the name he gave to the idea that learned behaviour can steer selection until a trait becomes inborn. He thought it possible but not shown to be frequent ([1953b](#simpson-1953b)). The idea is told under [the inheritance of acquired characters](/positioning/subjects/e/evolution/lamarck/).
 
 **Mammals and continents.** Simpson studied the fossil mammals of South America, which had evolved in isolation. How mammals came to be spread over the continents he explained by land bridges and chance crossings. For a long time he therefore saw no need for continents that drift, until the evidence of plate tectonics ([Laporte](#laporte-simpson)).
 

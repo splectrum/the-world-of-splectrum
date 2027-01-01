@@ -66,7 +66,7 @@ summary: "Aristotle was the Greek philosopher who studied nearly everything his 
 
 **The political animal.** Human beings are by nature made for life in a city. Other animals live together too, but only humans have language, with which they can say what is just and unjust ([*Politics*](#aristotle-1921) I.2).
 
-**The judgement of the many.** Many people together may judge better than the few best, as a feast to which many contribute may be better than one provided by a single person, though Aristotle adds that it is not clear this holds for every people ([*Politics*](#aristotle-1921) III.11). More stands under [authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
+**The judgement of the many.** Many people together may judge better than the few best, as a feast to which many contribute may be better than one provided by a single person, though Aristotle adds that it is not clear this holds for every people ([*Politics*](#aristotle-1921) III.11). More stands under [political authority, legitimacy and justice](/positioning/subjects/p/political-philosophy/authority-legitimacy-and-justice/).
 
 **Natural slavery.** Aristotle also held that some people are slaves by nature, and that women's deliberation lacks authority ([*Politics*](#aristotle-1921) I.13). [Fred Miller](#miller-f-2022) finds that he asserts this without showing that there are such people.
 

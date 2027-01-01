@@ -1,88 +1,116 @@
 ---
 layout: default
-title: "Hermeneutics: the ontological turn and the disputes"
-description: "The ontological turn in hermeneutics: Heidegger, Gadamer, Ricoeur's hermeneutics of suspicion, and Hirsch, Habermas and Derrida in reply."
-lastmod: 2026-12-24
+title: "The Ontological Turn in Hermeneutics"
+description: "The ontological turn in hermeneutics: understanding as a way of existing, prejudice, the autonomy of the text, and disputes on author and tradition."
+lastmod: 2026-12-31
 ---
 
-[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Hermeneutics](/positioning/subjects/h/hermeneutics/) > The ontological turn
+[Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Hermeneutics](/positioning/subjects/h/hermeneutics/) > The ontological turn in hermeneutics
 
-# The ontological turn and the disputes
+# The Ontological Turn in Hermeneutics
 
-The **ontological turn** in hermeneutics is the move from hermeneutics as a method of interpreting well to understanding as a way in which human beings exist (*ontological*: concerning being). It was made by [Martin Heidegger](/positioning/persons/h/heidegger/) and worked out by [Hans-Georg Gadamer](/positioning/persons/g/gadamer/), and it has been disputed ever since.
+Is understanding something that we do with difficult texts, by a method that one can learn? Or is it how we live from the beginning, long before we open a book? The move from the first view to the second is called the *ontological turn* in hermeneutics (*ontological*: concerning being). [Martin Heidegger](/positioning/persons/h/heidegger/) made it, and [Hans-Georg Gadamer](/positioning/persons/g/gadamer/) worked it out. The older view is told under [general hermeneutics](/positioning/subjects/h/hermeneutics/the-general-turn/).
 
 ---
 
 ## Understanding as a way of existing
 
-For Heidegger ([1927](#heidegger-1927)) understanding does not begin when we meet a difficult text: we always already understand something, simply by living in a world, as one sees a hammer and not first a piece of wood and iron. **Interpretation** works out what has already been understood, and it always starts from something held, seen and conceived beforehand (the **fore-structure** of understanding). The **hermeneutic circle** is then no fault to be avoided; one must come into it in the right way.
+**Understanding before interpreting.** Whoever hammers in a nail understands the hammer, without a thought about it. They do not first see a piece of wood and iron and then add what it is for. In this way we always already understand the world in which we live, held Heidegger ([1927](#heidegger-1927)). To *interpret* is to lay this understanding out, as when the hammer proves too heavy, and we stop and see it as too heavy for this nail. This changed [phenomenology](/positioning/subjects/p/phenomenology/), from which he came. It had wanted to describe experience. For Heidegger to describe it is to lay out an understanding that we already have, and so to interpret.
+
+**The fore-structure.** So no interpretation starts from nothing. It comes from what we already have to do with, looks at it in a certain respect, and brings concepts along. Heidegger calls these *fore-having*, *fore-sight* and *fore-conception*. A forester, a painter and a walker each bring different ones to the same wood.
+
+**The circle.** The [hermeneutic circle](/positioning/subjects/h/hermeneutics/#the-hermeneutic-circle) was one between a text and its parts. Now it is one between what we bring along and what we find. If we find only what we have brought, is this not a mistake in reasoning? The point is not to get out of the circle, answered Heidegger, but to come into it in the right way. One should not rely on fancies and common opinion, but let the matter itself correct what one brings to it.
 
 ---
 
-## Gadamer's philosophical hermeneutics
+## Philosophical hermeneutics
 
-[*Truth and Method*](#gadamer-1960) (1960) asks what happens whenever we understand something.
+**Truth and method.** Gadamer's [*Truth and Method*](#gadamer-1960) (1960) gives no rules for interpreting well. It asks what happens whenever we understand something, whatever method we follow. Not all truth is reached by method, he held. A work of art or a conversation can also show us how something is.
 
-**Prejudice.** A *prejudice* meant at first only a judgement made beforehand, and "all understanding inevitably involves some prejudice". The Enlightenment's wish to be rid of all prejudices was for Gadamer itself one; the bad ones show themselves only when a text or another person says what does not fit.
+**Prejudice.** What Heidegger called the fore-structure Gadamer calls *prejudice*, in the old sense of a judgement made beforehand. "All understanding inevitably involves some prejudice" ([1960](#gadamer-1960)): someone who expected nothing at all could not even begin to read. The Enlightenment wanted to be rid of all prejudices, and this wish was for him one more. Some of them do mislead. But which these are one does not know beforehand. It shows when a text or another person contradicts what we expected.
 
-**Tradition and authority.** Prejudices come from the tradition in which we stand, and to accept that someone else knows better is for him an act of reason, not blind obedience.
+**Effective history.** Where do our prejudices come from? From the tradition in which we have grown up. A reader of Plato has been formed by a world on which Plato has had an effect for more than two thousand years. This *effective history* (*Wirkungsgeschichte*) is for Gadamer no wall between us and Plato, but what makes it possible that he has something to say to us. Nor is it blind obedience, he held, if one trusts what has been handed down. To accept that somebody else knows better can be an act of reason ([1960](#gadamer-1960)).
 
-**Effective history** (*Wirkungsgeschichte*): we stand within the history of a work's effects, so that whoever reads Plato today reads him after all who read him before.
+**The fusion of horizons.** A *horizon* is what can be seen from where one stands, and it moves as one moves. Whoever understands an old text, held Gadamer, neither leaves their own time nor draws the text into it. Their view widens, until it takes in what the text sees too. As in a good conversation, reader and text are both led by the matter that is talked about, and one does not come out as one went in.
 
-**The fusion of horizons.** A *horizon* is what can be seen from where one stands. In understanding, the reader's horizon and the text's become a new one that belongs to both, as in a good conversation that neither side has led.
+**Application.** A judge understands a law only in knowing what it means for the case at hand. So it is with every text that still has something to say, held Gadamer. One does not first understand it and then apply it.
 
-**Application.** One does not first understand and then apply, Gadamer argued: to understand a law is to know what it means for the case at hand, and so with every text that still has something to say.
-
-**Language** is the medium of all this: "Being that can be understood is language".
+**Language.** All this happens in language: we find words for what we see, and test them on one another. "Being that can be understood is language" ([1960](#gadamer-1960)) does not say that there are only words. It says that whatever we can understand can be put into words, and so also be talked over with others.
 
 ---
 
-## The hermeneutics of suspicion
+## Suspicion and the autonomy of the text
 
-[Paul Ricoeur](/positioning/persons/r/ricoeur/) distinguishes an interpretation that recovers what a text or symbol says from one that suspects it of hiding something, the **hermeneutics of suspicion**, whose *masters* are [Marx](/positioning/persons/m/marx/), [Nietzsche](/positioning/persons/n/nietzsche/) and [Freud](/positioning/persons/f/freud/) ([1965](#ricoeur-1965)). He wants both: false meanings must be seen through, so that one can listen again. How the two kinds of interpretation are to be joined "must be shown and not simply affirmed", objected [Richard Bernstein](#bernstein-2013) (2013). Ricoeur does not set explanation against understanding either; one explains more in order to understand better ([2000](#ricoeur-2000b)).
+**The long route.** Heidegger went straight to the question what kind of being it is that understands. This is too short a way, held [Paul Ricoeur](/positioning/persons/r/ricoeur/). Who we are we learn only by a detour, through the signs, symbols and texts in which people have said it, and so the question how to interpret them well comes back ([George](#george-2025), 2025).
 
----
+**The hermeneutics of suspicion.** Can one trust what is said there? Ricoeur sets two kinds of interpretation side by side ([1965](#ricoeur-1965)). One wants to hear what a text or symbol has to say. The other suspects that it hides something. The masters of the second are for him [Marx](/positioning/persons/m/marx/), [Nietzsche](/positioning/persons/n/nietzsche/) and [Freud](/positioning/persons/f/freud/), who looked behind what is said for interests, the will to power and wishes. Ricoeur wants both. False meanings must be seen through, so that one can listen again.
 
-## Validity and the author's meaning
+**The autonomy of the text.** When we speak, we can say what we meant. A text cannot be asked. It has come away from the moment in which it was written, from what its author had in mind and from its first readers (*distanciation*, [1981](#ricoeur-1981)). In Gadamer, as Ricoeur reads him, distance is above all what cuts us off from what we belong to. For Ricoeur it is also a gain. What one has to understand is then not something hidden behind the text, but a possible world that it opens in front of the reader. And the author does not decide how it is to be read.
 
-The jurist [Emilio Betti](#betti-1962) (1962) held that interpretation should reconstruct what another mind has thought, and [E. D. Hirsch](#hirsch-1967) (1967) that without the **author's intention** no interpretation can be called valid. Hirsch separates the *meaning* of a text, what the author meant and about which a reader can be wrong, from its *significance*, which changes with every reader; *vegetable* in Andrew Marvell's "vegetable love" probably does not mean what it commonly means to us (quoted by [Peter Leithart](#leithart-2008)). Both charged that Gadamer puts the interpreter's construction in the place of the author's meaning. Gadamer replied to Betti that he proposed no method but described what happens, whatever method one follows. Whether that is enough is asked by [Kristin Gjesdal](https://en.wikipedia.org/wiki/Kristin_Gjesdal) (2009), who returns to [Schleiermacher](/positioning/persons/s/schleiermacher/), for whom one can still ask whether one has understood rightly (as [Theodore George](#george-2025) reports).
-
----
-
-## Tradition and the critique of ideology
-
-[Jürgen Habermas](/positioning/persons/h/habermas/) ([1970](#habermas-1977)) disputed the claim of hermeneutics to be **universal**. An agreement, he argued, can be the product of force that nobody notices (**systematically distorted communication**), as in the patient whom an analyst has to explain to themselves; so understanding needs, for him, a **critique of ideology** that does not simply rest on tradition. Gadamer answered that the critic too stands somewhere, and that a tradition can be criticised only from within one. Ricoeur mediates: criticism lives from a tradition of its own, and interpretation needs criticism ([1981](#ricoeur-1981)).
-
-[Miranda Fricker](#fricker-2007)'s *hermeneutical injustice*, the lack of the concepts needed to understand what is done to one, is told under [epistemology](/positioning/subjects/e/epistemology/).
+**Explaining and understanding.** To find out what a text says, one can also use methods that explain, such as the study of how a story is built. [Dilthey](/positioning/persons/d/dilthey/) had given explaining to the study of nature and [understanding to that of human life](/positioning/subjects/h/hermeneutics/the-general-turn/#understanding-as-the-method-of-the-human-sciences). For Ricoeur the two belong together in reading: one explains more in order to understand better ([2000](#ricoeur-2000b)).
 
 ---
 
-## Gadamer and Derrida
+## Does the author's meaning decide?
 
-The two met in Paris in 1981. Gadamer had said that whoever talks with others must have the good will to understand them; [Jacques Derrida](#derrida-1984) replied that he was not convinced that we ever have the experience "of knowing in a dialogue that one has been perfectly understood or experiencing the success of confirmation" (as quoted by [George](#george-2025)). On [Jeff Malpas](#malpas-2026)'s reading, Derrida asks whether the wish for continuity and coherence does not close off the very break that interpretation should leave open. Gadamer, who also held that no interpretation is final, returned to the question in several essays. See [deconstruction](/positioning/subjects/d/deconstruction/).
+**Meaning and significance.** What Hamlet means to us has changed since 1600. Has the play's meaning changed? No, held [E. D. Hirsch](#hirsch-1967) (1967). The *meaning* of a text is what its author meant, and a reader can be wrong about it. What changes is its *significance*, what it is to this or that reader ([Mantzavinos](#mantzavinos-2016), 2016). The jurist [Emilio Betti](#betti-1962) (1962) also wanted an interpretation to reconstruct the meaning that was once put into the work. Without this no interpretation would be better founded than another, both objected to Gadamer ([Bjørn Ramberg and Kristin Gjesdal](#ramberg-2005), 2005).
+
+**The intentional fallacy.** To judge a poem by what the poet intended is a mistake, argued [W. K. Wimsatt and Monroe Beardsley](#wimsatt-1946) (1946). Often we do not know the intention, and it does not help. If the poem succeeds, it shows what was intended, and if it does not, the intention is no use to it. But take a pamphlet of Daniel Defoe's that demanded cruel measures against religious dissenters. Many took it in earnest. That it was irony seems to depend on nothing but what Defoe intended, Hirsch replied ([Szu-Yen Lin](#lin-iep)).
+
+**Reasons without the author.** Does anything go, if the author does not decide? For Ricoeur a text can be read in more than one way, but not in any way one likes. Readings can be argued for and against, and some are better founded than others ([1981](#ricoeur-1981)).
+
+**Relativism.** If everyone understands from where they stand, is every understanding as good as the next? Gadamer answered that he proposed no method, but described what is common to all ways of understanding, the good and the bad ([Lauren Barthold](#barthold-iep)). But a reading is for him put to the test by the text, which may resist it. Whether that is enough is disputed. [Kristin Gjesdal](#gjesdal-2009) (2009) goes back to [Schleiermacher](/positioning/persons/s/schleiermacher/), who kept standards by which one can ask whether one has understood rightly ([Theodore George](#george-2025), 2025).
+
+**Judges and laws.** In court the question has consequences. *Textualists* keep to what the words of a law say, and *intentionalists* to what the lawgiver wanted by it. For [Ronald Dworkin](#dworkin-1986) (1986) neither is enough. A judge should give the law the reading that fits what has been decided so far and shows it in its best light (*constructive interpretation*; [Mark Greenberg](#greenberg-2021), 2021).
 
 ---
 
-## Influence
+## Can tradition be criticised?
 
-[Richard Rorty](/positioning/persons/r/rorty/) ([1979](#rorty-1979)) used the word *hermeneutics* for a philosophy that gives up the search for foundations of knowledge and keeps the conversation going. Gianni Vattimo held that what we are told about how things really are can always be interpreted anew, and Günter Figal objects that interpreting itself belongs to reality ([George](#george-2025)). The theologian Rudolf Bultmann read the myths of the New Testament as speaking of how one can live, and the literary scholar Hans Robert Jauss asked what a book's first readers expected of it. Gadamer has also been taken up in the theory of law and of medicine ([Malpas](#malpas-2026)).
+**The claim to universality.** All that we know and do rests on an understanding that comes to us in language and tradition: so Gadamer could say that hermeneutics concerns everything. But what if the tradition itself deceives? People can agree on something because of a force that none of them notices, objected [Jürgen Habermas](/positioning/persons/h/habermas/) ([1970](#habermas-1977)). It is as with a patient whose own words an analyst has to explain to them. To understand from within is then not enough. A *critique of ideology* is needed, which shows what has distorted the talk.
+
+**The place of the critic.** Where does the critic stand? In a tradition too, answered Gadamer, and one can criticise a part of it only by relying on another. [Karl-Otto Apel](https://en.wikipedia.org/wiki/Karl-Otto_Apel) sided with Habermas in this. That something is opened to us by language does not make it true, he held. One must also be able to ask whether it holds for everybody ([Ramberg and Gjesdal](#ramberg-2005), 2005). For Ricoeur each side needs the other. The wish for freedom, from which criticism lives, has itself been handed down, and a tradition stays alive only if it is criticised ([1981](#ricoeur-1981)).
+
+---
+
+## Does understanding ever succeed?
+
+**The good will to understand.** Whoever talks with others must want to understand them, said Gadamer in Paris in 1981. [Jacques Derrida](/positioning/persons/d/derrida/) was not convinced that we ever have the experience "of knowing in a dialogue that one has been perfectly understood" ([1984](#derrida-1984), quoted by [George](#george-2025), 2025). Perhaps, he suggested, the wish to find a connection passes over just those places where a text breaks off or says two things at once ([Malpas and Keane](#malpas-2026), 2026). [Deconstruction](/positioning/subjects/d/deconstruction/) looks for such places. For Gadamer too no interpretation is the last. But for him this speaks for going on with the conversation.
+
+---
+
+## After the turn
+
+If understanding is the way in which we exist, this bears on other fields too: on how one reads a holy book, and on what philosophy can hope to do.
+
+**Demythologising.** The message of the New Testament comes in the world picture of its time, with heaven above and demons on earth. One should not cut out these myths, held the theologian [Rudolf Bultmann](https://en.wikipedia.org/wiki/Rudolf_Bultmann) in 1941, but ask what they say about how a human being can live. The means for this he took from Heidegger ([Van Harvey](#harvey-2005), 2005).
+
+**Philosophy as conversation.** If there is no place outside all interpretations, philosophy cannot lay foundations for knowledge, held [Richard Rorty](/positioning/persons/r/rorty/) ([1979](#rorty-1979)). *Hermeneutics* is his name for what it can do instead: keep the conversation going.
+
+**Weak thought.** [Gianni Vattimo](https://en.wikipedia.org/wiki/Gianni_Vattimo) saw a liberation in this. What has been handed down as the way things really are loses its hold, and can be interpreted anew. Such thinking is *weak* because it no longer claims to have reached the last ground of things. Interpretations do not make what is real, objects [Günter Figal](https://en.wikipedia.org/wiki/G%C3%BCnter_Figal), but themselves belong to it, and refer to things ([George](#george-2025), 2025).
 
 ---
 
 ## References
 
-- <span id="bernstein-2013"></span>**[Bernstein, Richard J.](https://en.wikipedia.org/wiki/Richard_J._Bernstein)** (2013). [Ricœur's Freud](https://doi.org/10.5195/errs.2013.163). *Études Ricœuriennes / Ricœur Studies* 4(1): 130–139.
+- <span id="barthold-iep"></span>**Barthold, Lauren Swayne** (n.d.). [Hans-Georg Gadamer](https://iep.utm.edu/gadamer/). *Internet Encyclopedia of Philosophy*.
 - <span id="betti-1962"></span>**[Betti, Emilio](https://en.wikipedia.org/wiki/Emilio_Betti)** (1962). *Die Hermeneutik als allgemeine Methodik der Geisteswissenschaften*. Tübingen: J. C. B. Mohr. English: [*Hermeneutics as a General Methodology of the Sciences of the Spirit*](https://doi.org/10.4324/9781003157236). Abingdon: Routledge, 2021.
 - <span id="derrida-1984"></span>**[Derrida, Jacques](/positioning/persons/d/derrida/)** (1984). Bonnes volontés de puissance. *Revue internationale de philosophie* 38(151): 341–343. English: "Three Questions to Hans-Georg Gadamer", in Diane Michelfelder and Richard Palmer (eds), *Dialogue and Deconstruction: The Gadamer–Derrida Encounter*. Albany: State University of New York Press, 1989.
-- <span id="fricker-2007"></span>**[Fricker, Miranda](https://en.wikipedia.org/wiki/Miranda_Fricker)** (2007). [*Epistemic Injustice*](https://doi.org/10.1093/acprof:oso/9780198237907.001.0001). Oxford: Oxford University Press.
+- <span id="dworkin-1986"></span>**[Dworkin, Ronald](https://en.wikipedia.org/wiki/Ronald_Dworkin)** (1986). *Law's Empire*. Cambridge, MA: Harvard University Press.
 - <span id="gadamer-1960"></span>**[Gadamer, Hans-Georg](/positioning/persons/g/gadamer/)** (1960). *Wahrheit und Methode: Grundzüge einer philosophischen Hermeneutik*. Tübingen: J. C. B. Mohr (Paul Siebeck). English 1975; quoted from *Truth and Method*, 2nd revised edition, tr. Joel Weinsheimer and Donald G. Marshall. London: Continuum, 2004.
 - <span id="george-2025"></span>**George, Theodore** (2025). [Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (first published 9 December 2020; substantive revision 30 April 2025).
+- <span id="gjesdal-2009"></span>**Gjesdal, Kristin** (2009). [*Gadamer and the Legacy of German Idealism*](https://doi.org/10.1017/CBO9780511770432). Cambridge: Cambridge University Press.
+- <span id="greenberg-2021"></span>**Greenberg, Mark** (2021). [Legal interpretation](https://plato.stanford.edu/entries/legal-interpretation/). *Stanford Encyclopedia of Philosophy* (7 July 2021).
 - <span id="habermas-1977"></span>**[Habermas, Jürgen](/positioning/persons/h/habermas/)** (1970). Der Universalitätsanspruch der Hermeneutik. Cited from the printing of 1977 in Karl-Otto Apel and others (eds), *Hermeneutik und Ideologiekritik*, 120–158. Frankfurt am Main: Suhrkamp. English: "The Hermeneutic Claim to Universality", in Gayle Ormiston and Alan Schrift (eds), *The Hermeneutic Tradition*. Albany: State University of New York Press, 1990.
+- <span id="harvey-2005"></span>**Harvey, Van A.** (2005). [Hermeneutics](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hermeneutics). *Encyclopedia of Religion* (first published 1987).
 - <span id="heidegger-1927"></span>**[Heidegger, Martin](/positioning/persons/h/heidegger/)** (1927). *Sein und Zeit*. Halle: Max Niemeyer. English: *Being and Time*, tr. John Macquarrie and Edward Robinson. London: SCM Press, 1962.
 - <span id="hirsch-1967"></span>**[Hirsch, E. D.](https://en.wikipedia.org/wiki/E._D._Hirsch)** (1967). *Validity in Interpretation*. New Haven: Yale University Press.
-- <span id="leithart-2008"></span>**Leithart, Peter J.** (2008). [Meaning and significance](https://firstthings.com/meaning-and-significance/). *First Things*, 4 June 2008.
-- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
+- <span id="lin-iep"></span>**Lin, Szu-Yen** (n.d.). [Art and interpretation](https://iep.utm.edu/artinter/). *Internet Encyclopedia of Philosophy*.
+- <span id="malpas-2026"></span>**[Malpas, Jeff](https://en.wikipedia.org/wiki/Jeff_Malpas)** and Niall Keane (2026). [Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/). *Stanford Encyclopedia of Philosophy* (first published 3 March 2003; substantive revision 17 November 2026).
+- <span id="mantzavinos-2016"></span>**Mantzavinos, C.** (2016). [Hermeneutics](https://plato.stanford.edu/archives/fall2020/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (archived edition, fall 2020).
+- <span id="ramberg-2005"></span>**Ramberg, Bjørn** and Kristin Gjesdal (2005). [Hermeneutics](https://plato.stanford.edu/archives/fall2013/entries/hermeneutics/). *Stanford Encyclopedia of Philosophy* (archived edition, fall 2013).
 - <span id="ricoeur-1965"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (1965). *De l'interprétation: Essai sur Freud*. Paris: Éditions du Seuil. English: *Freud and Philosophy: An Essay on Interpretation*, tr. Denis Savage. New Haven: Yale University Press, 1970.
 - <span id="ricoeur-1981"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (1981). [*Hermeneutics and the Human Sciences*](https://doi.org/10.1017/CBO9781316534984), ed. and tr. John B. Thompson. Cambridge: Cambridge University Press (linked: the edition of 2016). With "Hermeneutics and the critique of ideology".
 - <span id="ricoeur-2000b"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (2000). [Critique and conviction](https://www.kyotoprize.org/wp-content/uploads/2019/07/2000_C.pdf). Kyoto Prize commemorative lecture. Inamori Foundation.
 - <span id="rorty-1979"></span>**[Rorty, Richard](/positioning/persons/r/rorty/)** (1979). *Philosophy and the Mirror of Nature*. Princeton: Princeton University Press.
+- <span id="wimsatt-1946"></span>**[Wimsatt, W. K.](https://en.wikipedia.org/wiki/William_K._Wimsatt)** and [Monroe C. Beardsley](https://en.wikipedia.org/wiki/Monroe_Beardsley) (1946). The intentional fallacy. *Sewanee Review* 54: 468–488.

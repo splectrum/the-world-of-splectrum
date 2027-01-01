@@ -84,4 +84,4 @@ summary: "Ludwig Wittgenstein was a philosopher, born in Vienna, who thought abo
 
 ---
 
-See also: [The end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/) · [Cognition in Core Philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [The end of philosophy](/positioning/subjects/m/metaphilosophy/the-end-of-philosophy/) · [Cognition in philosophy](/positioning/subjects/c/cognition/philosophy/core/) · [The kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

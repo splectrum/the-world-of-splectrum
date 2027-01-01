@@ -57,4 +57,4 @@ summary: "Empedocles was a Greek poet and philosopher of Sicily for whom everyth
 
 ---
 
-See also: [The dimensions of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)
+See also: [The kinds of pluralism](/positioning/subjects/p/pluralism/the-dimensions/)

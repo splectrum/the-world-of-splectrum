@@ -63,4 +63,4 @@ summary: "Lewis Mumford was an American historian of technology and cities who h
 
 ---
 
-See also: [Evolution](/positioning/subjects/e/evolution/) · [Technology](/positioning/subjects/e/evolution/technology/)
+See also: [Evolution](/positioning/subjects/e/evolution/) · [The evolution of technology](/positioning/subjects/e/evolution/technology/)

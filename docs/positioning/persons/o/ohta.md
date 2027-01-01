@@ -63,4 +63,4 @@ summary: "Tomoko Ohta is a Japanese population geneticist who argued that many c
 
 ---
 
-See also: [Darwinism: after the synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

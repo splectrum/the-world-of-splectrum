@@ -63,4 +63,4 @@ summary: "Arthur Schopenhauer was a German philosopher for whom the world is, wi
 
 ---
 
-See also: [The counter-current](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)
+See also: [The primacy of the aesthetic](/positioning/subjects/a/aesthetics-in-philosophy/the-counter-current/)

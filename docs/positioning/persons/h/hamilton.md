@@ -76,4 +76,4 @@ summary: "W. D. Hamilton was an English biologist who explained how animals can 
 
 ---
 
-See also: [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

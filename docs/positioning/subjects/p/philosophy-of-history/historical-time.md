@@ -1,32 +1,63 @@
 ---
 layout: default
-lastmod: 2026-09-26
+lastmod: 2026-12-31
 title: "Historical Time"
-description: "How a society orders past, present and future: Koselleck's layers of time, Hartog's regimes of historicity, postcolonial time and the Annales longue durée."
+description: "Historical time: the longue durée, experience and expectation, regimes of historicity, periods, whose time is the measure, and collective memory."
 ---
 
 [Home](/) > [Positioning](/positioning/) > [Subjects](/positioning/subjects/) > [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) > Historical time
 
 # Historical Time
 
-This page follows the historians' own theories of time: how the basic concepts of experience and expectation change, how a society orders its past, present and future, whose time the resulting order describes, and how many durations a single history contains.
-
-[Reinhart Koselleck](https://en.wikipedia.org/wiki/Reinhart_Koselleck)'s conceptual history (*Begriffsgeschichte*) treated the basic concepts of political and social language as themselves historical, and the eight-volume [*Geschichtliche Grundbegriffe*](#brunner-1972) (1972–97, with [Otto Brunner](#brunner-1972) and [Werner Conze](#brunner-1972)) traced their transformation across the *Sattelzeit*, the threshold decades around 1750–1850 in which the vocabulary of modernity was formed. [*Futures Past*](#koselleck-1979) (1979) supplied the theory: every historical situation is structured by a *space of experience* and a *horizon of expectation*, and modernity is the age in which the two came apart, so that the future was no longer expected to resemble the past. His later *layers of time* ([*Zeitschichten*](#koselleck-2000)) hold that several temporal strata, from the event to the long recurrence, coexist in any present. [François Hartog](#hartog-2003)'s *Regimes of Historicity* (2003) asked how a society orders past, present and future at all, distinguished an ancient regime in which the past provides examples, a modern regime opened by the French Revolution in which the future commands, and a late twentieth-century *presentism* in which the present turns to past and future only to serve itself.
-
-Postcolonial history asked whose time these regimes describe. The [Subaltern Studies](https://en.wikipedia.org/wiki/Subaltern_Studies) group, founded by [Ranajit Guha](https://en.wikipedia.org/wiki/Ranajit_Guha) in 1982, set out to write the history of South Asia from below, with peasants and non-elite groups as its agents rather than the colonial or nationalist elites. [Dipesh Chakrabarty](#chakrabarty-2000)'s *Provincializing Europe* (2000) turned the movement's question on the discipline: European history functions as the silent referent of all historical writing, so that other societies appear as not-yet or incomplete versions of it, and the categories of modernity, capital and secular time are at once indispensable and inadequate for describing lives lived outside them.
-
-The *Annales d'histoire économique et sociale*, founded by [Marc Bloch](https://en.wikipedia.org/wiki/Marc_Bloch) and [Lucien Febvre](https://en.wikipedia.org/wiki/Lucien_Febvre) at Strasbourg in 1929, set out to write a history of whole societies rather than of political events. [Fernand Braudel](#braudel-1949)'s *The Mediterranean and the Mediterranean World in the Age of Philip II* (1949) built that programme into a theory of time, stated in [his 1958 essay](#braudel-1958) on the *longue durée*: beneath the history of events, which is the surface, lie the slower rhythms of economic and social *conjonctures*, and beneath those the almost motionless history of geography and structure, which changes over centuries. The third generation, with Emmanuel Le Roy Ladurie and Jacques Le Goff, turned to the history of *mentalités*, the shared assumptions of an age. Braudel's scheme is a philosophy of history in a historian's hands: it answers the question of what history is made of by multiplying its durations.
-
-## References
-
-- <span id="braudel-1949"></span>**[Braudel, Fernand](https://en.wikipedia.org/wiki/Fernand_Braudel)** (1949). *La Méditerranée et le monde méditerranéen à l'époque de Philippe II*. Paris: Armand Colin. English: *The Mediterranean and the Mediterranean World in the Age of Philip II*, tr. Siân Reynolds, 2 vols. London: Collins, 1972–73.
-- <span id="braudel-1958"></span>**[Braudel, Fernand](https://en.wikipedia.org/wiki/Fernand_Braudel)** (1958). [Histoire et sciences sociales: la longue durée](https://doi.org/10.3406/ahess.1958.2781). *Annales* 13(4): 725–753.
-- <span id="brunner-1972"></span>**[Brunner, Otto](https://en.wikipedia.org/wiki/Otto_Brunner)**, [Werner Conze](https://en.wikipedia.org/wiki/Werner_Conze) and [Reinhart Koselleck](https://en.wikipedia.org/wiki/Reinhart_Koselleck) (eds) (1972–97). *Geschichtliche Grundbegriffe*, 8 vols. Stuttgart: Klett-Cotta.
-- <span id="chakrabarty-2000"></span>**[Chakrabarty, Dipesh](https://en.wikipedia.org/wiki/Dipesh_Chakrabarty)** (2000). [*Provincializing Europe: Postcolonial Thought and Historical Difference*](https://doi.org/10.1515/9781400828654). Princeton: Princeton University Press (linked: the 2008 edition).
-- <span id="hartog-2003"></span>**[Hartog, François](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Hartog)** (2003). *Régimes d'historicité: Présentisme et expériences du temps*. Paris: Seuil. English: [*Regimes of Historicity: Presentism and Experiences of Time*](https://doi.org/10.7312/hart16376), tr. Saskia Brown. New York: Columbia University Press, 2015.
-- <span id="koselleck-1979"></span>**[Koselleck, Reinhart](https://en.wikipedia.org/wiki/Reinhart_Koselleck)** (1979). *Vergangene Zukunft: Zur Semantik geschichtlicher Zeiten*. Frankfurt am Main: Suhrkamp. English: *Futures Past: On the Semantics of Historical Time*, tr. Keith Tribe. Cambridge, MA: MIT Press, 1985.
-- <span id="koselleck-2000"></span>**[Koselleck, Reinhart](https://en.wikipedia.org/wiki/Reinhart_Koselleck)** (2000). *Zeitschichten*. Frankfurt am Main: Suhrkamp.
+A clock gives every hour the same length. History does not feel like that. Some years change everything, and some centuries hardly anything. How a society relates its past, its present and what it expects also has a history. This is what theories of **historical time** are about.
 
 ---
 
-See also: [Philosophy of history](/positioning/subjects/p/philosophy-of-history/) (the subject landing) · [The Speculative Tradition](/positioning/subjects/p/philosophy-of-history/the-speculative-tradition/) · [The Critical Tradition](/positioning/subjects/p/philosophy-of-history/the-critical-tradition/) · [Critiques of Progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/) · [Deep Time and Evolution](/positioning/subjects/p/philosophy-of-history/deep-time-and-evolution/) · [Hermeneutics](/positioning/subjects/h/hermeneutics/)
+## Slow time and fast time
+
+**The *longue durée*.** A battle takes a day, a rise in prices a generation, and the way people live with mountains and sea many centuries. History has mostly told the first. It is only foam on the surface, held [Fernand Braudel](#braudel-1949) (1949), who began his book on the Mediterranean with the mountains and plains and came to the kings at the end. Beneath the events lie the slower movements of economy and society (*conjonctures*), and beneath these what hardly moves at all ([1958](#braudel-1958)). He belonged to the French historians around the journal *Annales*, founded by [Marc Bloch](https://en.wikipedia.org/wiki/Marc_Bloch) and [Lucien Febvre](https://en.wikipedia.org/wiki/Lucien_Febvre) in 1929, who wanted the history of whole societies. Where then do people act, critics asked, if mountains decide?
+
+**Layers of time.** The different speeds are there at the same time, as layers of rock lie on one another, held [Reinhart Koselleck](https://en.wikipedia.org/wiki/Reinhart_Koselleck) ([2000](#koselleck-2000)). A wedding happens once. Weddings are held in much the same way for generations.
+
+---
+
+## Past, present and future
+
+**Experience and expectation.** A farmer in the Middle Ages could expect that his children would live much as he did. For us what we have experienced says less and less about what will come. Every age has its *space of experience* and its *horizon of expectation*, held Koselleck ([1979](#koselleck-1979)), and in modern times the two have come apart. He read this off the words (*conceptual history*). Between about 1750 and 1850 *revolution*, which had meant a turning back like that of the stars, came to mean the step into something new. With others he followed such words through a large dictionary ([1972–97](#brunner-1972)).
+
+**Regimes of historicity.** Which of the three rules the others? For a long time the past did: it gave examples for how to act. After the French Revolution the future did. Since the late twentieth century it has been the present, holds [François Hartog](#hartog-2003) (2003), which keeps everything as heritage and sees the future mostly as a threat. He calls this *presentism*.
+
+---
+
+## Cutting up time
+
+**Periods.** Nobody in 1450 knew that they lived in the Renaissance. Periods are made afterwards, to hold many events together. Are they then only made? [Joan Kelly](#kelly-1977) asked in 1977 whether *women* had a Renaissance, and answered that they did not, at least not in that age. A name can fit some people's history and not others'. Some cuts are better than others all the same, one can reply, since more changed there.
+
+**Whose time?** In the usual scheme a village in India can live in the *Middle Ages* today. In this way people who are alive now are placed in another time, objected the anthropologist [Johannes Fabian](#fabian-1983) (1983), and nobody has to speak with them as equals. Historians of South Asia around [Ranajit Guha](https://en.wikipedia.org/wiki/Ranajit_Guha) objected likewise when peasants of the colonial age were called *pre-political*, as if they lived before the time of politics. What followed for the idea of progress is told under [critiques of progress](/positioning/subjects/p/philosophy-of-history/critiques-of-progress/#one-path-for-all).
+
+---
+
+## Memory
+
+**Collective memory.** A birthday from my childhood is one I partly know because it was told so often at the table. We remember as members of families, churches and towns, held [Maurice Halbwachs](#halbwachs-1925) (1925). What living people tell one another reaches back about three generations. What is older lives in feasts, texts and monuments, which [Jan Assmann](#assmann-2008) (2008) calls *cultural memory*.
+
+**Does a group remember?** A group has no brain. Is its memory more than the memories of its members? One can answer that they could not remember in this way alone, as nobody can play a string quartet alone ([Kourken Michaelian and John Sutton](#michaelian-2017), 2017).
+
+**Memory and history.** Memory belongs to a group and keeps what matters to it. History asks what happened, even where nobody wants to hear it. Each can correct the other, held [Paul Ricoeur](/positioning/persons/r/ricoeur/) ([2000](#ricoeur-2000)): the witness speaks up against the archive, and the archive against what is only remembered.
+
+---
+
+## References
+
+- <span id="assmann-2008"></span>**[Assmann, Jan](https://en.wikipedia.org/wiki/Jan_Assmann)** (2008). [Communicative and cultural memory](https://doi.org/10.1515/9783110207262.2.109). In Astrid Erll and Ansgar Nünning (eds), *Cultural Memory Studies*, 109–118. Berlin: de Gruyter.
+- <span id="braudel-1949"></span>**[Braudel, Fernand](https://en.wikipedia.org/wiki/Fernand_Braudel)** (1949). *La Méditerranée et le monde méditerranéen à l'époque de Philippe II*. Paris: Armand Colin. English: *The Mediterranean and the Mediterranean World in the Age of Philip II*, tr. Siân Reynolds, 2 vols. London: Collins, 1972–73.
+- <span id="braudel-1958"></span>**[Braudel, Fernand](https://en.wikipedia.org/wiki/Fernand_Braudel)** (1958). [Histoire et sciences sociales: la longue durée](https://doi.org/10.3406/ahess.1958.2781). *Annales* 13(4): 725–753.
+- <span id="brunner-1972"></span>**[Brunner, Otto](https://en.wikipedia.org/wiki/Otto_Brunner)**, [Werner Conze](https://en.wikipedia.org/wiki/Werner_Conze) and [Reinhart Koselleck](https://en.wikipedia.org/wiki/Reinhart_Koselleck) (eds) (1972–97). *Geschichtliche Grundbegriffe*, 8 vols. Stuttgart: Klett-Cotta.
+- <span id="fabian-1983"></span>**[Fabian, Johannes](https://en.wikipedia.org/wiki/Johannes_Fabian)** (1983). [*Time and the Other: How Anthropology Makes Its Object*](https://doi.org/10.7312/fabi16926). New York: Columbia University Press.
+- <span id="halbwachs-1925"></span>**[Halbwachs, Maurice](https://en.wikipedia.org/wiki/Maurice_Halbwachs)** (1925). *Les cadres sociaux de la mémoire*. Paris: Alcan.
+- <span id="hartog-2003"></span>**[Hartog, François](https://en.wikipedia.org/wiki/Fran%C3%A7ois_Hartog)** (2003). *Régimes d'historicité: Présentisme et expériences du temps*. Paris: Seuil. English: [*Regimes of Historicity: Presentism and Experiences of Time*](https://doi.org/10.7312/hart16376), tr. Saskia Brown. New York: Columbia University Press, 2015.
+- <span id="kelly-1977"></span>**[Kelly, Joan](https://en.wikipedia.org/wiki/Joan_Kelly)** (1977). [Did women have a Renaissance?](https://doi.org/10.1093/oso/9780198782445.003.0002) Reprinted in Lorna Hutson (ed.), *Feminism and Renaissance Studies*, 21–47. Oxford: Oxford University Press, 1999.
+- <span id="koselleck-1979"></span>**[Koselleck, Reinhart](https://en.wikipedia.org/wiki/Reinhart_Koselleck)** (1979). *Vergangene Zukunft: Zur Semantik geschichtlicher Zeiten*. Frankfurt am Main: Suhrkamp. English: *Futures Past: On the Semantics of Historical Time*, tr. Keith Tribe. Cambridge, MA: MIT Press, 1985.
+- <span id="koselleck-2000"></span>**[Koselleck, Reinhart](https://en.wikipedia.org/wiki/Reinhart_Koselleck)** (2000). *Zeitschichten*. Frankfurt am Main: Suhrkamp.
+- <span id="michaelian-2017"></span>**Michaelian, Kourken** and John Sutton (2017). [Memory](https://plato.stanford.edu/entries/memory/). *Stanford Encyclopedia of Philosophy* (first published 24 April 2017).
+- <span id="ricoeur-2000"></span>**[Ricoeur, Paul](/positioning/persons/r/ricoeur/)** (2000). *La Mémoire, l'histoire, l'oubli*. Paris: Éditions du Seuil. English: *Memory, History, Forgetting*, tr. Kathleen Blamey and David Pellauer. Chicago: University of Chicago Press, 2004.

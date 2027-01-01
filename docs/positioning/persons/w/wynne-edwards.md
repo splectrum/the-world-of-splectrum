@@ -63,4 +63,4 @@ summary: "V. C. Wynne-Edwards was a British zoologist who held that animals keep
 
 ---
 
-See also: [After the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)
+See also: [Darwinism after the Synthesis](/positioning/subjects/d/darwinism/after-the-synthesis/)

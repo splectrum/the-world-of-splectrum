@@ -79,4 +79,4 @@ summary: "Richard Rorty was an American philosopher who argued that knowledge is
 
 ---
 
-See also: [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [Hermeneutics: the ontological turn and the disputes](/positioning/subjects/h/hermeneutics/the-ontological-turn/)
+See also: [The deflationary branch](/positioning/subjects/m/metaphysics/the-deflationary-branch/) · [The ontological turn in hermeneutics](/positioning/subjects/h/hermeneutics/the-ontological-turn/)
